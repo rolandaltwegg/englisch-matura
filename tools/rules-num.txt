@@ -1,0 +1,96 @@
+1|Zeiten|Present simple und present continuous
+2|Zeiten|State verbs: know, believe, own
+3|Zeiten|Past simple und past continuous
+4|Zeiten|Present perfect: Erfahrung und Ergebnis
+5|Zeiten|Present perfect mit since und for
+6|Zeiten|Present perfect oder past simple
+7|Zeiten|Present perfect continuous
+8|Zeiten|Past perfect
+9|Zeiten|Past perfect continuous
+10|Zeiten|used to, would und be used to
+11|Zeiten|Zukunft: will, going to, present continuous
+12|Zeiten|Future continuous und future perfect
+13|Fragen, Satzbau, Inversion|Fragen mit und ohne do
+14|Fragen, Satzbau, Inversion|Subjektfragen: Who called?
+15|Fragen, Satzbau, Inversion|Indirekte Fragen: Could you tell me …?
+16|Fragen, Satzbau, Inversion|Question tags
+17|Fragen, Satzbau, Inversion|Wortstellung: Ort, Zeit, Objekt
+18|Fragen, Satzbau, Inversion|Stellung der Häufigkeitsadverbien
+19|Fragen, Satzbau, Inversion|Inversion nach Never, Hardly, Not only
+20|Fragen, Satzbau, Inversion|Hervorhebung: It was … who, What I need is …
+21|Fragen, Satzbau, Inversion|So do I, Neither do I
+22|Nomen, Artikel, Mengenangaben|Zählbare und unzählbare Nomen
+23|Nomen, Artikel, Mengenangaben|a, an oder one
+24|Nomen, Artikel, Mengenangaben|the oder kein Artikel
+25|Nomen, Artikel, Mengenangaben|Artikel bei Institutionen, Ländern, Berufen
+26|Nomen, Artikel, Mengenangaben|some, any, no und ihre Zusammensetzungen
+27|Nomen, Artikel, Mengenangaben|much, many, a lot of, few, little
+28|Nomen, Artikel, Mengenangaben|Genitiv mit ’s oder of
+29|Nomen, Artikel, Mengenangaben|Nomen im Plural oder Singular: news, police, trousers
+30|Infinitiv und Gerundium|Verben mit Gerundium: enjoy, avoid, suggest
+31|Infinitiv und Gerundium|Verben mit to-Infinitiv: decide, hope, refuse
+32|Infinitiv und Gerundium|Gerundium nach Präpositionen
+33|Infinitiv und Gerundium|Bedeutungsunterschied: stop, remember, try
+34|Infinitiv und Gerundium|Verb + Objekt + Infinitiv: want sb to do
+35|Infinitiv und Gerundium|make, let, help + Objekt
+36|Infinitiv und Gerundium|Infinitiv des Zwecks: to, in order to, so as to
+37|Infinitiv und Gerundium|Wendungen mit -ing: It’s no use, worth, can’t help
+38|Modalverben|can, could, be able to
+39|Modalverben|must, have to, mustn’t, don’t have to
+40|Modalverben|should, ought to, had better
+41|Modalverben|may, might, could: Möglichkeit
+42|Modalverben|must, can’t: Schlussfolgerung
+43|Modalverben|Modalverb + have + 3. Form: Vermutung über früher
+44|Modalverben|should have, needn’t have: Kritik und Bedauern
+45|Modalverben|be supposed to, be allowed to
+46|Bedingungssätze und wish|Zero und first conditional
+47|Bedingungssätze und wish|Second conditional
+48|Bedingungssätze und wish|Third conditional
+49|Bedingungssätze und wish|Mixed conditionals
+50|Bedingungssätze und wish|unless, provided that, as long as, in case
+51|Bedingungssätze und wish|wish und if only: Gegenwart
+52|Bedingungssätze und wish|wish und if only: Vergangenheit und would
+53|Bedingungssätze und wish|Bedingung ohne if: Had I known, Should you need
+54|Relativsätze und Partizipien|Relativpronomen who, which, that, whose
+55|Relativsätze und Partizipien|Notwendige und nicht notwendige Relativsätze
+56|Relativsätze und Partizipien|Relativpronomen weglassen
+57|Relativsätze und Partizipien|Relativsätze mit Präpositionen
+58|Relativsätze und Partizipien|which für den ganzen Satz, what als «das, was»
+59|Relativsätze und Partizipien|Partizip statt Relativsatz
+60|Relativsätze und Partizipien|Partizipialsätze: Having finished …
+61|Relativsätze und Partizipien|-ing- und -ed-Adjektive
+62|Satzverknüpfung|although, though, even though
+63|Satzverknüpfung|despite und in spite of
+64|Satzverknüpfung|because, because of, due to, as, since
+65|Satzverknüpfung|so, so that, therefore, in order that
+66|Satzverknüpfung|while, whereas, however
+67|Satzverknüpfung|when, as soon as, until: keine Zukunft mit will
+68|Satzverknüpfung|both … and, either … or, neither … nor
+69|Passiv|Passiv: Bildung und Zeiten
+70|Passiv|Passiv mit by oder ohne Urheber
+71|Passiv|Passiv bei Verben mit zwei Objekten
+72|Passiv|Passiv mit Modalverben und Infinitiv
+73|Passiv|It is said that …, He is said to …
+74|Passiv|have something done
+75|Indirekte Rede|Indirekte Rede: Zeitverschiebung
+76|Indirekte Rede|Indirekte Rede: Pronomen, Orts- und Zeitangaben
+77|Indirekte Rede|Indirekte Fragen in der indirekten Rede
+78|Indirekte Rede|Befehle und Bitten: told, asked + to
+79|Indirekte Rede|Redeverben: admit, accuse, suggest, warn
+80|Indirekte Rede|Indirekte Rede ohne Zeitverschiebung
+81|Adjektive und Adverbien|Adjektiv oder Adverb
+82|Adjektive und Adverbien|hard/hardly, late/lately, near/nearly
+83|Adjektive und Adverbien|Steigerung und Vergleiche
+84|Adjektive und Adverbien|the more … the more, immer mehr
+85|Adjektive und Adverbien|so, such, too, enough
+86|Adjektive und Adverbien|Adjektive nach look, feel, sound
+87|Präpositionen|Zeit: at, on, in, by, until
+88|Präpositionen|Ort und Bewegung: at, in, on, to, into
+89|Präpositionen|during, while, for
+90|Präpositionen|Verben mit fester Präposition
+91|Präpositionen|Adjektive mit fester Präposition
+92|Präpositionen|Nomen mit fester Präposition
+93|Pronomen|Reflexivpronomen und each other
+94|Pronomen|one, ones, another, other
+95|Pronomen|it und there als Platzhalter
+96|Pronomen|each, every, all, both, none

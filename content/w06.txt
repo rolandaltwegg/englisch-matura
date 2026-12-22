@@ -1,0 +1,285 @@
+n|media|Medien|1|Politicians often blame the {media} when their own mistakes are reported.|Einzahl: medium
+n|news|Nachrichten|1|We watched the {news} at ten to find out who had won.|immer Singular: the news is ...
+n|piece of news|Neuigkeit, einzelne Nachricht|2|I have an exciting {piece of news}: we are getting married!|nie «a news»
+n|newspaper|Zeitung|1|My grandfather reads his printed {newspaper} every morning over coffee.|
+n|headline|Schlagzeile|1|The {headline} on the front page read "Queen Dies at 96".|
+n|front page|Titelseite, Frontseite|2|The scandal was on the {front page} of every newspaper.|
+n|tabloid|Boulevardzeitung|2|The {tabloid} printed gossip about the prince's new girlfriend.|
+n|broadsheet|seriöse Zeitung, Qualitätszeitung|3|Unlike the tabloids, a {broadsheet} such as The Times covers politics in depth.|
+n|article|Artikel|1|I read an interesting {article} about sleep in a science magazine.|
+n|editorial|Leitartikel|3|In today's {editorial}, the paper calls on the minister to resign.|
+n|column|Kolumne|2|She writes a weekly {column} about family life for the Guardian.|das n am Ende ist stumm
+n|journalist|Journalist|1|The {journalist} interviewed several survivors for her report.|
+n|editor|Redaktor, Herausgeber|2|The {editor} of the student magazine shortened my article.|
+n|publisher|Verlag, Verleger|2|Her first novel was rejected by every {publisher} in London.|
+n|reporter|Reporter|1|Our {reporter} is standing live outside the royal palace.|
+n|correspondent|Korrespondent|3|The BBC's Moscow {correspondent} was ordered to leave Russia.|
+n|press|Presse|2|She refused to speak to the {press} about her divorce.|mit Artikel: the press
+n|freedom of the press|Pressefreiheit|2|Closing down critical newspapers is an attack on {freedom of the press}.|
+n|press conference|Pressekonferenz|2|The coach answered reporters' questions at a {press conference} after the match.|
+n|broadcast|Sendung, Übertragung|2|Millions listened to the King's Christmas {broadcast} on the radio.|
+n|broadcaster|Sender, Rundfunkanstalt|3|The BBC is Britain's oldest public {broadcaster}.|
+n|channel|Kanal, Sender|1|Which {channel} is the football match on tonight?|
+n|viewer|Zuschauer (Fernsehen)|2|Ten million {viewers} watched the final episode of the series.|spectator = Zuschauer im Stadion
+n|audience|Publikum|2|The comedian made the {audience} laugh from start to finish.|
+n|subscription|Abonnement, Abo|2|I cancelled my {subscription} because I hardly ever used the streaming service.|subscription to sth
+n|documentary|Dokumentarfilm|2|We watched a {documentary} about the last tigers in India.|
+n|episode|Folge|1|The last {episode} of the series ended with a shocking twist.|
+n|coverage|Berichterstattung|3|Television {coverage} of the war showed only one side's view.|
+n|source|Quelle|2|A good journalist never relies on a single {source}.|
+n|rumour|Gerücht|2|There is a {rumour} that the singer has secretly married.|US: rumor
+n|gossip|Klatsch, Tratsch|2|Celebrity magazines are full of {gossip} about actors' love lives.|unzählbar
+n|celebrity|Prominenter, Berühmtheit|1|The restaurant was full of {celebrities} trying to avoid photographers.|
+n|privacy|Privatsphäre|2|Famous people have little {privacy} because photographers follow them everywhere.|
+n|censorship|Zensur|2|Because of strict {censorship}, the novel could not be published in China.|censorship = Zensur; Schulnote = mark
+n|propaganda|Propaganda|2|In wartime, governments use {propaganda} to make people hate the enemy.|
+n|bias|Voreingenommenheit, Parteilichkeit|3|The channel was accused of political {bias} because it only interviewed conservatives.|
+n|misinformation|Falschinformationen|3|{Misinformation} about vaccines spread quickly and frightened many parents.|disinformation = absichtlich verbreitet
+n|conspiracy theory|Verschwörungstheorie|3|He believes in the {conspiracy theory} that the moon landing was faked.|
+n|clickbait|Klickköder|3|"You won't believe what happened next" is a typical example of {clickbait}.|
+n|media literacy|Medienkompetenz|3|Schools should teach {media literacy} so that pupils recognise fake news.|
+n|breaking news|Eilmeldung|2|We interrupt this programme for some {breaking news} from Paris.|
+n|obituary|Nachruf|3|I read in her {obituary} that the actress died peacefully at ninety.|
+n|advertisement|Werbung, Inserat|1|The {advertisement} promises that this cream will make you look younger.|kurz: ad oder advert
+n|advertising|Werbung, Werbebranche|2|Companies spend billions on {advertising} to persuade us to buy things.|unzählbar; advertisement = einzelne Werbung
+n|commercial|Werbespot|2|The film was interrupted by a {commercial} for washing powder.|
+n|brand|Marke|2|She only buys trainers from one well-known {brand}.|kein «Brand» (= fire)
+n|consumer|Konsument, Verbraucher|2|{Consumers} want to know where their food comes from.|
+n|target group|Zielgruppe|2|Teenagers are the main {target group} for this energy drink.|
+n|billboard|Plakatwand|3|A huge {billboard} beside the motorway advertises a new burger.|
+n|leaflet|Flugblatt, Broschüre|2|Someone was handing out {leaflets} about the concert outside the station.|
+n|sponsor|Sponsor|1|The football club is looking for a new {sponsor} for its shirts.|
+n|market research|Marktforschung|3|According to our {market research}, young buyers prefer green packaging.|
+n|product placement|Produktplatzierung|3|The spy's expensive watch in the film is a clear case of {product placement}.|
+n|social media|soziale Medien|1|Teenagers spend several hours a day on {social media}.|
+n|influencer|Influencer|1|The {influencer} earns money by recommending make-up to her followers.|
+n|follower|Follower, Anhänger|1|Her cookery account has more than a million {followers}.|
+n|profile|Profil|1|He uploaded a new photo to his dating {profile}.|
+n|account|Konto, Account|1|Somebody hacked my {account} and sent strange messages to my friends.|
+n|post|Beitrag, Post|1|Her angry {post} about the airline was shared 20,000 times.|
+n|cyberbullying|Cybermobbing|2|The girl changed schools after months of {cyberbullying} on her class chat.|nicht «mobbing»: engl. bullying
+n|online harassment|Belästigung im Internet|3|The actress left the platform because of constant {online harassment}.|
+n|hate speech|Hassrede|2|The platform deleted his racist comments as {hate speech}.|
+n|echo chamber|Echokammer, Meinungsblase|3|Online, many people live in an {echo chamber} and never hear other opinions.|
+n|screen time|Bildschirmzeit|2|Her parents limited her {screen time} to two hours a day.|
+n|attention span|Aufmerksamkeitsspanne|3|Watching endless short videos may reduce children's {attention span}.|
+n|digital detox|digitale Auszeit|3|She left her phone at home for a week as a {digital detox}.|
+n|peer pressure|Gruppendruck|2|He only downloaded the app because of {peer pressure} from his classmates.|
+n|livestream|Livestream|1|Fans who had no tickets followed the concert via {livestream}.|
+n|podcast|Podcast|1|I listen to a history {podcast} while I am jogging.|
+n|blog|Blog|1|She writes a {blog} about her travels through South America.|
+v|to publish|veröffentlichen|1|The magazine {published} her photos without asking for permission.|
+v|to broadcast|senden, ausstrahlen|2|The royal wedding was {broadcast} live to over 100 countries.|broadcast – broadcast – broadcast
+v|to report|berichten|1|All the major newspapers {reported} on the earthquake.|
+v|to cover|berichten über|3|She has {covered} three wars for the BBC as a foreign correspondent.|
+v|to interview|interviewen, befragen|1|A journalist {interviewed} the winner immediately after the race.|
+v|to advertise|werben für, inserieren|2|The company {advertises} its new perfume on buses and at stations.|ohne «for»: advertise a product
+v|to promote|bewerben, fördern|2|The band is touring Europe to {promote} its new album.|auch: befördern
+v|to persuade|überreden, überzeugen|2|A clever advert can {persuade} people to buy things they don't need.|persuade sb to do sth
+v|to manipulate|manipulieren|2|The photo had been {manipulated} to make the crowd look bigger.|
+v|to mislead|in die Irre führen|2|The label {misled} customers into thinking the juice was sugar-free.|mislead – misled – misled
+v|to exaggerate|übertreiben|2|The tabloids {exaggerated} the story, turning a small quarrel into a war.|Schreibung: ein x, zwei g
+v|to censor|zensieren|3|The regime {censors} every newspaper before it is printed.|Schularbeiten «zensieren» = to mark
+v|to leak|durchsickern lassen|3|An unknown employee {leaked} the secret report to the press.|
+v|to subscribe|abonnieren|2|If you enjoyed this video, please {subscribe} to my channel.|subscribe to sth
+v|to post|posten, online stellen|1|She {posts} pictures of her breakfast every single morning.|
+v|to upload|hochladen|1|He {uploaded} the holiday photos so that his friends could see them.|
+v|to download|herunterladen|1|You can {download} the app free of charge.|
+v|to scroll|scrollen|2|He spent the whole evening {scrolling} through funny videos on his phone.|
+v|to block|blockieren, sperren|1|She {blocked} her ex-boyfriend so that he could no longer message her.|
+v|to delete|löschen|1|I accidentally {deleted} the file and lost all my work.|
+v|to stream|streamen|1|We {streamed} the film instead of going to the cinema.|
+v|to verify|überprüfen, bestätigen|3|Reporters must {verify} a story before they print it.|
+adj|biased|voreingenommen, parteiisch|3|The report was {biased} because it left out all the arguments against the project.|biased against / towards
+adj|impartial|unparteiisch, neutral|3|A public broadcaster should be {impartial} and not support any party.|
+adj|misleading|irreführend|2|The {misleading} headline suggested the actor had died, but he was only ill.|
+adj|sensational|reisserisch, sensationell|2|Cheap papers attract readers with {sensational} stories about murder and sex.|
+adj|reliable|zuverlässig|2|Anonymous blogs are not a {reliable} source for a school project.|
+adj|credible|glaubwürdig|3|His story sounded {credible}, so the newspaper decided to print it.|credible = glaubwürdig, credulous = leichtgläubig
+adj|persuasive|überzeugend|3|The advert is so {persuasive} that I nearly ordered the vacuum cleaner.|
+adj|viral|viral, sich rasend verbreitend|2|His {viral} video of a singing dog has had fifty million views.|
+adj|anonymous|anonym|2|An {anonymous} caller, who refused to give his name, warned the paper.|
+adj|addictive|süchtig machend|2|The game is so {addictive} that he plays it until three in the morning.|addicted = süchtig (Person)
+adj|up to date|aktuell, auf dem neusten Stand|2|The website is not {up to date}: it still shows last year's prices.|aktuell ist nicht «actual» (= tatsächlich)
+adj|daily|täglich|1|The Times is a {daily} newspaper, while The Economist appears once a week.|
+phr|to go viral|sich rasend schnell verbreiten|2|Her clip {went viral} and was watched by millions within hours.|
+phr|fake news|Falschmeldungen|1|The story about the shark in the lake was just {fake news}.|unzählbar
+phr|to make the headlines|Schlagzeilen machen|2|The robbery {made the headlines} all over the world.|
+phr|to raise awareness of|das Bewusstsein schärfen für|2|The campaign aims to {raise awareness of} eating disorders among teenagers.|
+phr|to keep up with the news|die Nachrichten verfolgen|2|I use an app to {keep up with the news} while travelling.|
+phr|invasion of privacy|Verletzung der Privatsphäre|3|Photographing the princess in her own garden was an {invasion of privacy}.|
+phr|word of mouth|Mundpropaganda|3|The café never advertises; new customers come by {word of mouth}.|by word of mouth
+phr|to be on air|auf Sendung sein|3|Please be quiet, because we {are on air} in ten seconds.|
+phr|according to|laut, gemäss|1|{According to} the BBC, over 200 people were injured in the storm.|nicht für die eigene Meinung: in my opinion
+n|technology|Technologie, Technik|1|Modern {technology} allows surgeons to operate with the help of robots.|Technik = technology; Methode = technique
+n|device|Gerät|1|Please switch off all electronic {devices} before take-off.|
+n|gadget|technische Spielerei, praktisches Gerät|2|His latest {gadget} is a watch that measures how well he sleeps.|
+n|screen|Bildschirm|1|I dropped my phone and now the {screen} is cracked.|
+n|keyboard|Tastatur|1|She spilt coffee over the {keyboard} and several keys stopped working.|
+n|laptop|Laptop|1|He takes his {laptop} on the train so that he can work.|notebook = meist Notizheft
+n|battery|Akku, Batterie|1|My phone's {battery} is flat, so I can't call you back.|
+n|charger|Ladegerät|1|Can I borrow your {charger}? My phone is almost dead.|
+n|software|Software|1|The new {software} translates speech into forty languages.|unzählbar, kein Plural
+n|hardware|Hardware|2|The computer keeps crashing because of a problem with the {hardware}.|
+n|update|Update, Aktualisierung|1|After the latest {update}, the app no longer works on my tablet.|
+n|network|Netzwerk|2|All the computers in the school are connected to one {network}.|
+n|browser|Browser|1|Open your {browser} and type in the address of the website.|
+n|search engine|Suchmaschine|1|Google is by far the most popular {search engine} in the world.|
+n|link|Link, Verbindung|1|Never click on a {link} in an email from a stranger.|
+n|password|Passwort|1|Choose a {password} with at least twelve letters and numbers.|
+n|file|Datei|1|The {file} is too large to send by email.|
+n|folder|Ordner|2|I saved all the photos in a {folder} called "Holidays".|
+n|data|Daten|1|The company collects {data} about what its customers buy.|meist mit Singular: the data is ...
+n|database|Datenbank|2|The names of all patients are stored in a central {database}.|
+n|data protection|Datenschutz|2|European {data protection} laws limit what companies may store about us.|
+n|storage|Speicherplatz, Speicherung|2|I can't take any more photos because my phone has run out of {storage}.|
+n|user|Benutzer, Nutzer|1|Every {user} must be over thirteen to open an account.|
+n|user interface|Benutzeroberfläche|3|Thanks to its simple {user interface}, even my grandmother can operate the app.|
+n|broadband|Breitband-Internet|3|Many remote villages still do not have fast {broadband}.|
+n|power cut|Stromausfall|2|During the {power cut}, we lit candles because no lamps were working.|US: power outage
+n|hacker|Hacker|1|A teenage {hacker} managed to get into the bank's computer system.|
+n|cybercrime|Internetkriminalität|2|Stealing credit card details online is a common form of {cybercrime}.|
+n|virus|Virus|1|His computer caught a {virus} from an infected email attachment.|
+n|phishing|Phishing|3|That email asking for your bank password is a typical {phishing} trick.|
+n|identity theft|Identitätsdiebstahl|3|A victim of {identity theft} found that someone had borrowed money in her name.|
+n|encryption|Verschlüsselung|3|Thanks to {encryption}, only you and your friend can read the messages.|
+n|security flaw|Sicherheitslücke|3|Hackers used a {security flaw} in the system to steal customers' data.|
+n|artificial intelligence|künstliche Intelligenz|1|{Artificial intelligence} can now write essays that sound human.|Abkürzung: AI
+n|machine learning|maschinelles Lernen|3|Through {machine learning}, the program improves with every example it sees.|
+n|algorithm|Algorithmus|2|An {algorithm} decides which videos the platform shows you next.|
+n|chatbot|Chatbot|1|Instead of a real person, a {chatbot} answered my questions.|
+n|robot|Roboter|1|In this factory, a {robot} welds the car doors.|
+n|automation|Automatisierung|2|Thousands of factory workers lost their jobs because of {automation}.|
+n|facial recognition|Gesichtserkennung|2|My phone uses {facial recognition}, so I only need to look at it.|
+n|voice assistant|Sprachassistent|2|I asked the {voice assistant} to turn the lights off.|
+n|self-driving car|selbstfahrendes Auto|2|In a {self-driving car}, you could read a book on the way to work.|
+n|virtual reality|virtuelle Realität|2|With {virtual reality} glasses, pupils can walk through ancient Rome.|
+n|deepfake|Deepfake, KI-gefälschtes Video|3|The video of the president dancing was a {deepfake} made with AI.|
+n|smart home|vernetztes Zuhause|2|In our {smart home}, the heating switches itself off when we leave.|
+n|computer literacy|Computerkenntnisse|3|Basic {computer literacy} is required for almost every office job.|
+n|digital divide|digitale Kluft|3|The {digital divide} separates people with internet access from those without it.|
+n|digital footprint|digitaler Fussabdruck|3|Everything you post adds to the {digital footprint} you leave behind.|
+v|to connect|verbinden|1|You can {connect} the speaker to your phone via Bluetooth.|connect to / with
+v|to install|installieren|1|It only takes a minute to {install} the app on your phone.|
+v|to charge|aufladen|2|I forgot to {charge} my phone overnight and now it is dead.|auch: anklagen, berechnen
+v|to crash|abstürzen|2|My computer {crashed} before I could save my essay.|
+v|to store|speichern|2|You can {store} thousands of songs on this tiny card.|
+v|to hack|hacken|2|Criminals {hacked} the hospital's system and demanded money.|
+v|to encrypt|verschlüsseln|3|The app {encrypts} your messages so that nobody else can read them.|
+v|to automate|automatisieren|3|The warehouse has been fully {automated}, and robots now pack every parcel.|
+v|to track|verfolgen, orten|2|The app {tracks} where you are, even when you are not using it.|
+v|to generate|erzeugen|3|The program can {generate} realistic pictures from a short description.|
+v|to process|verarbeiten|3|Modern computers can {process} huge amounts of data within seconds.|
+adj|wireless|drahtlos, kabellos|1|With {wireless} headphones, you never get tangled up in cables.|
+adj|portable|tragbar|2|The {portable} speaker is small enough to fit in a handbag.|nicht «wearable» (am Körper getragen)
+adj|user-friendly|benutzerfreundlich|2|The new ticket machine is so {user-friendly} that nobody needs instructions.|
+adj|digital|digital|1|She prefers paper books, but her children read {digital} ones on a tablet.|
+adj|outdated|veraltet|2|The school's {outdated} computers cannot run any modern programs.|
+adj|state-of-the-art|hochmodern, auf dem neusten Stand der Technik|3|The hospital has just bought a {state-of-the-art} scanner for three million pounds.|
+adj|artificial|künstlich|2|He lost his hand in an accident and now has an {artificial} one.|
+adj|automatic|automatisch|1|The {automatic} doors open as soon as someone approaches.|
+phr|to log in|sich einloggen, anmelden|1|I can't {log in} because I have forgotten my password.|Gegenteil: log out / log off
+phr|to back up|sichern (Daten)|2|Always {back up} your files in case your laptop gets stolen.|Nomen: a backup
+phr|to break down|kaputtgehen, eine Panne haben|2|The washing machine {broke down} in the middle of its cycle.|
+phr|to plug in|einstecken (Stecker)|2|The lamp isn't broken; you just forgot to {plug in} the cable.|
+phr|to run out of battery|keinen Akku mehr haben|2|My phone {ran out of battery} just as I needed the map.|
+phr|at the touch of a button|auf Knopfdruck|2|You can order a pizza {at the touch of a button} these days.|
+phr|out of order|ausser Betrieb, defekt|2|The lift is {out of order}, so we'll have to take the stairs.|
+phr|cutting-edge technology|Spitzentechnologie|3|The start-up uses {cutting-edge technology} to print human skin.|
+n|science|Naturwissenschaft, Wissenschaft|1|Physics was her favourite {science} at school, followed by chemistry.|Geisteswissenschaften = humanities
+n|scientist|Wissenschaftler, Forscher|1|The {scientist} spent her life studying how bees communicate.|
+n|research|Forschung|2|More {research} is needed before the drug can be given to patients.|unzählbar, kein «researches»
+n|researcher|Forscher|2|A {researcher} from Oxford asked 500 people about their sleeping habits.|
+n|experiment|Experiment, Versuch|1|In today's chemistry {experiment}, we turned a blue liquid green.|
+n|laboratory|Labor|2|The blood samples were sent to a {laboratory} for testing.|kurz: lab
+n|discovery|Entdeckung|2|The {discovery} of penicillin in 1928 has saved millions of lives.|discover = entdecken, invent = erfinden
+n|invention|Erfindung|1|The printing press was an {invention} that changed Europe.|
+n|inventor|Erfinder|1|Alexander Graham Bell is known as the {inventor} of the telephone.|
+n|innovation|Innovation, Neuerung|2|The touchscreen was an {innovation} that made most buttons unnecessary.|
+n|breakthrough|Durchbruch|2|After years of failure, the team achieved a {breakthrough} in cancer treatment.|
+n|patent|Patent|3|He applied for a {patent} so that nobody could copy his machine.|
+n|prototype|Prototyp|3|The engineers built a {prototype} to test the design before mass production.|
+n|engineer|Ingenieur|1|A team of {engineers} designed the longest bridge in Europe.|
+n|engineering|Ingenieurwesen, Technik|2|The tunnel under the Channel is a masterpiece of modern {engineering}.|
+n|physicist|Physiker|2|The {physicist} Albert Einstein developed the theory of relativity.|physician = Arzt!
+n|chemist|Chemiker, Apotheker|2|Marie Curie was a brilliant {chemist} who discovered two new elements.|the chemist's = Apotheke, Drogerie
+n|theory|Theorie|2|Darwin's {theory} of evolution shocked many Victorians.|
+n|hypothesis|Hypothese|3|The results did not support her {hypothesis}, so she had to think again.|Plural: hypotheses
+n|method|Methode|1|The team developed a new {method} of cleaning dirty water.|
+n|survey|Umfrage|2|According to a recent {survey}, most teenagers sleep too little.|
+n|sample|Probe, Stichprobe|2|The astronauts brought back a {sample} of rock from the Moon.|
+n|findings|Forschungsergebnisse, Erkenntnisse|3|The team published its {findings} in a well-known medical journal.|
+n|proof|Beweis|2|There is still no scientific {proof} that aliens exist.|proof = Nomen, prove = Verb
+n|statistics|Statistik, Statistiken|2|Official {statistics} show that road deaths have fallen by ten per cent.|
+n|chart|Diagramm, Grafik|2|The bar {chart} shows how sales have developed since 2015.|
+n|figure|Zahl, Ziffer|2|The latest {figures} show that unemployment has dropped to three per cent.|auch: Figur, Gestalt
+n|peer review|Begutachtung durch Fachkollegen|3|Before publication, other experts check each study in a process called {peer review}.|
+n|placebo|Placebo, Scheinmedikament|3|Half the patients received the real drug and the others a {placebo}.|
+n|clinical trial|klinische Studie|3|The new vaccine is being tested on volunteers in a {clinical trial}.|
+n|side effect|Nebenwirkung|2|A common {side effect} of these tablets is a dry mouth.|
+n|vaccine|Impfstoff|2|Scientists developed a {vaccine} against the virus in less than a year.|
+n|gene|Gen|2|She inherited the {gene} for red hair from her father.|Aussprache wie «jean»
+n|genetic engineering|Gentechnik|2|{Genetic engineering} makes it possible to grow plants that insects won't eat.|
+n|DNA|DNS, Erbsubstanz|2|The police found the thief's {DNA} on a cigarette end.|
+n|cloning|Klonen|3|The {cloning} of Dolly the sheep in 1996 started a heated debate.|
+n|stem cell|Stammzelle|3|A {stem cell} can develop into many different types of body tissue.|
+n|designer baby|Designerbaby|3|Should parents be allowed to create a {designer baby} with blue eyes?|
+n|animal testing|Tierversuche|2|The company refuses {animal testing} and tries its creams on human volunteers.|
+n|ethics|Ethik|3|The {ethics} of cloning humans are discussed in many novels.|
+n|microscope|Mikroskop|1|Through the {microscope}, we could see tiny creatures in the water drop.|
+n|telescope|Teleskop, Fernrohr|1|Galileo used a {telescope} to observe the moons of Jupiter.|
+n|space|Weltraum, All|1|Yuri Gagarin was the first human to travel into {space}.|in dieser Bedeutung ohne Artikel
+n|spacecraft|Raumschiff, Raumfahrzeug|2|The {spacecraft} landed on Mars after a journey of seven months.|Plural gleich: spacecraft
+n|satellite|Satellit|2|A {satellite} orbiting the Earth sends us pictures of the storm.|
+n|astronaut|Astronaut|1|The {astronaut} floated weightlessly through the space station.|
+n|gravity|Schwerkraft|2|Apples fall to the ground because of {gravity}.|
+n|laser|Laser|2|The surgeon used a {laser} to correct her short-sightedness.|
+n|vehicle|Fahrzeug|2|Leonardo da Vinci drew an armoured {vehicle} that looked like a tank.|
+n|steam engine|Dampfmaschine|2|James Watt's improved {steam engine} powered the factories of the Industrial Revolution.|
+n|light bulb|Glühbirne|2|Thomas Edison made the electric {light bulb} cheap enough for ordinary homes.|
+n|wheel|Rad|1|The {wheel} was invented over 5,000 years ago to move heavy loads.|
+n|3D printer|3D-Drucker|2|The dentist produced the new tooth with a {3D printer}.|
+n|nuclear power|Atomkraft, Kernenergie|2|After the Chernobyl disaster, many people turned against {nuclear power}.|
+n|electricity|Strom, Elektrizität|1|The old farmhouse has no {electricity}, so they use oil lamps.|
+n|fuel|Treibstoff, Brennstoff|2|The plane had to land early because it was running low on {fuel}.|
+n|malfunction|Funktionsstörung, Defekt|3|The pilot blamed an engine {malfunction} for the emergency landing.|
+n|drone|Drohne|2|The farmer flies a {drone} over his fields to check the crops.|
+n|remote control|Fernbedienung|2|I can't change the channel because the {remote control} has disappeared.|
+n|scientific progress|wissenschaftlicher Fortschritt|2|Thanks to {scientific progress}, many deadly diseases can now be cured.|progress ist unzählbar
+n|science fiction|Science-Fiction|1|In {science fiction}, people often travel through time or fight aliens.|
+n|surveillance camera|Überwachungskamera|2|The thief was filmed by a {surveillance camera} above the entrance.|britisch auch: CCTV camera
+n|obsolescence|Veralterung, Überalterung|3|Phones that break after two years are a typical case of planned {obsolescence}.|planned obsolescence = geplante Obsoleszenz
+v|to invent|erfinden|1|Who {invented} the first computer is still a matter of debate.|
+v|to discover|entdecken|1|In 1781 William Herschel {discovered} the planet Uranus.|
+v|to develop|entwickeln|1|The company is {developing} a battery that lasts for a month.|Schreibung ohne e am Schluss
+v|to design|entwerfen, konstruieren|1|She {designed} a chair that can be folded into a suitcase.|
+v|to analyse|analysieren|2|The computer {analyses} thousands of X-rays to find signs of cancer.|US: analyze
+v|to observe|beobachten|2|She sat in the jungle for weeks to {observe} the gorillas.|
+v|to measure|messen|2|This instrument {measures} the strength of earthquakes.|
+v|to predict|vorhersagen|2|No scientist can {predict} exactly when the volcano will erupt.|
+v|to calculate|berechnen|2|The engineer {calculated} how much weight the bridge could carry.|
+v|to replace|ersetzen|2|Will robots one day {replace} teachers in the classroom?|replace sth with sth
+v|to revolutionise|revolutionieren|3|The smartphone {revolutionised} the way we communicate.|
+v|to clone|klonen|3|A rich couple paid a laboratory to {clone} their dead dog.|
+v|to conduct|durchführen|3|The university is {conducting} a study on the effects of caffeine.|
+v|to operate|bedienen|3|Workers need special training to {operate} this crane.|auch: operieren (operate on sb)
+v|to launch|auf den Markt bringen, starten|2|Apple {launched} the first iPhone in 2007.|
+v|to simulate|simulieren|3|The machine {simulates} a flight so that pilots can practise safely.|Krankheit «simulieren» = to pretend to be ill
+v|to repair|reparieren|1|It would cost more to {repair} the old printer than to buy another one.|
+adj|scientific|wissenschaftlich|2|There is no {scientific} evidence that the Moon affects our mood.|
+adj|technical|technisch|2|The programme was interrupted for ten minutes because of {technical} problems.|
+adj|innovative|innovativ|2|The {innovative} design allows the bike to be folded in ten seconds.|
+adj|high-tech|Hightech-, hoch technisiert|2|In this {high-tech} kitchen, the fridge orders milk by itself.|
+adj|genetically modified|gentechnisch verändert|2|{Genetically modified} maize can survive long periods without rain.|Abkürzung: GM
+adj|groundbreaking|bahnbrechend|3|Her {groundbreaking} research on DNA won her a Nobel Prize.|
+adj|experimental|experimentell|3|As nothing else had helped, he agreed to try an {experimental} drug.|
+adj|unethical|unethisch, moralisch nicht vertretbar|3|Testing drugs on people without telling them is {unethical}.|
+adj|futuristic|futuristisch|2|With its silver towers and flying taxis, the city looks {futuristic}.|
+adj|accurate|genau, präzise|2|The new scales are {accurate} to a thousandth of a gram.|
+adv|scientifically|wissenschaftlich|3|It has been {scientifically} proven that smoking causes lung cancer.|
+adv|digitally|digital|2|The scratched old film has been {digitally} restored and looks as good as new.|
+phr|to carry out an experiment|ein Experiment durchführen|2|The pupils {carried out an experiment} with a potato and two wires.|nicht «make an experiment»
+phr|trial and error|Ausprobieren, Versuch und Irrtum|3|He had no instructions, so he learnt to use the machine by {trial and error}.|
+phr|to be ahead of one's time|seiner Zeit voraus sein|3|Leonardo, who drew flying machines in 1490, {was ahead of his time}.|
+phr|to take for granted|als selbstverständlich ansehen|2|Clean water from the tap is something most of us {take for granted}.|take sth for granted
+phr|to play God|Gott spielen|2|Critics say that scientists who create human embryos are trying to {play God}.|

@@ -1,0 +1,2997 @@
+[
+ {
+  "id": 1,
+  "level": 1,
+  "rule": "Das present simple beschreibt, was regelmässig, dauerhaft oder allgemein gilt: Gewohnheiten, Tatsachen, Fahrpläne. Das present continuous beschreibt, was gerade jetzt oder nur vorübergehend geschieht. Bei he, she, it bekommt das Verb im present simple ein -s. Signalwörter: always, usually, every day (simple); now, at the moment, this week (continuous).",
+  "form": "simple: Grundform (he/she/it + -s) | continuous: am/is/are + -ing",
+  "ex": [
+   {
+    "en": "My father cooks every Sunday.",
+    "de": "Mein Vater kocht jeden Sonntag."
+   },
+   {
+    "en": "My father is cooking, so don't disturb him.",
+    "de": "Mein Vater kocht gerade, also stör ihn nicht."
+   },
+   {
+    "en": "I'm staying with my aunt this week.",
+    "de": "Diese Woche wohne ich bei meiner Tante."
+   }
+  ],
+  "err": {
+   "wrong": "I'm sorry, I can't talk now. I do my homework.",
+   "right": "I'm sorry, I can't talk now. I'm doing my homework.",
+   "why": "Deutsch kennt nur eine Gegenwart («ich mache»). Im Englischen braucht «gerade jetzt» die Form mit -ing."
+  },
+  "tip": "Passt «gerade» in den deutschen Satz, nimm das present continuous.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Listen! Somebody ___ the violin next door.",
+    "h": "play",
+    "o": [
+     "is playing",
+     "plays",
+     "play",
+     "are playing"
+    ],
+    "x": "«Listen!» zeigt, dass es gerade jetzt geschieht; somebody ist Singular."
+   },
+   {
+    "t": "gap",
+    "s": "Water ___ at 100 degrees at sea level.",
+    "h": "boil",
+    "o": [
+     "boils",
+     "is boiling",
+     "boil",
+     "are boiling"
+    ],
+    "x": "Eine allgemeine Tatsache steht im present simple, mit -s nach water (= it)."
+   },
+   {
+    "t": "gap",
+    "s": "I usually take the train, but this week I ___ with my neighbour because of the strike.",
+    "h": "drive",
+    "o": [
+     "am driving",
+     "drive",
+     "drives",
+     "driving"
+    ],
+    "x": "«This week» im Gegensatz zu «usually» zeigt eine vorübergehende Situation."
+   },
+   {
+    "t": "error",
+    "s": "Every summer, thousands of tourists are visiting Lucerne.",
+    "w": "are visiting",
+    "c": "visit",
+    "x": "«Every summer» bezeichnet etwas Regelmässiges, also present simple."
+   },
+   {
+    "t": "order",
+    "p": [
+     "why",
+     "are",
+     "you",
+     "wearing",
+     "two different",
+     "socks"
+    ],
+    "x": "Fragewort + are + Subjekt + -ing: Es geht um das, was jetzt zu sehen ist."
+   },
+   {
+    "t": "rewrite",
+    "s": "She works in Bern every day.",
+    "i": "Ersetze «every day» durch «at the moment» und passe die Zeitform an.",
+    "a": [
+     "She is working in Bern at the moment.",
+     "At the moment she is working in Bern.",
+     "She is working at the moment in Bern."
+    ],
+    "x": "«At the moment» verlangt das present continuous."
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "level": 1,
+  "rule": "Zustandsverben (state verbs) beschreiben keinen Vorgang, sondern einen Zustand: Wissen und Meinung (know, believe, understand), Gefühl (like, want, prefer), Besitz (own, belong, have). Sie stehen normalerweise nicht in der -ing-Form, auch wenn etwas gerade jetzt gilt. Einige Verben haben zwei Bedeutungen: think (meinen) ist ein Zustand, think about (nachdenken) eine Tätigkeit.",
+  "form": "know, believe, want, own … → simple, nicht -ing",
+  "ex": [
+   {
+    "en": "I know the answer.",
+    "de": "Ich weiss die Antwort."
+   },
+   {
+    "en": "Do you want a cup of tea?",
+    "de": "Möchtest du eine Tasse Tee?"
+   },
+   {
+    "en": "I think it's too expensive.",
+    "de": "Ich finde, es ist zu teuer. (Meinung)"
+   },
+   {
+    "en": "We're thinking about moving.",
+    "de": "Wir überlegen uns umzuziehen. (Tätigkeit)"
+   }
+  ],
+  "err": {
+   "wrong": "I'm knowing her very well.",
+   "right": "I know her very well.",
+   "why": "Wer die -ing-Form für «jetzt» gelernt hat, setzt sie oft auch hier. Wissen ist aber keine Tätigkeit."
+  },
+  "tip": "Kannst du die Tätigkeit filmen? Wenn nicht, dann meist kein -ing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Ah, now I ___ what you mean!",
+    "h": "understand",
+    "o": [
+     "understand",
+     "am understanding",
+     "understands",
+     "understanding"
+    ],
+    "x": "Understand ist ein Zustandsverb und bleibt trotz «now» im simple."
+   },
+   {
+    "t": "gap",
+    "s": "This old house ___ to my grandparents.",
+    "h": "belong",
+    "o": [
+     "belongs",
+     "is belonging",
+     "belong",
+     "are belonging"
+    ],
+    "x": "Belong drückt Besitz aus, steht also im simple, mit -s bei it."
+   },
+   {
+    "t": "gap",
+    "s": "Don't disturb Grandpa – he ___ about his next chess move.",
+    "h": "think",
+    "o": [
+     "is thinking",
+     "thinks",
+     "think",
+     "thinking"
+    ],
+    "x": "Hier bedeutet think «nachdenken»: eine Tätigkeit, die gerade abläuft."
+   },
+   {
+    "t": "error",
+    "s": "I am not believing a word of his story.",
+    "w": "am not believing",
+    "c": "don't believe",
+    "x": "Believe ist ein Zustandsverb; die Verneinung bildet man mit don't."
+   },
+   {
+    "t": "order",
+    "p": [
+     "how many",
+     "languages",
+     "does",
+     "your aunt",
+     "know"
+    ],
+    "x": "Know steht im present simple, die Frage deshalb mit does."
+   },
+   {
+    "t": "rewrite",
+    "s": "That sports car is mine.",
+    "i": "Beginne mit «I» und verwende das Verb «own».",
+    "a": [
+     "I own that sports car."
+    ],
+    "x": "Own drückt Besitz aus und steht nicht in der -ing-Form."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "level": 1,
+  "rule": "Das past simple erzählt abgeschlossene Handlungen in der Vergangenheit, oft eine nach der anderen. Das past continuous beschreibt, was zu einem bestimmten Zeitpunkt gerade im Gang war. Häufig treffen beide zusammen: Eine längere Handlung läuft (continuous), eine kürzere kommt dazwischen (simple).",
+  "form": "simple: -ed / 2. Form | continuous: was/were + -ing",
+  "ex": [
+   {
+    "en": "She closed the book and turned off the light.",
+    "de": "Sie schloss das Buch und machte das Licht aus."
+   },
+   {
+    "en": "At midnight I was still working.",
+    "de": "Um Mitternacht war ich noch am Arbeiten."
+   },
+   {
+    "en": "We were having lunch when the fire alarm went off.",
+    "de": "Wir waren gerade beim Mittagessen, als der Feueralarm losging."
+   }
+  ],
+  "err": {
+   "wrong": "I read when she came home, so I didn't notice her.",
+   "right": "I was reading when she came home, so I didn't notice her.",
+   "why": "Deutsch sagt für beides «ich las». Lief die Handlung schon, braucht es im Englischen was/were + -ing."
+  },
+  "tip": "Der lange Hintergrund steht im continuous, das kurze Ereignis im simple.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "At exactly eight o'clock last night we ___ dinner; we had started at half past seven.",
+    "h": "have",
+    "o": [
+     "were having",
+     "had",
+     "have had",
+     "are having"
+    ],
+    "x": "Um acht war das Essen schon im Gang, also past continuous."
+   },
+   {
+    "t": "gap",
+    "s": "Mary Shelley ___ Frankenstein in 1818.",
+    "h": "publish",
+    "o": [
+     "published",
+     "was publishing",
+     "has published",
+     "publish"
+    ],
+    "x": "Eine abgeschlossene Handlung mit Jahreszahl steht im past simple."
+   },
+   {
+    "t": "gap",
+    "s": "He locked the door, ___ down the stairs and jumped into the taxi.",
+    "h": "run",
+    "o": [
+     "ran",
+     "was running",
+     "has run",
+     "runs"
+    ],
+    "x": "Handlungen, die nacheinander geschehen, stehen alle im past simple."
+   },
+   {
+    "t": "error",
+    "s": "I was walking home when I was seeing a fox.",
+    "w": "was seeing",
+    "c": "saw",
+    "x": "Das kurze Ereignis, das dazwischenkommt, steht im past simple."
+   },
+   {
+    "t": "order",
+    "p": [
+     "what",
+     "were",
+     "you",
+     "doing",
+     "when",
+     "the storm",
+     "started"
+    ],
+    "alt": [
+     "when the storm started what were you doing"
+    ],
+    "x": "Gefragt wird nach der Handlung, die im Gang war, als der Sturm begann."
+   },
+   {
+    "t": "rewrite",
+    "s": "During our walk, it started to snow.",
+    "i": "Ersetze «During our walk» durch einen Nebensatz mit «While we» (Verb: walk).",
+    "a": [
+     "While we were walking, it started to snow.",
+     "While we were walking, it started snowing."
+    ],
+    "x": "Nach while steht die laufende Handlung im past continuous."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "level": 2,
+  "rule": "Das present perfect verbindet Vergangenheit und Gegenwart. Man braucht es für Erfahrungen im bisherigen Leben (ever, never, before) und für Handlungen, deren Ergebnis jetzt wichtig ist (just, already, yet). Wann genau es geschah, wird nicht gesagt. Wird ein vergangener Zeitpunkt genannt, braucht es das past simple.",
+  "form": "have/has + 3. Form (past participle)",
+  "ex": [
+   {
+    "en": "Have you ever ridden a camel?",
+    "de": "Bist du schon einmal auf einem Kamel geritten?"
+   },
+   {
+    "en": "I've broken my arm, so I can't play tennis.",
+    "de": "Ich habe mir den Arm gebrochen, darum kann ich nicht Tennis spielen."
+   },
+   {
+    "en": "She has just left.",
+    "de": "Sie ist gerade gegangen."
+   }
+  ],
+  "err": {
+   "wrong": "He is gone to Paris twice in his life.",
+   "right": "He has been to Paris twice in his life.",
+   "why": "Deutsch bildet das Perfekt oft mit «sein» (er ist gegangen), Englisch immer mit have. Have been to heisst: dort gewesen und zurück."
+  },
+  "tip": "Zählt das Ergebnis oder die Erfahrung und nicht das Wann, dann present perfect.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "I can't get in because I ___ my keys.",
+    "h": "lose",
+    "o": [
+     "have lost",
+     "lose",
+     "am losing",
+     "was losing"
+    ],
+    "x": "Das Ergebnis ist jetzt spürbar: Die Schlüssel sind weg."
+   },
+   {
+    "t": "gap",
+    "s": "Have you ever ___ sushi for breakfast?",
+    "h": "eat",
+    "o": [
+     "eaten",
+     "ate",
+     "eat",
+     "eating"
+    ],
+    "x": "Nach have steht die 3. Form: eat, ate, eaten."
+   },
+   {
+    "t": "gap",
+    "s": "This is the best film I ___ so far this year.",
+    "h": "see",
+    "o": [
+     "have seen",
+     "saw",
+     "see",
+     "am seeing"
+    ],
+    "x": "«So far this year» reicht bis jetzt, also present perfect."
+   },
+   {
+    "t": "error",
+    "s": "My parents have never be to Scotland.",
+    "w": "be",
+    "c": "been",
+    "x": "Nach have braucht es die 3. Form: been."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she has",
+     "never",
+     "spoken",
+     "to me",
+     "about it"
+    ],
+    "alt": [
+     "she has never spoken about it to me"
+    ],
+    "x": "Never steht zwischen has und der 3. Form."
+   },
+   {
+    "t": "rewrite",
+    "s": "This is my first trip to Wales.",
+    "i": "Beginne mit «I have never» (Verb: be).",
+    "a": [
+     "I have never been to Wales before.",
+     "I have never been to Wales.",
+     "I have never been to Wales before this trip.",
+     "I have never been to Wales before now."
+    ],
+    "x": "Eine bisher fehlende Erfahrung: have never been to."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "level": 1,
+  "rule": "Hat etwas in der Vergangenheit begonnen und dauert bis heute an, verwendet man das present perfect, nicht das present simple. Since nennt den Anfangspunkt (since 2015, since Monday), for die Dauer (for three years, for a long time). Auch die Frage «Wie lange schon?» braucht diese Form: How long have you …?",
+  "form": "have/has + 3. Form + since (Zeitpunkt) / for (Zeitdauer)",
+  "ex": [
+   {
+    "en": "I've had this phone since Christmas.",
+    "de": "Ich habe dieses Handy seit Weihnachten."
+   },
+   {
+    "en": "They've been married for thirty years.",
+    "de": "Sie sind seit dreissig Jahren verheiratet."
+   },
+   {
+    "en": "How long have you known about this?",
+    "de": "Wie lange weisst du das schon?"
+   }
+  ],
+  "err": {
+   "wrong": "I know her since three years.",
+   "right": "I have known her for three years.",
+   "why": "Deutsch verwendet die Gegenwart und immer «seit». Englisch braucht das present perfect und bei einer Dauer for."
+  },
+  "tip": "Since = Startpunkt, for = Zeitspanne.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "We ___ each other since primary school.",
+    "h": "know",
+    "o": [
+     "have known",
+     "know",
+     "are knowing",
+     "knew"
+    ],
+    "x": "Der Zustand begann früher und gilt noch heute, daher present perfect."
+   },
+   {
+    "t": "gap",
+    "s": "My uncle has worked as a nurse ___ twenty years.",
+    "o": [
+     "for",
+     "since",
+     "from",
+     "ago"
+    ],
+    "x": "Twenty years ist eine Zeitdauer, also for."
+   },
+   {
+    "t": "gap",
+    "s": "It hasn't rained here ___ the beginning of June.",
+    "o": [
+     "since",
+     "for",
+     "from",
+     "ago"
+    ],
+    "x": "The beginning of June ist ein Anfangspunkt, also since."
+   },
+   {
+    "t": "error",
+    "s": "How long are you a member of this club?",
+    "w": "are you",
+    "c": "have you been",
+    "x": "Die Mitgliedschaft dauert bis heute an, also present perfect."
+   },
+   {
+    "t": "order",
+    "p": [
+     "he has",
+     "had",
+     "that",
+     "old",
+     "car",
+     "for ages"
+    ],
+    "alt": [
+     "for ages he has had that old car"
+    ],
+    "x": "Have als Besitzverb heisst im present perfect has had."
+   },
+   {
+    "t": "rewrite",
+    "s": "She became a vegetarian in 2020 and she still is one.",
+    "i": "Beginne mit «She has» und verwende «since».",
+    "a": [
+     "She has been a vegetarian since 2020.",
+     "She has been vegetarian since 2020."
+    ],
+    "x": "Der Zustand hält seit 2020 an: has been … since."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "level": 2,
+  "rule": "Das past simple steht für Abgeschlossenes zu einer vergangenen Zeit: yesterday, last week, in 2010, two days ago, when …? Das present perfect steht, wenn der Zeitraum bis jetzt reicht oder nur das Ergebnis zählt: so far, yet, just, ever. Entscheidend ist also, ob die Zeitangabe vorbei ist oder die Gegenwart einschliesst.",
+  "form": "past simple: Zeitpunkt vorbei | present perfect: Bezug zu jetzt",
+  "ex": [
+   {
+    "en": "I met her two years ago.",
+    "de": "Ich habe sie vor zwei Jahren kennengelernt."
+   },
+   {
+    "en": "I've met her twice.",
+    "de": "Ich habe sie (bisher) zweimal getroffen."
+   },
+   {
+    "en": "Have you done the washing-up yet? – Yes, I did it an hour ago.",
+    "de": "Hast du schon abgewaschen? – Ja, vor einer Stunde."
+   }
+  ],
+  "err": {
+   "wrong": "I have seen him yesterday.",
+   "right": "I saw him yesterday.",
+   "why": "Im Deutschen geht «ich habe ihn gestern gesehen». Im Englischen verträgt sich das present perfect nicht mit einer vergangenen Zeitangabe."
+  },
+  "tip": "Yesterday, ago, last und when verlangen das past simple.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "I ___ Anna at the station yesterday.",
+    "h": "see",
+    "o": [
+     "saw",
+     "have seen",
+     "seen",
+     "see"
+    ],
+    "x": "«Yesterday» ist vorbei, also past simple."
+   },
+   {
+    "t": "gap",
+    "s": "So far this term we ___ three essays, and there are two more to come.",
+    "h": "write",
+    "o": [
+     "have written",
+     "wrote",
+     "write",
+     "were writing"
+    ],
+    "x": "«So far» reicht bis jetzt, also present perfect."
+   },
+   {
+    "t": "gap",
+    "s": "When ___ your driving test?",
+    "h": "pass",
+    "o": [
+     "did you pass",
+     "have you passed",
+     "you passed",
+     "do you passed"
+    ],
+    "x": "When fragt nach einem vergangenen Zeitpunkt, also past simple mit did."
+   },
+   {
+    "t": "error",
+    "s": "The Titanic has sunk in 1912.",
+    "w": "has sunk",
+    "c": "sank",
+    "x": "Mit einer Jahreszahl in der Vergangenheit steht das past simple."
+   },
+   {
+    "t": "order",
+    "p": [
+     "when",
+     "did",
+     "your sister",
+     "move",
+     "to Geneva"
+    ],
+    "x": "Fragen mit when nach Vergangenem stehen im past simple mit did."
+   },
+   {
+    "t": "rewrite",
+    "s": "I have lost my passport.",
+    "i": "Füge am Satzende «last week» an und passe die Zeitform an.",
+    "a": [
+     "I lost my passport last week."
+    ],
+    "x": "«Last week» ist abgeschlossen, daher past simple."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "level": 2,
+  "rule": "Das present perfect continuous betont, dass eine Tätigkeit in der Vergangenheit begann und bis jetzt (oder bis vor Kurzem) andauert. Es antwortet oft auf «How long …?» oder erklärt, warum etwas jetzt so aussieht. Zählt das fertige Ergebnis oder eine Anzahl, nimmt man das einfache present perfect. Zustandsverben wie know stehen auch hier nicht in der -ing-Form.",
+  "form": "have/has been + -ing",
+  "ex": [
+   {
+    "en": "I've been learning English for eight years.",
+    "de": "Ich lerne seit acht Jahren Englisch."
+   },
+   {
+    "en": "You're covered in paint! – I've been painting the kitchen.",
+    "de": "Du bist voller Farbe! – Ich habe die Küche gestrichen."
+   },
+   {
+    "en": "I've written three emails.",
+    "de": "Ich habe drei E-Mails geschrieben. (Ergebnis, Anzahl)"
+   }
+  ],
+  "err": {
+   "wrong": "I'm learning English since eight years.",
+   "right": "I've been learning English for eight years.",
+   "why": "Deutsch sagt «ich lerne seit …» in der Gegenwart. Englisch blickt vom Anfang bis jetzt zurück."
+  },
+  "tip": "Wie lange schon? have been + -ing. Wie viel oder wie viele? have + 3. Form.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "You look exhausted! What ___ since this morning?",
+    "h": "do",
+    "o": [
+     "have you been doing",
+     "are you doing",
+     "do you do",
+     "have you been done"
+    ],
+    "x": "Die Tätigkeit der letzten Stunden erklärt den jetzigen Zustand."
+   },
+   {
+    "t": "gap",
+    "s": "It ___ non-stop since Monday, and the river is now dangerously high.",
+    "h": "rain",
+    "o": [
+     "has been raining",
+     "is raining",
+     "rains",
+     "was raining"
+    ],
+    "x": "Since Monday bis jetzt ohne Unterbruch: has been + -ing."
+   },
+   {
+    "t": "gap",
+    "s": "I ___ this novel for three weeks, and I still have 200 pages left.",
+    "h": "read",
+    "o": [
+     "have been reading",
+     "am reading",
+     "have been read",
+     "am read"
+    ],
+    "x": "Die Lektüre dauert seit drei Wochen an und ist nicht fertig."
+   },
+   {
+    "t": "error",
+    "s": "They are waiting for the bus for over an hour now.",
+    "w": "are waiting",
+    "c": "have been waiting",
+    "x": "Mit einer Dauer bis jetzt braucht es have been + -ing."
+   },
+   {
+    "t": "order",
+    "p": [
+     "how long",
+     "have",
+     "you",
+     "been",
+     "learning",
+     "the piano"
+    ],
+    "x": "How long + have + Subjekt + been + -ing."
+   },
+   {
+    "t": "rewrite",
+    "s": "He started playing chess two hours ago and is still playing.",
+    "i": "Beginne mit «He has been» und verwende «for».",
+    "a": [
+     "He has been playing chess for two hours.",
+     "He has been playing chess for two hours now.",
+     "He has been playing for two hours.",
+     "He has been playing chess for the last two hours.",
+     "He has been playing chess for the past two hours."
+    ],
+    "x": "Die Dauer bis jetzt drückt has been playing … for aus."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "level": 2,
+  "rule": "Das past perfect zeigt, dass etwas noch vor einem anderen Zeitpunkt in der Vergangenheit geschah. Es ist die «Vorvergangenheit». Häufig steht es mit when, by the time, already, before oder because. Erzählt man alles einfach der Reihe nach, genügt das past simple.",
+  "form": "had + 3. Form",
+  "ex": [
+   {
+    "en": "When I arrived, everyone had gone home.",
+    "de": "Als ich ankam, waren alle nach Hause gegangen."
+   },
+   {
+    "en": "She couldn't pay because she had left her purse on the bus.",
+    "de": "Sie konnte nicht bezahlen, weil sie ihr Portemonnaie im Bus liegen gelassen hatte."
+   },
+   {
+    "en": "Had you met him before the wedding?",
+    "de": "Hattest du ihn vor der Hochzeit schon getroffen?"
+   }
+  ],
+  "err": {
+   "wrong": "I was hungry because I haven't eaten all day.",
+   "right": "I was hungry because I hadn't eaten all day.",
+   "why": "Der Rückblick geht von der Vergangenheit aus (was), nicht von jetzt. Darum had statt have."
+  },
+  "tip": "Zwei Zeitstufen in der Vergangenheit: Das Frühere bekommt had.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "When we got to the station, the train ___, so we had to wait an hour for the next one.",
+    "h": "already leave",
+    "o": [
+     "had already left",
+     "has already left",
+     "already leaves",
+     "had already leave"
+    ],
+    "x": "Die Abfahrt lag vor der Ankunft, also had + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "I recognised her at once because I ___ her photo the day before.",
+    "h": "see",
+    "o": [
+     "had seen",
+     "have seen",
+     "see",
+     "was seeing"
+    ],
+    "x": "Das Foto wurde vor dem Erkennen gesehen, daher past perfect."
+   },
+   {
+    "t": "gap",
+    "s": "By the time the firefighters arrived, the house ___ to the ground.",
+    "h": "burn",
+    "o": [
+     "had burnt",
+     "burns",
+     "has burnt",
+     "has been burning"
+    ],
+    "x": "Bis zu einem Zeitpunkt in der Vergangenheit war es schon geschehen: had burnt."
+   },
+   {
+    "t": "error",
+    "s": "She was nervous during the flight because she has never flown before.",
+    "w": "has",
+    "c": "had",
+    "x": "Die Vorgeschichte zu «was nervous» steht im past perfect."
+   },
+   {
+    "t": "order",
+    "p": [
+     "Emma",
+     "realised",
+     "that",
+     "she",
+     "had",
+     "forgotten",
+     "her wallet"
+    ],
+    "x": "Das Vergessen geschah vor dem Bemerken: had forgotten."
+   },
+   {
+    "t": "rewrite",
+    "s": "First the film started. Then we found our seats.",
+    "i": "Beginne mit «When we found our seats» und verwende «already».",
+    "a": [
+     "When we found our seats, the film had already started.",
+     "When we found our seats, the film had started already."
+    ],
+    "x": "Der Filmbeginn liegt früher und steht darum mit had."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "level": 3,
+  "rule": "Das past perfect continuous beschreibt eine Tätigkeit, die vor einem Zeitpunkt in der Vergangenheit begonnen hatte und bis dahin andauerte. Es betont die Dauer oder erklärt einen damaligen Zustand. Es ist das present perfect continuous, um eine Stufe in die Vergangenheit verschoben. Zustandsverben stehen im einfachen past perfect: I had known him for years.",
+  "form": "had been + -ing",
+  "ex": [
+   {
+    "en": "We had been driving for six hours when we saw the sea.",
+    "de": "Wir waren seit sechs Stunden unterwegs, als wir das Meer sahen."
+   },
+   {
+    "en": "The streets were white because it had been snowing.",
+    "de": "Die Strassen waren weiss, weil es geschneit hatte."
+   },
+   {
+    "en": "How long had they been living there before the war broke out?",
+    "de": "Wie lange hatten sie dort gelebt, bevor der Krieg ausbrach?"
+   }
+  ],
+  "err": {
+   "wrong": "I was waiting for an hour when she finally arrived.",
+   "right": "I had been waiting for an hour when she finally arrived.",
+   "why": "Deutsch sagt «ich wartete seit einer Stunde, als …». Die Dauer bis zu diesem Zeitpunkt braucht im Englischen had been + -ing."
+  },
+  "tip": "Dauer bis jetzt: have been -ing. Dauer bis damals: had been -ing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Her eyes were red because she ___ for an hour.",
+    "h": "cry",
+    "o": [
+     "had been crying",
+     "has been crying",
+     "is crying",
+     "cries"
+    ],
+    "x": "Das Weinen ging den roten Augen voraus und erklärt sie."
+   },
+   {
+    "t": "gap",
+    "s": "They ___ for the keys for two hours when they finally found them in the fridge.",
+    "h": "look",
+    "o": [
+     "had been looking",
+     "have been looking",
+     "are looking",
+     "look"
+    ],
+    "x": "Die Suche dauerte bis zum Fund in der Vergangenheit."
+   },
+   {
+    "t": "gap",
+    "s": "He was out of breath when he opened the door because he ___.",
+    "h": "run",
+    "o": [
+     "had been running",
+     "has been running",
+     "runs",
+     "had been run"
+    ],
+    "x": "Das Rennen erklärt den damaligen Zustand: had been + -ing."
+   },
+   {
+    "t": "error",
+    "s": "I had been wait for forty minutes when the doctor finally called me in.",
+    "w": "wait",
+    "c": "waiting",
+    "x": "Nach had been steht die -ing-Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "how long",
+     "had",
+     "you",
+     "been",
+     "waiting",
+     "when",
+     "he arrived"
+    ],
+    "alt": [
+     "when he arrived how long had you been waiting"
+    ],
+    "x": "Gefragt wird nach der Dauer bis zu einem vergangenen Zeitpunkt."
+   },
+   {
+    "t": "rewrite",
+    "s": "It started raining at six. At eight it was still raining.",
+    "i": "Beginne mit «At eight it had» und verwende «for two hours».",
+    "a": [
+     "At eight it had been raining for two hours."
+    ],
+    "x": "Dauer bis zu einem Zeitpunkt in der Vergangenheit: had been raining."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "level": 2,
+  "rule": "Used to + Grundform beschreibt frühere Gewohnheiten oder Zustände, die heute nicht mehr gelten. Would + Grundform geht nur für wiederholte Handlungen, nicht für Zustände. Etwas ganz anderes ist be used to: Es heisst «gewohnt sein», to ist hier eine Präposition, danach steht ein Nomen oder die -ing-Form. In Fragen und Verneinungen mit did schreibt man use to.",
+  "form": "used to / would + Grundform | be used to + Nomen / -ing",
+  "ex": [
+   {
+    "en": "I used to play the flute.",
+    "de": "Früher spielte ich Flöte."
+   },
+   {
+    "en": "Every winter my grandfather would tell us ghost stories.",
+    "de": "Jeden Winter erzählte uns mein Grossvater Gespenstergeschichten."
+   },
+   {
+    "en": "She's used to working at night.",
+    "de": "Sie ist es gewohnt, nachts zu arbeiten."
+   },
+   {
+    "en": "Didn't you use to have long hair?",
+    "de": "Hattest du früher nicht lange Haare?"
+   }
+  ],
+  "err": {
+   "wrong": "I'm used to live in a village, but now I live in a city.",
+   "right": "I used to live in a village, but now I live in a city.",
+   "why": "I used to … und I'm used to … klingen ähnlich. Mit am/is/are heisst es «gewohnt sein», nicht «früher»."
+  },
+  "tip": "Used to do = früher; be used to doing = gewohnt sein.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My grandfather ___ smoke, but he gave up ten years ago.",
+    "o": [
+     "used to",
+     "use to",
+     "was used to",
+     "is used to"
+    ],
+    "x": "Eine frühere Gewohnheit: used to + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "I'm from Finland, so I ___ cold winters.",
+    "o": [
+     "am used to",
+     "used to",
+     "use to",
+     "would"
+    ],
+    "x": "Vor einem Nomen und mit der Bedeutung «gewohnt» steht be used to."
+   },
+   {
+    "t": "gap",
+    "s": "It took her months, but now she is used to ___ on the left.",
+    "h": "drive",
+    "o": [
+     "driving",
+     "drive",
+     "drove",
+     "driven"
+    ],
+    "x": "Nach be used to folgt die -ing-Form."
+   },
+   {
+    "t": "error",
+    "s": "I am not used to get up so early.",
+    "w": "get",
+    "c": "getting",
+    "x": "Be used to (gewohnt sein) verlangt die -ing-Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "there",
+     "used to",
+     "be",
+     "a cinema",
+     "in this street"
+    ],
+    "alt": [
+     "in this street there used to be a cinema"
+    ],
+    "x": "Früherer Zustand: there used to be."
+   },
+   {
+    "t": "rewrite",
+    "s": "In the past I was afraid of dogs.",
+    "i": "Beginne mit «I used» und lasse «in the past» weg.",
+    "a": [
+     "I used to be afraid of dogs."
+    ],
+    "x": "Ein früherer Zustand: used to + Grundform be."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "level": 1,
+  "rule": "Will steht für spontane Entscheide, Angebote, Versprechen und Vermutungen (I think …). Going to steht für bereits gefasste Absichten und für Voraussagen, für die es jetzt sichtbare Anzeichen gibt. Das present continuous steht für feste Verabredungen, meist mit Zeitangabe. Das present simple bleibt für Fahrpläne und Programme reserviert.",
+  "form": "will + Grundform | am/is/are going to + Grundform | am/is/are + -ing",
+  "ex": [
+   {
+    "en": "It's cold in here. – I'll close the window.",
+    "de": "Es ist kalt hier. – Ich mache das Fenster zu. (spontan)"
+   },
+   {
+    "en": "We're going to buy a new sofa.",
+    "de": "Wir haben vor, ein neues Sofa zu kaufen. (Absicht)"
+   },
+   {
+    "en": "I'm meeting Lara at six.",
+    "de": "Ich treffe Lara um sechs. (abgemacht)"
+   },
+   {
+    "en": "I think Italy will win.",
+    "de": "Ich glaube, Italien gewinnt. (Vermutung)"
+   }
+  ],
+  "err": {
+   "wrong": "Wait, I carry that for you.",
+   "right": "Wait, I'll carry that for you.",
+   "why": "Deutsch bietet Hilfe in der Gegenwart an («ich trage das»). Englisch braucht bei spontanen Angeboten will."
+  },
+  "tip": "Spontan = will, geplant = going to, abgemacht = -ing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The doorbell's ringing. – Stay where you are, I ___ it!",
+    "h": "answer",
+    "o": [
+     "will answer",
+     "am answering",
+     "answer",
+     "answered"
+    ],
+    "x": "Ein spontaner Entscheid im Moment des Sprechens steht mit will."
+   },
+   {
+    "t": "gap",
+    "s": "Look at those black clouds! It ___ any minute.",
+    "h": "rain",
+    "o": [
+     "is going to rain",
+     "is going rain",
+     "rains",
+     "will raining"
+    ],
+    "x": "Sichtbare Anzeichen verlangen going to + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "I ___ the dentist tomorrow at nine – the appointment is in my diary.",
+    "h": "see",
+    "o": [
+     "am seeing",
+     "am see",
+     "will seeing",
+     "saw"
+    ],
+    "x": "Ein fester Termin steht im present continuous."
+   },
+   {
+    "t": "error",
+    "s": "Don't worry, I help you with your bags.",
+    "w": "help",
+    "c": "will help",
+    "x": "Ein spontanes Angebot braucht will."
+   },
+   {
+    "t": "order",
+    "p": [
+     "when",
+     "is",
+     "she",
+     "going",
+     "to",
+     "tell",
+     "her parents"
+    ],
+    "x": "Frage nach einer Absicht: is she going to + Grundform."
+   },
+   {
+    "t": "rewrite",
+    "s": "My plan is to study medicine after school.",
+    "i": "Beginne mit «I am going».",
+    "a": [
+     "I am going to study medicine after school."
+    ],
+    "x": "Ein gefasster Plan: be going to + Grundform."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "level": 3,
+  "rule": "Das future continuous beschreibt, was zu einem Zeitpunkt in der Zukunft gerade im Gang sein wird (this time tomorrow, at nine tonight). Man fragt damit auch höflich nach Plänen. Das future perfect beschreibt, was bis zu einem Zeitpunkt in der Zukunft abgeschlossen sein wird, oft mit by (by Friday, by 2050, by the time …).",
+  "form": "will be + -ing | will have + 3. Form",
+  "ex": [
+   {
+    "en": "This time next week I'll be hiking in Wales.",
+    "de": "Nächste Woche um diese Zeit werde ich in Wales am Wandern sein."
+   },
+   {
+    "en": "By June she'll have taken all her exams.",
+    "de": "Bis Juni wird sie alle Prüfungen abgelegt haben."
+   },
+   {
+    "en": "Will you be staying for dinner?",
+    "de": "Bleibst du zum Abendessen? (höfliche Frage nach dem Plan)"
+   }
+  ],
+  "err": {
+   "wrong": "I will have finished the book until Monday.",
+   "right": "I will have finished the book by Monday.",
+   "why": "«Bis» heisst hier by (spätestens), nicht until (die ganze Zeit bis)."
+  },
+  "tip": "Mittendrin: will be doing. Dann schon fertig: will have done.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Don't call me at nine tonight – I ___ the match on TV then.",
+    "h": "watch",
+    "o": [
+     "will be watching",
+     "will have watched",
+     "watch",
+     "will be watch"
+    ],
+    "x": "Um neun wird das Zuschauen gerade im Gang sein."
+   },
+   {
+    "t": "gap",
+    "s": "By the end of this year, she ___ her third novel, so she'll need a new project in January.",
+    "h": "finish",
+    "o": [
+     "will have finished",
+     "will be finished",
+     "has finished",
+     "finishes"
+    ],
+    "x": "Bis zu einem künftigen Zeitpunkt abgeschlossen: will have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "This time tomorrow we ___ on the beach in Portugal.",
+    "h": "lie",
+    "o": [
+     "will be lying",
+     "will have lain",
+     "lie",
+     "will be lie"
+    ],
+    "x": "«This time tomorrow» meint eine dann laufende Handlung."
+   },
+   {
+    "t": "error",
+    "s": "By 2050 this glacier will has disappeared.",
+    "w": "has",
+    "c": "have",
+    "x": "Nach will steht immer die Grundform have."
+   },
+   {
+    "t": "order",
+    "p": [
+     "will",
+     "you",
+     "be",
+     "using",
+     "the car",
+     "tonight"
+    ],
+    "x": "Höfliche Frage nach Plänen: Will you be + -ing.",
+    "alt": [
+     "tonight will you be using the car"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "I will finish the report before Friday.",
+    "i": "Beginne mit «By Friday I will».",
+    "a": [
+     "By Friday I will have finished the report."
+    ],
+    "x": "Bis Freitag abgeschlossen: will have finished."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "level": 1,
+  "rule": "Vollverben bilden Fragen mit do, does oder did; danach steht die Grundform. Hat der Satz schon ein Hilfsverb (be, have got, can, will, have + 3. Form), tauschen nur Subjekt und Hilfsverb den Platz. Das gilt auch für verneinte Fragen: Why don't you …?",
+  "form": "(Fragewort) + do/does/did oder Hilfsverb + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "Do you like jazz?",
+    "de": "Magst du Jazz?"
+   },
+   {
+    "en": "What did she say?",
+    "de": "Was hat sie gesagt?"
+   },
+   {
+    "en": "Can your brother cook?",
+    "de": "Kann dein Bruder kochen?"
+   },
+   {
+    "en": "Why are they laughing?",
+    "de": "Warum lachen sie?"
+   }
+  ],
+  "err": {
+   "wrong": "Where live you?",
+   "right": "Where do you live?",
+   "why": "Im Deutschen rückt das Vollverb vor das Subjekt. Im Englischen übernimmt do diese Stelle."
+  },
+  "tip": "Das -s oder die Vergangenheit trägt do; das Vollverb bleibt nackt.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ your parents speak French?",
+    "o": [
+     "Do",
+     "Does",
+     "Are",
+     "Have"
+    ],
+    "x": "Speak ist ein Vollverb und your parents Plural, also do."
+   },
+   {
+    "t": "gap",
+    "s": "Where ___ last summer, to Italy or to Greece?",
+    "h": "go",
+    "o": [
+     "did you go",
+     "did you went",
+     "went you",
+     "do you went"
+    ],
+    "x": "In der Vergangenheit steht did + Subjekt + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "Why ___ your brother so angry this morning?",
+    "o": [
+     "was",
+     "did",
+     "does",
+     "were"
+    ],
+    "x": "Mit be (angry sein) braucht es kein do; your brother ist Singular."
+   },
+   {
+    "t": "error",
+    "s": "Why you didn't answer my message?",
+    "w": "you didn't",
+    "c": "didn't you",
+    "x": "Auch in verneinten Fragen steht das Hilfsverb vor dem Subjekt."
+   },
+   {
+    "t": "order",
+    "p": [
+     "how often",
+     "does",
+     "your band",
+     "practise",
+     "in the school hall"
+    ],
+    "x": "Fragewort + does + Subjekt + Grundform."
+   },
+   {
+    "t": "rewrite",
+    "s": "She works at the hospital.",
+    "i": "Frage nach dem Ort. Beginne mit «Where».",
+    "a": [
+     "Where does she work?"
+    ],
+    "x": "Does übernimmt das -s, work bleibt in der Grundform."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "level": 2,
+  "rule": "Fragt man mit who, what oder which nach dem Subjekt («wer oder was tut es?»), braucht es kein do, does oder did. Der Satz behält die normale Reihenfolge, das Fragewort ersetzt einfach das Subjekt. Fragt man nach dem Objekt («wen oder was?»), braucht es do/does/did. Nach who steht das Verb meist im Singular: Who lives here?",
+  "form": "Subjekt: Who/What + Verb …? | Objekt: Who/What + do/does/did + Subjekt + Verb?",
+  "ex": [
+   {
+    "en": "Who told you that?",
+    "de": "Wer hat dir das gesagt?"
+   },
+   {
+    "en": "What makes you happy?",
+    "de": "Was macht dich glücklich?"
+   },
+   {
+    "en": "Who loves Romeo?",
+    "de": "Wer liebt Romeo?"
+   },
+   {
+    "en": "Who does Romeo love?",
+    "de": "Wen liebt Romeo?"
+   }
+  ],
+  "err": {
+   "wrong": "What did happen?",
+   "right": "What happened?",
+   "why": "Wer die do-Regel gelernt hat, setzt did überall. What ist hier aber selbst das Subjekt."
+  },
+  "tip": "«Wer?» ohne do, «wen?» mit do.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Who ___ the telephone?",
+    "h": "invent",
+    "o": [
+     "invented",
+     "did he invent",
+     "was invented",
+     "did invented"
+    ],
+    "x": "Who ist das Subjekt, darum steht das Verb direkt im past simple."
+   },
+   {
+    "t": "gap",
+    "s": "How many people ___ to your party last Saturday?",
+    "h": "come",
+    "o": [
+     "came",
+     "did they come",
+     "were come",
+     "did came"
+    ],
+    "x": "How many people ist das Subjekt, also kein did."
+   },
+   {
+    "t": "gap",
+    "s": "Who ___ at the party? – I met an old friend from school.",
+    "h": "meet",
+    "o": [
+     "did you meet",
+     "met you",
+     "you met",
+     "met"
+    ],
+    "x": "Gefragt ist das Objekt («wen?»), also mit did."
+   },
+   {
+    "t": "error",
+    "s": "Who did broke the kitchen window?",
+    "w": "did broke",
+    "c": "broke",
+    "x": "Who ist das Subjekt, deshalb steht das Verb ohne did."
+   },
+   {
+    "t": "order",
+    "p": [
+     "which team",
+     "won",
+     "the women's",
+     "World Cup",
+     "in 2023"
+    ],
+    "x": "Which team ist das Subjekt: kein did.",
+    "alt": [
+     "in 2023 which team won the women's World Cup"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Jane Austen wrote Emma.",
+    "i": "Frage nach «Jane Austen». Beginne mit «Who».",
+    "a": [
+     "Who wrote Emma?"
+    ],
+    "x": "Gefragt wird nach dem Subjekt, also ohne did."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "level": 2,
+  "rule": "Indirekte Fragen wirken höflicher: Sie beginnen mit Could you tell me …, Do you know … oder I wonder … Danach steht die Wortstellung des Aussagesatzes: Subjekt vor Verb, ohne do/does/did. Bei Ja/Nein-Fragen verbindet if oder whether die beiden Teile.",
+  "form": "Einleitung + Fragewort / if / whether + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "Could you tell me where the toilets are?",
+    "de": "Könnten Sie mir sagen, wo die Toiletten sind?"
+   },
+   {
+    "en": "Do you know when the concert starts?",
+    "de": "Weisst du, wann das Konzert beginnt?"
+   },
+   {
+    "en": "I wonder whether he got my letter.",
+    "de": "Ich frage mich, ob er meinen Brief bekommen hat."
+   }
+  ],
+  "err": {
+   "wrong": "Do you know where is the bank?",
+   "right": "Do you know where the bank is?",
+   "why": "Die Umstellung der direkten Frage (Where is …?) wird oft beibehalten. Nach der Einleitung gilt aber die Aussagesatz-Stellung."
+  },
+  "tip": "Es gibt nur eine Umstellung, und die steckt schon in «Could you …» oder «Do you …».",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Excuse me, could you tell me where ___?",
+    "o": [
+     "the nearest chemist's is",
+     "is the nearest chemist's",
+     "does the nearest chemist's",
+     "the nearest chemist's does"
+    ],
+    "x": "In der indirekten Frage steht das Subjekt vor dem Verb."
+   },
+   {
+    "t": "gap",
+    "s": "I'd like to know what time ___.",
+    "o": [
+     "the museum opens",
+     "does the museum open",
+     "opens the museum",
+     "the museum does opens"
+    ],
+    "x": "Kein does und keine Umstellung in der indirekten Frage."
+   },
+   {
+    "t": "gap",
+    "s": "I wonder ___ she will accept the offer.",
+    "o": [
+     "if",
+     "what",
+     "does",
+     "which"
+    ],
+    "x": "Eine indirekte Ja/Nein-Frage beginnt mit if oder whether."
+   },
+   {
+    "t": "error",
+    "s": "Can you tell me how much does this ticket cost?",
+    "w": "does this ticket cost",
+    "c": "this ticket costs",
+    "x": "Nach der Einleitung fällt does weg, und das Verb erhält das -s."
+   },
+   {
+    "t": "order",
+    "p": [
+     "do",
+     "you",
+     "know",
+     "where",
+     "I",
+     "can",
+     "buy",
+     "stamps"
+    ],
+    "x": "Nach where folgt Subjekt vor Verb: I can."
+   },
+   {
+    "t": "rewrite",
+    "s": "Where did he go?",
+    "i": "Beginne mit «Do you know».",
+    "a": [
+     "Do you know where he went?"
+    ],
+    "x": "Did fällt weg, das Verb selbst steht in der Vergangenheit."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "level": 2,
+  "rule": "Ein question tag ist eine kurze Nachfrage am Satzende, wie «nicht wahr?» oder «oder?». Ist der Satz positiv, ist der tag negativ, und umgekehrt. Man wiederholt das Hilfsverb; ohne Hilfsverb nimmt man do/does/did. Sonderfälle: I am … aren't I?, Let's … shall we?; nach nobody und everybody steht they, und nobody zählt als Verneinung.",
+  "form": "positiver Satz, Hilfsverb + n't + Pronomen? | negativer Satz, Hilfsverb + Pronomen?",
+  "ex": [
+   {
+    "en": "It's cold today, isn't it?",
+    "de": "Es ist kalt heute, nicht wahr?"
+   },
+   {
+    "en": "You didn't tell her, did you?",
+    "de": "Du hast es ihr nicht gesagt, oder?"
+   },
+   {
+    "en": "Everybody knows that, don't they?",
+    "de": "Das wissen doch alle, oder?"
+   },
+   {
+    "en": "I'm right, aren't I?",
+    "de": "Ich habe recht, nicht wahr?"
+   }
+  ],
+  "err": {
+   "wrong": "You speak German, isn't it?",
+   "right": "You speak German, don't you?",
+   "why": "Deutsch hat eine feste Floskel («oder?», «gell?»). Im Englischen richtet sich der tag nach Verb und Subjekt."
+  },
+  "tip": "Plus wird Minus, Minus wird Plus, und das Hilfsverb bleibt gleich.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "You haven't seen my glasses, ___?",
+    "o": [
+     "have you",
+     "haven't you",
+     "did you",
+     "do you"
+    ],
+    "x": "Negativer Satz mit have, also positiver tag mit have."
+   },
+   {
+    "t": "gap",
+    "s": "Let's order a pizza, ___?",
+    "o": [
+     "shall we",
+     "do we",
+     "aren't we",
+     "let we"
+    ],
+    "x": "Nach Let's lautet der tag immer shall we."
+   },
+   {
+    "t": "gap",
+    "s": "Nobody called while I was out, ___?",
+    "o": [
+     "did they",
+     "didn't they",
+     "do they",
+     "wasn't I"
+    ],
+    "x": "Nobody ist negativ, darum positiver tag; man verwendet they und wegen called did."
+   },
+   {
+    "t": "error",
+    "s": "Your brother plays the drums, isn't it?",
+    "w": "isn't it",
+    "c": "doesn't he",
+    "x": "Zu plays gehört does, zu your brother das Pronomen he."
+   },
+   {
+    "t": "order",
+    "p": [
+     "your sister",
+     "can't",
+     "drive",
+     "a lorry",
+     "can she"
+    ],
+    "x": "Negativer Satz mit can't, positiver tag mit can."
+   },
+   {
+    "t": "rewrite",
+    "s": "I think you are from Zurich. Is that right?",
+    "i": "Beginne mit «You are from Zurich» und füge ein question tag an.",
+    "a": [
+     "You are from Zurich, aren't you?"
+    ],
+    "x": "Positiver Satz mit are, also negativer tag: aren't you."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "level": 1,
+  "rule": "Die englische Wortstellung ist fest: Subjekt, Verb, Objekt. Zwischen Verb und Objekt schiebt sich normalerweise nichts. Ortsangaben stehen vor Zeitangaben am Satzende. Die Zeitangabe darf auch ganz am Anfang stehen, das Subjekt bleibt dann trotzdem vor dem Verb.",
+  "form": "(Zeit) + Subjekt + Verb + Objekt + Art und Weise + Ort + Zeit",
+  "ex": [
+   {
+    "en": "I bought these shoes in London last year.",
+    "de": "Ich habe diese Schuhe letztes Jahr in London gekauft."
+   },
+   {
+    "en": "Tomorrow we have a test.",
+    "de": "Morgen haben wir eine Prüfung."
+   },
+   {
+    "en": "He plays the guitar brilliantly.",
+    "de": "Er spielt hervorragend Gitarre."
+   }
+  ],
+  "err": {
+   "wrong": "Yesterday have I met Tom.",
+   "right": "Yesterday I met Tom.",
+   "why": "Deutsch stellt nach einer Zeitangabe das Verb vor das Subjekt. Im Englischen bleibt das Subjekt vorn."
+  },
+  "tip": "Ort vor Zeit, wie im Alphabet: O kommt vor Z.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "She speaks ___.",
+    "o": [
+     "English very well",
+     "very well English",
+     "very English well",
+     "English very good"
+    ],
+    "x": "Das Objekt folgt direkt auf das Verb, dann kommt das Adverb well."
+   },
+   {
+    "t": "gap",
+    "s": "My father drives ___.",
+    "o": [
+     "to work every morning",
+     "every morning to work",
+     "to every morning work",
+     "every to work morning"
+    ],
+    "x": "Ort (to work) steht vor Zeit (every morning)."
+   },
+   {
+    "t": "gap",
+    "s": "The guide explained ___.",
+    "o": [
+     "the rules to us",
+     "us the rules",
+     "to us the rules",
+     "the rules us"
+    ],
+    "x": "Nach explain folgt zuerst das direkte Objekt, dann to + Person."
+   },
+   {
+    "t": "error",
+    "s": "I saw yesterday a great documentary.",
+    "w": "yesterday a great documentary",
+    "c": "a great documentary yesterday",
+    "x": "Zwischen Verb und Objekt darf keine Zeitangabe stehen."
+   },
+   {
+    "t": "order",
+    "p": [
+     "they",
+     "play",
+     "football",
+     "in the park",
+     "every Sunday"
+    ],
+    "alt": [
+     "every Sunday they play football in the park"
+    ],
+    "x": "Subjekt, Verb, Objekt, Ort, Zeit."
+   },
+   {
+    "t": "rewrite",
+    "s": "Every morning she walks to school.",
+    "i": "Beginne mit «She walks».",
+    "a": [
+     "She walks to school every morning."
+    ],
+    "x": "Ort vor Zeit: to school every morning."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "level": 1,
+  "rule": "Häufigkeitsadverbien wie always, usually, often, sometimes, rarely und never stehen vor dem Vollverb. Nach be stehen sie direkt dahinter. Gibt es ein Hilfsverb, stehen sie nach dem ersten Hilfsverb. Usually, often und sometimes können zur Betonung auch am Satzanfang stehen. Never und rarely sind bereits negativ, also ohne don't.",
+  "form": "Adverb + Vollverb | be + Adverb | Hilfsverb + Adverb + Verb",
+  "ex": [
+   {
+    "en": "I usually get up at six.",
+    "de": "Ich stehe normalerweise um sechs Uhr auf."
+   },
+   {
+    "en": "She is always friendly.",
+    "de": "Sie ist immer freundlich."
+   },
+   {
+    "en": "You can sometimes see deer here.",
+    "de": "Man kann hier manchmal Rehe sehen."
+   }
+  ],
+  "err": {
+   "wrong": "She reads often the newspaper.",
+   "right": "She often reads the newspaper.",
+   "why": "Im Deutschen folgt das Adverb dem Verb («sie liest oft»). Im Englischen steht es vor dem Vollverb."
+  },
+  "tip": "Vor dem Vollverb, aber nach be.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "She ___ breakfast before school, so she is always hungry by ten.",
+    "h": "never / eat",
+    "o": [
+     "never eats",
+     "eats never",
+     "never eat",
+     "doesn't never eat"
+    ],
+    "x": "Das Adverb steht vor dem Vollverb, und never ist schon negativ."
+   },
+   {
+    "t": "gap",
+    "s": "My parents ___ forgotten my birthday, not even once.",
+    "h": "never",
+    "o": [
+     "have never",
+     "have ever",
+     "do never",
+     "are never"
+    ],
+    "x": "Never steht zwischen have und der 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "The trains ___ late in winter.",
+    "h": "often",
+    "o": [
+     "are often",
+     "often",
+     "often do",
+     "often be"
+    ],
+    "x": "Mit dem Adjektiv late braucht es be, und often folgt darauf."
+   },
+   {
+    "t": "error",
+    "s": "We go usually skiing in February.",
+    "w": "go usually",
+    "c": "usually go",
+    "x": "Usually steht vor dem Vollverb go."
+   },
+   {
+    "t": "order",
+    "p": [
+     "do",
+     "you",
+     "always",
+     "have",
+     "lunch",
+     "at school"
+    ],
+    "x": "In der Frage steht always nach dem Subjekt und vor dem Vollverb."
+   },
+   {
+    "t": "rewrite",
+    "s": "She is late for class.",
+    "i": "Füge «never» an der richtigen Stelle ein.",
+    "a": [
+     "She is never late for class."
+    ],
+    "x": "Nach einer Form von be folgt das Häufigkeitsadverb."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "level": 3,
+  "rule": "Steht ein verneinender oder einschränkender Ausdruck am Satzanfang, folgt zur Betonung die Wortstellung einer Frage: Hilfsverb vor Subjekt. Dazu gehören never, rarely, hardly … when, no sooner … than, not only … but also, under no circumstances und little. Ohne Hilfsverb braucht es do/does/did. Diese Konstruktion ist formell und wirkt in Aufsätzen sehr gut.",
+  "form": "Never / Hardly / Not only … + Hilfsverb + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "Never have I seen so many stars.",
+    "de": "Noch nie habe ich so viele Sterne gesehen."
+   },
+   {
+    "en": "Not only did he lie, but he also blamed his sister.",
+    "de": "Er log nicht nur, sondern gab auch noch seiner Schwester die Schuld."
+   },
+   {
+    "en": "No sooner had she sat down than the phone rang.",
+    "de": "Kaum hatte sie sich gesetzt, klingelte das Telefon."
+   },
+   {
+    "en": "Under no circumstances may you leave the room.",
+    "de": "Sie dürfen den Raum unter keinen Umständen verlassen."
+   }
+  ],
+  "err": {
+   "wrong": "Never I have been so angry.",
+   "right": "Never have I been so angry.",
+   "why": "Nach normalen Zeitangaben bleibt das Subjekt vorn. Nach verneinenden Ausdrücken wird aber umgestellt wie in einer Frage."
+  },
+  "tip": "Negativ am Anfang, dann weiter wie in einer Frage.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Never before ___ such a moving speech.",
+    "h": "hear",
+    "o": [
+     "have I heard",
+     "I have heard",
+     "I heard",
+     "did I heard"
+    ],
+    "x": "Nach Never am Satzanfang steht das Hilfsverb vor dem Subjekt."
+   },
+   {
+    "t": "gap",
+    "s": "Hardly ___ the door when the alarm went off.",
+    "h": "open",
+    "o": [
+     "had he opened",
+     "he had opened",
+     "has he opened",
+     "did he opened"
+    ],
+    "x": "Hardly … when verlangt Inversion mit had."
+   },
+   {
+    "t": "gap",
+    "s": "Not only ___ the lead role, but she also wrote the music.",
+    "h": "play",
+    "o": [
+     "did she play",
+     "she played",
+     "played she",
+     "she did play"
+    ],
+    "x": "Ohne Hilfsverb im Satz springt did ein und steht vor dem Subjekt."
+   },
+   {
+    "t": "error",
+    "s": "Rarely we see such beautiful handwriting today.",
+    "w": "we see",
+    "c": "do we see",
+    "x": "Nach Rarely am Satzanfang folgt die Frage-Wortstellung mit do."
+   },
+   {
+    "t": "order",
+    "p": [
+     "little",
+     "did",
+     "she",
+     "know",
+     "what lay",
+     "ahead"
+    ],
+    "x": "Little am Anfang wirkt verneinend («sie ahnte nicht») und löst Inversion aus."
+   },
+   {
+    "t": "rewrite",
+    "s": "I have never felt so proud.",
+    "i": "Beginne mit «Never».",
+    "a": [
+     "Never have I felt so proud.",
+     "Never before have I felt so proud."
+    ],
+    "x": "Have rückt vor das Subjekt."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "level": 3,
+  "rule": "Mit einem Spaltsatz (cleft sentence) hebt man einen Teil des Satzes hervor. It is/was … who steht für Personen, that für Personen, Dinge, Orte und Zeiten. Mit What + Subjekt + Verb + is/was … rückt die wichtige Information ans Ende. What bedeutet hier «das, was». Im Deutschen betont man oft nur mit der Stimme oder der Wortstellung.",
+  "form": "It is/was + X + who/that … | What … + is/was + X",
+  "ex": [
+   {
+    "en": "It was Lena who found the solution.",
+    "de": "Lena war es, die die Lösung fand."
+   },
+   {
+    "en": "It was in 1965 that she left Ireland.",
+    "de": "Es war 1965, als sie Irland verliess."
+   },
+   {
+    "en": "What I like most is the ending.",
+    "de": "Was mir am besten gefällt, ist der Schluss."
+   }
+  ],
+  "err": {
+   "wrong": "That what I need is more time.",
+   "right": "What I need is more time.",
+   "why": "«Das, was» wird Wort für Wort übersetzt. Im Englischen steckt beides schon in what."
+  },
+  "tip": "What = «das, was»; It was … who/that = «es war …, der/die/das».",
+  "q": [
+   {
+    "t": "gap",
+    "s": "It was my grandmother ___ taught me how to swim.",
+    "o": [
+     "who",
+     "which",
+     "what",
+     "whom"
+    ],
+    "x": "Hervorgehoben wird eine Person als Subjekt: who."
+   },
+   {
+    "t": "gap",
+    "s": "___ I need now is a long holiday.",
+    "o": [
+     "What",
+     "That",
+     "Which",
+     "It"
+    ],
+    "x": "«Das, was ich brauche» heisst What I need."
+   },
+   {
+    "t": "gap",
+    "s": "It was in this café ___ she wrote her first novel.",
+    "o": [
+     "that",
+     "which",
+     "what",
+     "who"
+    ],
+    "x": "Nach einer hervorgehobenen Ortsangabe steht that."
+   },
+   {
+    "t": "error",
+    "s": "That what I admire about her is her courage.",
+    "w": "That what",
+    "c": "What",
+    "x": "What enthält bereits «das, was»."
+   },
+   {
+    "t": "order",
+    "p": [
+     "what I",
+     "love",
+     "about",
+     "this novel is",
+     "its",
+     "ironic",
+     "narrator"
+    ],
+    "x": "What I love … is rückt den Erzähler als wichtigste Information ans Ende."
+   },
+   {
+    "t": "rewrite",
+    "s": "Tom broke the window.",
+    "i": "Hebe «Tom» hervor. Beginne mit «It was».",
+    "a": [
+     "It was Tom who broke the window.",
+     "It was Tom that broke the window."
+    ],
+    "x": "It was + Person + who/that hebt das Subjekt hervor."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "level": 2,
+  "rule": "Mit So + Hilfsverb + Subjekt stimmt man einer positiven Aussage zu («ich auch»). Mit Neither (oder Nor) + Hilfsverb + Subjekt stimmt man einer negativen Aussage zu («ich auch nicht»). Das Hilfsverb richtet sich nach dem ersten Satz; fehlt eines, nimmt man do/does/did. Das Subjekt steht am Schluss.",
+  "form": "So / Neither + Hilfsverb + Subjekt",
+  "ex": [
+   {
+    "en": "I'm hungry. – So am I.",
+    "de": "Ich habe Hunger. – Ich auch."
+   },
+   {
+    "en": "I don't like horror films. – Neither do I.",
+    "de": "Ich mag keine Horrorfilme. – Ich auch nicht."
+   },
+   {
+    "en": "She passed, and so did her twin.",
+    "de": "Sie hat bestanden und ihr Zwilling auch."
+   }
+  ],
+  "err": {
+   "wrong": "I can't sing. – I also not.",
+   "right": "I can't sing. – Neither can I.",
+   "why": "«Ich auch nicht» lässt sich nicht wörtlich übersetzen. Es braucht Neither + Hilfsverb + Subjekt."
+  },
+  "tip": "Positiv: So … I. Negativ: Neither … I. Das Hilfsverb kommt aus dem ersten Satz.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "“I love thrillers.” – “So ___ I.”",
+    "o": [
+     "do",
+     "am",
+     "have",
+     "love"
+    ],
+    "x": "Love steht im present simple, also springt do ein."
+   },
+   {
+    "t": "gap",
+    "s": "“Sara can't swim.” – “___ can my brother.”",
+    "o": [
+     "Neither",
+     "So",
+     "Either",
+     "Also"
+    ],
+    "x": "Zustimmung zu einer negativen Aussage: Neither."
+   },
+   {
+    "t": "gap",
+    "s": "“I've never been to Asia.” – “Neither ___ I.”",
+    "o": [
+     "have",
+     "am",
+     "do",
+     "did"
+    ],
+    "x": "Der erste Satz enthält have (I've been), also wird have wiederholt."
+   },
+   {
+    "t": "error",
+    "s": "My sister went to the match, and so went I.",
+    "w": "went I",
+    "c": "did I",
+    "x": "Das Vollverb wird nicht wiederholt, sondern durch did ersetzt."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she",
+     "doesn't",
+     "eat",
+     "meat",
+     "and",
+     "neither",
+     "do",
+     "I"
+    ],
+    "x": "Negative Aussage, daher neither + do + Subjekt."
+   },
+   {
+    "t": "rewrite",
+    "s": "Max was late. I was late too.",
+    "i": "Beginne mit «Max was late and so».",
+    "a": [
+     "Max was late and so was I."
+    ],
+    "x": "So + Hilfsverb aus dem ersten Teil (was) + Subjekt."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "level": 1,
+  "rule": "Zählbare Nomen haben eine Mehrzahl und können mit a/an stehen (a chair, two chairs). Unzählbare Nomen haben keine Mehrzahl, stehen nie mit a/an, und das Verb steht im Singular. Achtung: advice, information, furniture, homework, luggage, news und progress sind im Englischen unzählbar. Will man sie zählen, hilft a piece of.",
+  "form": "some / much / a piece of + unzählbares Nomen + Verb im Singular",
+  "ex": [
+   {
+    "en": "This information is out of date.",
+    "de": "Diese Informationen sind veraltet."
+   },
+   {
+    "en": "I've got a lot of homework.",
+    "de": "Ich habe viele Hausaufgaben."
+   },
+   {
+    "en": "Let me give you a piece of advice.",
+    "de": "Lass mich dir einen Rat geben."
+   }
+  ],
+  "err": {
+   "wrong": "Can you give me an advice?",
+   "right": "Can you give me some advice?",
+   "why": "«Ein Rat» und «Informationen» sind im Deutschen zählbar, advice und information im Englischen nicht."
+  },
+  "tip": "Kein a, kein -s, Verb im Singular: advice, information, furniture, luggage, homework.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Could you give me some ___ about the course?",
+    "o": [
+     "information",
+     "informations",
+     "informing",
+     "informative"
+    ],
+    "x": "Information ist unzählbar und hat keine Mehrzahl."
+   },
+   {
+    "t": "gap",
+    "s": "She gave me ___ before the interview.",
+    "o": [
+     "a useful piece of advice",
+     "a useful advice",
+     "useful advices",
+     "an useful advice"
+    ],
+    "x": "Advice ist unzählbar; zählen kann man nur mit a piece of."
+   },
+   {
+    "t": "gap",
+    "s": "There ___ not much furniture in his flat.",
+    "o": [
+     "is",
+     "are",
+     "have",
+     "were"
+    ],
+    "x": "Furniture ist unzählbar, das Verb steht im Singular."
+   },
+   {
+    "t": "error",
+    "s": "You need a haircut – your hairs are much too long.",
+    "w": "hairs are",
+    "c": "hair is",
+    "x": "Kopfhaar ist unzählbar: hair is. Hairs sind nur einzelne Haare."
+   },
+   {
+    "t": "order",
+    "p": [
+     "how much",
+     "luggage",
+     "are",
+     "you",
+     "taking",
+     "with you"
+    ],
+    "x": "Luggage ist unzählbar, darum how much."
+   },
+   {
+    "t": "rewrite",
+    "s": "He gave me two tips.",
+    "i": "Ersetze «tips» durch «advice».",
+    "a": [
+     "He gave me two pieces of advice.",
+     "He gave me two bits of advice."
+    ],
+    "x": "Unzählbares zählt man mit piece(s) of."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "level": 1,
+  "rule": "A steht vor einem gesprochenen Konsonanten, an vor einem gesprochenen Vokal. Entscheidend ist der Laut, nicht der Buchstabe: an hour (stummes h), aber a university (klingt wie «ju»). One verwendet man nur, wenn die Zahl wichtig ist, also «einer und nicht zwei».",
+  "form": "a + Konsonantenlaut | an + Vokallaut | one = genau eins",
+  "ex": [
+   {
+    "en": "She's reading an interesting article.",
+    "de": "Sie liest einen interessanten Artikel."
+   },
+   {
+    "en": "He studies at a European university.",
+    "de": "Er studiert an einer europäischen Universität."
+   },
+   {
+    "en": "I asked for one coffee, not three.",
+    "de": "Ich habe einen Kaffee bestellt, nicht drei."
+   }
+  ],
+  "err": {
+   "wrong": "I have a sister who is an union member.",
+   "right": "I have a sister who is a union member.",
+   "why": "Union beginnt mit dem Buchstaben u, aber mit dem Laut «ju», also einem Konsonanten. Darum a, nicht an."
+  },
+  "tip": "Mit dem Ohr entscheiden, nicht mit dem Auge.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "It was ___ honour to meet her.",
+    "o": [
+     "an",
+     "a",
+     "one",
+     "–"
+    ],
+    "x": "Das h in honour ist stumm, das Wort beginnt mit einem Vokallaut."
+   },
+   {
+    "t": "gap",
+    "s": "This is ___ useful app for learning vocabulary.",
+    "o": [
+     "a",
+     "an",
+     "any",
+     "–"
+    ],
+    "x": "Useful beginnt mit dem Laut «ju», also einem Konsonanten."
+   },
+   {
+    "t": "gap",
+    "s": "Only ___ student passed the test; all the others failed.",
+    "o": [
+     "one",
+     "a",
+     "an",
+     "–"
+    ],
+    "x": "Hier zählt die Zahl («ein einziger»), darum one."
+   },
+   {
+    "t": "error",
+    "s": "We had to wait for almost a hour.",
+    "w": "a",
+    "c": "an",
+    "x": "Das h in hour ist stumm, also an hour."
+   },
+   {
+    "t": "order",
+    "p": [
+     "what",
+     "an",
+     "unusual",
+     "idea",
+     "for",
+     "a birthday",
+     "present"
+    ],
+    "x": "Unusual beginnt mit einem Vokallaut («a»), darum an."
+   },
+   {
+    "t": "rewrite",
+    "s": "The journey was exhausting.",
+    "i": "Beginne mit «It was» und verwende «journey».",
+    "a": [
+     "It was an exhausting journey."
+    ],
+    "x": "Vor exhausting (Vokallaut) steht an."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "level": 2,
+  "rule": "The steht, wenn klar ist, was genau gemeint ist: weil es schon erwähnt wurde, einmalig ist oder näher bestimmt wird. Spricht man allgemein über etwas, stehen Mehrzahlwörter und unzählbare oder abstrakte Nomen ohne Artikel: Life is short. Kein Artikel steht auch bei Mahlzeiten (have breakfast) und bei most im Sinn von «die meisten».",
+  "form": "allgemein: kein Artikel | bestimmt: the",
+  "ex": [
+   {
+    "en": "Nature is wonderful.",
+    "de": "Die Natur ist wunderbar."
+   },
+   {
+    "en": "The nature of the problem is unclear.",
+    "de": "Die Art des Problems ist unklar."
+   },
+   {
+    "en": "I love music, but I hate the music in this shop.",
+    "de": "Ich liebe Musik, aber die Musik in diesem Laden hasse ich."
+   }
+  ],
+  "err": {
+   "wrong": "The love is more important than the money.",
+   "right": "Love is more important than money.",
+   "why": "Deutsch setzt bei Abstraktem gern den Artikel («die Liebe»). Allgemein gemeint fällt er im Englischen weg."
+  },
+  "tip": "Frage «Welche genau?»: Gibt es eine Antwort, dann the, sonst kein Artikel.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My grandmother always says that ___ life is full of surprises.",
+    "o": [
+     "–",
+     "the",
+     "a",
+     "an"
+    ],
+    "x": "Life ist hier ganz allgemein gemeint, also ohne Artikel."
+   },
+   {
+    "t": "gap",
+    "s": "This book describes ___ life of a nurse during the First World War.",
+    "o": [
+     "the",
+     "–",
+     "an",
+     "some"
+    ],
+    "x": "«Of a nurse» bestimmt näher, welches Leben gemeint ist."
+   },
+   {
+    "t": "gap",
+    "s": "In Britain, ___ dinner is usually eaten between six and eight.",
+    "o": [
+     "–",
+     "the",
+     "a",
+     "an"
+    ],
+    "x": "Mahlzeiten stehen allgemein ohne Artikel."
+   },
+   {
+    "t": "error",
+    "s": "The most people in my class have a part-time job.",
+    "w": "The most",
+    "c": "Most",
+    "x": "«Die meisten» heisst most ohne Artikel."
+   },
+   {
+    "t": "order",
+    "p": [
+     "the",
+     "music",
+     "at",
+     "their wedding",
+     "was wonderful"
+    ],
+    "x": "Gemeint ist eine bestimmte Musik, die an der Hochzeit, darum the."
+   },
+   {
+    "t": "rewrite",
+    "s": "The children in this photo love animals.",
+    "i": "Mache daraus eine allgemeine Aussage: Streiche «in this photo» und passe den Artikel an.",
+    "a": [
+     "Children love animals."
+    ],
+    "x": "Kinder allgemein stehen ohne Artikel."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "level": 2,
+  "rule": "Bei Berufen steht a/an: She is a doctor. Bei Institutionen wie school, prison, church, university und hospital fällt der Artikel weg, wenn der eigentliche Zweck gemeint ist (go to school = als Schülerin); ist das Gebäude gemeint, steht the. Ländernamen haben keinen Artikel, ausser bei Mehrzahl oder Wörtern wie Kingdom, States, Republic: the Netherlands, the UK.",
+  "form": "be + a/an + Beruf | go to school / be in prison | the + Land im Plural oder mit Kingdom, States",
+  "ex": [
+   {
+    "en": "My mother is a lawyer.",
+    "de": "Meine Mutter ist Anwältin."
+   },
+   {
+    "en": "He's in prison for fraud.",
+    "de": "Er sitzt wegen Betrugs im Gefängnis."
+   },
+   {
+    "en": "The plumber went to the school to repair a pipe.",
+    "de": "Der Sanitär ging in die Schule, um ein Rohr zu reparieren. (Gebäude)"
+   },
+   {
+    "en": "Switzerland is smaller than the United Kingdom.",
+    "de": "Die Schweiz ist kleiner als das Vereinigte Königreich."
+   }
+  ],
+  "err": {
+   "wrong": "She is teacher and lives in the Switzerland.",
+   "right": "She is a teacher and lives in Switzerland.",
+   "why": "Deutsch: Beruf ohne Artikel, Schweiz mit Artikel. Im Englischen ist es genau umgekehrt."
+  },
+  "tip": "Beruf mit a, Schweiz ohne the.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My sister is ___ architect in Glasgow.",
+    "o": [
+     "an",
+     "a",
+     "–",
+     "one"
+    ],
+    "x": "Berufe stehen mit a/an, vor Vokallaut mit an."
+   },
+   {
+    "t": "gap",
+    "s": "When I had the flu, I stayed in ___ bed for three days.",
+    "o": [
+     "–",
+     "the",
+     "a",
+     "an"
+    ],
+    "x": "In der festen Wendung stay in bed steht kein Artikel, wie bei be in hospital."
+   },
+   {
+    "t": "gap",
+    "s": "My cousin has moved to ___ Netherlands.",
+    "o": [
+     "the",
+     "–",
+     "a",
+     "an"
+    ],
+    "x": "Ländernamen in der Mehrzahl brauchen the."
+   },
+   {
+    "t": "error",
+    "s": "After school he wants to become pilot.",
+    "w": "pilot",
+    "c": "a pilot",
+    "x": "Vor Berufsbezeichnungen steht a/an."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she has",
+     "never",
+     "been",
+     "to",
+     "the",
+     "United States"
+    ],
+    "x": "United States ist ein Plural mit States und braucht the."
+   },
+   {
+    "t": "rewrite",
+    "s": "He teaches physics for a living.",
+    "i": "Beginne mit «He is» und verwende «teacher».",
+    "a": [
+     "He is a physics teacher.",
+     "He is a teacher of physics."
+    ],
+    "x": "Berufe stehen nach be mit a/an."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "level": 1,
+  "rule": "Some steht in positiven Sätzen, any in verneinten Sätzen und in den meisten Fragen. In Angeboten und Bitten verwendet man auch in der Frage some. Any in einem positiven Satz bedeutet «jeder beliebige». No heisst «kein» und steht mit einem positiven Verb. Somebody, anything, nowhere usw. folgen denselben Regeln.",
+  "form": "positiv: some- | not + any- | no- + positives Verb",
+  "ex": [
+   {
+    "en": "There's some soup in the pot.",
+    "de": "Im Topf ist noch etwas Suppe."
+   },
+   {
+    "en": "Did anybody call?",
+    "de": "Hat jemand angerufen?"
+   },
+   {
+    "en": "Would you like some tea?",
+    "de": "Möchtest du Tee? (Angebot)"
+   },
+   {
+    "en": "I know nothing about it.",
+    "de": "Ich weiss nichts darüber."
+   }
+  ],
+  "err": {
+   "wrong": "I don't know nothing about it.",
+   "right": "I don't know anything about it.",
+   "why": "Zwei Verneinungen gelten im Standardenglischen als Fehler. Entweder not … anything oder nothing."
+  },
+  "tip": "Nur eine Verneinung pro Satz: not + any oder no.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "There isn't ___ milk left, so we have to drink our coffee black.",
+    "o": [
+     "any",
+     "some",
+     "no",
+     "a"
+    ],
+    "x": "Nach isn't steht any."
+   },
+   {
+    "t": "gap",
+    "s": "The flat was completely empty: there was ___ in it.",
+    "o": [
+     "nothing",
+     "anything",
+     "something",
+     "none"
+    ],
+    "x": "Das Verb ist positiv, der Sinn negativ: nothing."
+   },
+   {
+    "t": "gap",
+    "s": "You can take ___ bus from here; they all go to the station.",
+    "o": [
+     "any",
+     "no",
+     "none",
+     "many"
+    ],
+    "x": "«Jeder beliebige» heisst any."
+   },
+   {
+    "t": "error",
+    "s": "I didn't see nobody in the street.",
+    "w": "nobody",
+    "c": "anybody",
+    "x": "Nach didn't darf keine zweite Verneinung stehen."
+   },
+   {
+    "t": "order",
+    "p": [
+     "would",
+     "you",
+     "like",
+     "something",
+     "cold",
+     "to drink"
+    ],
+    "x": "In einem Angebot steht something, auch in der Frage.",
+    "alt": [
+     "would you like to drink something cold"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "There is nothing in the fridge.",
+    "i": "Beginne mit «There isn't».",
+    "a": [
+     "There isn't anything in the fridge."
+    ],
+    "x": "Nothing wird nach isn't zu anything."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "level": 1,
+  "rule": "Much und (a) little stehen mit unzählbaren Nomen, many und (a) few mit zählbaren in der Mehrzahl. A lot of passt zu beiden und klingt in positiven Sätzen natürlicher als much. Der Artikel ändert den Sinn: a few / a little heisst «einige, ein wenig» (positiv), few / little heisst «wenige, kaum» (negativ).",
+  "form": "much / little + unzählbar | many / few + Mehrzahl | a lot of + beides",
+  "ex": [
+   {
+    "en": "We don't have much money.",
+    "de": "Wir haben nicht viel Geld."
+   },
+   {
+    "en": "I have a few questions.",
+    "de": "Ich habe ein paar Fragen."
+   },
+   {
+    "en": "Few tourists come here in winter.",
+    "de": "Im Winter kommen kaum Touristen hierher."
+   },
+   {
+    "en": "She drinks a lot of tea.",
+    "de": "Sie trinkt viel Tee."
+   }
+  ],
+  "err": {
+   "wrong": "I have few friends here, so I'm never lonely.",
+   "right": "I have a few friends here, so I'm never lonely.",
+   "why": "«Ein paar» braucht a few. Ohne a bedeutet few «nur wenige», was hier nicht passt."
+  },
+  "tip": "Zählbar: many, few. Unzählbar: much, little. Mit a klingt es positiv.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "How ___ time do we have left?",
+    "o": [
+     "much",
+     "many",
+     "few",
+     "a lot"
+    ],
+    "x": "Time ist hier unzählbar, also how much."
+   },
+   {
+    "t": "gap",
+    "s": "Her lecture was so difficult that ___ people understood it.",
+    "o": [
+     "few",
+     "a few",
+     "little",
+     "much"
+    ],
+    "x": "«Kaum jemand» bei zählbarer Mehrzahl heisst few ohne a."
+   },
+   {
+    "t": "gap",
+    "s": "Hurry up! We have very ___ time.",
+    "o": [
+     "little",
+     "few",
+     "a little",
+     "many"
+    ],
+    "x": "Time ist unzählbar, und nach very steht little ohne a."
+   },
+   {
+    "t": "error",
+    "s": "There were too much mistakes in my essay.",
+    "w": "much",
+    "c": "many",
+    "x": "Mistakes ist zählbar und steht in der Mehrzahl, also many."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we still",
+     "have",
+     "a little",
+     "money",
+     "left"
+    ],
+    "x": "Money ist unzählbar; a little heisst «ein wenig»."
+   },
+   {
+    "t": "rewrite",
+    "s": "Not many people know this place.",
+    "i": "Beginne mit «Few».",
+    "a": [
+     "Few people know this place."
+    ],
+    "x": "Few (ohne a) bedeutet «nicht viele»."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "level": 1,
+  "rule": "Bei Personen, Tieren und Zeitangaben steht meist der Genitiv mit ’s: Anna's bike, today's news. Endet die Mehrzahl auf -s, folgt nur ein Apostroph: my parents' car; unregelmässige Mehrzahl bekommt ’s: the women's team. Bei Dingen und Abstraktem verwendet man meist of: the end of the film. Nie steht dafür from.",
+  "form": "Einzahl: ’s | Mehrzahl auf -s: s’ | Dinge: the … of the …",
+  "ex": [
+   {
+    "en": "My sister's boyfriend is a chef.",
+    "de": "Der Freund meiner Schwester ist Koch."
+   },
+   {
+    "en": "The girls' changing room is upstairs.",
+    "de": "Die Umkleidekabine der Mädchen ist oben."
+   },
+   {
+    "en": "The colour of the walls is awful.",
+    "de": "Die Farbe der Wände ist schrecklich."
+   },
+   {
+    "en": "She's a friend of Tom's.",
+    "de": "Sie ist eine Freundin von Tom."
+   }
+  ],
+  "err": {
+   "wrong": "The car from my father is red.",
+   "right": "My father's car is red.",
+   "why": "«Das Auto von meinem Vater» wird oft mit from übersetzt. Besitz drückt man bei Personen mit ’s aus."
+  },
+  "tip": "Personen mit ’s, Dinge mit of, nie from.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My ___ house is over a hundred years old; they bought it in 1990.",
+    "o": [
+     "parents'",
+     "parent's",
+     "parents",
+     "parents's"
+    ],
+    "x": "They zeigt die Mehrzahl; nach Plural-s folgt nur der Apostroph."
+   },
+   {
+    "t": "gap",
+    "s": "The ___ toys were all over the floor.",
+    "o": [
+     "children's",
+     "childrens'",
+     "childrens",
+     "children"
+    ],
+    "x": "Children ist schon Mehrzahl ohne -s und bekommt 's."
+   },
+   {
+    "t": "gap",
+    "s": "There is a small bakery at ___.",
+    "o": [
+     "the end of the street",
+     "the end from the street",
+     "the end the street",
+     "the street of the end"
+    ],
+    "x": "Bei Dingen steht der Genitiv mit of."
+   },
+   {
+    "t": "error",
+    "s": "The roof from the old church needs repairing.",
+    "w": "from",
+    "c": "of",
+    "x": "Zugehörigkeit bei Dingen drückt of aus, nicht from."
+   },
+   {
+    "t": "order",
+    "p": [
+     "have",
+     "you",
+     "read",
+     "today's",
+     "newspaper",
+     "yet"
+    ],
+    "alt": [
+     "have you yet read today's newspaper"
+    ],
+    "x": "Auch Zeitangaben bilden den Genitiv mit 's: today's newspaper."
+   },
+   {
+    "t": "rewrite",
+    "s": "This phone belongs to James.",
+    "i": "Beginne mit «This is» und verwende den Genitiv.",
+    "a": [
+     "This is James's phone.",
+     "This is James' phone."
+    ],
+    "x": "Bei Namen auf -s sind James's und James' möglich."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "level": 2,
+  "rule": "Einige Nomen verhalten sich anders als im Deutschen. News und Fächer wie physics oder politics enden auf -s, stehen aber mit dem Verb im Singular. Police und people brauchen das Verb im Plural. Dinge aus zwei gleichen Teilen (trousers, jeans, glasses, scissors) sind immer Mehrzahl; für ein einzelnes Stück sagt man a pair of.",
+  "form": "news, physics + is | police, people + are | trousers, glasses + are / a pair of …",
+  "ex": [
+   {
+    "en": "No news is good news.",
+    "de": "Keine Nachrichten sind gute Nachrichten."
+   },
+   {
+    "en": "The police have arrested him.",
+    "de": "Die Polizei hat ihn verhaftet."
+   },
+   {
+    "en": "Your glasses are on the table.",
+    "de": "Deine Brille liegt auf dem Tisch."
+   },
+   {
+    "en": "I need a new pair of jeans.",
+    "de": "Ich brauche neue Jeans."
+   }
+  ],
+  "err": {
+   "wrong": "The police is coming.",
+   "right": "The police are coming.",
+   "why": "«Die Polizei» ist im Deutschen Einzahl. Im Englischen denkt man an mehrere Polizistinnen und Polizisten."
+  },
+  "tip": "News is, police are, trousers are.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The news ___ really good today: my cousin is out of hospital!",
+    "o": [
+     "is",
+     "are",
+     "were",
+     "have been"
+    ],
+    "x": "News ist trotz -s Einzahl."
+   },
+   {
+    "t": "gap",
+    "s": "The police ___ looking for two men in a grey van.",
+    "o": [
+     "are",
+     "is",
+     "was",
+     "has been"
+    ],
+    "x": "Police steht immer mit dem Verb im Plural."
+   },
+   {
+    "t": "gap",
+    "s": "Where ___ my new trousers? I can't find them.",
+    "o": [
+     "are",
+     "is",
+     "was",
+     "does"
+    ],
+    "x": "Trousers ist im Englischen immer Mehrzahl."
+   },
+   {
+    "t": "error",
+    "s": "Physics are my favourite subject.",
+    "w": "are",
+    "c": "is",
+    "x": "Schulfächer auf -ics stehen mit dem Verb im Singular."
+   },
+   {
+    "t": "order",
+    "p": [
+     "I",
+     "need",
+     "a new",
+     "pair",
+     "of",
+     "scissors"
+    ],
+    "x": "Eine einzelne Schere heisst a pair of scissors."
+   },
+   {
+    "t": "rewrite",
+    "s": "This pair of jeans is too tight.",
+    "i": "Beginne mit «These» und lasse «pair of» weg.",
+    "a": [
+     "These jeans are too tight."
+    ],
+    "x": "Jeans allein ist Mehrzahl: these … are."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "level": 2,
+  "rule": "Nach bestimmten Verben steht ein zweites Verb immer in der -ing-Form (Gerundium). Dazu gehören enjoy, avoid, suggest, finish, mind, keep, practise, imagine, risk, miss, admit, deny, consider und give up. Die Verneinung bildet man mit not vor der -ing-Form. Nach suggest steht nie Person + to-Infinitiv.",
+  "form": "enjoy / avoid / suggest … + (not) + -ing",
+  "ex": [
+   {
+    "en": "I miss living near the lake.",
+    "de": "Ich vermisse es, in der Nähe des Sees zu wohnen."
+   },
+   {
+    "en": "Can you imagine working on the moon?",
+    "de": "Kannst du dir vorstellen, auf dem Mond zu arbeiten?"
+   },
+   {
+    "en": "She suggested going by train.",
+    "de": "Sie schlug vor, mit dem Zug zu fahren."
+   }
+  ],
+  "err": {
+   "wrong": "I enjoy to read crime novels.",
+   "right": "I enjoy reading crime novels.",
+   "why": "Deutsch verwendet «zu» + Infinitiv, darum liegt to nahe. Diese Verben verlangen aber -ing."
+  },
+  "tip": "Am besten gleich im Paar lernen: enjoy doing, avoid doing, suggest doing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My little brother really enjoys ___ in the rain.",
+    "h": "dance",
+    "o": [
+     "dancing",
+     "to dance",
+     "dance",
+     "danced"
+    ],
+    "x": "Nach enjoy steht die -ing-Form."
+   },
+   {
+    "t": "gap",
+    "s": "He avoided ___ my question by changing the subject.",
+    "h": "answer",
+    "o": [
+     "answering",
+     "to answer",
+     "answer",
+     "answered"
+    ],
+    "x": "Nach avoid steht die -ing-Form."
+   },
+   {
+    "t": "gap",
+    "s": "My doctor suggested ___ less coffee.",
+    "h": "drink",
+    "o": [
+     "drinking",
+     "to drink",
+     "me to drink",
+     "drank"
+    ],
+    "x": "Nach suggest steht -ing und nie Person + to-Infinitiv."
+   },
+   {
+    "t": "error",
+    "s": "Would you mind to close the window?",
+    "w": "to close",
+    "c": "closing",
+    "x": "Nach mind steht die -ing-Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "have",
+     "you",
+     "finished",
+     "writing",
+     "your",
+     "application"
+    ],
+    "x": "Nach finish steht die -ing-Form."
+   },
+   {
+    "t": "rewrite",
+    "s": "He doesn't smoke any more.",
+    "i": "Beginne mit «He has given up» und verwende eine -ing-Form.",
+    "a": [
+     "He has given up smoking."
+    ],
+    "x": "Nach give up steht die -ing-Form."
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "level": 2,
+  "rule": "Nach anderen Verben folgt der Infinitiv mit to. Oft geht es um Pläne, Absichten und Entscheide: decide, hope, refuse, promise, offer, agree, manage, plan, expect, learn, afford, seem. Verneint wird mit not vor to: decide not to go. Die -ing-Form ist nach diesen Verben falsch.",
+  "form": "decide / hope / refuse … + (not) to + Grundform",
+  "ex": [
+   {
+    "en": "We hope to see you again.",
+    "de": "Wir hoffen, Sie wiederzusehen."
+   },
+   {
+    "en": "I managed to solve the puzzle.",
+    "de": "Es gelang mir, das Rätsel zu lösen."
+   },
+   {
+    "en": "He decided not to tell anyone.",
+    "de": "Er beschloss, es niemandem zu sagen."
+   }
+  ],
+  "err": {
+   "wrong": "She decided going home early.",
+   "right": "She decided to go home early.",
+   "why": "Nach dem Lernen der enjoy-Gruppe wird -ing gern zu oft gesetzt. Decide blickt nach vorn und braucht to."
+  },
+  "tip": "To zeigt wie ein Pfeil nach vorn: Pläne und Absichten.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "We decided ___ at home because of the storm.",
+    "h": "stay",
+    "o": [
+     "to stay",
+     "staying",
+     "stay",
+     "stayed"
+    ],
+    "x": "Nach decide folgt to + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "The actress refused ___ the contract.",
+    "h": "sign",
+    "o": [
+     "to sign",
+     "signing",
+     "sign",
+     "signed"
+    ],
+    "x": "Nach refuse folgt to + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "He promised ___ late again.",
+    "h": "not / be",
+    "o": [
+     "not to be",
+     "not being",
+     "to not being",
+     "not be"
+    ],
+    "x": "Nach promise steht der to-Infinitiv, not kommt vor to."
+   },
+   {
+    "t": "error",
+    "s": "I hope seeing you again soon.",
+    "w": "seeing",
+    "c": "to see",
+    "x": "Nach hope folgt to + Grundform."
+   },
+   {
+    "t": "order",
+    "p": [
+     "they can't",
+     "afford",
+     "to buy",
+     "a bigger",
+     "flat"
+    ],
+    "x": "Nach afford folgt der to-Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "“Shall I carry your bag?” he asked me.",
+    "i": "Beginne mit «He offered» und verwende «my bag».",
+    "a": [
+     "He offered to carry my bag.",
+     "He offered to carry my bag for me."
+    ],
+    "x": "Nach offer folgt der to-Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "level": 2,
+  "rule": "Folgt auf eine Präposition (in, at, of, about, for, without, before, after, instead of …) ein Verb, steht es immer in der -ing-Form. Das gilt auch nach festen Verbindungen wie good at, interested in, think of. Vorsicht bei looking forward to, be used to und object to: Dieses to ist eine Präposition, also ebenfalls -ing.",
+  "form": "Präposition + -ing",
+  "ex": [
+   {
+    "en": "Thank you for helping me.",
+    "de": "Danke, dass du mir geholfen hast."
+   },
+   {
+    "en": "She's afraid of flying.",
+    "de": "Sie hat Angst vor dem Fliegen."
+   },
+   {
+    "en": "I'm looking forward to seeing you.",
+    "de": "Ich freue mich darauf, dich zu sehen."
+   }
+  ],
+  "err": {
+   "wrong": "I look forward to meet you.",
+   "right": "I look forward to meeting you.",
+   "why": "To sieht hier aus wie beim Infinitiv, ist aber eine Präposition («auf etwas»). Darum -ing, gerade am Schluss von Briefen."
+  },
+  "tip": "Passt nach to auch ein Nomen (look forward to the party), dann folgt -ing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "She left without ___ goodbye.",
+    "h": "say",
+    "o": [
+     "saying",
+     "to say",
+     "say",
+     "said"
+    ],
+    "x": "Nach der Präposition without steht -ing."
+   },
+   {
+    "t": "gap",
+    "s": "He is really good at ___ people laugh.",
+    "h": "make",
+    "o": [
+     "making",
+     "make",
+     "to make",
+     "made"
+    ],
+    "x": "Nach good at steht die -ing-Form."
+   },
+   {
+    "t": "gap",
+    "s": "I'm looking forward to ___ from you.",
+    "h": "hear",
+    "o": [
+     "hearing",
+     "hear",
+     "heard",
+     "be heard"
+    ],
+    "x": "To ist hier eine Präposition, also -ing."
+   },
+   {
+    "t": "error",
+    "s": "Instead of complain, you should do something about it.",
+    "w": "complain",
+    "c": "complaining",
+    "x": "Nach instead of steht die -ing-Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "are",
+     "you",
+     "interested",
+     "in",
+     "joining",
+     "our theatre group"
+    ],
+    "x": "Nach interested in steht die -ing-Form."
+   },
+   {
+    "t": "rewrite",
+    "s": "Read the text before you answer the questions.",
+    "i": "Ersetze «you answer» durch eine -ing-Form.",
+    "a": [
+     "Read the text before answering the questions.",
+     "Before answering the questions, read the text."
+    ],
+    "x": "Before wirkt hier als Präposition und verlangt -ing."
+   }
+  ]
+ }
+]

@@ -1,0 +1,285 @@
+n|curriculum|Lehrplan|2|Computer science has been part of the school {curriculum} since 2018.|Lebenslauf = curriculum vitae (CV)
+n|syllabus|Stoffplan (eines Kurses)|3|The {syllabus} lists every topic and text we have to study for this course.
+n|timetable|Stundenplan, Fahrplan|1|According to our new {timetable}, we have maths first thing on Monday.|amerikanisch: schedule
+n|assignment|schriftliche Arbeit, Auftrag|2|The {assignment} on climate change must be handed in by Friday.
+n|coursework|Semesterarbeiten, bewertete Kursarbeit|3|Half of the final grade depends on {coursework} and the other half on the exam.
+n|grade|Note|1|She got the best {grade} in the class for her history essay.|false friend: "note" = Notiz; britisch auch: mark
+n|school report|Schulzeugnis|2|His parents were delighted with his {school report}: every mark had improved.|amerikanisch: report card
+n|graduate|Hochschulabsolvent, Akademiker|2|As a {graduate} in chemistry, she quickly found a job in a laboratory.|Verb und Nomen werden verschieden ausgesprochen
+n|undergraduate|Bachelorstudent, Studierender im Grundstudium|3|As an {undergraduate}, she shared a flat with two other first-year students.
+n|degree|Studienabschluss, Hochschulabschluss|1|He has a {degree} in law from the University of Edinburgh.|a degree in
+n|bachelor's degree|Bachelorabschluss|1|After three years at university, she received her {bachelor's degree} in economics.
+n|apprenticeship|Lehre, Berufslehre|2|Instead of going to university, he did a four-year {apprenticeship} as an electrician.
+n|apprentice|Lehrling, Lernende|2|The young {apprentice} watched the carpenter closely and copied every step.
+n|vocational training|Berufsausbildung|3|In Switzerland, most young people choose {vocational training} rather than an academic path.
+n|secondary school|Sekundarschule, weiterführende Schule|1|British children move from primary to {secondary school} at the age of eleven.
+n|boarding school|Internat|2|At {boarding school}, she shared a bedroom with three girls and rarely saw her parents.
+n|state school|öffentliche Schule|2|Parents pay nothing at a {state school}, as it is funded by taxes.|britisch "public school" = teure Privatschule!
+n|headteacher|Schulleiter, Rektor|1|The {headteacher} welcomed the new pupils and their parents to the school.|amerikanisch: principal
+n|tutor|Nachhilfelehrer, Tutor|2|Her parents hired a private {tutor} to help her with maths at home.
+n|lecturer|Dozent|2|The {lecturer} spoke so fast that the students could hardly take notes.
+n|lecture|Vorlesung, Vortrag|2|Over two hundred students attended the professor's {lecture} on ancient Rome.|false friend: Lektüre = reading (matter)
+n|peer|Gleichaltriger, Mitschüler|3|Teenagers often care more about what their {peers} think than about their parents' opinion.
+n|dropout|Studienabbrecher, Schulabbrecher|3|Although he was a university {dropout}, he founded a successful company at twenty-two.
+n|scholarship|Stipendium|2|She won a {scholarship} that paid for her studies at Oxford.
+n|tuition fees|Studiengebühren|2|With {tuition fees} of over £9,000 a year, many English students need a loan.
+n|student loan|Studiendarlehen|2|He took out a {student loan} and was still paying it back at forty.
+n|dormitory|Schlafsaal, Studentenwohnheim (amerikanisch)|3|Twenty boys slept in one cold {dormitory} at the old boarding school.
+n|compulsory education|obligatorische Schulzeit, Schulpflicht|3|In most Swiss cantons, {compulsory education} lasts eleven years, including kindergarten.
+n|literacy|Lese- und Schreibfähigkeit|3|The charity teaches reading and writing to improve {literacy} in rural areas.|Adjektiv: literate; Gegenteil: illiterate
+n|knowledge|Wissen, Kenntnisse|1|Her {knowledge} of European history is impressive for a sixteen-year-old.|unzählbar, kein Plural
+n|skill|Fähigkeit, Fertigkeit|1|Driving is a {skill} that you can only learn through practice.
+n|qualification|Abschluss, Qualifikation|2|You need a teaching {qualification} to work in a state school.
+n|learning difficulties|Lernschwierigkeiten|2|The school offers extra support for children with {learning difficulties} such as dyslexia.
+n|attendance|Anwesenheit, Präsenz|3|Her {attendance} was poor: she missed almost a third of all lessons.
+n|detention|Nachsitzen, Arrest|3|He got an hour's {detention} after school for cheating in the test.
+n|thesis|Abschlussarbeit, These|2|She is writing her master's {thesis} on the poetry of the First World War.|Plural: theses
+n|field of study|Studienrichtung, Fachgebiet|2|Medicine is a demanding {field of study} that takes at least six years.
+n|extracurricular activity|ausserschulische Aktivität, Freifach|3|The drama club is the most popular {extracurricular activity} at our school.
+n|gap year|Zwischenjahr|1|During her {gap year} between school and university, she worked on a farm in Australia.
+n|exchange student|Austauschschüler, Austauschstudent|1|An {exchange student} from Canada is staying with our family for six months.
+n|mock exam|Probeprüfung|2|The {mock exam} in January showed her what to revise before the real one.
+n|oral exam|mündliche Prüfung|1|In the {oral exam}, you have to talk about a novel for fifteen minutes.
+n|concentration|Konzentration|1|Loud music destroys my {concentration} when I'm trying to read.
+n|attention span|Aufmerksamkeitsspanne|3|Small children have a short {attention span} and need a new activity every ten minutes.
+n|deadline|Abgabetermin, Frist|1|The {deadline} for the project is midnight, and I've only written one page!|to meet / miss a deadline
+n|progress|Fortschritt, Fortschritte|1|After a month in Dublin, he had made great {progress} in English.|unzählbar: kein "a progress"
+n|feedback|Rückmeldung|1|The teacher gave us detailed {feedback} on how to improve our essays.|unzählbar
+v|to revise|den Prüfungsstoff wiederholen, lernen|2|I can't come out tonight because I have to {revise} for tomorrow's chemistry test.|amerikanisch: to review; auch: überarbeiten
+v|to memorise|auswendig lernen|1|Actors have to {memorise} hundreds of lines for a single play.
+v|to cram|büffeln, pauken|3|He never studies during term and then {crams} all night before the exam.
+v|to attend|besuchen, teilnehmen an|2|Both sisters {attended} the same primary school in Bern.|ohne Präposition; to visit a school = nur kurz besichtigen
+v|to enrol|sich einschreiben, sich anmelden|2|More than fifty people have {enrolled} on the evening course in Spanish.|enrol on/in; amerikanisch: enroll
+v|to graduate|das Studium abschliessen|2|She {graduated} from Cambridge last summer with a first in physics.|graduate from; amerikanisch auch für Schulabschluss
+v|to drop out|abbrechen (Schule, Studium)|2|He {dropped out} of university after one term because he hated his course.|drop out of
+v|to skip|schwänzen, auslassen|2|They {skipped} school to go to a football match and were caught by a teacher.
+v|to cheat|spicken, betrügen|1|Two pupils were caught {cheating} with notes hidden in their sleeves.|cheat in/on a test
+v|to copy|abschreiben, kopieren|1|Tom {copied} his neighbour's answers, including all the mistakes.
+v|to underline|unterstreichen|1|{Underline} the key words in the text with a red pen.
+v|to summarise|zusammenfassen|2|{Summarise} the article in no more than one hundred words.
+v|to mark|korrigieren, benoten|2|Our teacher spent the whole weekend {marking} ninety essays.|amerikanisch: to grade
+v|to assess|beurteilen, bewerten|3|The oral exam {assesses} how fluently candidates can speak.
+v|to resit|(eine Prüfung) wiederholen|3|She failed maths in June and has to {resit} the exam in August.|auch: to retake
+v|to specialise|sich spezialisieren|2|After medical school, he {specialised} in heart surgery.|specialise in
+v|to master|beherrschen, meistern|2|It takes years of practice to {master} the violin.
+v|to grasp|begreifen, erfassen|3|I read the paragraph three times before I {grasped} its meaning.
+v|to concentrate|sich konzentrieren|1|I can't {concentrate} on my homework while the television is on.|concentrate on, ohne Reflexivpronomen
+v|to expel|von der Schule weisen, ausschliessen|3|The school {expelled} him for selling drugs in the playground.
+phr|to hand in|abgeben, einreichen|1|Please {hand in} your essays at the end of the lesson.
+phr|to fall behind|in Rückstand geraten|2|He was ill for a month and {fell behind} with his schoolwork.
+phr|to catch up on|nachholen, aufarbeiten|2|I need the weekend to {catch up on} all the lessons I missed.
+phr|to learn by heart|auswendig lernen|1|The poem has only eight lines, so it is easy to {learn by heart}.
+phr|to take notes|Notizen machen|1|{Take notes} during the talk so that you remember the main points later.
+phr|with flying colours|mit Bravour, glanzvoll|3|She had studied hard and passed all her finals {with flying colours}.
+phr|to sit an exam|eine Prüfung ablegen|2|Over three hundred candidates will {sit the exam} in the main hall in June.|heisst nicht "bestehen"; eine Prüfung bestehen = to pass an exam
+phr|to pull an all-nighter|eine Nacht durcharbeiten|3|The essay was due at eight, so I had to {pull an all-nighter}.
+phr|to play truant|die Schule schwänzen|3|He used to {play truant} and spend his mornings in the park instead of at school.
+phr|to broaden one's horizons|den eigenen Horizont erweitern|2|A year abroad is a great chance to {broaden your horizons}.
+phr|to fail an exam|durch eine Prüfung fallen|1|If you {fail the exam}, you can take it again in spring.
+phr|to brush up on|auffrischen (Kenntnisse)|2|Before my trip to Madrid, I must {brush up on} my Spanish.
+adj|gifted|begabt, hochbegabt|2|The school runs special classes for {gifted} children who find normal lessons too easy.
+adj|studious|fleissig, lerneifrig|3|My {studious} sister spends every free hour in the library.
+adj|illiterate|des Lesens und Schreibens unkundig|3|His grandfather was {illiterate} and signed letters with a cross.
+adj|fluent|fliessend|1|After ten years in Rome, he is {fluent} in Italian.|fluent in
+adj|academic|akademisch, schulisch|2|Her {academic} results were excellent, but she had little practical experience.
+adj|compulsory|obligatorisch|2|Maths is {compulsory}, so every pupil has to take it.|Gegenteil: optional
+adj|optional|freiwillig, fakultativ|1|The trip is {optional}, so you can stay at home if you prefer.
+adj|demanding|anspruchsvoll, fordernd|2|Nursing is a {demanding} job with long hours and a lot of responsibility.
+phr|by trial and error|durch Ausprobieren|2|Nobody showed me how to use the program; I learnt it {by trial and error}.
+n|occupation|Beruf, Beschäftigung|2|Please write your name, address and {occupation}, for example "nurse", on the form.
+n|profession|Beruf (mit höherer Ausbildung)|1|She entered the legal {profession} and became a respected judge.
+n|trade|Handwerk, Handel|2|His father was a baker and taught him the {trade}.
+n|employer|Arbeitgeber|1|My {employer} pays for my train ticket to the office.
+n|employee|Angestellter, Mitarbeiterin|1|The company gave every {employee} an extra day off at Christmas.|Betonung auf der letzten Silbe
+n|staff|Personal, Belegschaft|1|The hotel {staff} were friendly and spoke several languages.|britisch oft mit Verb im Plural
+n|workforce|Belegschaft, Arbeitskräfte|3|The car maker cut its {workforce} from 5,000 to 3,000 people.
+n|colleague|Arbeitskollege|1|A {colleague} from the sales department covered for me while I was on holiday.|nur beruflich; Schulkollege = classmate, friend
+n|supervisor|Vorgesetzter, Betreuer|2|If you have a problem at work, speak to your {supervisor} first.
+n|trade union|Gewerkschaft|3|The {trade union} called a strike to demand higher wages for its members.
+n|salary|Lohn, Gehalt|1|She earns a yearly {salary} of 90,000 francs.|wage: meist Stunden- oder Wochenlohn
+n|minimum wage|Mindestlohn|2|Many waiters earn only the {minimum wage} and depend on tips.
+n|income|Einkommen|2|They have two jobs each, but their total {income} is still low.
+n|pay rise|Lohnerhöhung|2|After five years without a {pay rise}, he asked his boss for more money.|amerikanisch: raise
+n|pension|Rente, Pension|2|My grandparents live on a small state {pension} and their savings.|false friend: Pension (Unterkunft) = guest house
+n|retirement|Ruhestand, Pensionierung|2|He is looking forward to {retirement} at sixty-five and wants to travel.
+n|vacancy|offene Stelle|2|The museum has a {vacancy} for a part-time guide, so why don't you apply?
+n|job advertisement|Stelleninserat|1|The {job advertisement} says that applicants must speak French and German.
+n|application|Bewerbung|1|Send your {application} with a CV and two references by 1 May.|application for a job
+n|applicant|Bewerber|2|Each {applicant} was asked why they wanted to work for the airline.
+n|curriculum vitae|Lebenslauf|2|List your education and work experience on your {curriculum vitae}.|kurz: CV; amerikanisch: résumé
+n|cover letter|Begleitschreiben, Motivationsschreiben|2|In your {cover letter}, explain in one page why you are right for the job.
+n|job interview|Vorstellungsgespräch|1|He wore a suit and tie to his {job interview} at the bank.
+n|reference|Referenz, Arbeitszeugnis|2|My former boss wrote me an excellent {reference}, which helped me to get hired.
+n|recruitment|Personalgewinnung, Rekrutierung|3|The army has launched a {recruitment} campaign to attract more young women.
+n|probation period|Probezeit|3|During the three-month {probation period}, you can be dismissed at short notice.
+n|work experience|Praktikum, Berufserfahrung|1|At fifteen, I did two weeks of {work experience} at a vet's surgery.
+n|internship|Praktikum|2|She did an unpaid {internship} at a newspaper before she became a journalist.
+n|trainee|Auszubildender, Praktikant|2|As a {trainee} at the bank, he spends three months in each department.
+n|shift|Schicht|2|Nurses on the night {shift} start work at ten and finish at six.
+n|overtime|Überstunden|2|I did ten hours' {overtime} last week because two colleagues were ill.|unzählbar: to do / work overtime
+n|workload|Arbeitspensum, Arbeitsbelastung|2|Her {workload} doubled when her colleague left and was not replaced.
+n|work-life balance|Gleichgewicht zwischen Beruf und Privatleben|2|He reduced his hours to eighty per cent to improve his {work-life balance}.
+n|burnout|Burn-out, völlige Erschöpfung|2|After years of sixty-hour weeks, she suffered from {burnout} and had to stop working.
+n|unemployment|Arbeitslosigkeit|1|When the factory closed, {unemployment} in the town rose to fifteen per cent.
+n|redundancy|Entlassung, Stellenabbau|3|Two hundred workers face {redundancy} because their jobs will be done by machines.
+n|notice|Kündigung, Kündigungsfrist|3|She found a better job and handed in her {notice} the same day.|to give notice = kündigen
+n|promotion|Beförderung|2|After her {promotion} to head of department, she got her own office.
+n|career path|beruflicher Werdegang, Laufbahn|2|The school counsellor helped him to choose a suitable {career path}.
+n|career prospects|Berufsaussichten|3|Engineers have excellent {career prospects}, as companies everywhere need them.
+n|self-employment|Selbstständigkeit (beruflich)|3|He gave up his safe office job for {self-employment} as a photographer.
+n|freelancer|Freiberufler|2|As a {freelancer}, she writes articles for several magazines and has no fixed salary.
+n|entrepreneur|Unternehmer|2|The young {entrepreneur} started her first company in her parents' garage.
+n|enterprise|Unternehmen, Betrieb|3|What began as a market stall is now an {enterprise} with sixty employees.
+n|start-up|Jungunternehmen, Start-up|1|Three friends founded a {start-up} that sells recycled phone cases online.
+n|headquarters|Hauptsitz|2|The company has offices in twenty countries, but its {headquarters} are in Basel.|immer mit -s
+n|branch|Filiale, Zweigstelle|2|The bank is closing its {branch} in our village, so we must drive to town.
+n|department|Abteilung|1|If you have a complaint, please contact our customer service {department}.
+n|board of directors|Verwaltungsrat|3|The {board of directors} voted to replace the chief executive.
+n|chief executive|Geschäftsführer, CEO|3|The new {chief executive} promised to make the airline profitable again.
+n|management|Geschäftsleitung, Unternehmensführung|1|Workers complained to the {management} about unsafe machines in the factory.
+n|customer|Kunde|1|The shop assistant was serving a {customer} who wanted to try on some shoes.|Kunde von Anwalt oder Agentur: client
+n|competitor|Konkurrent|2|We must lower our prices, because our main {competitor} is much cheaper.|false friend: "concurrent" = gleichzeitig
+n|supplier|Lieferant|3|The restaurant buys its vegetables from a local {supplier}.
+n|goods|Waren, Güter|2|The lorries transport {goods} such as furniture and clothes across Europe.|immer Plural
+n|supply|Angebot, Vorrat|2|When {supply} is low and many people want to buy, prices go up.|supply and demand = Angebot und Nachfrage
+n|demand|Nachfrage, Forderung|2|There is a huge {demand} for electric cars, and factories can't build enough.|demand for
+n|profit|Gewinn|1|She bought the painting for £100 and sold it for £500, making a {profit} of £400.
+n|loss|Verlust|1|The theatre made a {loss} of £20,000 because hardly anyone bought tickets.
+n|turnover|Umsatz|3|The small firm has an annual {turnover} of two million pounds.
+n|revenue|Einnahmen, Ertrag|3|Advertising is the newspaper's main source of {revenue}.
+n|share|Aktie, Anteil|2|He bought {shares} in a technology company and watched their price every day.
+n|shareholder|Aktionär|3|Every {shareholder} received a letter about the company's falling profits.
+n|stock market|Börse, Aktienmarkt|2|She lost half her money when the {stock market} crashed.|an der Börse = on the stock market
+n|investment|Investition, Geldanlage|2|Buying a flat in the city centre proved to be an excellent {investment}.
+n|loan|Darlehen, Kredit|2|They needed a bank {loan} of £30,000 to open their café.
+n|interest rate|Zinssatz|3|The bank raised its {interest rate}, so borrowing money became more expensive.
+n|budget|Budget, Haushaltsplan|1|We have a {budget} of only £200 for the party, so we can't hire a band.
+n|economy|Wirtschaft, Volkswirtschaft|1|The country's {economy} depends heavily on tourism and banking.|economics = Volkswirtschaftslehre
+n|recession|Rezession, Wirtschaftsabschwung|2|During the {recession}, thousands of firms closed and people spent less.
+n|boom|Aufschwung, Hochkonjunktur|2|The building {boom} created thousands of new jobs for bricklayers and engineers.
+n|bankruptcy|Konkurs, Bankrott|3|The airline couldn't pay its debts and was forced into {bankruptcy}.|Adjektiv: bankrupt
+n|merger|Fusion|3|The {merger} of the two banks created the largest financial company in the country.
+n|manufacturer|Hersteller|2|If your washing machine breaks within two years, contact the {manufacturer}.
+n|invoice|Rechnung (Geschäft)|3|The builder sent us an {invoice} for the new roof, payable within thirty days.
+n|tax return|Steuererklärung|3|In March, he collects all his papers and fills in his {tax return}.
+n|taxpayer|Steuerzahler|2|The new stadium was paid for by the {taxpayer} and not by the club.
+v|to employ|beschäftigen, anstellen|1|The hospital {employs} more than a thousand doctors and nurses.
+v|to hire|einstellen, engagieren|1|The café is busy, so we need to {hire} two more waiters.|auch: mieten (Auto, Velo)
+v|to recruit|rekrutieren, anwerben|2|Schools are finding it hard to {recruit} enough maths teachers.
+v|to dismiss|entlassen|3|He was {dismissed} for stealing money from the till.
+v|to fire|feuern, entlassen|1|Her boss {fired} her after she had been late for the tenth time.
+v|to resign|zurücktreten, kündigen|2|The minister {resigned} after newspapers reported that he had lied.|resign from
+v|to retire|in Pension gehen, sich pensionieren lassen|1|My grandfather {retired} at sixty-five and took up gardening.
+v|to promote|befördern, fördern|2|After two successful years, she was {promoted} to manager.
+v|to earn|verdienen|1|He {earns} twenty-five francs an hour in the supermarket.|etwas gewinnen (Spiel, Preis) = to win
+v|to commute|pendeln|2|She {commutes} from Winterthur to Zurich by train every day.
+v|to negotiate|verhandeln, aushandeln|3|The workers {negotiated} with their boss for shorter hours.
+v|to supervise|beaufsichtigen, betreuen|2|An experienced nurse {supervises} the students while they treat patients.
+v|to delegate|delegieren, übertragen|3|A good manager {delegates} tasks instead of doing everything herself.
+v|to outsource|auslagern|3|The bank {outsourced} its call centre to India to save money.
+v|to run|leiten, führen|1|My uncle {runs} a small hotel in the Alps with ten employees.
+v|to set up|gründen, aufbauen|2|They {set up} their own bakery with money borrowed from friends.
+v|to launch|auf den Markt bringen, lancieren|2|The company will {launch} its new phone at a big event in September.
+v|to manufacture|herstellen, fabrizieren|2|The factory {manufactures} parts for aeroplanes.
+v|to invest|investieren|2|She {invested} all her savings in her brother's restaurant.|invest in
+v|to export|exportieren, ausführen|1|Switzerland {exports} watches, medicines and chocolate all over the world.
+v|to compete|konkurrieren, im Wettbewerb stehen|2|Small bookshops cannot {compete} with huge online stores.|compete with somebody for something
+v|to expand|expandieren, wachsen|2|The firm is {expanding} and will open five new offices next year.
+v|to thrive|florieren, gedeihen|3|Her little business is {thriving}, and she can hardly keep up with the orders.
+v|to flourish|aufblühen, florieren|3|Tourism {flourished} in the region once the new railway had opened.
+v|to downsize|Personal abbauen, verkleinern|3|When orders fell, the firm had to {downsize} and lost a third of its staff.
+v|to qualify|die Ausbildung abschliessen, sich qualifizieren|2|She {qualified} as a doctor after six years of study.|qualify as
+v|to achieve|erreichen, erzielen|2|She worked hard and {achieved} the highest score in the whole school.
+v|to succeed|Erfolg haben, gelingen|2|After three failed attempts, he finally {succeeded} in passing his driving test.|succeed in + -ing
+v|to accomplish|vollbringen, schaffen|3|It is amazing what a small team can {accomplish} in one week.
+v|to excel|sich auszeichnen, hervorragend sein|3|He struggles with languages but {excels} at maths.|excel at/in
+v|to surpass|übertreffen|3|Sales {surpassed} all expectations: we sold twice as many tickets as planned.
+v|to strive|streben, sich bemühen|3|Good athletes always {strive} for perfection, even in training.|strive – strove – striven; strive for
+v|to struggle|Mühe haben, kämpfen|2|Many pupils {struggle} with maths and need extra lessons.|struggle with
+v|to persevere|durchhalten, beharrlich bleiben|3|The course was hard, but she {persevered} and got her diploma in the end.
+v|to overcome|überwinden|2|He {overcame} his fear of speaking in public by joining a debating club.
+v|to pursue|verfolgen, anstreben|3|She left her village to {pursue} a career in acting.
+v|to aspire|danach streben, anstreben|3|Many young musicians {aspire} to play in a famous orchestra.|aspire to + Nomen oder Infinitiv
+v|to apply for|sich bewerben um|1|I've {applied for} a summer job at the swimming pool.|apply to a company for a job
+v|to predict|voraussagen|2|Nobody can {predict} exactly which jobs will exist in fifty years.
+v|to anticipate|erwarten, vorhersehen|3|We don't {anticipate} any problems, but we have a plan B just in case.
+v|to postpone|verschieben, aufschieben|2|The meeting was {postponed} until Tuesday because the manager was ill.|postpone + -ing
+v|to schedule|ansetzen, terminieren|2|The interview is {scheduled} for ten o'clock on Thursday morning.
+v|to prioritise|Prioritäten setzen, priorisieren|3|You can't do everything today, so {prioritise} the most urgent tasks.
+v|to multitask|mehrere Dinge gleichzeitig tun|2|I can't {multitask}: if I'm on the phone, I can't write an email.
+v|to procrastinate|Dinge aufschieben, prokrastinieren|3|Stop {procrastinating} on social media and start writing your essay!
+v|to improve|verbessern, sich verbessern|1|Reading English novels will {improve} your vocabulary.
+v|to gain|sammeln, gewinnen|2|Volunteering is a good way to {gain} experience before you look for a job.|gain experience (nicht "make")
+phr|to work shifts|Schicht arbeiten|2|Police officers {work shifts}, so they often have to sleep during the day.
+phr|to earn a living|den Lebensunterhalt verdienen|2|It's hard to {earn a living} as a painter unless you become famous.
+phr|to make a fortune|ein Vermögen verdienen|2|He {made a fortune} by selling his app and never had to work again.
+phr|to go bankrupt|Konkurs gehen|2|The shop {went bankrupt} because it owed the bank too much money.
+phr|to go on strike|streiken, in den Streik treten|2|Train drivers will {go on strike} tomorrow, so no trains will run.
+phr|to be in charge of|verantwortlich sein für, leiten|2|She {is in charge of} a team of twelve engineers.
+phr|to be made redundant|entlassen werden (Stellenabbau)|3|He {was made redundant} when the factory moved to Poland.
+phr|to climb the career ladder|die Karriereleiter hochsteigen|3|She {climbed the career ladder} quickly and was a director at thirty.
+phr|to call in sick|sich krankmelden|2|I had a fever this morning and had to {call in sick}.
+phr|to take a day off|einen Tag freinehmen|1|I'm going to {take a day off} on Friday to visit my parents.
+phr|to meet a deadline|eine Frist einhalten|2|The whole team worked until midnight to {meet the deadline}.
+phr|to fill in a form|ein Formular ausfüllen|1|Please {fill in this form} with your name, address and date of birth.|amerikanisch: to fill out
+phr|to take over|übernehmen|2|When her father retired, she {took over} the family business.
+phr|to carry out|durchführen, ausführen|2|The students {carried out} a survey among two hundred shoppers.
+phr|to live up to|gerecht werden, erfüllen|3|He found it hard to {live up to} his parents' high expectations.
+phr|to pay off|sich auszahlen, sich lohnen|2|All those hours of practice {paid off} when she won first prize.
+phr|to put off|aufschieben, verschieben|2|Don't {put off} your homework until Sunday evening.|put off + -ing
+phr|to come true|wahr werden, in Erfüllung gehen|1|Her dream of becoming a pilot finally {came true} last year.
+phr|to reach a goal|ein Ziel erreichen|1|She wanted to save 5,000 francs and {reached her goal} in October.
+phr|to set a goal|sich ein Ziel setzen|1|{Set a goal} for every week, such as learning fifty new words.
+phr|to follow in someone's footsteps|in jemandes Fussstapfen treten|3|He {followed in his mother's footsteps} and became a surgeon too.
+phr|to get the hang of|den Dreh herausbekommen|3|The new software is confusing at first, but you'll soon {get the hang of} it.
+phr|to keep up with|Schritt halten mit, mithalten mit|2|The teacher spoke so quickly that we couldn't {keep up with} her.
+phr|to have a head start|einen Vorsprung haben|3|Children who can already read {have a head start} when they begin school.
+phr|to look forward to|sich freuen auf|1|I'm {looking forward to} starting my new job in August.|look forward to + -ing
+phr|in the long run|auf lange Sicht, langfristig|2|A good education is expensive, but {in the long run} it is worth it.
+phr|in the foreseeable future|in absehbarer Zeit|3|Robots will not replace teachers {in the foreseeable future}, experts say.
+phr|from scratch|von Grund auf, bei null|3|The computer crashed, and I had to write my essay again {from scratch}.
+phr|on schedule|planmässig, im Zeitplan|2|The new bridge will be finished {on schedule}, exactly as planned.|Aussprache: britisch "schedjuul", amerikanisch "skedjuul"
+phr|out of work|arbeitslos|1|He has been {out of work} since the hotel closed in January.
+n|achievement|Leistung, Errungenschaft|2|Climbing Everest at the age of seventy is a remarkable {achievement}.
+n|success|Erfolg|1|The school play was a huge {success}, and every performance was sold out.
+n|failure|Misserfolg, Scheitern|2|His first business was a {failure}, but his second made him rich.
+n|setback|Rückschlag|3|Losing their best player was a serious {setback} for the team.
+n|obstacle|Hindernis|2|Lack of money is the biggest {obstacle} for students who want to go abroad.|obstacle to
+n|challenge|Herausforderung|1|Teaching thirty noisy teenagers is a real {challenge} for a young teacher.
+n|opportunity|Gelegenheit, Chance|1|The exchange year gave him the {opportunity} to improve his French.|opportunity to do; "chance" = oft Zufall, Wahrscheinlichkeit
+n|ambition|Ehrgeiz, Ziel|2|Her {ambition} is to become the first woman to lead the company.
+n|goal|Ziel|1|My {goal} for this year is to read twenty books in English.
+n|aim|Ziel, Absicht|1|The {aim} of the project is to teach children how to cook healthy meals.
+n|expectation|Erwartung|2|The film did not live up to my {expectations}; I was quite disappointed.
+n|prospect|Aussicht|3|The {prospect} of spending forty years in an office frightened him.|false friend: Prospekt = brochure, leaflet
+n|reward|Belohnung|2|As a {reward} for her excellent exam results, she got a trip to London.
+n|award|Auszeichnung, Preis|2|The young scientist received an {award} for her research at a ceremony in Geneva.
+n|rival|Rivale, Konkurrent|2|The two companies have been bitter {rivals} for over fifty years.
+n|determination|Entschlossenheit|2|With great {determination}, she trained every day and finally won the race.
+n|perseverance|Ausdauer, Beharrlichkeit|3|Learning Chinese takes {perseverance}, because progress is slow for years.
+n|commitment|Einsatz, Engagement|2|The coach praised the players' {commitment}: nobody had missed a single training session.|false friend: engagement = Verlobung, Verpflichtung
+n|competence|Kompetenz, Fähigkeit|3|Nobody doubts his {competence} as a pilot; he has flown for thirty years.
+n|teamwork|Teamarbeit|1|Building the raft required good {teamwork}, as nobody could do it alone.
+n|leadership|Führung, Führungsstärke|2|Under her {leadership}, the small charity became known around the world.
+n|versatility|Vielseitigkeit|3|Employers value {versatility}, so it helps to have several different skills.
+n|job satisfaction|Arbeitszufriedenheit|2|He earns less as a gardener, but his {job satisfaction} is much greater.
+n|perk|Vergünstigung, Zusatzleistung|3|Free flights are one {perk} of working for an airline.
+adj|full-time|Vollzeit-, vollzeitlich|1|She has a {full-time} job and works forty-two hours a week.
+adj|part-time|Teilzeit-, teilzeitlich|1|Since the birth of their son, he has had a {part-time} job, three days a week.
+adj|temporary|befristet, vorübergehend|2|It's only a {temporary} job, so my contract ends in three months.
+adj|permanent|unbefristet, dauerhaft|2|After a year of short contracts, he was finally offered a {permanent} position.
+adj|unemployed|arbeitslos|1|He lost his job in March and has been {unemployed} ever since.
+adj|self-employed|selbstständig erwerbend|2|She is {self-employed} and works as a gardener with her own van and tools.
+adj|well-paid|gut bezahlt|1|She left a {well-paid} job in banking to become a teacher for half the money.
+adj|skilled|qualifiziert, geschickt|2|There is a shortage of {skilled} workers such as electricians and plumbers.
+adj|lucrative|lukrativ, einträglich|3|He turned down a {lucrative} offer of half a million a year.
+adj|rewarding|lohnend, erfüllend|2|Working with disabled children is tiring but deeply {rewarding}.
+adj|tedious|langweilig, mühsam|3|Copying numbers into a table all day is a {tedious} job.
+adj|repetitive|eintönig, sich wiederholend|2|Factory work can be {repetitive}, with the same movement a thousand times a day.
+adj|challenging|anspruchsvoll, herausfordernd|2|The final exam was {challenging}, but most of us managed to pass.
+adj|promising|vielversprechend|2|She is a {promising} young footballer who may soon play for Switzerland.
+adj|prosperous|wohlhabend, florierend|3|The {prosperous} town has expensive shops, elegant houses and almost no poverty.
+adj|thorough|gründlich, sorgfältig|3|The police carried out a {thorough} search and looked in every single drawer.|Aussprache: etwa "tharra"; nicht verwechseln mit "through"
+adj|efficient|effizient, leistungsfähig|2|The new system is more {efficient}: it does the same work in half the time.
+adj|experienced|erfahren|1|We need an {experienced} guide who has climbed this mountain many times.
+adj|profitable|rentabel, gewinnbringend|2|The café became {profitable} in its second year, once it had more customers.

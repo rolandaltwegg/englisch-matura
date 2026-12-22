@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const s of[180,192,512]){const p=await b.newPage({viewport:{width:s,height:s}});
+const font=require('fs').readFileSync(__dirname+'/../fonts/gabarito.woff2').toString('base64');
+await p.setContent(`<style>@font-face{font-family:G;src:url(data:font/woff2;base64,${font});font-weight:400 900}body{margin:0}svg{display:block}</style><svg width="${s}" height="${s}" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0f6274"/><g fill="none" stroke-width="15" transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="66" stroke="#fff" opacity=".3"/><circle cx="100" cy="100" r="66" stroke="#fff" pathLength="100" stroke-dasharray="70 100"/></g><text x="100" y="127" text-anchor="middle" font-family="G" font-weight="800" font-size="78" fill="#fff">E</text></svg>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:__dirname+`/../icons/${s}.png`})}await b.close()})()

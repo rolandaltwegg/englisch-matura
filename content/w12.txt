@@ -1,0 +1,285 @@
+phr|to make a decision|eine Entscheidung treffen|1|The jury needed three days to {make a decision} about the case.|make, nicht «meet»; BrE auch: take a decision
+phr|to make an effort|sich Mühe geben, sich anstrengen|1|He never {makes an effort} to remember people's names.
+phr|to make progress|Fortschritte machen|1|Her piano teacher says she is {making progress} with the difficult pieces.|progress ist nicht zählbar: kein Plural
+phr|to make a living|seinen Lebensunterhalt verdienen|2|Few artists can {make a living} from selling their paintings.
+phr|to make a mess|ein Durcheinander machen, Unordnung anrichten|1|The children {made a mess} in the kitchen while baking biscuits.
+phr|to make an impression|Eindruck machen|1|Wear a smart jacket if you want to {make an impression} at the interview.
+phr|to make a difference|etwas bewirken, einen Unterschied machen|2|Even a small donation can {make a difference} to a hungry child.
+phr|to make sense|Sinn ergeben, sinnvoll sein|1|The instructions were so badly translated that they didn't {make sense}.|make sense, nicht «give sense»
+phr|to make sure|sich vergewissern, dafür sorgen|1|Please {make sure} that all the windows are closed before you leave.
+phr|to make an exception|eine Ausnahme machen|2|Dogs aren't allowed here, but we'll {make an exception} for guide dogs.
+phr|to make an excuse|eine Ausrede erfinden|2|She {made an excuse} about a headache and left the boring party early.
+phr|to make fun of|sich lustig machen über|1|The other boys {made fun of} his old-fashioned glasses.
+phr|to make use of|Gebrauch machen von, nutzen|2|Students can {make use of} the library's computers free of charge.
+phr|to make a fuss|Theater machen, viel Aufhebens machen|2|My grandmother {makes a fuss} whenever we don't finish our plates.
+phr|to make a point|ein Argument vorbringen, etwas klarmachen|2|He banged on the table to {make a point}, but nobody listened.
+phr|to make amends|Wiedergutmachung leisten, etwas wiedergutmachen|3|Scrooge tries to {make amends} for his meanness by helping the Cratchit family.
+phr|to make allowances for|Rücksicht nehmen auf, Nachsicht üben mit|3|You should {make allowances for} his age: he's only six.
+phr|to do harm|Schaden anrichten, schaden|1|Too much sun can {do harm} to your skin.
+phr|to do sb a favour|jemandem einen Gefallen tun|1|Could you {do me a favour} and post this letter?
+phr|to do your best|sein Bestes geben|1|You don't have to win. Just {do your best}!|üblicher als «give your best»
+phr|to do research|forschen, recherchieren|1|She spent a year in the rainforest {doing research} on rare frogs.|research ist nicht zählbar
+phr|to do business|Geschäfte machen|2|Our firm has been {doing business} with Japanese customers since 1990.
+phr|to do justice to|gerecht werden|3|No photograph can {do justice to} the beauty of this landscape.
+phr|to take a risk|ein Risiko eingehen|1|He {took a risk} and put all his savings into the company.
+phr|to take notes|sich Notizen machen|1|During the lecture, most students {take notes} on their laptops.|take, nicht «make»; note = Notiz, mark = Schulnote
+phr|to take place|stattfinden|1|The wedding will {take place} in a small chapel by the sea.
+phr|to take a seat|Platz nehmen|1|Please {take a seat} in the waiting room. The doctor won't be long.
+phr|to take turns|sich abwechseln|2|There was only one bicycle, so the three sisters {took turns} riding it.
+phr|to take pride in|stolz sein auf|2|The gardener {takes pride in} his roses and waters them twice a day.
+phr|to take responsibility for|Verantwortung übernehmen für|2|The captain {took responsibility for} the defeat and resigned the next day.
+phr|to take action|handeln, etwas unternehmen|2|If we don't {take action} now, the river will be dead in ten years.
+phr|to take measures|Massnahmen ergreifen|2|The council has {taken measures} to reduce noise near the airport.
+phr|to take offence|beleidigt sein, Anstoss nehmen|3|Don't {take offence}, but that hat makes you look like a mushroom.|offence at sth; AmE: offense
+phr|to take pity on|Mitleid haben mit|3|An old farmer {took pity on} the soaked hikers and offered them tea.
+phr|to take the blame|die Schuld auf sich nehmen|2|Oliver {took the blame} for the broken vase to protect his little sister.
+phr|to take sides|Partei ergreifen|2|When my parents argue, I refuse to {take sides}.
+phr|to take effect|wirken, in Kraft treten|2|The medicine should {take effect} within half an hour.
+phr|to take steps|Schritte unternehmen|2|The bank is {taking steps} to protect its customers from online fraud.
+phr|to have a row|sich heftig streiten, Krach haben|2|The couple upstairs {had a row} last night and plates were flying.|row [raʊ] = Streit; row [rəʊ] = Reihe
+phr|to have an impact on|Auswirkungen haben auf|2|Social media can {have an impact on} how teenagers see their bodies.
+phr|to have access to|Zugang haben zu|2|Millions of people still don't {have access to} clean drinking water.
+phr|to have difficulty|Mühe haben, Schwierigkeiten haben|2|Many dyslexic children {have difficulty} reading long texts.|have difficulty + -ing, ohne to
+phr|to have in common|gemeinsam haben|1|What do cats and owls {have in common}? They both hunt at night.
+phr|to have faith in|Vertrauen haben in, glauben an|2|Voters no longer {have faith in} politicians who break their promises.
+phr|to have a say|mitbestimmen können, ein Mitspracherecht haben|3|Pupils should {have a say} in what is served in the canteen.
+phr|to have the nerve|die Frechheit haben|3|He crashed my bike and then {had the nerve} to ask for my car!
+phr|to pay attention|aufpassen, aufmerksam sein|1|{Pay attention}, please, because I'm only going to explain this once.|pay attention to sth
+phr|to pay sb a compliment|jemandem ein Kompliment machen|2|He {paid her a compliment} on her excellent French.|pay sb a compliment on sth; compliment mit i
+phr|to pay a visit|einen Besuch abstatten|2|When you're in Dublin, you should {pay a visit} to Trinity College.
+phr|to catch sight of|erblicken|3|From the deck, the sailors {caught sight of} land for the first time in weeks.
+phr|to catch fire|Feuer fangen|2|The curtains {caught fire} when somebody knocked over a candle.
+phr|to keep a promise|ein Versprechen halten|1|I trust him because he has always {kept his promises}.|keep, nicht «hold»
+phr|to keep a secret|ein Geheimnis bewahren|1|Don't tell Mia about the surprise: she can't {keep a secret}!
+phr|to keep in touch|in Kontakt bleiben|1|After the exchange year, we {kept in touch} by sending voice messages.|keep in touch with sb
+phr|to keep pace with|Schritt halten mit|3|Teachers struggle to {keep pace with} rapid developments in technology.
+phr|to break the law|gegen das Gesetz verstossen|1|If you drive without a licence, you're {breaking the law}.
+phr|to break the news|eine schlechte Nachricht überbringen|2|A policeman had to {break the news} of the accident to her parents.|news ist Singular: the news is …
+phr|to draw attention to|aufmerksam machen auf|2|The campaign aims to {draw attention to} the plight of homeless teenagers.
+phr|to draw a conclusion|eine Schlussfolgerung ziehen|2|It's too early to {draw a conclusion} from such a small sample.
+phr|to draw a distinction|einen Unterschied machen, unterscheiden|3|We must {draw a distinction} between being shy and being unfriendly.
+phr|to raise awareness|das Bewusstsein schärfen, sensibilisieren|2|The concert was organised to {raise awareness} of mental illness.
+phr|to raise money|Geld sammeln|1|The class sold cakes to {raise money} for an animal shelter.
+phr|to raise a question|eine Frage aufwerfen|2|The scandal {raises a question} nobody wants to answer: who knew about it?
+phr|to run a business|ein Geschäft führen|2|It isn't easy to {run a business} and bring up four children.
+phr|to run the risk of|Gefahr laufen|3|If you shout at your boss, you {run the risk of} losing your job.|+ -ing
+phr|to gain experience|Erfahrungen sammeln|2|He worked for free in a kitchen to {gain experience} as a cook.|experience = Erfahrung (nicht zählbar), experiences = Erlebnisse
+phr|to gain weight|zunehmen|2|She was too thin after her illness and needed to {gain weight}.|Gegenteil: lose weight
+phr|to meet a deadline|eine Frist einhalten|2|The journalist worked all night to {meet the deadline} for her article.
+phr|to meet expectations|die Erwartungen erfüllen|2|The hotel didn't {meet our expectations}: the pool was empty and the food cold.
+phr|to reach an agreement|eine Einigung erzielen|2|After ten hours of talks, both countries {reached an agreement} on fishing rights.
+phr|to commit a crime|ein Verbrechen begehen|2|She was sent to prison although she had not {committed a crime}.
+phr|to set an example|ein Vorbild sein, ein Beispiel geben|2|Parents should {set an example} and put their own phones away at dinner.
+phr|to set yourself a goal|sich ein Ziel setzen|1|I've {set myself a goal}: one English novel a month.
+phr|to set fire to|in Brand stecken|2|The attackers {set fire to} the village and disappeared into the forest.
+phr|to play a role|eine Rolle spielen|1|Diet {plays a role} in keeping your heart healthy.|play a role in sth
+phr|to tell the truth|die Wahrheit sagen|1|The witness swore to {tell the truth} in court.|tell, nicht «say»
+phr|to tell the difference|den Unterschied erkennen|2|The fake was so good that even experts couldn't {tell the difference}.
+phr|to fall ill|krank werden, erkranken|2|Several passengers {fell ill} after eating the fish on the plane.
+phr|to lose touch|den Kontakt verlieren|2|We {lost touch} after school, and I don't even know where she lives now.
+phr|to lose heart|den Mut verlieren|3|Don't {lose heart} just because the first publisher rejected your novel.
+phr|to seize the opportunity|die Gelegenheit ergreifen|3|When the guard fell asleep, the prisoner {seized the opportunity} to escape.
+phr|to bear a grudge|nachtragend sein, einen Groll hegen|3|She still {bears a grudge} against the colleague who stole her idea.
+phr|to bear fruit|Früchte tragen|3|Years of patient negotiations finally {bore fruit} when the treaty was signed.
+phr|to pose a threat|eine Bedrohung darstellen|3|Plastic waste {poses a threat} to whales and seabirds.
+phr|to cast doubt on|in Zweifel ziehen|3|New DNA evidence has {cast doubt on} the prisoner's guilt.
+phr|to go bankrupt|Konkurs gehen, bankrottgehen|2|The airline {went bankrupt} and thousands of travellers were stranded.
+phr|to go wrong|schiefgehen|1|Everything {went wrong} on our holiday: lost luggage, rain and a stolen passport.
+phr|to go blind|erblinden|2|The poet Milton {went blind} in his forties and dictated his later works.
+phr|to get lost|sich verirren, sich verlaufen|1|We {got lost} in the old town because the map was out of date.
+phr|to get in touch|Kontakt aufnehmen, sich melden|1|If you have any questions, please {get in touch} by email.
+phr|to give a speech|eine Rede halten|1|The bride's father {gave a speech} that made everyone cry.|give oder make, nicht «hold»
+phr|to give birth to|zur Welt bringen, gebären|2|The queen {gave birth to} twins shortly before midnight.
+phr|to express concern|Besorgnis äussern|2|Doctors have {expressed concern} about the rising number of overweight children.
+phr|to resist the temptation|der Versuchung widerstehen|3|I couldn't {resist the temptation} to read my sister's diary.
+adj|afraid of|voller Angst vor|1|My little brother is {afraid of} the dark, so we leave a lamp on.
+adj|keen on|begeistert von, scharf auf|1|Lucy is {keen on} horses and spends every weekend at the stables.|keen on + -ing
+adj|fond of|jemandem zugetan|2|He was very {fond of} his grandmother and visited her every Sunday.
+adj|proud of|stolz auf|1|Her parents were {proud of} her when she received the medal.|proud of, nicht «on»; Nomen: pride
+adj|jealous of|eifersüchtig auf|1|Othello becomes {jealous of} Cassio and no longer trusts his wife.
+adj|aware of|bewusst, im Klaren über|2|Smokers are perfectly {aware of} the dangers, but they still light up.
+adj|capable of|fähig zu, imstande zu|2|Nobody believed that the quiet old lady was {capable of} murder.|capable of + -ing, aber: able to do
+adj|responsible for|verantwortlich für|1|Who was {responsible for} locking the door last night?
+adj|famous for|berühmt für|1|Belgium is {famous for} its chocolate and its beer.|famous for, nicht «because of»
+adj|interested in|interessiert an|1|I'm not {interested in} fashion: I wear whatever is comfortable.|interested (Person), interesting (Sache)
+adj|good at|gut in|1|She's {good at} languages and speaks five of them fluently.|at, nicht «in»; ebenso bad at
+adj|hopeless at|hoffnungslos schlecht in|2|I'm {hopeless at} cooking: I even burn boiled eggs.
+adj|similar to|ähnlich wie|1|Dutch is {similar to} German, so she learnt it quickly.
+adj|different from|anders als, verschieden von|1|The film is quite {different from} the book: the hero survives.|BrE auch: different to
+adj|addicted to|süchtig nach|2|He's so {addicted to} gaming that he forgets to eat.|to ist Präposition: + -ing
+adj|accustomed to|gewöhnt an|3|Coming from Norway, she was {accustomed to} long, dark winters.|formeller als «used to» + -ing
+adj|allergic to|allergisch gegen|1|I'm {allergic to} nuts, so please check the ingredients.
+adj|married to|verheiratet mit|1|My aunt is {married to} a Canadian pilot.|married to, nicht «with»
+adj|opposed to|gegen etwas eingestellt, ablehnend gegenüber|2|Most villagers are {opposed to} the plan to build a motorway here.
+adj|exposed to|ausgesetzt|3|Workers in the old factory were {exposed to} dangerous chemicals every day.
+adj|devoted to|ergeben, treu ergeben|3|The old servant remained {devoted to} his master until the very end.
+adj|indifferent to|gleichgültig gegenüber|3|She walked past the beggar, completely {indifferent to} his suffering.
+adj|prone to|anfällig für, neigend zu|3|Tired drivers are more {prone to} accidents.
+adj|subject to|abhängig von, unterworfen|3|All flights are {subject to} delays because of the fog.
+adj|based on|basierend auf|1|The series is {based on} the true story of a Scottish farmer.
+adj|dependent on|abhängig von|2|The island is entirely {dependent on} tourism for its income.|aber: independent of
+adj|independent of|unabhängig von|2|With her first salary she was at last {independent of} her parents.|aber: dependent on
+adj|suitable for|geeignet für|1|This violent film is not {suitable for} children under sixteen.
+adj|eligible for|berechtigt zu, anspruchsberechtigt|3|Only students from poorer families are {eligible for} the scholarship.
+adj|guilty of|schuldig|2|The court found the nurse {guilty of} poisoning three patients.
+adj|short of|knapp an|2|We're {short of} chairs, so some guests will have to stand.
+adj|worthy of|würdig, wert|3|The young poet wrote a sonnet {worthy of} Shakespeare himself.
+adj|envious of|neidisch auf|2|Cinderella's stepsisters were {envious of} her beauty.
+adj|reminiscent of|erinnernd an|3|The smell of the soup was {reminiscent of} her childhood in Poland.
+adj|satisfied with|zufrieden mit|1|The customer wasn't {satisfied with} the haircut and refused to pay.
+adj|obsessed with|besessen von|2|Captain Ahab is {obsessed with} killing the white whale.
+adj|familiar with|vertraut mit|2|Are you {familiar with} this software, or shall I show you the basics?
+adj|confronted with|konfrontiert mit|2|When {confronted with} the evidence, the suspect started to cry.
+adj|involved in|beteiligt an, verwickelt in|2|Three lorries were {involved in} the crash on the motorway.
+adj|absent from|abwesend von|2|Noah has been {absent from} school for a week with a fever.
+adj|grateful for|dankbar für|1|We're {grateful for} your help: we couldn't have done it alone.|grateful to sb for sth
+adj|sorry for|voller Mitleid mit|1|I feel {sorry for} the goalkeeper who let in seven goals.
+n|reason for|Grund für|1|The {reason for} the delay was a cow on the railway line.|reason for, nicht «of»
+n|demand for|Nachfrage nach|2|The {demand for} electric cars has doubled within two years.
+n|need for|Bedarf an, Notwendigkeit|2|There is an urgent {need for} more nurses in our hospitals.
+n|solution to|Lösung für|1|Building more roads is not the {solution to} our traffic problems.|solution to a problem
+n|key to|Schlüssel zu|2|Regular practice is the {key to} speaking a language well.
+n|attitude towards|Einstellung zu, Haltung gegenüber|2|Her {attitude towards} marriage changed after she met Daniel.
+n|advantage over|Vorteil gegenüber|2|Being tall gives her an {advantage over} the other basketball players.
+n|respect for|Respekt vor|1|He shows no {respect for} his teachers and constantly interrupts them.|respect for, nicht «before»
+n|rise in|Anstieg|2|The sudden {rise in} bread prices led to riots in the capital.
+n|lack of|Mangel an|2|Because of a {lack of} rain, the farmers lost their entire harvest.
+n|insight into|Einblick in|3|The diary gives us a fascinating {insight into} life in Victorian London.
+n|obstacle to|Hindernis für|3|Poor eyesight was an {obstacle to} his career as a pilot.
+n|damage to|Schaden an|2|The storm caused serious {damage to} the roof of the church.|nicht zählbar; damages = Schadenersatz
+phr|to depend on|abhängen von, ankommen auf|1|Whether we go swimming will {depend on} the weather.|depend on, nicht «from»
+phr|to consist of|bestehen aus|2|The British breakfast usually {consists of} eggs, bacon, beans and toast.|consist of, nicht «out of»
+phr|to apologise for|sich entschuldigen für|1|The waiter {apologised for} spilling wine on her dress.|apologise to sb for sth
+phr|to accuse sb of|jemanden beschuldigen|2|The shopkeeper {accused him of} stealing a bar of chocolate.|accuse sb of + -ing
+phr|to blame sb for|jemandem die Schuld geben an|2|Everybody {blamed me for} the mistake, although I wasn't even there.
+phr|to prevent sb from|jemanden hindern an|2|The high fence {prevents children from} falling into the canal.|prevent sb from + -ing
+phr|to insist on|bestehen auf|2|Grandpa {insisted on} paying for everyone's dinner.|insist on + -ing
+phr|to succeed in|gelingen, Erfolg haben mit|2|After five attempts, she {succeeded in} swimming across the Channel.|succeed in + -ing, nicht «to»
+phr|to concentrate on|sich konzentrieren auf|1|Please turn the music off. I can't {concentrate on} my essay!
+phr|to suffer from|leiden an|1|My mother has {suffered from} migraines since her teens.
+phr|to approve of|gutheissen, einverstanden sein mit|2|Her strict father didn't {approve of} her new boyfriend.
+phr|to object to|Einwände haben gegen|3|Would you {object to} my opening the window for a while?|to ist Präposition: + -ing
+phr|to benefit from|profitieren von|2|Older people can {benefit from} a short walk every day.
+phr|to recover from|sich erholen von|2|He needed six weeks to {recover from} the knee operation.
+phr|to remind sb of|jemanden erinnern an|1|That song always {reminds me of} our summer in Greece.|remind = jemanden erinnern; remember = sich erinnern
+phr|to refrain from|unterlassen, absehen von|3|Passengers are asked to {refrain from} smoking during the flight.
+phr|to resort to|greifen zu, Zuflucht nehmen zu|3|Desperate for food, some families {resorted to} stealing.
+phr|to long for|sich sehnen nach|3|After months at sea, the sailors {longed for} fresh bread and a warm bed.
+phr|to care about|wichtig nehmen, sich interessieren für|1|He doesn't {care about} money: he gave half of it away.|care for = betreuen, pflegen
+phr|to protect sb from|jemanden schützen vor|1|Sunscreen {protects you from} harmful rays.|from, nicht «before»
+phr|to warn sb about|jemanden warnen vor|1|The guide {warned us about} pickpockets in the market.|auch: warn sb against + -ing
+adv|eventually|schliesslich, letzten Endes|1|The search took all night, but they {eventually} found the missing child.|false friend: eventuell = possibly, perhaps
+adv|actually|eigentlich, tatsächlich|1|People think he's Spanish, but he's {actually} from Portugal.|false friend: aktuell = current, up to date
+adj|sensible|vernünftig|1|It would be more {sensible} to take a taxi than to walk home alone at night.|false friend: sensibel = sensitive
+adj|sensitive|sensibel, empfindlich|2|He's very {sensitive} and cries at the slightest criticism.|false friend: sensible = vernünftig
+adj|sympathetic|mitfühlend, verständnisvoll|2|When I told her about my divorce, she was very {sympathetic} and hugged me.|false friend: sympathisch = nice, likeable
+adj|brave|mutig, tapfer|1|The {brave} girl jumped into the icy river to save a drowning dog.|false friend: brav = good, well-behaved
+adj|genial|freundlich, herzlich|3|Our {genial} host welcomed everyone with a broad smile and a glass of punch.|false friend: genial = brilliant, ingenious
+adj|pathetic|erbärmlich, jämmerlich|2|Forgetting your homework because of a goldfish is a {pathetic} excuse.|false friend: pathetisch = emotional, pompous
+adj|actual|tatsächlich, wirklich|2|The guide said it would cost fifty pounds, but the {actual} price was ninety.|false friend: aktuell = current
+adj|current|aktuell, gegenwärtig|2|The {current} president took office only two months ago.
+adj|ordinary|gewöhnlich, normal|1|The spy looked like an {ordinary} man in a grey raincoat.|false friend: ordinär = vulgar
+adj|decent|anständig, ordentlich|2|All they want is a {decent} wage and a flat without mould.|false friend: dezent = discreet, subtle
+adj|fatal|tödlich, verhängnisvoll|2|The bite of this snake can be {fatal} within an hour.|«fatal» im Sinn von peinlich = awkward
+n|gift|Geschenk, Begabung|1|The watch was a {gift} from my godfather for my confirmation.|false friend: Gift = poison
+n|chef|Küchenchef, Koch|1|The {chef} came out of the kitchen to ask if we liked the lamb.|false friend: Chef = boss
+n|warehouse|Lagerhaus, Lager|2|The parcels are stored in a huge {warehouse} near the port.|false friend: Warenhaus = department store
+n|novel|Roman|1|«Pride and Prejudice» is probably Jane Austen's best-loved {novel}.|false friend: Novelle = novella
+n|fabric|Stoff, Gewebe|2|The dressmaker chose a light blue {fabric} for the summer dress.|false friend: Fabrik = factory
+n|rent|Miete|1|They pay two thousand francs a month in {rent} for a tiny flat.|false friend: Rente = pension
+n|receipt|Quittung, Kassenbon|2|Keep the {receipt} in case you want to return the shoes.|false friend: Rezept = recipe (Kochen), prescription (Arzt)
+n|prescription|Rezept, ärztliche Verordnung|2|You can't get these antibiotics at the chemist's without a {prescription}.|Kochrezept = recipe
+n|undertaker|Bestatter|3|The {undertaker} lifted the coffin into the black car.|false friend: Unternehmer = entrepreneur
+n|entrepreneur|Unternehmer, Unternehmerin|3|The young {entrepreneur} founded her first company at nineteen.|Aussprache: [ˌɒntrəprəˈnɜː]
+n|billion|Milliarde|2|The world population passed eight {billion} in November 2022.|false friend: Billion = trillion
+n|mist|Nebel, Dunst|1|A thin {mist} hung over the lake at sunrise.|false friend: Mist = manure, rubbish
+n|gymnasium|Turnhalle|2|Because of the snow, the basketball match was moved to the {gymnasium}.|false friend: Gymnasium = grammar school
+n|formula|Formel|2|In physics we had to memorise the {formula} for calculating speed.|false friend: Formular = form
+n|promotion|Beförderung|2|After ten years as a clerk, he was finally given a {promotion} to manager.|false friend: Promotion (Uni) = doctorate
+n|mobbing|Umringen, Bedrängen|3|Bodyguards had to protect the singer from {mobbing} by excited fans.|false friend: Mobbing = bullying
+n|spectacles|Brille|2|The professor polished his {spectacles} before reading the small print.|false friend: Spektakel = spectacle
+n|concurrence|Übereinstimmung, Zustimmung|3|The treaty cannot be changed without the {concurrence} of all member states.|false friend: Konkurrenz = competition
+v|to become|werden|1|After the revolution, the general {became} president.|false friend: bekommen = to get, to receive
+v|to overhear|zufällig mithören|2|I {overheard} two passengers on the train planning a robbery.|false friend: überhören = to miss, not to hear
+v|to oversee|beaufsichtigen, überwachen|3|An experienced engineer was hired to {oversee} the construction of the tunnel.|false friend: übersehen = to overlook
+v|to overlook|übersehen|2|The proofreader {overlooked} a spelling mistake on the cover of the book.|oversee = beaufsichtigen
+v|to spend|ausgeben, verbringen|1|He {spends} half his wages on computer games.|false friend: spenden = to donate
+v|to wander|umherschweifen, umherstreifen|2|We {wandered} aimlessly through the narrow streets of Venice.|false friend: wandern = to hike; vgl. wonder
+v|to blend|mischen, vermengen|2|{Blend} the butter and sugar before you add the eggs.|false friend: blenden = to dazzle, to blind
+v|to irritate|ärgern, reizen|2|His habit of clicking his pen really {irritates} his colleagues.|false friend: irritieren (verwirren) = to confuse
+v|to realise|merken, sich bewusst werden|1|At the till I {realised} that I had left my wallet at home.|einen Plan realisieren = to carry out, implement
+v|to affect|beeinflussen, sich auswirken auf|2|Lack of sleep can seriously {affect} your concentration.|affect (Verb), effect (Nomen)
+n|effect|Wirkung, Auswirkung|2|The tablets had no {effect} at all, and the pain continued.|effect (Nomen), affect (Verb); effect on
+v|to advise|raten, empfehlen|1|My lawyer {advised} me to say nothing to the police.|Nomen mit c: advice [ədˈvaɪs]
+n|advice|Rat, Ratschläge|1|Let me give you a piece of {advice}: never lend him money.|nicht zählbar: a piece of advice; Verb: advise
+v|to practise|üben|1|If you want to play the violin well, you must {practise} every day.|BrE: practise (Verb), practice (Nomen)
+v|to lose|verlieren|1|Hold your ticket tightly so that you don't {lose} it.|lose [luːz] = verlieren, loose [luːs] = locker
+adj|loose|locker, lose|2|One of my teeth is {loose} and moves when I touch it.|loose [luːs]; verlieren = lose [luːz]
+v|to raise|heben, erhöhen|2|{Raise} your hand if you know the answer.|raise + Objekt; rise (rose, risen) ohne Objekt
+v|to rise|steigen, aufgehen|2|Smoke was {rising} from the chimney of the little cottage.|rise–rose–risen, ohne Objekt; raise mit Objekt
+v|to lie|liegen|2|A drunk man was {lying} on the pavement, fast asleep.|lie–lay–lain = liegen; lie–lied–lied = lügen
+v|to lay|legen|2|She {laid} the sleeping baby gently in its cot.|lay–laid–laid, mit Objekt; lie = liegen
+v|to borrow|ausleihen, sich leihen|1|Can I {borrow} your pen? I've left mine at home.|borrow from = von jemandem; lend to = jemandem
+v|to lend|leihen, verleihen|1|Could you {lend} me your umbrella until tomorrow?|lend = verleihen; borrow = sich ausleihen
+v|to adopt|adoptieren, übernehmen|2|The couple couldn't have children, so they {adopted} a girl from Peru.|adapt = anpassen
+v|to adapt|sich anpassen, anpassen|2|Polar bears cannot {adapt} quickly enough to the melting ice.|adapt to; adopt = übernehmen, adoptieren
+v|to ensure|sicherstellen, gewährleisten|2|Guards check every bag to {ensure} the safety of the visitors.|insure = versichern (Police); assure sb = jemandem zusichern
+v|to insure|versichern (gegen Schaden)|2|She {insured} her violin against theft for a million pounds.|ensure = sicherstellen
+v|to assure|zusichern, beteuern|3|The pilot {assured} the nervous passengers that there was no danger.|assure + Person
+v|to imply|andeuten, zu verstehen geben|3|Are you {implying} that I stole the money?|der Sprecher implies, der Zuhörer infers
+v|to infer|folgern, schliessen|3|From the muddy boots, the detective {inferred} that someone had crossed the field.|imply = andeuten
+adj|economic|wirtschaftlich, Wirtschafts-|2|The country is in a deep {economic} crisis, with millions out of work.|economical = sparsam
+adj|economical|sparsam|2|This small car is very {economical}: it uses only three litres per hundred kilometres.|economic = die Wirtschaft betreffend
+adj|historic|historisch bedeutsam|3|The first moon landing was a {historic} moment for humankind.|historical = die Geschichte betreffend
+adj|historical|geschichtlich, historisch|2|The novel mixes {historical} facts about Henry VIII with pure fiction.|historic = historisch bedeutsam
+adj|imaginary|imaginär, eingebildet|2|The lonely child had an {imaginary} friend called Mr Bubbles.|imaginative = fantasievoll
+adj|imaginative|fantasievoll, einfallsreich|3|His {imaginative} stories about talking teapots delighted the children.|imaginary = nur in der Vorstellung vorhanden
+adj|continual|ständig, immer wiederkehrend|3|I couldn't work because of the {continual} phone calls every few minutes.|continuous = ununterbrochen
+adj|continuous|ununterbrochen, durchgehend|3|The {continuous} noise of the waterfall kept us awake all night.|continual = immer wieder
+adj|classical|klassisch|2|She prefers {classical} music, especially Mozart and Bach, to pop.|classic = typisch, zeitlos
+n|principle|Prinzip, Grundsatz|2|He never borrows money: it's a matter of {principle}.|principal = Haupt-; Schulleiter
+adj|principal|hauptsächlich, Haupt-|3|Coffee is the country's {principal} export, followed by bananas.|gleiche Aussprache wie principle
+adj|stationary|stehend, unbewegt|3|The bus crashed into a {stationary} car at the red light.|stationery = Schreibwaren
+n|stationery|Schreibwaren, Briefpapier|3|You'll find envelopes and notepads in the {stationery} department.|stationary = unbewegt
+n|complement|Ergänzung|3|A dry white wine is the perfect {complement} to grilled fish.|compliment = Kompliment
+adj|conscious|bei Bewusstsein, bewusst|2|After the fall she was still {conscious} and could tell us her name.|conscience = Gewissen
+n|conscience|Gewissen|2|He returned the stolen purse because he had a guilty {conscience}.|conscious = bewusst; Aussprache [ˈkɒnʃəns]
+adj|conscientious|gewissenhaft|3|She's a {conscientious} student who checks every footnote twice.
+n|safety|Sicherheit|1|For your own {safety}, please wear a helmet on the building site.|safety = Schutz vor Unfall, security = vor Verbrechen
+adv|hardly|kaum|2|It was so dark that I could {hardly} see my own hands.|hart arbeiten = work hard, nicht «hardly»
+adv|lately|in letzter Zeit|2|Have you seen any good films {lately}?|zu spät kommen = arrive late, nicht «lately»
+adv|besides|ausserdem, überdies|2|I don't want to go out: it's late and, {besides}, I'm broke.|beside (ohne s) = neben
+n|ability|Fähigkeit|2|Bats have the {ability} to find their way in complete darkness.|Familie: able, unable, enable, disabled
+v|to enable|ermöglichen, befähigen|2|The scholarship {enabled} him to study at Oxford.|enable sb to do sth
+n|failure|Misserfolg, Versagen|2|His first restaurant was a {failure} and closed after two months.|Verb: fail
+n|strength|Stärke, Kraft|2|After the illness, he didn't have the {strength} to climb the stairs.|Familie: strong, strengthen
+v|to strengthen|stärken, kräftigen|2|Swimming regularly {strengthens} your back muscles and your heart.|Gegenteil: weaken
+v|to deepen|vertiefen|3|A term in Edinburgh helped her to {deepen} her knowledge of Scottish history.|Familie: deep, depth
+v|to broaden|erweitern|3|Travelling alone through Asia really {broadened} his horizons.|Familie: broad, breadth
+v|to widen|sich vergrössern, verbreitern|2|The gap between rich and poor continues to {widen}.|Familie: wide, width
+v|to shorten|kürzen|2|These trousers are too long. Could you {shorten} them for me?|Familie: short, shortage
+n|shortage|Mangel, Knappheit|2|There is a severe {shortage} of maths teachers in rural areas.|shortage of
+v|to misunderstand|missverstehen, falsch verstehen|1|You {misunderstood} me: I said Tuesday, not Thursday.
+v|to underestimate|unterschätzen|2|Never {underestimate} the power of the sea, even on a calm day.|Gegenteil: overestimate
+v|to outnumber|zahlenmässig übertreffen|3|At the ballet school, girls {outnumber} boys by ten to one.
+v|to outweigh|überwiegen, schwerer wiegen als|3|For most patients, the benefits of the drug {outweigh} the risks.
+adj|irresponsible|verantwortungslos|2|It was {irresponsible} to leave a toddler alone near the pool.
+adj|unreliable|unzuverlässig|2|The bus service is so {unreliable} that I now cycle to work.|Verb: rely on
+adj|inevitable|unvermeidlich|3|With so many players injured, defeat was {inevitable}.
+adj|dissatisfied|unzufrieden|2|{Dissatisfied} customers can return the product within thirty days.|dissatisfied with; Verb: satisfy
+adj|uninterested|desinteressiert, uninteressiert|3|He yawned and looked completely {uninterested} in her holiday photos.|disinterested = unparteiisch
+n|disbelief|Ungläubigkeit, Unglaube|3|She stared in {disbelief} at the winning lottery ticket.|Familie: believe, belief, believable
+adv|deliberately|absichtlich|2|It was no accident: he {deliberately} pushed her into the pool.
+phr|to come to terms with|sich abfinden mit|3|It took him years to {come to terms with} losing his leg.
+phr|to have mixed feelings|gemischte Gefühle haben|2|I {have mixed feelings} about moving: I'm excited but also a little sad.
+phr|to be used to|gewohnt sein|2|Nurses {are used to} working at night.|be used to + -ing; used to + Infinitiv = früher (immer)
+phr|to put an end to|ein Ende setzen|2|The teacher stepped in and {put an end to} the fight.
+phr|to put pressure on|unter Druck setzen|2|Her parents {put pressure on} her to study medicine.
+phr|to come into force|in Kraft treten|3|The new smoking ban will {come into force} on 1 January.
+phr|to come to an end|zu Ende gehen|1|All good things must {come to an end}, even the summer holidays.
+phr|to lead to|führen zu|1|Too much stress can {lead to} serious health problems.|to ist Präposition: + -ing; lead–led–led
+phr|to jump the queue|sich vordrängeln|2|A man tried to {jump the queue}, but the other customers sent him back.
+phr|to take precautions|Vorsichtsmassnahmen treffen|3|Before the hurricane arrived, residents {took precautions} and nailed boards over their windows.
+phr|to shed light on|Licht bringen in, erhellen|3|Newly discovered letters {shed light on} the mysterious death of the poet.
+v|to discourage|entmutigen, abhalten|3|Don't let one bad mark {discourage} you: you can still pass the course.|Gegenteil: encourage; discourage sb from + -ing
+adj|indispensable|unentbehrlich|3|A good torch is {indispensable} when you explore a cave.

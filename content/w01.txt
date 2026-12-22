@@ -1,0 +1,285 @@
+n|sibling|Geschwister, Geschwisterteil|1|As an only child, she always wished she had a {sibling} to play with.|Einzahl möglich: a sibling = Bruder oder Schwester
+n|spouse|Ehepartner, Ehepartnerin|2|Employees may bring their {spouse} or partner to the annual dinner.
+n|toddler|Kleinkind|2|The {toddler} took three wobbly steps before falling into his mother's arms.
+n|adolescent|Jugendliche, Jugendlicher|2|As an {adolescent}, he argued with his parents about bedtimes and homework.
+n|adolescence|Jugend, Pubertät|3|During {adolescence}, friends often become more important than parents.
+n|childhood|Kindheit|1|She spent her {childhood} on a farm and only moved to London at eighteen.
+n|adulthood|Erwachsenenalter|2|Friendships formed at school do not always survive into {adulthood}.
+n|upbringing|Erziehung, Kinderstube|2|Thanks to his strict {upbringing}, he still stands up when a guest enters.
+n|ancestor|Vorfahr, Ahne|2|One {ancestor} of mine left Ireland for Boston in 1848.
+n|descendant|Nachkomme, Nachfahre|3|He claims to be a direct {descendant} of a Scottish king.
+n|offspring|Nachkommen, Nachwuchs|3|Some parents expect their {offspring} to take over the family business.|Mehrzahl ebenfalls offspring (ohne -s)
+n|in-laws|Schwiegereltern, angeheiratete Verwandte|2|We spend Christmas with my parents and New Year with my {in-laws}.
+n|stepmother|Stiefmutter|1|After his father remarried, he slowly learned to trust his {stepmother}.
+n|half-brother|Halbbruder|2|Tom is my {half-brother}: we have the same father but different mothers.
+n|godmother|Patin, Gotte|2|My {godmother} held me at my christening and still sends me birthday cards.
+n|nephew|Neffe|1|Her sister's son is her only {nephew}, so she spoils him terribly.
+n|niece|Nichte|1|He promised to take his brother's daughter, his favourite {niece}, to the zoo.
+n|orphan|Waise, Waisenkind|2|She became an {orphan} at seven when both her parents died in the war.
+n|guardian|Vormund, Erziehungsberechtigte|2|If you are under sixteen, a parent or {guardian} must sign this form.
+n|foster family|Pflegefamilie|2|The boy lived with a {foster family} until his mother had recovered.
+n|breadwinner|Ernährer, Hauptverdienerin|3|When her husband lost his job, she became the family's only {breadwinner}.
+n|household|Haushalt|1|In our {household}, everyone takes turns to cook dinner.
+n|only child|Einzelkind|1|Being an {only child}, he never had to share his toys with brothers or sisters.
+n|twin|Zwilling|1|People constantly confuse her with her identical {twin}.
+n|widow|Witwe|2|After forty years of marriage, she was suddenly a {widow}.|Witwer = widower
+n|widower|Witwer|3|The lonely {widower} still laid the table for his late wife.
+n|bachelor|Junggeselle|2|He enjoyed being a {bachelor} and had no intention of getting married.
+n|fiancé|Verlobter|2|She introduced him as her {fiancé} and showed us the ring.|weibliche Form: fiancée, gleiche Aussprache
+n|engagement|Verlobung|2|They announced their {engagement} in June and married the following spring.
+n|bride|Braut|1|Everyone turned to look as the {bride} walked in wearing a long white dress.
+n|bridegroom|Bräutigam|2|The nervous {bridegroom} waited at the altar and kept checking his watch.
+n|vow|Gelübde, Versprechen|3|During the ceremony, each partner read a personal {vow} to the other.
+n|honeymoon|Flitterwochen, Hochzeitsreise|1|Straight after the wedding they flew to Greece for their {honeymoon}.
+n|anniversary|Jahrestag, Hochzeitstag|1|My grandparents are celebrating their fiftieth wedding {anniversary} on Saturday.
+n|divorce|Scheidung|1|After the {divorce}, the children spent every other weekend with their father.
+n|separation|Trennung|2|The couple tried living together again after a six-month {separation}.
+n|custody|Sorgerecht|3|The judge gave the mother {custody} of both children.
+n|lone parent|Alleinerziehende, Alleinerziehender|2|As a {lone parent}, he had to combine full-time work with raising two girls.
+n|next of kin|nächste Angehörige|3|The hospital could not contact his {next of kin} until the next morning.
+n|relative|Verwandte, Verwandter|1|A distant {relative} I had never met left me her piano.
+n|extended family|Grossfamilie|2|The whole {extended family}, including second cousins, came to the reunion.
+n|nuclear family|Kernfamilie|3|The traditional {nuclear family} consists of two parents and their children.
+n|generation|Generation|1|My grandparents' {generation} grew up without television or mobile phones.
+n|generation gap|Generationenkonflikt, Generationenunterschied|2|The {generation gap} shows most clearly when my grandad comments on my music.
+n|acquaintance|Bekannte, Bekannter|2|He is only an {acquaintance}; we say hello but have never really talked.|Aussprache: /əˈkweɪntəns/, c bleibt stumm
+n|companion|Begleiter, Gefährte|2|Her old dog was her constant {companion} on long walks.
+n|companionship|Gesellschaft, Kameradschaft|3|Many elderly people keep a cat for {companionship}.
+n|soulmate|Seelenverwandte, Seelenverwandter|2|From their very first conversation he felt he had found his {soulmate}.
+n|confidant|Vertrauter|3|He told his secrets to only one person, his old teacher and {confidant}.|nicht verwechseln mit confident = selbstsicher
+n|peer|Gleichaltrige, Gleichaltriger|2|Teenagers often care more about the opinion of a {peer} than of a teacher.
+n|peer pressure|Gruppendruck|2|He only started smoking because of {peer pressure} at school.
+n|outsider|Aussenseiter, Aussenseiterin|1|Having joined the class in March, she felt like an {outsider} for months.
+n|loner|Einzelgänger, Einzelgängerin|2|He was a {loner} who ate lunch by himself every day.
+n|clique|Clique|2|The popular girls formed a {clique} and ignored everybody else.
+n|circle of friends|Freundeskreis|1|She has a small {circle of friends} who have known one another since primary school.
+n|bond|Bindung, Band|2|Growing up without parents created a strong {bond} between the two brothers.
+n|rapport|gutes Verhältnis, Draht|3|The new coach quickly established a good {rapport} with her young players.|Aussprache: t ist stumm
+n|affection|Zuneigung|2|My father rarely hugged us, but he showed his {affection} in other ways.
+n|intimacy|Vertrautheit, Nähe|3|Years of sharing a tiny flat had created a rare {intimacy} between them.
+n|devotion|Hingabe, tiefe Zuneigung|3|She nursed her sick husband for ten years with complete {devotion}.
+n|quarrel|Streit, Zank|2|A silly {quarrel} about the remote control ruined the whole evening.
+n|row|Krach, Streit|2|They had a huge {row} last night, and the neighbours heard every word.|In dieser Bedeutung reimt sich row auf now
+n|argument|Streit, Auseinandersetzung|1|We had an {argument} about money, and she slammed the door.|auch: Argument
+n|feud|Fehde|3|The bitter {feud} between the two families has lasted three generations.
+n|dispute|Streit, Auseinandersetzung|2|A {dispute} over the garden fence ended in court.
+n|tension|Spannung|2|You could feel the {tension} between the divorced parents at the wedding.
+n|grudge|Groll|3|He still bears a {grudge} against the friend who lied to him years ago.|to bear/hold a grudge against sb
+n|reconciliation|Versöhnung|3|After years of silence, a letter from his son finally led to a {reconciliation}.
+n|compromise|Kompromiss|1|She wanted the sea and he wanted the mountains, so a lake was the perfect {compromise}.
+n|betrayal|Verrat, Vertrauensbruch|2|Telling everyone my secret was a {betrayal} I could not forgive.
+n|affair|Affäre|2|The marriage ended when he discovered that his wife was having an {affair}.
+n|rivalry|Rivalität|2|The {rivalry} between the sisters began when they both took up tennis.
+n|rival|Rivale, Rivalin|2|He regarded his older brother as a {rival} for their father's attention.
+n|bully|Mobber, Tyrann|1|The school {bully} forced younger pupils to hand over their lunch money.|Mobbing (Schule) = bullying
+n|gossip|Klatsch, Tratsch|2|According to office {gossip}, the two of them are secretly dating.|unzählbar; als Person: Klatschtante
+n|rumour|Gerücht|2|Somebody spread a false {rumour} that they were breaking up.|AE: rumor
+n|small talk|Smalltalk|1|At the party we made polite {small talk} about the weather.
+n|first impression|erster Eindruck|1|He arrived late and unshaven, which did not make a good {first impression}.
+n|boundary|Grenze|2|Reading my diary crossed a {boundary}, and I told my mother so.
+n|commitment|Bindung, Verpflichtung|2|He loved her but was afraid of the {commitment} that marriage would bring.
+n|role model|Vorbild|1|Her older sister, the first in the family to study, was her {role model}.
+n|mentor|Mentor, Mentorin|2|An experienced colleague acted as his {mentor} and gave him valuable advice.
+n|newborn|Neugeborenes|2|The exhausted parents had hardly slept since bringing their {newborn} home.
+n|infant|Säugling|2|An {infant} cannot yet hold up its own head.
+n|infancy|frühe Kindheit, Säuglingsalter|3|In earlier centuries, many children died in {infancy}.
+n|pregnancy|Schwangerschaft|2|She felt sick every morning during the first months of her {pregnancy}.
+n|birth rate|Geburtenrate|2|As the {birth rate} falls, more and more village schools are closing.
+n|middle age|mittleres Alter|2|In {middle age}, many people start to question their career and marriage.
+n|old age|Alter, hohes Alter|1|She stayed active well into {old age} and still swam daily at ninety.
+n|pensioner|Rentner, Rentnerin|1|Every {pensioner} over sixty-five travels at half price on this bus.
+n|the elderly|ältere Menschen, Senioren|1|Volunteers bring hot meals to {the elderly} who cannot leave their homes.
+n|funeral|Beerdigung, Abdankung|1|Hundreds of people dressed in black attended the old doctor's {funeral}.
+n|mourning|Trauer, Trauerzeit|3|The widow wore black for a year as a sign of {mourning}.
+n|inheritance|Erbe, Erbschaft|2|The brothers fell out over the {inheritance} after their mother's death.
+n|will|Testament|2|In his {will}, he left the house to his youngest daughter.
+n|milestone|Meilenstein|2|A baby's first word is a {milestone} that every parent remembers.
+n|lifetime|Leben, Lebenszeit|2|My great-aunt never left her village once in her entire {lifetime}.
+n|lifespan|Lebensdauer, Lebenserwartung|3|Better medicine has increased the average human {lifespan} by decades.
+n|coming of age|Erwachsenwerden|3|In many cultures, a special ceremony marks a young person's {coming of age}.
+n|resemblance|Ähnlichkeit|2|There is a striking {resemblance} between the girl and her grandmother.
+n|appearance|Aussehen, Äusseres|1|He worries too much about his {appearance} and spends hours at the mirror.|auch: Auftritt, Erscheinen
+n|complexion|Teint, Gesichtsfarbe|3|With her pale {complexion}, she burns after ten minutes in the sun.
+n|wrinkle|Falte, Runzel|1|Every {wrinkle} on the old man's face seemed to tell a story.
+n|freckles|Sommersprossen|2|Her nose is covered with {freckles} that get darker every summer.
+n|dimple|Grübchen|3|When the boy smiles, a tiny {dimple} appears in his left cheek.
+n|scar|Narbe|2|He has a small {scar} on his chin from a childhood bicycle accident.
+n|fringe|Pony, Stirnfransen|2|The hairdresser cut my {fringe} so short that you can see my eyebrows.|auch: Rand; AE: bangs
+n|facial expression|Gesichtsausdruck, Miene|2|I could tell from his {facial expression} that the news was bad.
+n|build|Körperbau, Statur|2|The rugby player has a powerful {build} and extremely broad shoulders.
+n|posture|Körperhaltung|3|Dancing has given her a perfectly upright {posture}.
+n|features|Gesichtszüge|2|He has inherited his mother's delicate {features}, especially her nose and mouth.
+n|gesture|Geste|1|Bringing soup to her sick neighbour was a kind {gesture}.
+n|eye contact|Blickkontakt|1|He avoided {eye contact} and stared at his shoes while he apologised.
+n|body language|Körpersprache|1|Her crossed arms and other {body language} showed that she was not convinced.
+n|courtesy|Höflichkeit|3|He did not even have the {courtesy} to answer my invitation.
+n|manners|Manieren, Benehmen|1|It is bad {manners} to talk with your mouth full.|In dieser Bedeutung immer Mehrzahl
+n|hospitality|Gastfreundschaft|2|We thanked our hosts for their warm {hospitality} and the wonderful food.
+n|gathering|Treffen, Zusammenkunft|2|Our yearly family {gathering} always ends with old songs around the piano.
+n|reunion|Wiedersehen, Klassentreffen|2|At the school {reunion}, I hardly recognised my old classmates.
+n|get-together|Treffen, gemütliches Beisammensein|2|We are having a little {get-together} on Friday, just pizza and a few friends.
+n|encounter|Begegnung|2|A chance {encounter} on a train led to a lifelong friendship.
+n|stranger|Fremde, Fremder|1|A complete {stranger} helped me carry my suitcase up the stairs.|nicht verwechseln mit foreigner = Ausländer
+n|neighbourhood|Quartier, Nachbarschaft|1|Everyone knows everyone in this quiet {neighbourhood}.|AE: neighborhood
+n|solidarity|Solidarität|2|The whole team shaved their heads in {solidarity} with their sick friend.
+n|mutual friend|gemeinsamer Freund|2|We met through a {mutual friend} who had invited us both to dinner.
+n|crush|Schwärmerei|2|At thirteen she had a huge {crush} on her history teacher.|to have a crush on sb
+n|blind date|Blind Date, Verabredung mit Unbekannten|1|My sister arranged a {blind date} for me with a colleague I had never seen.
+n|flatmate|Mitbewohner, Mitbewohnerin|1|My {flatmate} never washes up, although we share the kitchen.|AE: roommate
+n|caregiver|Betreuungsperson, Bezugsperson|2|A small child needs at least one reliable {caregiver}.
+n|childcare|Kinderbetreuung|2|Without affordable {childcare}, many mothers cannot return to work.
+n|interaction|Umgang, Interaktion|2|Daily {interaction} with other children helps toddlers learn to share.
+n|dependence|Abhängigkeit|3|Her financial {dependence} on her husband made it hard to leave him.
+n|neglect|Vernachlässigung|3|The hungry, dirty children showed clear signs of {neglect}.
+n|estrangement|Entfremdung|3|A quarrel about religion caused a lifelong {estrangement} between father and son.
+v|to raise|aufziehen, grosszuziehen|1|She {raised} three children on her own after her husband's death.|raise a child; to rise = steigen
+v|to adopt|adoptieren|1|The couple {adopted} a baby girl because they could not have children themselves.
+v|to foster|in Pflege nehmen|3|Over the years, they have {fostered} more than twenty children from troubled homes.|auch: fördern
+v|to nurture|fördern, umsorgen|3|Good parents {nurture} their children's talents without putting pressure on them.
+v|to spoil|verwöhnen|2|His grandparents {spoil} him with sweets and expensive presents.|auch: verderben
+v|to pamper|verwöhnen, verhätscheln|3|On her birthday we {pampered} her with breakfast in bed and a massage.
+v|to inherit|erben|2|He {inherited} a small farmhouse when his uncle died.
+v|to resemble|ähneln, gleichen|2|The baby {resembles} his father so closely that strangers comment on it.|ohne Präposition: resemble sb
+v|to befriend|sich anfreunden mit|3|A kind older pupil {befriended} the shy newcomer on his first day.
+v|to socialise|unter Leute gehen, Kontakte pflegen|2|After work he prefers to go home rather than {socialise} with his colleagues.
+v|to accompany|begleiten|2|A teacher must {accompany} the children whenever they leave the building.
+v|to introduce|vorstellen|1|Let me {introduce} you to my cousin; I think you will like each other.|introduce sb to sb
+v|to greet|begrüssen, grüssen|1|The host {greeted} each guest at the door with a warm handshake.
+v|to embrace|umarmen|2|The two old friends {embraced} at the airport after ten years apart.
+v|to cuddle|kuscheln, knuddeln|2|The little girl loves to {cuddle} her teddy bear at bedtime.
+v|to wave|winken|1|She stood on the platform and {waved} until the train disappeared.
+v|to date|zusammen sein, ausgehen mit|1|They {dated} for two years before they moved in together.
+v|to flirt|flirten|1|He {flirted} with the waitress and even asked for her number.
+v|to court|umwerben|3|In Jane Austen's day, a gentleman {courted} a lady with visits and letters.
+v|to propose|einen Heiratsantrag machen|2|He knelt down on the beach and {proposed} to her.|propose to sb; auch: vorschlagen
+v|to elope|durchbrennen (um zu heiraten)|3|As their parents forbade the marriage, the young lovers {eloped} at night.
+v|to divorce|sich scheiden lassen von|2|She {divorced} her husband after discovering his secret second family.
+v|to remarry|wieder heiraten|2|He never {remarried} after the death of his first wife.
+v|to separate|sich trennen|2|My parents {separated} when I was six, but they are still good friends.
+phr|to cheat on|betrügen, fremdgehen|2|She left him because he had {cheated on} her with a colleague.
+v|to betray|verraten, hintergehen|2|I trusted him, but he {betrayed} me by reading my letters aloud.
+v|to deceive|täuschen, hintergehen|2|He {deceived} his wife for years by pretending to work late.
+v|to abandon|verlassen, im Stich lassen|2|Her father {abandoned} the family and was never seen again.
+v|to desert|im Stich lassen, verlassen|3|All his so-called friends {deserted} him when he ran out of money.|Betonung auf der 2. Silbe
+v|to neglect|vernachlässigen|2|He worked so much that he {neglected} his wife and children.
+v|to mistreat|schlecht behandeln, misshandeln|2|The cruel stepmother {mistreated} the girl and gave her hardly any food.
+v|to abuse|misshandeln, missbrauchen|3|The charity protects women who have been {abused} by their partners.
+v|to bully|mobben, schikanieren|1|Older boys {bullied} him at school because of his accent.
+v|to tease|necken, hänseln|1|My brothers still {tease} me about my old haircut, but I just laugh.
+v|to mock|verspotten, sich lustig machen über|2|The other pupils cruelly {mocked} the way he spoke.
+v|to humiliate|demütigen|2|The teacher {humiliated} her by reading her mistakes aloud to the class.
+v|to insult|beleidigen|1|He {insulted} the host by calling her cooking disgusting.|Verb betont auf der 2. Silbe
+v|to offend|kränken, beleidigen|2|I did not mean to {offend} you when I joked about your hat.
+v|to provoke|provozieren, reizen|2|His little sister {provoked} him until he finally lost his temper.
+v|to exclude|ausschliessen|2|The girls deliberately {excluded} her from their games.
+v|to shun|meiden|3|After the scandal, his neighbours {shunned} him and crossed the street.
+v|to snub|brüskieren, vor den Kopf stossen|3|She {snubbed} her former friend by walking past without a word.
+v|to patronise|von oben herab behandeln|3|Don't {patronise} me by explaining things I already know perfectly well.
+v|to confront|zur Rede stellen, konfrontieren|2|She {confronted} her flatmate about the money missing from her purse.
+v|to quarrel|sich streiten, zanken|2|The children {quarrelled} over who should sit in the front seat.|BE: quarrelled, AE: quarreled
+v|to interfere|sich einmischen|2|My mother-in-law constantly {interferes} in the way we raise our children.|interfere in/with sth
+v|to intervene|eingreifen, einschreiten|2|A teacher had to {intervene} before the argument turned into a fight.
+v|to reconcile|versöhnen|3|A family funeral finally {reconciled} the two brothers after years of silence.
+v|to apologise|sich entschuldigen|1|He {apologised} to her for forgetting their anniversary.|apologise to sb for sth
+v|to forgive|verzeihen, vergeben|1|She could never {forgive} him for lying about his past.
+phr|to confide in|sich anvertrauen|3|She was too ashamed to tell her parents, so she {confided in} her aunt.
+phr|to rely on|sich verlassen auf|1|You can always {rely on} Emma; she has never broken a promise.
+phr|to depend on|abhängig sein von, angewiesen sein auf|1|Young children {depend on} their parents for food, safety and love.|on, nicht from
+phr|to look after|sich kümmern um, aufpassen auf|1|Could you {look after} my little brother while I go to the dentist?
+v|to comfort|trösten|2|He put his arm around the crying child and {comforted} her.
+v|to console|trösten|3|Nothing could {console} the parents after the loss of their son.
+v|to reassure|beruhigen, versichern|2|The nurse {reassured} the worried father that his baby was healthy.
+v|to encourage|ermutigen|1|My grandmother {encouraged} me to apply when I doubted myself.|encourage sb to do sth
+v|to support|unterstützen|1|His friends {supported} him through the hardest months of his life.
+v|to cherish|wertschätzen, in Ehren halten|3|She {cherishes} the few letters her late father wrote to her.
+v|to admire|bewundern|1|I {admire} my grandmother for running a business at a time when few women did.
+v|to adore|vergöttern, über alles lieben|2|The boy {adores} his big sister and copies everything she does.
+v|to respect|respektieren, achten|1|Even pupils who disliked the strict headmistress {respected} her.
+v|to appreciate|schätzen, zu schätzen wissen|1|I really {appreciate} your help; I couldn't have moved house without you.
+v|to praise|loben|1|Parents should {praise} children for their effort, not only for good marks.
+v|to scold|schelten, ausschimpfen|2|Mum {scolded} us for walking on the clean carpet in muddy boots.
+v|to ground|Hausarrest geben|2|My parents have {grounded} me for a week because I came home at three.|meist passiv: to be grounded
+v|to obey|gehorchen|2|Victorian children were expected to {obey} their parents without question.|ohne Präposition: obey sb
+v|to discipline|bestrafen, disziplinieren|3|Teachers today may no longer {discipline} pupils by hitting them.
+v|to mourn|trauern um, betrauern|3|The whole village {mourned} the young fisherman who had drowned.
+v|to bury|beerdigen, begraben|1|They {buried} him next to his wife in the village churchyard.|Aussprache wie berry
+phr|to pass away|sterben, entschlafen|2|My grandfather {passed away} peacefully in his sleep last night.|höflicher Ausdruck für to die
+v|to age|altern|2|He has {aged} a lot since his illness; his hair is completely white.
+v|to mature|reifen, reifer werden|2|She has really {matured} since she left home and now handles problems calmly.
+v|to retire|in Pension gehen, sich pensionieren lassen|1|My father {retired} at sixty-five and now spends his days gardening.
+v|to outlive|überleben, länger leben als|3|The old woman {outlived} both her husbands and died at a hundred and one.
+phr|to settle down|sesshaft werden, sich niederlassen|2|After years of travelling, he wanted to {settle down} and start a family.
+v|to bond|eine Bindung aufbauen, sich näherkommen|2|The new players quickly {bonded} during a weekend in the mountains.
+v|to trust|vertrauen|1|I would {trust} her with my life, let alone my house keys.|ohne Präposition: trust sb
+v|to grieve|trauern|3|People need time to {grieve} after losing someone they love.
+v|to dominate|dominieren, beherrschen|2|He {dominated} his wife and decided everything from her clothes to her friends.
+phr|to cling to|sich klammern an|3|On his first day at nursery, the boy {clung to} his mother's leg.
+v|to nag|nörgeln, ständig ermahnen|3|My parents keep {nagging} me to tidy my room.
+v|to gossip|tratschen, klatschen|2|The neighbours love to {gossip} about who is seeing whom.
+v|to invite|einladen|1|They {invited} over a hundred guests to their silver wedding.
+adj|single|ledig, alleinstehend|1|After her last boyfriend left, she decided to stay {single} for a while.
+adj|engaged|verlobt|1|They got {engaged} on a trip to Rome, and he gave her his grandmother's ring.|engaged to sb; auch: besetzt
+adj|divorced|geschieden|1|His parents are {divorced}, so he has two bedrooms in two different towns.
+adj|separated|getrennt lebend|2|They are {separated} but have not filed for divorce yet.
+adj|widowed|verwitwet|3|Her recently {widowed} father finds it hard to live alone.
+adj|unmarried|unverheiratet, ledig|2|In those days, an {unmarried} mother was often rejected by society.
+adj|pregnant|schwanger|1|She is six months {pregnant} and can already feel the baby kicking.
+adj|adopted|adoptiert, Adoptiv-|1|Their {adopted} son has always known that he was born to another couple.
+adj|elderly|betagt, älter|1|An {elderly} lady with a walking stick asked me to help her cross the road.|höflicher als old
+adj|middle-aged|mittleren Alters|1|A {middle-aged} man of about fifty was reading a newspaper.
+adj|teenage|jugendlich, im Teenageralter|1|Parents of {teenage} children often feel they are no longer needed.
+adj|underage|minderjährig|2|The barman refused to serve them because they were obviously {underage}.
+adj|grown-up|erwachsen|1|She has two {grown-up} sons who left home years ago.
+adj|youthful|jugendlich, jugendlich wirkend|2|Although she is nearly sixty, she has kept her {youthful} looks.
+adj|childlike|kindlich|3|He watched the falling snow with {childlike} wonder.|childish = kindisch (abwertend)
+adj|juvenile|jugendlich, Jugend-|3|The court deals only with {juvenile} offenders under the age of eighteen.
+adj|late|verstorben|2|She still wears the watch that belonged to her {late} husband.|nur vor dem Nomen
+adj|maternal|mütterlich|3|The young nurse felt almost {maternal} towards the abandoned baby.
+adj|paternal|väterlicherseits, väterlich|3|My {paternal} grandparents, my dad's mum and dad, come from Lucerne.
+adj|identical|eineiig, identisch|2|The {identical} twins loved swapping places to fool their teachers.
+adj|close-knit|eng verbunden|3|In this {close-knit} village, everybody helps when someone is ill.
+adj|inseparable|unzertrennlich|3|The two girls were {inseparable} and even went on holiday together.
+adj|intimate|eng, vertraut|2|He shared the news only with a few {intimate} friends.
+adj|mutual|gegenseitig|2|Their friendship is based on {mutual} respect: each values the other.
+adj|long-lasting|dauerhaft, lang anhaltend|2|Honesty is the basis of any {long-lasting} relationship.
+adj|long-distance|Fern-, über grosse Distanz|2|With her in Zurich and him in Dublin, they have a {long-distance} relationship.
+adj|platonic|platonisch|3|They share a flat, but their relationship is purely {platonic}.
+adj|supportive|unterstützend, hilfsbereit|2|My parents were very {supportive} when I decided to change schools.
+adj|overprotective|überfürsorglich, überbehütend|2|His {overprotective} mother still walks him to school at fourteen.
+adj|dysfunctional|zerrüttet, gestört|3|He comes from a {dysfunctional} family where nobody could talk without shouting.
+adj|estranged|entfremdet|3|She wrote to her {estranged} brother after ten years without contact.
+adj|abusive|gewalttätig, missbräuchlich|3|She found the courage to leave her {abusive} husband and called the police.
+adj|unfaithful|untreu|2|He suspected that his wife was being {unfaithful} with his best friend.
+adj|faithful|treu|2|He remained {faithful} to his wife during the long years at sea.|faithful to sb
+adj|hospitable|gastfreundlich|3|The {hospitable} farmers offered the lost hikers a hot meal and a bed.
+adj|courteous|höflich, zuvorkommend|3|The staff were {courteous} and held the door open for every guest.
+adj|well-mannered|wohlerzogen|2|What a {well-mannered} boy: he always says please and thank you.
+adj|acquainted|bekannt|3|Are you {acquainted} with my sister, or shall I introduce you?|acquainted with sb
+adj|related|verwandt|1|We have the same surname, but we are not {related}.|related to sb
+adj|good-looking|gut aussehend|1|The actor is so {good-looking} that people stop him in the street.
+adj|attractive|attraktiv, anziehend|1|Many people find a natural smile more {attractive} than expensive make-up.
+adj|plain|unscheinbar, wenig attraktiv|2|She thought herself {plain} next to her beautiful sister.|auch: schlicht, einfach
+adj|slim|schlank|1|He is tall and {slim} because he runs ten kilometres a day.
+adj|skinny|dünn, mager|2|The boy was so {skinny} that you could count his ribs.
+adj|slender|schlank, feingliedrig|3|The pianist moved her long, {slender} fingers quickly over the keys.
+adj|plump|rundlich, mollig|2|The baby had {plump} cheeks that everyone wanted to pinch.
+adj|stocky|stämmig, untersetzt|3|The wrestler was a short, {stocky} man with a thick neck.
+adj|muscular|muskulös|2|Years of rowing have given her {muscular} arms and shoulders.
+adj|overweight|übergewichtig|1|The doctor told him he was {overweight} and should exercise more.
+adj|bald|kahl, glatzköpfig|1|My uncle went {bald} at thirty and has worn a hat ever since.|false friend: bald (dt.) = soon
+adj|curly|lockig|1|She spends ages straightening her {curly} hair every morning.
+adj|blonde|blond|1|Everyone in the family has dark hair except for one {blonde} girl.
+adj|tanned|gebräunt, braun gebrannt|2|They came back from Spain relaxed and beautifully {tanned}.
+adj|pale|blass, bleich|1|He went {pale} and had to sit down when he heard the news.
+adj|clean-shaven|glatt rasiert|3|Without his beard, the {clean-shaven} soldier looked years younger.
+adj|scruffy|ungepflegt, schmuddelig|3|With his torn jeans and dirty shoes, he looked too {scruffy} for the interview.
+phr|to get along with|auskommen mit, sich verstehen mit|1|Luckily, I {get along with} my new flatmates and we often cook together.|BE auch: to get on with
+phr|to fall out with|sich zerstreiten mit|2|She {fell out with} her best friend over a boy and they stopped talking.
+phr|to make friends with|sich anfreunden mit|1|On the campsite, he quickly {made friends with} a boy from Denmark.|Mehrzahl: friends
+phr|to stay in touch|in Kontakt bleiben|1|After the exchange year, we promised to {stay in touch} by email.
+phr|to lose touch with|den Kontakt verlieren zu|2|I {lost touch with} most of my classmates when I moved abroad.
+phr|in common|gemeinsam|1|The two sisters have nothing {in common} except their surname.|to have sth in common with sb
+phr|to take after|nachschlagen, ähnlich sein|2|You really {take after} your father: the same nose and the same terrible jokes.
+phr|to split up|sich trennen, Schluss machen|2|They {split up} after five years because he wanted children and she did not.
+phr|to grow apart|sich auseinanderleben|3|There was no big fight; over the years, the couple simply {grew apart}.
+phr|to stand up for|sich einsetzen für, verteidigen|2|When the others laughed at him, only his sister {stood up for} him.

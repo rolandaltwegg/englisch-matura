@@ -1,0 +1,285 @@
+phr|to give up|aufgeben, aufhören mit|1|My uncle finally {gave up} smoking after thirty years.|give up + -ing
+phr|to carry on|weitermachen, fortfahren|1|Despite the heavy rain, the players {carried on} until the final whistle.
+phr|to carry out|durchführen, ausführen|2|Researchers {carried out} a survey among two thousand teenagers.
+phr|to put off|verschieben, aufschieben|1|She keeps {putting off} her dentist appointment because she hates the drill.|put off + -ing
+phr|to call off|absagen|2|The organisers had to {call off} the open-air concert because of the storm.|nicht verwechseln mit put off = verschieben
+phr|to look forward to|sich freuen auf|1|We are really {looking forward to} seeing you at Christmas.|to ist hier Präposition: + -ing
+phr|to look after|sich kümmern um, aufpassen auf|1|Could you {look after} my cat while I'm on holiday?
+phr|to look into|untersuchen, prüfen|2|The police promised to {look into} the complaint as soon as possible.|look into + -ing = etwas in Betracht ziehen
+phr|to look up to|bewundern, aufschauen zu|2|Many young footballers {look up to} the captain and copy everything he does.
+phr|to look down on|herabschauen auf, verachten|2|He {looks down on} anyone who hasn't been to university.
+phr|to get along with|auskommen mit, sich verstehen mit|1|I {get along with} my stepbrother much better now that we have separate rooms.
+phr|to get over|hinwegkommen über, sich erholen von|1|It took her months to {get over} the death of her dog.|nur untrennbar: get over it
+phr|to get by|über die Runden kommen, zurechtkommen|2|How do students {get by} on so little money in London?
+phr|to get away with|ungestraft davonkommen mit|2|He cheated in every test and {got away with} it for years.
+phr|to get round to|dazu kommen, Zeit finden für|3|I bought the paint in May but never {got round to} decorating the kitchen.|+ -ing
+phr|to get rid of|loswerden|1|We finally {got rid of} the old sofa that nobody wanted to sit on.
+phr|to get down to|sich machen an, ernsthaft anfangen mit|2|Enough chatting! Let's {get down to} work before the deadline passes.
+phr|to get across|verständlich machen, vermitteln|2|The speaker used simple pictures to {get across} her main message.
+phr|to break down|eine Panne haben, zusammenbrechen|1|Our car {broke down} on the motorway and we waited two hours for help.
+phr|to break up|sich trennen, Schluss machen|1|Tom and Lisa {broke up} last week, so don't mention his name.
+phr|to break out|ausbrechen|2|My grandfather was only ten when the war {broke out}.
+phr|to break into|einbrechen in|1|Thieves {broke into} the museum at night and stole two paintings.
+phr|to bring up|aufziehen, grossziehen|1|After their parents died, the twins were {brought up} by an aunt in Wales.|Kinder erziehen = bring up, nicht «educate»
+phr|to bring about|herbeiführen, bewirken|3|The invention of the printing press {brought about} a revolution in learning.
+phr|to bring out|herausbringen, zum Vorschein bringen|2|The band is going to {bring out} a new album next spring.
+phr|to come across|zufällig stossen auf|2|While cleaning the attic, I {came across} a box of old love letters.
+phr|to come up with|sich einfallen lassen, kommen auf|2|Nobody could {come up with} a better idea, so we ordered pizza.|Objekt ist eine Idee, ein Plan, eine Lösung
+phr|to come down with|erkranken an, krank werden|3|Half the class {came down with} flu just before the school play.
+phr|to come round|zu sich kommen, vorbeikommen|3|When she {came round} after the operation, her family was at her bedside.
+phr|to come true|wahr werden, in Erfüllung gehen|1|Her dream of becoming a pilot {came true} when she was twenty-five.
+phr|to cut down on|einschränken, reduzieren|1|The doctor told him to {cut down on} salt and fatty food.
+phr|to cut off|abschneiden, isolieren|2|The snowstorm {cut off} the mountain village from the outside world for days.
+phr|to do without|auskommen ohne, verzichten auf|1|Could you {do without} your phone for an entire week?
+phr|to do away with|abschaffen|3|Our school has decided to {do away with} homework for the youngest pupils.
+phr|to drop out|die Ausbildung abbrechen, aussteigen|2|He {dropped out} of university after one term to start his own company.|drop out of school = die Schule abbrechen
+phr|to drop off|absetzen, abliefern|2|My mum always {drops off} my little brother at nursery on her way to work.
+phr|to end up|schliesslich landen, am Ende etwas tun|2|We took the wrong bus and {ended up} in a village without a hotel.
+phr|to face up to|sich stellen, ins Auge sehen|3|Sooner or later you must {face up to} the fact that you need help.
+phr|to fall apart|auseinanderfallen, zerbrechen|1|These cheap shoes are already {falling apart} after only a month.
+phr|to fall behind|in Rückstand geraten, zurückfallen|2|She missed three weeks of school and {fell behind} in maths.
+phr|to fall for|hereinfallen auf, sich verlieben in|2|I can't believe you {fell for} such an obvious trick!
+phr|to fall out|sich zerstreiten, sich verkrachen|2|The two brothers {fell out} over their father's will and haven't spoken since.|fall out with sb over sth
+phr|to fall through|scheitern, ins Wasser fallen|3|The sale of the house {fell through} when the buyer couldn't get a loan.
+phr|to figure out|herausfinden, begreifen|2|It took me an hour to {figure out} how the new coffee machine works.
+phr|to fill in|ausfüllen|1|Please {fill in} this form with your name, address and date of birth.|AmE: fill out
+phr|to find out|herausfinden, erfahren|1|How did your parents {find out} that you had skipped school?|Fakten erfahren; Gegenstände: find
+phr|to give away|verraten, verschenken|2|Please don't {give away} the ending! I haven't seen the film yet.
+phr|to give in|nachgeben, sich geschlagen geben|2|After hours of begging, her father {gave in} and bought the puppy.|give in to sb/sth
+phr|to give rise to|Anlass geben zu, hervorrufen|3|The president's long silence {gave rise to} wild rumours about his health.
+phr|to go off|losgehen, klingeln|2|My alarm didn't {go off} this morning, so I missed the first lesson.
+phr|to go on|passieren, vor sich gehen|1|There were police cars everywhere, but nobody knew what was {going on}.
+phr|to go through|durchmachen, durchleben|2|She {went through} a difficult time when her parents got divorced.
+phr|to go without|entbehren, auskommen ohne|2|During the war, many families had to {go without} meat for months.
+phr|to go down well|gut ankommen|3|His joke about the bride's mother did not {go down well} with the guests.
+phr|to grow out of|herauswachsen aus, ablegen|2|Children {grow out of} their clothes so fast that we buy them second-hand.
+phr|to grow up|aufwachsen, erwachsen werden|1|I {grew up} on a farm, so I'm used to getting up early.|aufwachsen (selbst); aufziehen = bring up
+phr|to hand in|abgeben, einreichen|1|All essays must be {handed in} by Friday at noon.
+phr|to hand out|verteilen, austeilen|1|The teacher {handed out} the exam papers and wished us good luck.
+phr|to hand over|übergeben, aushändigen|2|The robber ordered the cashier to {hand over} all the money.
+phr|to hang out|herumhängen, Zeit verbringen|1|On Saturdays we usually {hang out} at the skate park with friends.
+phr|to hang on|warten, dranbleiben|1|Could you {hang on} a minute while I find a pen?
+phr|to hold back|zurückhalten|2|When the coffin was carried out, he could no longer {hold back} his tears.
+phr|to hold on to|festhalten an, sich festhalten an|2|{Hold on to} the rail: the boat is going to rock.
+phr|to hold up|aufhalten, verzögern|2|Sorry I'm late. I was {held up} by an accident on the ring road.
+phr|to keep up with|Schritt halten mit, mithalten mit|2|Slow down! I can't {keep up with} you in these shoes.
+phr|to keep on|weiter tun, nicht aufhören|1|He {kept on} talking even though everyone else had fallen asleep.|keep on + -ing
+phr|to keep away from|sich fernhalten von|1|Please {keep away from} the edge of the cliff: it isn't safe.
+phr|to lay off|entlassen|2|The factory {laid off} two hundred workers when orders dropped.|lay off aus wirtschaftlichen Gründen; fire = wegen Fehlverhalten
+phr|to leave out|auslassen, weglassen|1|You've {left out} an important detail: who was driving the car?
+phr|to let down|im Stich lassen, enttäuschen|2|I promised to help with the move and I won't {let down} my best friend.
+phr|to live up to|gerecht werden, entsprechen|3|The sequel didn't {live up to} the fans' high expectations.
+phr|to make up|erfinden, sich ausdenken|2|He {made up} a ridiculous story about aliens to explain his absence.|make-up = Schminke; make up with sb = sich versöhnen
+phr|to make up for|wettmachen, wiedergutmachen|2|He bought her flowers to {make up for} forgetting her birthday.
+phr|to make out|erkennen, ausmachen|3|Through the thick fog we could just {make out} the shape of a lighthouse.
+phr|to make do with|sich begnügen mit|3|There was no butter left, so we had to {make do with} margarine.
+phr|to miss out on|verpassen, entgehen lassen|2|If you stay at home, you'll {miss out on} all the fun.
+phr|to pass away|sterben, verscheiden|1|Her grandfather {passed away} peacefully in his sleep last night.|höflich für «die»
+phr|to pass out|ohnmächtig werden|2|It was so hot in the church that one of the choirboys {passed out}.
+phr|to pass on|weitergeben|1|Could you {pass on} this message to everyone in your group?
+phr|to pay back|zurückzahlen|1|I'll lend you fifty francs if you promise to {pay back} every penny.
+phr|to pay off|sich auszahlen, sich lohnen|2|All those hours of practice {paid off} when she won first prize.
+phr|to pick on|es abgesehen haben auf, schikanieren|2|The older boys used to {pick on} him because of his strong accent.
+phr|to pick up|abholen, aufheben|1|Dad will {pick up} grandma from the station at half past six.
+phr|to play down|herunterspielen|2|The government tried to {play down} the scandal, but the press kept digging.
+phr|to point out|darauf hinweisen, hervorheben|2|A pupil politely {pointed out} that there was a mistake on the board.
+phr|to pull down|abreissen|2|They {pulled down} the old cinema to build a car park.
+phr|to pull through|durchkommen, es überstehen|3|The surgeons weren't sure he would survive, but luckily he {pulled through}.
+phr|to put aside|beiseitelegen, zurücklegen|2|She {puts aside} fifty pounds a month for her round-the-world trip.
+phr|to put down to|zurückführen auf, zuschreiben|3|His strange behaviour was {put down to} stress and lack of sleep.
+phr|to put on|anziehen, auflegen|1|It's freezing outside, so {put on} a hat and some gloves.
+phr|to put out|löschen|2|Firefighters needed six hours to {put out} the blaze.|Feuer, Kerze oder Zigarette löschen; Gerät ausschalten = turn off
+phr|to put through|verbinden, durchstellen|2|One moment, please. You're being {put through} to the manager.
+phr|to put up with|sich gefallen lassen, ertragen|2|I refuse to {put up with} his rude remarks any longer.|dreiteilig und nie getrennt: put up with it
+phr|to rely on|sich verlassen auf|1|You can {rely on} Emma: she always keeps her promises.|Adjektiv: reliable = zuverlässig
+phr|to rule out|ausschliessen|2|The doctors have {ruled out} cancer, but they still don't know what's wrong.|auch: rule out the possibility that …
+phr|to run away|weglaufen, ausreissen|1|At fourteen, Huck {ran away} from home and lived on a raft.
+phr|to run into|zufällig begegnen, treffen|2|Guess who I {ran into} at the airport? Our old maths teacher!
+phr|to run out of|kein … mehr haben, ausgehen|1|We {ran out of} petrol in the middle of nowhere.|We ran out of milk = Uns ging die Milch aus.
+phr|to run over|überfahren|2|A lorry nearly {ran over} our neighbour's dog this morning.
+phr|to see off|verabschieden, zum Abschied begleiten|3|The whole family came to the airport to {see off} their eldest son.
+phr|to see through|durchschauen|2|She {saw through} his lies the moment he opened his mouth.
+phr|to see to|sich kümmern um, erledigen|3|You entertain the guests while I {see to} the food.
+phr|to set off|aufbrechen, sich auf den Weg machen|2|We {set off} at dawn to reach the summit before the clouds came in.
+phr|to set out|sich vornehmen, aufbrechen|3|She {set out} to become the first woman to climb all fourteen peaks.|set out to do sth = sich etwas zum Ziel setzen
+phr|to set up|gründen, aufbauen|2|After leaving university, the two friends {set up} their own software company.|Nomen: set-up; found = gründen (founded)
+phr|to settle down|sich niederlassen, sesshaft werden|2|After years of travelling, he wanted to {settle down} and start a family.
+phr|to settle for|sich zufriedengeben mit|3|She wanted to win and refused to {settle for} second place.
+phr|to show off|angeben, prahlen|2|He's only doing those dangerous jumps to {show off} in front of the girls.
+phr|to show up|auftauchen, erscheinen|2|We waited for an hour, but the guide never {showed up}.
+phr|to sort out|klären, in Ordnung bringen|2|You two need to sit down and {sort out} your problems.
+phr|to speak up|lauter sprechen, den Mund aufmachen|1|Could you {speak up}, please? We can't hear you at the back.
+phr|to split up|sich trennen|1|The band {split up} in 1970 after ten years of success.
+phr|to stand by|zu jemandem stehen|2|Even when he was sent to prison, his wife {stood by} him.
+phr|to stand for|bedeuten, stehen für|1|The letters BBC {stand for} British Broadcasting Corporation.
+phr|to stand out|auffallen, herausragen|2|With her bright pink hair, she really {stands out} in a crowd.
+phr|to stand up for|sich einsetzen für, eintreten für|2|Rosa Parks {stood up for} her rights by refusing to leave her seat.|nicht verwechseln mit stand for = bedeuten
+phr|to stay up|aufbleiben|1|We {stayed up} until midnight to watch the fireworks.
+phr|to stick to|bleiben bei, sich halten an|2|If you {stick to} your training plan, you'll be fit by summer.
+phr|to sum up|zusammenfassen|1|To {sum up}, the film is beautifully shot but far too long.
+phr|to take advantage of|ausnutzen, nutzen|2|We {took advantage of} the good weather and had lunch in the garden.
+phr|to take after|nach jemandem kommen, ähneln|2|Everyone says I {take after} my mother: same eyes, same temper.
+phr|to take away|wegnehmen|1|His parents {took away} his phone for a week as a punishment.
+phr|to take in|begreifen, aufnehmen|3|The news was so shocking that she needed time to {take in} what had happened.|be taken in = hereingelegt werden
+phr|to take off|abheben, starten|1|Fasten your seat belts, please. We are about to {take off}.|auch: ausziehen (Kleider)
+phr|to take on|übernehmen, einstellen|2|Don't {take on} any extra work if you're already exhausted.
+phr|to take over|übernehmen|2|When the old king died, his ambitious nephew {took over} the throne.
+phr|to take part in|teilnehmen an|1|More than five hundred runners {took part in} the charity race.
+phr|to take to|Gefallen finden an, sich angewöhnen|3|The children {took to} their new teacher immediately because she made them laugh.
+phr|to take up|anfangen mit, beginnen|2|My grandmother {took up} painting at the age of seventy.
+phr|to talk into|überreden zu|2|My sister was {talked into} buying a car she couldn't afford.|talk sb into + -ing; Gegenteil: talk sb out of
+phr|to tell apart|auseinanderhalten|2|The twins can only be {told apart} by the colour of their eyes.
+phr|to tell off|ausschimpfen, tadeln|2|We were {told off} by the librarian for laughing too loudly.
+phr|to think over|überdenken, sich überlegen|2|Give me a day or two to {think over} your offer.
+phr|to throw away|wegwerfen|1|Don't {throw away} those jars: we can use them for homemade jam.
+phr|to try on|anprobieren|1|May I {try on} these jeans in a smaller size?
+phr|to try out|ausprobieren|1|We're going to {try out} the new Thai restaurant tonight.
+phr|to turn down|ablehnen, ausschlagen|2|She {turned down} the job because the salary was too low.|auch: leiser stellen; Gegenteil: turn up
+phr|to turn into|sich verwandeln in, werden zu|1|At midnight, Cinderella's coach {turned into} a pumpkin again.
+phr|to turn out|sich herausstellen, sich erweisen|2|The charming stranger {turned out} to be a wanted criminal.
+phr|to turn to|sich wenden an|2|She had no family and nobody to {turn to} for advice.
+phr|to turn up|auftauchen, erscheinen|2|My lost keys finally {turned up} at the bottom of my school bag.|auch: lauter stellen
+phr|to use up|aufbrauchen|2|Who {used up} all the hot water? My shower was freezing!
+phr|to wear off|nachlassen, abklingen|3|When the painkillers {wore off}, his leg started to hurt again.
+phr|to wear out|abnutzen, erschöpfen|2|Walking the Camino completely {wore out} my new hiking boots.
+phr|to wipe out|auslöschen, vernichten|3|The disease nearly {wiped out} the entire population of the island.|oft im Passiv: be wiped out
+phr|to work out|ausrechnen, herausfinden|2|Can you {work out} how much each of us has to pay?|auch: trainieren (im Fitnessstudio)
+phr|to write down|aufschreiben, notieren|1|Quick, {write down} the number before you forget it!
+phr|to back down|nachgeben, einen Rückzieher machen|3|Neither side was willing to {back down}, so the strike continued.
+phr|to back up|unterstützen, untermauern|2|You need more evidence to {back up} your argument.
+phr|to blow up|in die Luft sprengen, explodieren|2|The rebels {blew up} the bridge to stop the army from advancing.|auch: aufblasen (balloon)
+phr|to boil down to|hinauslaufen auf|3|In the end, the whole debate {boils down to} one question: who will pay?
+phr|to brush up on|auffrischen|3|I need to {brush up on} my Italian before we go to Rome.
+phr|to burst out|losplatzen, herausplatzen|2|When he saw her ridiculous hat, he {burst out} laughing.|burst out laughing, aber: burst into tears
+phr|to call for|erfordern, fordern|3|You passed all your exams? This {calls for} a celebration!
+phr|to catch on|sich durchsetzen, beliebt werden|3|The trend started in Korea and quickly {caught on} all over Europe.
+phr|to catch up with|einholen|2|You go ahead and I'll {catch up with} you in five minutes.
+phr|to cheer up|aufmuntern|1|I baked a chocolate cake to {cheer up} my homesick flatmate.
+phr|to count on|zählen auf, rechnen mit|1|Whatever happens, you can {count on} me to support you.
+phr|to crack down on|hart durchgreifen gegen|3|The police are {cracking down on} drivers who use their phones at the wheel.
+phr|to deal with|umgehen mit, sich befassen mit|1|As a nurse, she has to {deal with} difficult patients every day.|dealt [delt]
+phr|to die out|aussterben|2|Scientists still argue about why the dinosaurs {died out}.
+phr|to dress up|sich verkleiden, sich schick machen|1|For carnival, the children {dressed up} as pirates and witches.|sich anziehen = get dressed
+phr|to draw up|aufsetzen, ausarbeiten|3|The lawyer {drew up} a contract for both parties to sign.
+phr|to drift apart|sich auseinanderleben|3|We were best friends at primary school, but over the years we {drifted apart}.
+phr|to ease off|nachlassen|3|Let's shelter under this tree until the rain {eases off}.
+phr|to fit in|dazupassen, sich einfügen|1|As the only foreigner in the village, he never really {fitted in}.
+phr|to get at|andeuten, hinauswollen auf|3|I don't understand your hint. What exactly are you {getting at}?
+phr|to go for|sich entscheiden für, wählen|2|The fish looks good, but I think I'll {go for} the vegetarian lasagne.
+phr|to hit it off|sich auf Anhieb verstehen|3|They met at a party and {hit it off} straight away.
+phr|to iron out|ausräumen, aus der Welt schaffen|3|There are still a few minor problems to {iron out} before the product launch.
+phr|to jump at|sofort zugreifen bei|3|When they offered her a year in New York, she {jumped at} the chance.
+phr|to knock down|anfahren, umstossen|2|A cyclist was {knocked down} by a bus outside the school gates.
+phr|to leave behind|zurücklassen, liegen lassen|1|The refugees had to {leave behind} everything they owned.
+phr|to look out for|achten auf, Ausschau halten nach|2|When you walk in the forest, {look out for} snakes and loose stones.
+phr|to look up|nachschlagen|1|If you don't know a word, {look up} its meaning in a dictionary.
+phr|to nod off|einnicken|3|The lecture was so dull that several students {nodded off}.
+phr|to opt out of|sich entscheiden gegen, aussteigen aus|3|Pupils over sixteen may {opt out of} religious education.
+phr|to own up to|zugeben, sich bekennen zu|3|Nobody {owned up to} breaking the window, so the whole class was punished.
+phr|to phase out|schrittweise abschaffen|3|The city plans to {phase out} diesel buses by 2035.
+phr|to pull off|zustande bringen, schaffen|3|Nobody thought our tiny team could win, but we {pulled off} a surprise victory.
+phr|to pull yourself together|sich zusammenreissen|2|Stop crying and {pull yourself together}: we have guests in ten minutes!
+phr|to rip off|übers Ohr hauen, abzocken|3|Twenty pounds for a sandwich? They're {ripping off} the tourists!
+phr|to sink in|ins Bewusstsein dringen|3|She has won the lottery, but the news hasn't {sunk in} yet.
+phr|to slip up|einen Fehler machen, patzen|3|The thief {slipped up} when he paid with his own credit card.
+phr|to stem from|herrühren von, zurückgehen auf|3|His fear of water {stems from} an accident in his childhood.
+phr|to stumble across|zufällig stossen auf|3|Hikers {stumbled across} a Roman coin while looking for mushrooms.
+phr|to warm to|sich erwärmen für|3|At first voters found her cold, but they gradually {warmed to} her.
+phr|to water down|verwässern, abschwächen|3|Critics say the new climate law has been {watered down} by powerful lobbies.
+phr|to weigh up|abwägen|2|Before moving abroad, you should {weigh up} the pros and cons.
+phr|a piece of cake|ein Kinderspiel, kinderleicht|1|After months of training, the ten-kilometre run was {a piece of cake}.
+phr|once in a blue moon|alle Jubeljahre, höchst selten|2|My cousin lives in Australia, so I only see her {once in a blue moon}.
+phr|an arm and a leg|ein Vermögen, ein Heidengeld|2|Those concert tickets cost {an arm and a leg}, but the show was worth it.
+phr|under the weather|angeschlagen, nicht ganz auf der Höhe|2|I'm feeling a bit {under the weather}, so I'll stay in bed today.|nicht wörtlich: hat nichts mit dem Wetter zu tun
+phr|to break the ice|das Eis brechen|1|He told a funny story to {break the ice} at the first meeting.
+phr|to let the cat out of the bag|ein Geheimnis ausplaudern, die Katze aus dem Sack lassen|2|The party was a secret until Ben {let the cat out of the bag}.
+phr|to spill the beans|auspacken, alles verraten|2|Come on, {spill the beans}: who are you going to the ball with?
+phr|to hit the roof|an die Decke gehen, vor Wut explodieren|2|Dad {hit the roof} when he saw the scratches on his new car.
+phr|to pull sb's leg|jemanden auf den Arm nehmen|2|You've met the King? I don't believe you, you're {pulling my leg}!|wörtlich: jemanden am Bein ziehen; nicht verwechseln mit «aufhalten»
+phr|to get cold feet|kalte Füsse bekommen|2|The groom {got cold feet} and left the church before the ceremony.
+phr|to bite the bullet|in den sauren Apfel beissen|3|I hated the idea of an operation, but I {bit the bullet} and called the surgeon.
+phr|to burn the midnight oil|bis tief in die Nacht arbeiten|3|With her finals only days away, she was {burning the midnight oil} again.
+phr|to cut corners|an der falschen Stelle sparen, pfuschen|3|The builders {cut corners} on safety, and a wall collapsed.
+phr|to call it a day|Feierabend machen, Schluss machen|2|We've painted three rooms since breakfast, so let's {call it a day}.
+phr|to add insult to injury|alles noch schlimmer machen|3|He lost my umbrella and, to {add insult to injury}, blamed me for it.
+phr|to beat about the bush|um den heissen Brei herumreden|2|Stop {beating about the bush} and tell me what you really want!|AmE: beat around the bush
+phr|the last straw|der berühmte Tropfen zu viel|2|He had often been rude, but insulting my mother was {the last straw}.
+phr|the tip of the iceberg|die Spitze des Eisbergs|2|The crimes reported to the police are only {the tip of the iceberg}.
+phr|to turn a blind eye|ein Auge zudrücken, wegschauen|3|The teacher knew they were cheating but chose to {turn a blind eye}.|turn a blind eye to sth
+phr|turn over a new leaf|ein neues Kapitel beginnen, sich bessern|2|After leaving prison, he was determined to {turn over a new leaf}.
+phr|to keep an eye on|im Auge behalten, aufpassen auf|1|Could you {keep an eye on} my suitcase while I buy a coffee?
+phr|to see eye to eye|einer Meinung sein|2|My father and I don't {see eye to eye} on politics.|meist verneint; see eye to eye with sb on sth
+phr|to keep your fingers crossed|die Daumen drücken|1|My driving test is tomorrow, so please {keep your fingers crossed} for me!|im Englischen kreuzt man die Finger
+phr|to face the music|die Suppe auslöffeln, für etwas geradestehen|3|You crashed Dad's car, so now you must go home and {face the music}.
+phr|out of the blue|aus heiterem Himmel|2|{Out of the blue}, she got a letter from a father she had never met.
+phr|to feel blue|niedergeschlagen sein, sich traurig fühlen|1|He's been {feeling blue} ever since his girlfriend moved away.
+phr|to be over the moon|überglücklich sein|2|My sister {was over the moon} when she got into medical school.
+phr|in the same boat|im selben Boot, in derselben Lage|1|Don't panic! Nobody understood the homework, so we're all {in the same boat}.
+phr|to be on cloud nine|im siebten Himmel sein|2|He {was on cloud nine} for weeks after their first kiss.
+phr|to have butterflies|Schmetterlinge im Bauch haben, Lampenfieber haben|2|I always {have butterflies} in my stomach before I go on stage.|meint oft Nervosität, nicht nur Verliebtheit
+phr|to go the extra mile|sich besonders ins Zeug legen|3|Our tutor {goes the extra mile} and even answers questions at weekends.
+phr|to learn by heart|auswendig lernen|1|All two hundred lines of the poem had to be {learnt by heart}.
+phr|to make ends meet|finanziell über die Runden kommen|2|With three children and one small wage, they can hardly {make ends meet}.|meet, nicht «meat»
+phr|to miss the boat|den Anschluss verpassen, eine Chance verpassen|2|If you don't apply before Friday, you'll {miss the boat}.
+phr|on the same page|einer Meinung, auf demselben Stand|2|Before we start the project, let's make sure we're all {on the same page}.
+phr|to play it by ear|spontan entscheiden, improvisieren|2|We haven't planned the weekend yet, so we'll just {play it by ear}.
+phr|to rack your brains|sich den Kopf zerbrechen|3|I've been {racking my brains} all day, but I can't remember her name.
+phr|to ring a bell|bekannt vorkommen|2|His face means nothing to me, but the name {rings a bell}.
+phr|to take for granted|für selbstverständlich halten|2|Clean water is often {taken for granted} in rich countries.
+phr|to take into account|berücksichtigen|2|The judge {took into account} that the boy was only fourteen.
+phr|to think twice|es sich gut überlegen|1|I'd {think twice} before lending him money: he never pays it back.
+phr|to throw in the towel|das Handtuch werfen|2|After losing ten games in a row, the coach {threw in the towel}.
+phr|to twist sb's arm|jemanden breitschlagen, unter Druck setzen|3|I didn't want to sing karaoke, but my friends {twisted my arm}.
+phr|a blessing in disguise|Glück im Unglück|3|Losing that boring job was {a blessing in disguise}: now she runs her own café.
+phr|the elephant in the room|das offensichtliche Tabuthema|3|Everyone talked politely about the weather, but his arrest was {the elephant in the room}.
+phr|a drop in the ocean|ein Tropfen auf den heissen Stein|2|Our donation is just {a drop in the ocean} compared with what is needed.
+phr|a vicious circle|ein Teufelskreis|2|No job without experience, no experience without a job: it's {a vicious circle}.
+phr|a white lie|eine Notlüge|1|I told her {a white lie} and said I loved the ugly jumper she had knitted.
+phr|the black sheep|das schwarze Schaf|1|Among a family of doctors and lawyers, Uncle Joe was always {the black sheep}.
+phr|a wild goose chase|ein aussichtsloses Unterfangen, vergebliche Suche|3|The false clue sent the detectives on {a wild goose chase} across Scotland.
+phr|a storm in a teacup|ein Sturm im Wasserglas|2|The argument about the seating plan was {a storm in a teacup}, forgotten by lunchtime.|AmE: a tempest in a teapot
+phr|the best of both worlds|die Vorteile von beidem|2|Living near the city but close to the forest gives us {the best of both worlds}.
+phr|a slap in the face|ein Schlag ins Gesicht|2|After twenty years of loyal service, being dismissed by email was {a slap in the face}.
+phr|a skeleton in the cupboard|eine Leiche im Keller|3|Journalists soon discovered that the minister had {a skeleton in the cupboard}.|AmE: in the closet
+phr|against all odds|entgegen allen Erwartungen, allen Widerständen zum Trotz|3|{Against all odds}, the tiny village team beat the national champions.
+phr|to sit on the fence|sich nicht festlegen, unentschlossen sein|3|You can't {sit on the fence} forever: are you for or against the plan?
+phr|to jump to conclusions|voreilige Schlüsse ziehen|2|Don't {jump to conclusions}! There may be an innocent explanation for the blood.|conclusion hier immer im Plural
+phr|to change your mind|seine Meinung ändern, es sich anders überlegen|1|She wanted to study law but {changed her mind} and became a chef.|nicht «change your meaning»
+phr|to make up your mind|sich entscheiden, sich entschliessen|1|Tea or coffee? {Make up your mind}: the waiter is waiting!
+phr|to bear in mind|bedenken, im Hinterkopf behalten|2|Please {bear in mind} that the last train leaves at eleven.
+phr|to speak your mind|offen seine Meinung sagen|2|She isn't afraid to {speak her mind}, even in front of the headmaster.
+phr|to slip your mind|entfallen, vergessen gehen|2|I'm so sorry I missed your birthday: it completely {slipped my mind}.
+phr|to have second thoughts|Bedenken bekommen, es sich anders überlegen|2|He has booked the parachute jump but is now {having second thoughts}.
+phr|to lose track of time|die Zeit vergessen|2|I was so absorbed in the novel that I {lost track of time}.
+phr|to keep sb posted|auf dem Laufenden halten|2|I don't have any news yet, but I'll {keep you posted}.
+phr|to lose your temper|die Beherrschung verlieren|2|Mr Hill rarely shouts, but yesterday he {lost his temper} with the noisy class.|lose [luːz], nicht «loose»
+phr|to get on sb's nerves|jemandem auf die Nerven gehen|1|That constant humming is really {getting on my nerves}, please stop!
+phr|to give sb a hand|jemandem helfen, zur Hand gehen|1|These boxes are heavy. Could you {give me a hand}?
+phr|to get out of hand|ausser Kontrolle geraten|2|The party {got out of hand} and the neighbours called the police.
+phr|inside out|in- und auswendig, durch und durch|3|She has driven a taxi for decades and knows London {inside out}.|auch: verkehrt herum (Kleidung)
+phr|to have a sweet tooth|gern Süsses essen, naschhaft sein|2|My aunt {has a sweet tooth} and can never resist a slice of cake.
+phr|to pull strings|seine Beziehungen spielen lassen|3|His father {pulled strings} to get him a job at the bank.
+phr|to keep a straight face|ernst bleiben|2|His trousers split during the speech and I couldn't {keep a straight face}.
+phr|put your foot in it|ins Fettnäpfchen treten|3|I really {put my foot in it} when I asked about her ex-husband.
+phr|stand on your own feet|auf eigenen Füssen stehen|2|At twenty-five, it's time you moved out and {stood on your own feet}.|auch: stand on your own two feet
+phr|to follow in sb's footsteps|in jemandes Fussstapfen treten|2|She {followed in her mother's footsteps} and became a vet.
+phr|to go with the flow|sich treiben lassen, mit dem Strom schwimmen|2|Don't plan every minute of the trip, just relax and {go with the flow}.
+phr|to go down the drain|den Bach runtergehen, für die Katz sein|3|The computer crashed and hours of work {went down the drain}.
+phr|to be fed up with|die Nase voll haben von, satthaben|1|I{'m fed up with} this rain: it hasn't stopped for two weeks!
+phr|to be up to sb|jemandes Entscheidung sein, abhängen von|1|We can eat in or go out: it{'s up to you}.
+phr|to be broke|pleite sein|1|I can't come to the cinema because I{'m broke} until payday.|broken = kaputt, broke = pleite
+phr|on the safe side|auf der sicheren Seite|2|The sky looks clear, but take an umbrella just to be {on the safe side}.
+phr|to be at a loss|ratlos sein|3|The doctors {were at a loss} to explain her sudden recovery.|at a loss for words = sprachlos
+phr|to be at stake|auf dem Spiel stehen|3|Drive slowly in this snow: our lives {are at stake}!|stake [steɪk] = Einsatz (beim Spiel)
+phr|in the long run|auf lange Sicht, langfristig|2|Good shoes are expensive, but {in the long run} they save you money.|Gegenteil: in the short run
+phr|in the nick of time|gerade noch rechtzeitig|3|The ambulance arrived {in the nick of time} and saved his life.
+phr|from scratch|von Grund auf, von null|2|Mum never buys cake mixes: she bakes everything {from scratch}.
+phr|in broad daylight|am helllichten Tag|3|The jeweller's was robbed {in broad daylight} while shoppers walked past.
+phr|at short notice|kurzfristig|3|The singer fell ill, and a replacement had to be found {at short notice}.
+phr|on second thoughts|bei näherer Überlegung, doch lieber|2|I'll have the soup. Actually, {on second thoughts}, I'd prefer a salad.|AmE: on second thought
+phr|to be better off|besser dran sein, bessergestellt sein|2|He treats you badly: you'd {be better off} without him.
+phr|to be in charge of|verantwortlich sein für, leiten|1|Who {is in charge of} the money for the class trip?
+phr|better late than never|besser spät als nie|1|The birthday card arrived a month after the party, but {better late than never}!
+phr|easier said than done|leichter gesagt als getan|1|Everyone tells me to relax before exams, but that's {easier said than done}.
+phr|so far, so good|bis jetzt alles gut|1|We've finished half of the climb without any problems: {so far, so good}.
+phr|to have a point|nicht unrecht haben, recht haben|2|You {have a point}: the tickets are cheaper if we book online.

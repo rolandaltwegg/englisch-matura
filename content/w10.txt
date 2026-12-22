@@ -1,0 +1,285 @@
+n|opinion|Meinung|1|In my {opinion}, schools should start an hour later.|in my opinion, nicht «after my opinion»
+n|viewpoint|Standpunkt, Sichtweise|2|Try to see the conflict from your opponent’s {viewpoint} before you judge him.
+n|stance|Haltung, Position|3|The party has taken a tough {stance} on immigration.|a stance on sth
+n|attitude|Einstellung, Haltung|1|Her {attitude} towards homework is that it simply wastes time.|attitude to/towards
+n|belief|Überzeugung, Glaube|1|It is a common {belief} that carrots improve your eyesight.|Nomen mit f, Verb: to believe
+n|conviction|Überzeugung|3|She spoke with such {conviction} that even her critics began to listen.|auch: Verurteilung (vor Gericht)
+n|controversy|Kontroverse, Streit|2|The new abortion law caused a heated {controversy} across the country.
+adj|controversial|umstritten, kontrovers|2|Animal testing is a {controversial} issue that divides public opinion.|Betonung: con-tro-VER-sial
+adj|debatable|umstritten, fraglich|3|Whether homework really improves results is highly {debatable}.
+n|debate|Debatte, Diskussion|1|The {debate} about nuclear power has been going on for decades.
+n|discussion|Diskussion, Besprechung|1|After a long {discussion}, the class voted to go to Rome.
+n|argument|Argument, Streit|1|The strongest {argument} against zoos is that wild animals need space.|auch: Streit (to have an argument)
+v|to argue that|argumentieren, die Ansicht vertreten|2|Many experts {argue that} sugar should be taxed like tobacco.|to argue with sb = mit jemandem streiten
+n|counter-argument|Gegenargument|2|A good essay also mentions the main {counter-argument} and then disproves it.
+n|claim|Behauptung|2|There is no evidence for the {claim} that vaccines cause autism.
+v|to claim|behaupten|1|The company {claims} that its cream makes you look ten years younger.|false friend: nicht «reklamieren» (= to complain)
+v|to maintain|behaupten, beteuern|3|Despite all the evidence, he still {maintains} that he is innocent.
+v|to assert|behaupten, geltend machen|3|The minister confidently {asserted} that crime was falling, but offered no figures.
+n|assertion|Behauptung|3|His bold {assertion} that money buys happiness was not backed up by facts.
+n|statement|Aussage, Erklärung|1|Do you agree with the {statement} “Money makes people selfish”?
+v|to state|erklären, darlegen|2|In your introduction, clearly {state} what your essay will be about.
+v|to agree with|zustimmen, einverstanden sein mit|1|I completely {agree with} you: the voting age should be sixteen.|nicht «I am agree»
+v|to disagree with|nicht einverstanden sein mit, widersprechen|1|I {disagree with} people who say that reading is old-fashioned.
+n|agreement|Einigung, Übereinstimmung|1|After five hours of talks, the two sides finally reached an {agreement}.
+n|disagreement|Meinungsverschiedenheit|2|There was serious {disagreement} between the parents about which school to choose.
+n|consensus|Konsens, Einigkeit|3|There is a broad {consensus} among scientists that humans are changing the climate.|Schreibung: -sensus, nicht -census
+n|compromise|Kompromiss|1|They found a {compromise}: he cooks and she washes the dishes.|Aussprache: KOM-pro-maiz
+v|to oppose|ablehnen, sich widersetzen|2|Local residents {oppose} the plan to build a motorway through the forest.|ohne Präposition; oder: be opposed to sth
+n|opponent|Gegner, Gegnerin|2|An {opponent} of the death penalty argued that courts make mistakes.
+n|supporter|Befürworter, Anhänger|1|As a {supporter} of the new law, she handed out leaflets in its favour.
+v|to be in favour of|befürworten, für etwas sein|1|Most students {are in favour of} abolishing school uniforms.
+v|to favour|bevorzugen, befürworten|2|Older voters tend to {favour} stricter rules, while the young want more freedom.
+v|to advocate|befürworten, eintreten für|3|Doctors {advocate} a ban on advertising junk food to children.|advocate sth, ohne «for»
+v|to object to|Einwände haben gegen, ablehnen|2|Many parents {object to} their children being filmed at school.|object to + -ing
+n|objection|Einwand|2|Her main {objection} to the plan was that it would cost too much.|objection to sth
+v|to support|unterstützen, befürworten|1|I fully {support} the idea of free public transport for students.
+v|to approve of|gutheissen, billigen|2|Her grandparents do not {approve of} couples living together before marriage.
+v|to concede|einräumen, zugeben|3|He {conceded} that his opponent had a point, but refused to change his mind.
+v|to admit|zugeben, eingestehen|1|I must {admit} that I was wrong about the new teacher.
+v|to acknowledge|anerkennen, einräumen|2|Even his fiercest critics {acknowledge} that the reform has created jobs.
+v|to deny|bestreiten, leugnen|2|Nobody can {deny} that smartphones have changed our lives.|deny + -ing: He denied stealing it.
+v|to contradict|widersprechen|2|The two witnesses {contradicted} each other on almost every detail.|ohne Präposition: contradict sb
+n|contradiction|Widerspruch|2|It is a {contradiction} to fight for the climate and fly every weekend.
+adj|contradictory|widersprüchlich|3|We received {contradictory} advice: one doctor recommended rest, the other exercise.
+v|to refute|widerlegen|3|She calmly {refuted} each of his arguments with solid scientific evidence.
+v|to justify|rechtfertigen|2|Nothing can {justify} violence against innocent people.
+n|justification|Rechtfertigung|2|There is no {justification} for paying women less than men.
+adj|justifiable|vertretbar, gerechtfertigt|3|Is it ever {justifiable} to lie in order to protect someone?
+v|to convince|überzeugen|1|His arguments failed to {convince} me, so I voted against the plan.|convince sb of sth
+adj|convincing|überzeugend|1|She gave such a {convincing} speech that everyone changed their minds.
+adj|persuasive|überzeugungsstark, überzeugend|3|Salespeople need to be {persuasive} enough to make you want things you don’t need.
+v|to persuade|überreden, überzeugen|2|My friends {persuaded} me to join the demonstration, although I was tired.|persuade sb to do sth
+adj|valid|stichhaltig, gültig|2|You have a {valid} point there, and I hadn’t thought of it before.
+adj|sound|fundiert, stichhaltig|3|The report is based on {sound} reasoning and reliable data.
+adj|flawed|fehlerhaft, mangelhaft|3|The study is seriously {flawed} because only twelve people took part.
+adj|well-founded|begründet, fundiert|3|Their fears proved {well-founded} when the bridge collapsed a year later.
+adj|questionable|fragwürdig, zweifelhaft|2|It is {questionable} whether such a short campaign will have any effect.
+adj|biased|voreingenommen, parteiisch|2|The report is {biased}, as it was paid for by the oil industry.|biased against/towards
+adj|objective|objektiv, sachlich|1|Journalists should remain {objective} and keep their personal feelings out of their reports.
+adj|subjective|subjektiv|2|Beauty is {subjective}: what I find ugly may delight you.
+adj|one-sided|einseitig|2|The article is {one-sided} because it never mentions the disadvantages.
+adj|balanced|ausgewogen|2|A {balanced} essay looks at both sides before reaching a conclusion.
+n|advantage|Vorteil|1|One {advantage} of living in a city is the excellent public transport.
+n|disadvantage|Nachteil|1|The main {disadvantage} of electric cars is their high price.
+n|benefit|Nutzen, Vorteil|2|The greatest {benefit} of regular exercise is better health in old age.
+n|drawback|Nachteil, Schattenseite|2|The flat is lovely; its only {drawback} is the noise from the street.
+n|downside|Kehrseite, Nachteil|2|The {downside} of being famous is that you lose your privacy.
+phr|pros and cons|Vor- und Nachteile, Für und Wider|1|We listed the {pros and cons} of moving abroad before making a decision.
+v|to weigh up|abwägen|2|You should {weigh up} the risks and benefits before you sign the contract.
+v|to outweigh|überwiegen, schwerer wiegen als|3|In my view, the advantages of the scheme clearly {outweigh} the disadvantages.
+v|to take into account|berücksichtigen|2|We must also {take into account} that not every family can afford a laptop.
+v|to consider|bedenken, in Betracht ziehen|1|Before you quit school, {consider} what jobs you could get without a diploma.|consider + -ing: consider moving
+n|consideration|Überlegung, Erwägung|2|After careful {consideration}, she turned the job offer down.
+adj|crucial|entscheidend|2|Clean water is {crucial} for the survival of the refugees.|crucial to/for
+adj|vital|unerlässlich, lebenswichtig|2|It is {vital} that every citizen has access to reliable information.
+adj|essential|wesentlich, unverzichtbar|2|A good dictionary is {essential} if you want to translate literature.
+adj|significant|bedeutend, erheblich|2|There has been a {significant} rise in prices since last year.
+adj|relevant|relevant, sachdienlich|2|Please stick to facts that are {relevant} to the question.
+adj|irrelevant|belanglos, unerheblich|2|Her age is {irrelevant}; what counts is whether she can do the job.
+adj|plausible|einleuchtend, plausibel|3|His excuse sounded {plausible}, but the train had not been late that day.
+n|topic|Thema|1|Choose a {topic} for your presentation that really interests you.
+n|issue|Problem, Frage, Thema|1|Homelessness is a serious {issue} in many large cities.
+n|matter|Angelegenheit, Sache|2|This is a private {matter} that should be settled within the family.
+n|aspect|Aspekt, Gesichtspunkt|1|Money is only one {aspect} of the problem; time is another.
+n|factor|Faktor|1|Stress is a major {factor} in many illnesses.
+n|cause|Ursache|1|The police are still investigating the {cause} of the fire.|cause of sth, aber reason for sth
+n|reason|Grund|1|The main {reason} for his success is that he never gives up.|reason for, nicht «reason of»
+n|consequence|Folge, Konsequenz|1|One {consequence} of the drought was a sharp rise in food prices.
+n|impact|Auswirkung, Einfluss|2|Social media have had a huge {impact} on the way we communicate.|impact on sth
+n|implication|Auswirkung, Folge|3|One {implication} of this decision is that thousands of workers will lose their jobs.
+v|to result in|führen zu, zur Folge haben|2|Careless driving can {result in} serious accidents.|result in = führen zu; result from = folgen aus
+v|to result from|sich ergeben aus, herrühren von|2|Many health problems {result from} a lack of sleep.
+v|to lead to|führen zu|1|Cutting down the rainforest will {lead to} the loss of many species.|lead to + Nomen/-ing
+v|to contribute to|beitragen zu|2|Every flight we take {contributes to} global warming.
+v|to stem from|zurückzuführen sein auf, herrühren von|3|His fear of water {stems from} an accident he had as a child.
+v|to be due to|zurückzuführen sein auf|2|The delay {was due to} heavy snow on the runway.
+v|to attribute to|zuschreiben, zurückführen auf|3|The rise in obesity can be {attributed to} fast food and lack of exercise.|oft im Passiv
+v|to trigger|auslösen|2|The arrest of the student leader {triggered} protests all over the country.
+v|to affect|beeinflussen, betreffen|2|Lack of sleep {affects} your ability to concentrate.|affect = Verb, effect = Nomen
+n|effect|Wirkung, Auswirkung|1|The medicine had no {effect}: his headache was as bad as before.|effect on sth
+v|to influence|beeinflussen|1|Advertising {influences} what we buy far more than we think.|ohne Präposition; Nomen: influence on
+adv|however|jedoch, allerdings|1|The hotel was cheap; {however}, the service was terrible.|zwischen Kommas, kein Ersatz für but
+adv|nevertheless|trotzdem, dennoch|2|It rained all weekend. {Nevertheless}, we enjoyed our camping trip.
+adv|nonetheless|dennoch, nichtsdestotrotz|3|The task was extremely difficult; {nonetheless}, she completed it in time.
+phr|in spite of|trotz|1|{In spite of} his injury, he played until the end of the match.|vor Nomen/-ing, nie vor ganzem Satz
+phr|despite|trotz|2|{Despite} the high price, the tickets sold out within an hour.|nie «despite of»
+adv|although|obwohl|1|{Although} she had studied hard, she failed the exam.
+phr|even though|obwohl, auch wenn|1|He went to work {even though} he had a high fever.
+phr|whereas|während, wohingegen|2|My brother loves big parties, {whereas} I prefer quiet evenings at home.
+phr|on the one hand|einerseits|1|{On the one hand}, working from home saves time; on the other, it can be lonely.
+phr|on the other hand|andererseits|1|The job is badly paid. {On the other hand}, it offers plenty of free time.
+phr|on the contrary|im Gegenteil|2|I’m not angry with you. {On the contrary}, I am very grateful.|widerspricht dem Vorherigen; nicht = on the other hand
+phr|by contrast|dagegen, im Gegensatz dazu|2|The north is cool and wet; the south, {by contrast}, is hot and dry.
+phr|in contrast to|im Gegensatz zu|2|{In contrast to} her talkative sister, Mia hardly says a word.
+phr|instead of|anstatt, anstelle von|1|You could take the train {instead of} flying to Berlin.|instead of + -ing
+adv|moreover|zudem, überdies|2|The plan is too expensive; {moreover}, it would harm the environment.
+adv|furthermore|ausserdem, des Weiteren|2|Cycling keeps you fit. {Furthermore}, it costs almost nothing.
+phr|in addition|zusätzlich, ausserdem|1|The course is free. {In addition}, all students receive a textbook.|in addition to + Nomen/-ing
+adv|besides|ausserdem, abgesehen davon|2|I don’t feel like going out; {besides}, I have no money left.|beside = neben; besides = ausserdem
+phr|what is more|überdies, darüber hinaus|2|The flat is bright and spacious; {what is more}, it is surprisingly cheap.
+phr|as well as|sowie, und auch|1|The school offers sports {as well as} music and drama lessons.
+adv|similarly|ebenso, in ähnlicher Weise|2|Children need rules. {Similarly}, a society cannot function without laws.
+adv|likewise|ebenso, gleichermassen|3|The bus drivers went on strike, and the train drivers did {likewise}.
+adv|therefore|deshalb, daher|1|The evidence was weak, and {therefore} the judge set him free.
+adv|consequently|folglich, infolgedessen|2|He never revised and {consequently} failed all his exams.|false friend: nicht «konsequent» (= consistently)
+adv|thus|somit, daher|2|The factory closed, {thus} leaving hundreds of people without work.
+adv|hence|daher, folglich|3|Demand has risen while supply has fallen; {hence} the higher prices.
+phr|as a result|infolgedessen, folglich|1|The river flooded the town. {As a result}, hundreds of people lost their homes.
+phr|because of|wegen|1|The match was cancelled {because of} the bad weather.
+phr|owing to|aufgrund, wegen|3|{Owing to} a technical fault, the 8.15 train will not run today.
+phr|on account of|wegen, aufgrund|3|She gave up her dancing career {on account of} a knee injury.
+phr|thanks to|dank|1|{Thanks to} modern medicine, people now live much longer.
+phr|so that|damit, sodass|1|Speak louder {so that} everyone at the back can hear you.
+phr|in order to|um zu|1|She moved to London {in order to} improve her English.
+phr|provided that|sofern, unter der Bedingung|2|You can borrow my car {provided that} you fill up the tank.
+phr|as long as|solange|1|I don’t mind noise {as long as} it stops before midnight.
+phr|unless|ausser wenn, es sei denn|2|We will miss the train {unless} we leave right now.|unless = if not, also ohne weitere Verneinung
+phr|in case|falls, für den Fall|2|Take an umbrella {in case} it rains this afternoon.
+phr|given that|wenn man bedenkt, angesichts der Tatsache|3|{Given that} he had never acted before, his performance was remarkable.
+phr|for example|zum Beispiel|1|Some animals, {for example} bats and owls, are active at night.
+phr|for instance|zum Beispiel|2|Many jobs are at risk; cashiers, {for instance}, are being replaced by machines.
+phr|such as|wie zum Beispiel, wie etwa|1|Green vegetables {such as} spinach and broccoli are rich in vitamins.
+adv|namely|nämlich, und zwar|3|One question remains unanswered, {namely} who is going to pay for all this.|nur zum Präzisieren, nicht als Begründung
+phr|in particular|insbesondere, besonders|2|I enjoy outdoor sports, and climbing {in particular}.
+phr|to a certain extent|bis zu einem gewissen Grad|2|I agree with you {to a certain extent}, but I still have doubts.
+phr|to some degree|in gewissem Masse|3|Everyone is influenced {to some degree} by the way they were raised.
+adv|partly|teilweise, zum Teil|1|The accident was {partly} my fault, since I was driving too fast.
+adv|largely|weitgehend, grösstenteils|2|The region is {largely} rural, with only two small towns.
+adv|mainly|hauptsächlich|1|The audience consisted {mainly} of teenagers, with just a few parents.
+phr|by and large|im Grossen und Ganzen|3|There were a few complaints, but {by and large} the concert was a success.
+phr|on the whole|im Grossen und Ganzen, insgesamt|2|{On the whole}, the holiday was a success, although one day was rainy.
+phr|in general|im Allgemeinen, generell|1|{In general}, women live longer than men.
+phr|generally speaking|allgemein gesprochen, im Allgemeinen|2|{Generally speaking}, the more you practise, the better you become.
+phr|as a rule|in der Regel|2|{As a rule}, shops in small Swiss villages are closed on Sundays.
+adv|presumably|vermutlich|3|The lights are off, so {presumably} they have already gone to bed.
+adv|apparently|anscheinend, offenbar|2|{Apparently}, the couple next door have won the lottery; everyone is talking about it.
+adv|supposedly|angeblich|3|This {supposedly} waterproof jacket let the rain in after five minutes.
+adv|allegedly|angeblich, mutmasslich|3|The politician {allegedly} accepted bribes, but nothing has been proved yet.|bei unbewiesenen Vorwürfen
+adv|arguably|wohl, möglicherweise|3|Shakespeare is {arguably} the greatest writer in the English language.|vorsichtige These: «man kann behaupten»
+adv|undoubtedly|zweifellos|2|With three gold medals, she is {undoubtedly} our best athlete.|undoubtEDLY, nicht «undoubtably»
+phr|without a doubt|ohne Zweifel|1|This is {without a doubt} the best pizza I have ever eaten.
+adv|admittedly|zugegebenermassen, zugegeben|3|{Admittedly}, the film is far too long, but the acting is superb.
+adv|obviously|offensichtlich, selbstverständlich|1|She was {obviously} upset, because her eyes were red from crying.
+adv|clearly|eindeutig, klar|1|The figures {clearly} show that the measures have worked.
+adv|particularly|besonders, insbesondere|1|Online fraud is a danger, {particularly} for elderly people.
+adv|especially|besonders, vor allem|1|I love the Alps, {especially} in winter when everything is white.
+adv|considerably|erheblich, beträchtlich|2|House prices have risen {considerably}, by almost a third in five years.
+adv|slightly|leicht, geringfügig|2|Unemployment has fallen only {slightly}, from 5.1 to 5.0 per cent.
+adv|fairly|ziemlich, recht|1|The test was {fairly} easy, although one question was tricky.
+adv|entirely|völlig, ganz|2|I am not {entirely} sure that this is the right decision.
+adv|virtually|praktisch, so gut wie|3|It is {virtually} impossible to find a cheap flat in Zurich.|auch: virtuell
+adv|merely|lediglich, nur|3|I’m not blaming you; I’m {merely} asking what happened.
+adv|frankly|offen gesagt, ehrlich gesagt|2|{Frankly}, I don’t care what my neighbours think of me.
+phr|to be honest|ehrlich gesagt|1|{To be honest}, I didn’t like the present, but I thanked her anyway.
+phr|in my view|meiner Ansicht nach|1|{In my view}, animals should not be kept in cages.
+phr|from my point of view|aus meiner Sicht|2|{From my point of view} as a cyclist, this road is extremely dangerous.
+phr|as far as I’m concerned|von mir aus, was mich betrifft|2|{As far as I’m concerned}, you can come home whenever you like.
+phr|as far as I know|soweit ich weiss|1|{As far as I know}, the museum is closed on Mondays, but please check.
+phr|I would argue that|ich würde behaupten|3|{I would argue that} failure teaches us more than success.
+phr|it goes without saying that|es versteht sich von selbst|3|{It goes without saying that} drivers must not drink alcohol.
+phr|it is worth noting that|es ist erwähnenswert|3|{It is worth noting that} the study was carried out before the pandemic.
+phr|there is no doubt that|es besteht kein Zweifel|2|{There is no doubt that} smoking damages your health.
+phr|it is often said that|es wird oft gesagt|1|{It is often said that} travel broadens the mind.
+phr|I couldn’t agree more|ich bin ganz deiner Meinung|2|“We need more trees in this city.” “{I couldn’t agree more}!”|Starke Zustimmung, trotz «couldn’t»
+phr|to have a point|nicht ganz unrecht haben|2|You {have a point}: the cheaper phone does have a better camera.
+phr|that’s beside the point|darum geht es nicht|3|Yes, he’s charming, but {that’s beside the point}: he can’t do the job.
+phr|to see eye to eye|einer Meinung sein|3|My father and I don’t {see eye to eye} on politics, so we avoid it.
+phr|to agree to disagree|die Meinungsverschiedenheit stehen lassen|3|We argued for hours and finally {agreed to disagree}.
+phr|to change your mind|seine Meinung ändern|1|I was going to order fish, but then I {changed my mind} and had pasta.
+phr|to make up your mind|sich entscheiden|2|{Make up your mind}: do you want to stay or leave?
+phr|to draw a conclusion|einen Schluss ziehen|2|It is too early to {draw a conclusion} from such a small survey.
+phr|to jump to conclusions|voreilige Schlüsse ziehen|2|Don’t {jump to conclusions}; there may be a good reason why he’s late.
+phr|to raise a question|eine Frage aufwerfen|2|The scandal {raises a question} that nobody in the government wants to answer.
+phr|to express an opinion|eine Meinung äussern|1|In a democracy, everyone is free to {express an opinion} without fear.|nicht «say an opinion»
+phr|to hold a view|eine Ansicht vertreten|3|Few people still {hold the view} that women belong in the kitchen.
+phr|to put forward an argument|ein Argument vorbringen|3|He {put forward an argument} that none of us had considered before.
+phr|to take sides|Partei ergreifen|2|When my parents quarrel, I refuse to {take sides}.
+phr|to play devil’s advocate|den Advocatus Diaboli spielen|3|Let me {play devil’s advocate} for a moment and defend the opposite position.
+phr|to come to the conclusion|zum Schluss kommen|2|After three interviews, we {came to the conclusion} that nobody was suitable.
+phr|first of all|zuallererst, zunächst|1|{First of all}, I would like to thank you all for coming tonight.
+phr|to begin with|zunächst, als Erstes|2|There are several problems. {To begin with}, we don’t have enough money.
+phr|last but not least|nicht zuletzt|1|{Last but not least}, let me thank my parents, who paid for everything.
+adv|firstly|erstens|1|I am against the plan: {firstly}, it is expensive; secondly, it is dangerous.
+adv|finally|schliesslich, zum Schluss|1|Mix the eggs and sugar, add the flour and, {finally}, stir in the chocolate.
+phr|in conclusion|abschliessend, zum Schluss|1|{In conclusion}, I believe that the benefits are greater than the risks.
+phr|to sum up|zusammenfassend, kurz gesagt|1|{To sum up}, all three studies show that sport improves concentration.
+phr|all things considered|alles in allem|3|{All things considered}, it was a successful year, despite the difficult start.
+phr|in other words|mit anderen Worten|1|He was asked to leave; {in other words}, he was fired.
+phr|that is to say|das heisst|3|The exam is in a fortnight, {that is to say}, two weeks from today.
+phr|in short|kurz gesagt|2|The food was cold, the room dirty and the staff rude; {in short}, a disaster.
+phr|with regard to|in Bezug auf, hinsichtlich|2|I am writing {with regard to} your advertisement for a summer job.|with regard to, ohne -s
+phr|in terms of|in Bezug auf, was … betrifft|2|{In terms of} price, the train cannot compete with the bus.
+phr|regarding|bezüglich, betreffend|2|The police have received several calls {regarding} the missing girl.
+phr|regardless of|ungeachtet, unabhängig von|3|Everyone must be treated equally, {regardless of} their skin colour or religion.
+phr|apart from|abgesehen von, ausser|2|{Apart from} a few spelling mistakes, your essay is excellent.
+phr|except for|ausser, mit Ausnahme von|1|Everyone passed the exam {except for} Tim, who had been ill for weeks.
+phr|rather than|anstatt, lieber als|2|We should repair old phones {rather than} throw them away.
+phr|as opposed to|im Gegensatz zu, anstelle von|3|These are established facts, {as opposed to} rumours or guesses.
+phr|compared with|verglichen mit, im Vergleich zu|1|{Compared with} London, Zurich is a rather small city.|auch: compared to
+phr|at first sight|auf den ersten Blick|2|{At first sight}, the offer looks attractive, but there are hidden costs.
+phr|in the long run|auf lange Sicht|2|Good shoes are expensive but save you money {in the long run}.
+phr|in theory|theoretisch, in der Theorie|1|{In theory}, everyone has equal chances; in practice, money still matters.
+phr|in practice|in der Praxis|2|The idea sounds wonderful, but {in practice} it would never work.
+phr|in reality|in Wirklichkeit|1|He pretends to be rich, but {in reality} he is deeply in debt.
+phr|as a matter of fact|tatsächlich, um genau zu sein|2|No, I’m not Irish. {As a matter of fact}, I was born in Wales.
+phr|after all|schliesslich, immerhin|2|Don’t be so strict with him; {after all}, he is only four.
+phr|at least|wenigstens, mindestens|1|The room is tiny, but {at least} it’s clean and cheap.
+phr|in any case|auf jeden Fall, ohnehin|2|It may rain, but we’ll go {in any case}, as we’ve already paid.
+phr|above all|vor allem|2|A good nurse must be skilled, reliable and, {above all}, patient.
+phr|let alone|geschweige denn|3|He can’t boil an egg, {let alone} cook a three-course meal.
+phr|for the sake of|um … willen, zuliebe|3|They stayed together {for the sake of} the children.
+phr|by means of|mittels, durch|3|The prisoners communicated {by means of} secret signs.|false friend: means = Mittel, nicht Meinung
+phr|according to|laut, gemäss|1|{According to} the weather forecast, it will snow tomorrow.|nicht «according to me» (= in my opinion)
+phr|in the light of|angesichts, im Licht von|3|{In the light of} new evidence, the court reopened the case.
+n|evidence|Beweise, Belege|2|Scientists have found {evidence} that the planet once had water.|unzählbar: a piece of evidence
+n|proof|Beweis|2|You accuse me of stealing, but do you have any {proof}?
+v|to prove|beweisen|1|You can’t {prove} that I broke the window, because nobody saw it.
+v|to demonstrate|zeigen, beweisen|2|The experiment {demonstrates} that plants grow faster with more light.
+v|to indicate|darauf hinweisen, anzeigen|2|Recent surveys {indicate} that young people drink less alcohol than their parents did.
+v|to suggest|nahelegen, darauf hindeuten|2|The latest findings {suggest} that coffee may protect the heart.|auch: vorschlagen (suggest + -ing)
+v|to assume|annehmen, vermuten|2|I {assumed} he was French because of his accent, but he’s Belgian.|assume that …; Nomen: assumption
+n|assumption|Annahme, Vermutung|2|Their plan rests on the {assumption} that prices will keep falling.
+v|to presume|vermuten, annehmen|3|You must be Dr Livingstone, I {presume}?
+v|to conclude|folgern, schliessen|2|From the open window, the police {concluded} that the thief had climbed out.
+n|conclusion|Schlussfolgerung, Schluss|1|The jury reached the {conclusion} that he was guilty.
+v|to doubt|bezweifeln|1|I {doubt} that he will come; he hates parties.|stummes b
+n|doubt|Zweifel|1|She had no {doubt} that she had made the right choice.
+adj|doubtful|zweifelhaft, fraglich|2|With a broken leg, it is {doubtful} whether he can play on Saturday.
+v|to question|infrage stellen, bezweifeln|2|Few people dared to {question} the king’s decisions.
+v|to challenge|infrage stellen, anfechten|2|Galileo {challenged} the belief that the sun moves around the earth.
+v|to dismiss|abtun, verwerfen|3|The minister {dismissed} the criticism as complete nonsense.|auch: jemanden entlassen
+v|to disregard|missachten, ausser Acht lassen|3|He {disregarded} his doctor’s advice and went on smoking.
+v|to overestimate|überschätzen|2|Teenagers often {overestimate} their driving skills, which leads to accidents.
+v|to underestimate|unterschätzen|2|Never {underestimate} the sea: even strong swimmers drown.
+v|to generalise|verallgemeinern|2|You cannot {generalise} about all teenagers after meeting only two of them.
+n|generalisation|Verallgemeinerung|3|“All men love football” is a silly {generalisation}.
+v|to oversimplify|zu stark vereinfachen|3|To blame everything on the internet is to {oversimplify} a complex problem.
+v|to exaggerate|übertreiben|2|Don’t {exaggerate}: you waited ten minutes, not two hours!|Schreibung: ein x, zwei g, ein r
+v|to clarify|klären, verdeutlichen|2|Could you {clarify} what you mean by “soon”?
+v|to define|definieren, bestimmen|1|Before we discuss freedom, we should {define} the term.
+n|definition|Definition, Begriffsbestimmung|1|There is no generally accepted {definition} of happiness.
+v|to distinguish|unterscheiden|2|Small children cannot always {distinguish} between dreams and reality.|distinguish between A and B
+n|distinction|Unterscheidung, Unterschied|3|We must make a clear {distinction} between criticism and insult.
+v|to compare|vergleichen|1|It isn’t fair to {compare} her with her older sister all the time.
+n|comparison|Vergleich|2|By {comparison}, my own problems seem quite small.
+v|to differ from|sich unterscheiden von|2|British English {differs from} American English in spelling and vocabulary.
+n|similarity|Ähnlichkeit|1|The most striking {similarity} between the twins is their laugh.
+v|to point out|darauf hinweisen, hervorheben|2|I’d like to {point out} that smoking is not allowed in this building.
+v|to stress|betonen, unterstreichen|2|The doctor {stressed} that the patient needed absolute rest.
+v|to mention|erwähnen|1|You never {mentioned} that you had a twin brother!|ohne Präposition: mention sth
+v|to refer to|sich beziehen auf, verweisen auf|2|The number in brackets {refers to} the page in the textbook.
+v|to elaborate on|näher ausführen|3|That sounds interesting. Could you {elaborate on} your idea a little?
+v|to propose|vorschlagen|2|I {propose} that we take a break and continue the discussion after lunch.
+n|proposal|Vorschlag|2|The council rejected the {proposal} to close the public swimming pool.
+n|suggestion|Vorschlag, Anregung|1|Has anyone got a {suggestion} for our next class trip?
+v|to recommend|empfehlen|1|I can {recommend} the vegetable curry; it’s delicious.|recommend + -ing, nicht «recommend you sth»
+v|to interrupt|unterbrechen|1|Please don’t {interrupt} me; let me finish my sentence.
+n|approach|Ansatz, Herangehensweise|2|Punishment has failed, so we need a completely different {approach}.|approach to sth
+n|solution|Lösung|1|Building more roads is not a {solution} to the traffic problem.|solution to, nicht «of»
+n|dilemma|Dilemma, Zwickmühle|2|She faced a {dilemma}: tell the truth or protect her friend.
+n|principle|Grundsatz, Prinzip|2|He refuses to eat meat as a matter of {principle}.|principal = Schulleiter, hauptsächlich
+adj|reasonable|vernünftig, angemessen|2|Two weeks is a {reasonable} amount of time to finish the project.
+n|misconception|Irrglaube, falsche Vorstellung|3|It is a popular {misconception} that bats are blind.
+v|to reject|ablehnen, zurückweisen|2|The voters {rejected} the new tax by a large majority.
+phr|to put it simply|einfach gesagt|2|{To put it simply}, we are spending more money than we earn.

@@ -1,0 +1,285 @@
+n|government|Regierung|1|The {government} has promised to lower taxes before the next election.|Aussprache: das erste n hört man kaum
+n|citizen|Bürger, Staatsbürger|1|Every {citizen} over eighteen has the right to vote.|
+n|citizenship|Staatsbürgerschaft|2|After living in Bern for ten years, she applied for Swiss {citizenship}.|
+n|election|Wahl|1|The Labour Party won the {election} by a huge majority.|politische Wahl; «Auswahl» = choice
+n|voter|Wähler|1|Many young {voters} stayed at home on polling day.|
+n|ballot|Stimmzettel, geheime Abstimmung|3|She folded her {ballot} and dropped it into the box.|
+n|polling station|Wahllokal|3|The {polling station} in the village school closes at ten o'clock tonight.|
+n|turnout|Wahlbeteiligung|3|{Turnout} was low, with only forty per cent of people casting a vote.|
+n|referendum|Volksabstimmung|2|In the 2016 {referendum}, Britain decided to leave the European Union.|
+n|constituency|Wahlkreis|3|The MP returned to her {constituency} to talk to local people.|
+n|candidate|Kandidat|1|Three {candidates} are standing for the post of mayor.|
+n|opposition|Opposition, Widerstand|2|The leader of the {opposition} accused the Prime Minister of lying.|
+n|coalition|Koalition|2|As no party had a majority, two of them formed a {coalition}.|
+n|majority|Mehrheit|1|The {majority} of the population supports the new law.|Gegenteil: minority
+n|minority|Minderheit|2|The country protects the language rights of its Hungarian {minority}.|
+n|politician|Politiker|1|The {politician} shook hands with voters outside the supermarket.|«Politiker», nicht «politic»
+n|policy|Politik (in einem Bereich), Richtlinie|2|The government's housing {policy} has failed to help young families.|policy = Massnahmen; politics = Politik allgemein
+n|politics|Politik|1|My grandparents argue about {politics} whenever there is an election.|Verb im Singular: politics is ...
+n|Member of Parliament|Parlamentsabgeordneter|2|She wrote to her local {Member of Parliament} about the hospital closure.|Abkürzung: MP
+n|House of Commons|Unterhaus|2|The bill was passed by the {House of Commons} but rejected by the Lords.|
+n|House of Lords|Oberhaus|2|Members of the {House of Lords} are not elected by the people.|
+n|cabinet|Kabinett|2|The Prime Minister dismissed two ministers from her {cabinet}.|
+n|bill|Gesetzesentwurf|2|Parliament will vote on the education {bill} next Tuesday.|bill = Entwurf, act = verabschiedetes Gesetz
+n|legislation|Gesetzgebung, Gesetze|3|New {legislation} makes it illegal to use a phone while driving.|unzählbar
+n|constitution|Verfassung|2|Freedom of religion is guaranteed by the {constitution}.|
+n|monarchy|Monarchie|2|Some Britons want to abolish the {monarchy} and elect a president.|
+n|republic|Republik|1|Ireland became a {republic} and no longer recognised the British king.|
+n|dictatorship|Diktatur|2|Under the {dictatorship}, critical journalists were thrown into prison.|
+n|democracy|Demokratie|1|In a {democracy}, the people can vote their leaders out of office.|
+n|sovereignty|Souveränität, staatliche Unabhängigkeit|3|Campaigners feared the treaty would weaken the nation's {sovereignty}.|Aussprache: «sovrinti», das g ist stumm
+n|devolution|Übertragung von Befugnissen, Dezentralisierung|3|Since {devolution}, Scotland has made its own decisions about schools.|
+n|civil servant|Beamter, Staatsangestellter|2|As a {civil servant}, he works for whichever party is in power.|
+n|mayor|Bürgermeister|1|The {mayor} of London opened the new town square.|
+n|council|Rat, Gemeindebehörde|2|The local {council} is responsible for collecting the rubbish.|council = Rat; counsel = Rechtsbeistand
+n|authorities|Behörden|2|The {authorities} evacuated the building after a bomb threat.|in dieser Bedeutung im Plural
+n|bureaucracy|Bürokratie|2|Endless {bureaucracy} means that a simple permit takes six months.|
+n|welfare state|Sozialstaat|3|The {welfare state} supports people who are ill or out of work.|
+n|taxpayer|Steuerzahler|2|The banks were rescued with billions of pounds of {taxpayers'} money.|
+n|public spending|Staatsausgaben|3|Cuts in {public spending} have forced libraries to close.|
+n|austerity|Sparpolitik, Sparmassnahmen|3|Years of {austerity} left hospitals without enough nurses.|
+n|manifesto|Wahlprogramm, Manifest|3|The party promised free school meals in its election {manifesto}.|
+n|campaign|Kampagne, Wahlkampf|1|She led a national {campaign} against knife crime.|
+n|speech|Rede|1|The president gave a moving {speech} to the nation.|give / make a speech, nicht «hold»
+n|debate|Debatte|1|The televised {debate} between the two party leaders was heated.|
+n|scandal|Skandal|1|The minister resigned after a {scandal} over secret payments.|
+n|corruption|Korruption|2|Several officials were arrested for {corruption} after taking bribes.|
+n|bribe|Bestechungsgeld|2|The police officer refused to accept a {bribe} of five hundred pounds.|
+v|to bribe|bestechen|2|He tried to {bribe} the border guard with cigarettes and cash.|
+v|to vote|abstimmen, wählen|1|Two thirds of the members {voted} against the proposal.|vote for / against / on
+v|to elect|wählen|1|In 1979 Britain {elected} its first female Prime Minister.|elect = in ein Amt; choose = auswählen
+v|to govern|regieren|2|The party has {governed} the country for almost twenty years.|
+v|to rule|herrschen|1|Queen Victoria {ruled} for more than sixty years.|
+v|to resign|zurücktreten, kündigen|2|After losing the vote, the Prime Minister {resigned} the next morning.|resign from a post
+v|to appoint|ernennen|2|The President {appointed} a young lawyer as Minister of Justice.|
+v|to overthrow|stürzen (eine Regierung)|3|In 1917 Russian revolutionaries {overthrew} the government.|overthrow – overthrew – overthrown
+v|to abolish|abschaffen|2|Britain {abolished} the death penalty for murder in the 1960s.|
+v|to implement|umsetzen, einführen|3|The reform was approved in May but has never been {implemented}.|
+v|to enforce|durchsetzen (Gesetz)|3|A law is useless if the police cannot {enforce} it.|
+v|to amend|abändern (Gesetz)|3|Parliament {amended} the law to include online crime.|
+v|to legalise|legalisieren|2|Many countries have {legalised} same-sex marriage in recent years.|
+v|to ban|verbieten|1|Smoking has been {banned} in all restaurants and pubs.|
+v|to restrict|einschränken|2|The new law {restricts} the sale of alcohol to people over eighteen.|
+v|to nationalise|verstaatlichen|3|After the war, the government {nationalised} the railways and the coal mines.|
+v|to privatise|privatisieren|3|Critics say train fares rose after the state railway was {privatised}.|
+v|to negotiate|verhandeln|2|The two governments are {negotiating} a new trade agreement.|
+v|to represent|vertreten|2|She was chosen to {represent} her country at the United Nations.|
+v|to impose|verhängen, auferlegen|3|The military government {imposed} a curfew from nine at night.|impose sth on sb
+v|to reform|reformieren|2|The minister wants to {reform} the outdated prison system.|
+v|to centralise|zentralisieren|3|The regions protested when the president {centralised} power in the capital.|
+adj|democratic|demokratisch|1|The first {democratic} elections were held after the fall of the dictator.|
+adj|political|politisch|1|The two friends hold very different {political} views on taxation.|
+adj|conservative|konservativ|2|Older voters in rural areas tend to be more {conservative}.|
+adj|left-wing|links (politisch)|2|The {left-wing} party wants higher taxes for the rich.|
+adj|right-wing|rechts (politisch)|2|The {right-wing} newspaper demands stricter border controls.|
+adj|corrupt|korrupt|2|The {corrupt} mayor used public money to build himself a villa.|
+adj|influential|einflussreich|2|The {influential} banker has the ear of several ministers.|
+adj|powerful|mächtig|1|The United States is one of the most {powerful} nations in the world.|
+adj|federal|Bundes-, föderalistisch|2|Switzerland is a {federal} state made up of twenty-six cantons.|
+adj|local|örtlich, lokal|1|Residents complained to the {local} authorities about the broken street lights.|nicht Nomen «das Lokal» (= pub, restaurant)
+adj|totalitarian|totalitär|3|In a {totalitarian} state, the government controls every part of people's lives.|
+adj|bipartisan|parteiübergreifend|3|The {bipartisan} bill was supported by both Democrats and Republicans.|
+phr|to run for office|für ein Amt kandidieren|2|She decided to {run for office} because no woman had ever been mayor.|britisch auch: stand for
+phr|to come to power|an die Macht kommen|2|Hitler {came to power} in Germany in 1933.|
+phr|to pass a law|ein Gesetz verabschieden|2|Parliament has {passed a law} banning plastic bags.|
+phr|to cast a vote|seine Stimme abgeben|3|Millions of citizens queued for hours to {cast a vote}.|
+phr|to call an election|Wahlen ausrufen, Neuwahlen ansetzen|3|The Prime Minister surprised everyone and {called an election} for July.|
+phr|to hold a referendum|eine Volksabstimmung durchführen|2|Scotland {held a referendum} on independence in 2014.|
+phr|freedom of speech|Meinungsfreiheit, Redefreiheit|2|Banning critical blogs is an attack on {freedom of speech}.|
+phr|separation of powers|Gewaltenteilung|3|Because of the {separation of powers}, ministers cannot tell judges what to decide.|
+phr|to step down|zurücktreten|2|After ten years as party leader, he {stepped down} for health reasons.|
+phr|to take office|ein Amt antreten|3|The new president will {take office} in January.|
+phr|checks and balances|gegenseitige Machtkontrolle|3|A system of {checks and balances} stops the president becoming too powerful.|
+n|crime|Verbrechen, Kriminalität|1|Stealing a car is a serious {crime}.|Kriminalität allgemein: ohne Artikel
+n|criminal|Verbrecher, Krimineller|1|The {criminal} was caught while trying to leave the country.|
+n|offence|Straftat, Delikt|2|Driving without insurance is an {offence} and can cost you your licence.|US: offense
+n|offender|Straftäter|2|Young {offenders} often do community work instead of going to prison.|
+n|victim|Opfer|1|The {victim} of the attack was taken to hospital.|Opfergabe = sacrifice
+n|witness|Zeuge|2|A {witness} told the police that she had seen two masked men.|
+n|suspect|Verdächtiger|2|The police have arrested a {suspect} in connection with the murder.|Nomen: Betonung auf der ersten Silbe
+n|burglar|Einbrecher|1|The {burglar} climbed in through the kitchen window while we were asleep.|
+n|burglary|Einbruch|2|The jewellery was stolen in a {burglary} while the family was on holiday.|
+n|robbery|Raub, Raubüberfall|2|Two men with guns carried out a bank {robbery} in broad daylight.|
+n|theft|Diebstahl|2|Bicycle {theft} is a common problem near the railway station.|theft = Tat, thief = Dieb
+n|shoplifting|Ladendiebstahl|2|Clothes shops lose millions each year through {shoplifting}, so they hire security guards.|
+n|fraud|Betrug|2|He was found guilty of {fraud} after selling houses that did not exist.|
+n|blackmail|Erpressung|3|Threatening to publish her private photos unless she pays is {blackmail}.|
+n|murder|Mord|1|The butler was charged with the {murder} of Lord Ashby.|
+n|manslaughter|Totschlag, fahrlässige Tötung|3|As the killing was not planned, he was convicted of {manslaughter}.|
+n|assault|tätlicher Angriff, Körperverletzung|3|He was arrested for {assault} after punching a taxi driver.|
+n|arson|Brandstiftung|3|The police found petrol at the scene and suspect {arson}.|
+n|smuggling|Schmuggel|2|The captain was jailed for {smuggling} drugs across the Channel.|
+n|human trafficking|Menschenhandel|3|Victims of {human trafficking} are often forced to work without pay.|
+n|mugging|Strassenraub, Überfall|3|After the {mugging}, she had no phone, no purse and a black eye.|
+n|vandalism|Vandalismus, mutwillige Zerstörung|2|The smashed bus shelter is the latest act of {vandalism} in our town.|
+n|gang|Bande, Gang|1|Two rival {gangs} fought over the drug trade in the area.|
+n|weapon|Waffe|1|The murder {weapon}, a kitchen knife, was found in the river.|
+n|evidence|Beweise, Beweismaterial|2|There was not enough {evidence} to prove that he was the killer.|unzählbar: a piece of evidence
+n|clue|Hinweis, Spur|1|A muddy footprint was the first {clue} in the investigation.|
+n|alibi|Alibi|2|He had a perfect {alibi}, as he was in hospital that night.|
+n|motive|Motiv, Beweggrund|2|Jealousy was probably the {motive} for the crime.|
+n|investigation|Untersuchung, Ermittlung|2|The police have opened an {investigation} into the mysterious death.|investigation into sth
+n|trial|Gerichtsverhandlung, Prozess|2|The {trial} lasted three weeks and ended with a guilty verdict.|«Prozess» vor Gericht, nicht «process»
+n|court|Gericht|1|She had to appear in {court} as a witness.|
+n|judge|Richter|1|The {judge} sentenced the thief to two years in prison.|
+n|jury|Geschworene, Jury|2|The {jury} of twelve men and women found her not guilty.|
+n|verdict|Urteil (schuldig oder nicht)|2|After six hours, the jury reached its {verdict}: not guilty.|verdict = Schuldspruch; sentence = Strafmass
+n|sentence|Strafe, Strafmass|2|The killer received a life {sentence} without the chance of release.|auch: Satz
+n|defendant|Angeklagter|3|The {defendant} pleaded not guilty and denied knowing the victim.|
+n|prosecutor|Staatsanwalt|3|The {prosecutor} asked for a sentence of ten years for the accused.|
+n|solicitor|Anwalt, Rechtsberater|3|You should ask a {solicitor} to check the contract before you sign.|barrister = Anwalt vor höheren Gerichten
+n|lawyer|Anwalt, Jurist|1|He refused to answer any questions until his {lawyer} arrived.|
+n|appeal|Berufung, Appell|3|He lost his {appeal} and will have to serve the full five years.|
+n|testimony|Zeugenaussage|3|Her {testimony} in court helped to convict the gang leader.|
+n|lawsuit|Klage, Rechtsstreit|3|The patient won her {lawsuit} against the hospital and received compensation.|
+n|imprisonment|Haft, Freiheitsstrafe|3|Nelson Mandela was released after twenty-seven years of {imprisonment}.|
+n|prison|Gefängnis|1|He spent six years in {prison} for armed robbery.|als Insasse ohne Artikel: in prison
+n|prisoner|Gefangener|1|The {prisoner} escaped by digging a tunnel under his cell.|
+n|cell|Zelle|2|Two men share a tiny {cell} with one barred window.|
+n|fine|Busse, Geldstrafe|2|I got a £60 {fine} for parking outside the hospital.|
+n|punishment|Strafe, Bestrafung|1|Many people think ten years is too light a {punishment} for murder.|
+n|death penalty|Todesstrafe|2|Some American states still use the {death penalty} for murder.|
+n|deterrent|Abschreckungsmittel, Abschreckung|3|Supporters claim that long prison sentences act as a {deterrent} to criminals.|
+n|rehabilitation|Resozialisierung, Rehabilitation|3|Norwegian prisons focus on {rehabilitation} rather than revenge.|
+n|probation|Bewährung|3|Instead of going to jail, she was put on {probation} for a year.|auch: Probezeit im Job
+n|bail|Kaution|3|He was released on {bail} of £10,000 until the trial.|
+n|law and order|Recht und Ordnung|2|The candidate promised more police to restore {law and order}.|
+n|detective|Kriminalbeamter, Detektiv|1|The {detective} examined the crime scene for fingerprints.|
+n|surveillance|Überwachung|3|The suspect's flat was under {surveillance} day and night.|
+v|to arrest|verhaften|1|Police {arrested} five protesters for blocking the motorway.|
+v|to accuse|beschuldigen, anklagen|2|The shop owner {accused} the boy of stealing a chocolate bar.|accuse sb of sth
+v|to charge|anklagen|2|She was arrested on Friday and {charged} with fraud the next day.|charge sb with sth
+v|to convict|verurteilen, schuldig sprechen|3|The jury {convicted} him of murder after a long trial.|convict sb of sth
+v|to sentence|verurteilen (zu einer Strafe)|2|The court {sentenced} her to eighteen months in jail.|sentence sb to sth
+v|to acquit|freisprechen|3|The court {acquitted} her because nobody could prove her guilt.|acquit sb of sth
+v|to commit|begehen|2|Most people who {commit} crimes in this area are under twenty-five.|commit a crime, nicht «make»
+v|to rob|ausrauben, berauben|2|Three masked men {robbed} a bank in central London.|rob a place / person; steal a thing
+v|to steal|stehlen|1|Somebody {stole} my wallet while I was waiting for the train.|steal – stole – stolen
+v|to kidnap|entführen|2|The millionaire's son was {kidnapped} and held for a huge ransom.|
+v|to investigate|untersuchen, ermitteln|2|Detectives are {investigating} a series of break-ins in the village.|
+v|to confess|gestehen|2|After hours of questioning, he finally {confessed} to the crime.|confess to sth
+v|to deny|abstreiten, leugnen|2|She {denied} stealing the money, although a camera had filmed her.|deny + -ing
+v|to prove|beweisen|1|DNA tests {proved} that he had been at the scene.|
+v|to punish|bestrafen|1|In Victorian schools, pupils were {punished} with a cane.|
+v|to testify|aussagen (vor Gericht)|3|She was too frightened to {testify} against the gang in court.|
+v|to sue|verklagen|3|The actress {sued} the newspaper for printing lies about her.|
+v|to prosecute|strafrechtlich verfolgen|3|A sign in the shop said that all thieves would be {prosecuted}.|
+v|to release|freilassen|2|The hostages were {released} unharmed after the ransom was paid.|
+v|to escape|fliehen, entkommen|1|Two men {escaped} from the prison by climbing over the wall.|
+v|to violate|verletzen (Gesetz, Recht)|3|Reading prisoners' letters {violates} their right to privacy.|
+v|to deter|abschrecken|3|Security cameras are supposed to {deter} thieves from entering the shop.|deter sb from + -ing
+adj|guilty|schuldig|1|The court found him {guilty} of killing his business partner.|guilty of sth
+adj|innocent|unschuldig|1|After twenty years in prison, new evidence showed that he was {innocent}.|
+adj|illegal|illegal, gesetzwidrig|1|It is {illegal} to sell cigarettes to children.|
+adj|legal|legal, rechtlich|2|The drug is {legal} in Canada but forbidden in many other countries.|
+adj|violent|gewalttätig|2|He became {violent} and attacked a guard with a chair.|
+adj|armed|bewaffnet|2|Unlike American officers, most British police are not {armed}.|
+adj|lawful|rechtmässig, gesetzlich erlaubt|3|The judge decided that the arrest had not been {lawful}.|
+phr|to break the law|das Gesetz brechen|1|If you drive through a red light, you are {breaking the law}.|
+phr|to get away with|ungestraft davonkommen mit|2|He lied to the police and {got away with} murder for thirty years.|
+phr|to plead guilty|sich schuldig bekennen|3|She {pleaded guilty} to theft in the hope of a shorter sentence.|
+phr|to serve a sentence|eine Strafe verbüssen|3|He is {serving a sentence} of twelve years in a high-security prison.|
+phr|to break into|einbrechen in|2|Thieves {broke into} the museum at night and took two paintings.|
+phr|miscarriage of justice|Justizirrtum|3|Jailing an innocent man for sixteen years was a terrible {miscarriage of justice}.|
+phr|under arrest|verhaftet, in Haft|2|"You are {under arrest}," said the officer, reaching for her handcuffs.|
+phr|on suspicion of|unter dem Verdacht|3|He was arrested {on suspicion of} selling stolen cars.|
+n|society|Gesellschaft|1|In a fair {society}, everyone has access to a good education.|allgemein ohne Artikel: in society
+n|community|Gemeinschaft, Gemeinde|1|The whole {community} helped to rebuild the school after the fire.|
+n|population|Bevölkerung|1|The {population} of the city has doubled to two million since 1950.|
+n|immigrant|Einwanderer|1|Many Irish {immigrants} arrived in New York with just one suitcase.|
+n|immigration|Einwanderung|2|The government wants to limit {immigration} from outside Europe.|
+n|emigration|Auswanderung|2|The potato famine led to mass {emigration} from Ireland to America.|
+n|migration|Migration, Wanderung|2|War and poverty are two of the main causes of {migration}.|
+n|refugee|Flüchtling|1|The camp shelters thousands of {refugees} who have fled the war.|
+n|asylum|Asyl|2|She was granted {asylum} because her life was in danger at home.|
+n|asylum seeker|Asylsuchender|2|While waiting for a decision, the {asylum seeker} is not allowed to work.|
+n|work permit|Arbeitsbewilligung|2|Without a {work permit}, foreigners cannot take a job here legally.|
+n|deportation|Abschiebung, Ausschaffung|3|He faces {deportation} because he entered the country illegally.|
+n|integration|Integration|2|Language courses are essential for the {integration} of newcomers.|
+n|native country|Heimatland|2|After thirty years abroad, he returned to his {native country} to die.|
+n|foreigner|Ausländer|1|About a quarter of the people living in Switzerland are {foreigners}.|kann abweisend klingen; neutraler: people from abroad
+n|border|Grenze|1|Lorries were waiting at the {border} between France and Spain.|
+n|multicultural society|multikulturelle Gesellschaft|2|London, where over 300 languages are spoken, is a truly {multicultural society}.|
+n|equality|Gleichheit, Gleichstellung|2|The suffragettes fought for {equality} between men and women.|
+n|inequality|Ungleichheit|2|The gap between rich and poor shows how much {inequality} there still is.|
+n|equal opportunities|Chancengleichheit|2|State schools should offer {equal opportunities} to children from every background.|
+n|gender pay gap|Lohnunterschied zwischen den Geschlechtern|3|The {gender pay gap} means that women still earn less than men.|
+n|women's rights|Frauenrechte|2|Emmeline Pankhurst went to prison for her fight for {women's rights}.|
+n|human rights|Menschenrechte|1|Torture is a clear violation of {human rights}.|
+n|civil rights movement|Bürgerrechtsbewegung|2|Martin Luther King was a leader of the American {civil rights movement}.|
+n|discrimination|Diskriminierung|2|Refusing to hire someone because of their age is {discrimination}.|discrimination against sb
+n|racism|Rassismus|1|The footballer spoke out against {racism} after fans insulted his skin colour.|
+n|sexism|Sexismus|2|She experienced {sexism} at work when only men were promoted.|
+n|segregation|Rassentrennung|3|Under {segregation}, black passengers had to sit at the back of the bus.|
+n|stereotype|Klischee, Stereotyp|2|The idea that all British people drink tea is a {stereotype}.|
+n|poverty|Armut|2|Millions of children grow up in {poverty} without enough to eat.|
+n|homelessness|Obdachlosigkeit|2|Rising rents have led to more {homelessness} on the streets of London.|
+n|social class|soziale Schicht, Gesellschaftsklasse|2|In Britain, your accent can still reveal your {social class}.|
+n|working class|Arbeiterklasse, Arbeiterschicht|2|Miners and factory workers were part of the {working class}.|
+n|middle class|Mittelschicht|2|Teachers and doctors usually belong to the {middle class}.|
+n|upper class|Oberschicht|2|Fox hunting was a popular pastime among the {upper class}.|
+n|social mobility|soziale Mobilität, Aufstiegschancen|3|Free universities promote {social mobility} for children from poor families.|
+n|privilege|Privileg, Vorrecht|2|Attending such an expensive private school is a {privilege} of the rich.|kein d: privilege
+n|charity|Wohltätigkeitsorganisation|1|She works for a {charity} that gives warm meals to homeless people.|
+n|volunteer|Freiwilliger|1|The food bank is run entirely by unpaid {volunteers}.|
+n|benefits|Sozialleistungen, Unterstützung|2|He lost his job and has been living on {benefits} since March.|be on benefits = Sozialhilfe beziehen
+n|war|Krieg|1|Millions of soldiers died in the First World {War}.|
+n|civil war|Bürgerkrieg|2|The American {Civil War} between North and South ended in 1865.|
+n|peace|Frieden|1|After six years of fighting, people were longing for {peace}.|nicht verwechseln mit piece (Stück)
+n|peace treaty|Friedensvertrag|2|The two kings signed a {peace treaty} that ended the long war.|
+n|ceasefire|Waffenstillstand, Feuerpause|3|Both sides agreed to a {ceasefire} so that aid could reach the city.|
+n|army|Armee, Heer|1|He joined the {army} at eighteen and was sent to Afghanistan.|
+n|troops|Truppen|2|The president sent {troops} to protect the border from attack.|
+n|soldier|Soldat|1|The young {soldier} wrote to his mother from the trenches.|Aussprache: «souldscher»
+n|military service|Militärdienst|2|In Switzerland, {military service} is compulsory for young men.|
+n|conscription|Wehrpflicht|3|Britain introduced {conscription} in 1916 because too few men were volunteering.|
+n|battle|Schlacht|1|Napoleon was finally defeated at the {Battle} of Waterloo.|
+n|invasion|Invasion, Einmarsch|2|The German {invasion} of Poland in 1939 started the Second World War.|
+n|enemy|Feind|1|The soldiers hid in the forest until the {enemy} had passed.|
+n|ally|Verbündeter|2|Britain and France were {allies} against Germany in both world wars.|Plural: allies; Betonung auf der ersten Silbe
+n|casualty|Opfer (Verletzte und Tote)|3|There were heavy {casualties} on both sides during the battle.|nicht «casual» (lässig, zwanglos)
+n|genocide|Völkermord|3|About 800,000 people were murdered in the Rwandan {genocide}.|
+n|war crime|Kriegsverbrechen|2|Shooting unarmed civilians is a {war crime}.|
+n|civilian|Zivilist|2|The bombs killed not only soldiers but also hundreds of {civilians}.|
+n|terrorism|Terrorismus|1|Airport security was tightened to fight {terrorism}.|
+n|terrorist attack|Terroranschlag|2|Nearly 3,000 people died in the {terrorist attack} on the Twin Towers.|
+n|hostage|Geisel|2|The gunman let one {hostage} go in exchange for food.|take sb hostage = als Geisel nehmen
+n|nuclear weapon|Atomwaffe|2|North Korea has tested another {nuclear weapon} despite international protests.|
+n|foreign aid|Entwicklungshilfe|3|Several African countries depend on {foreign aid} to pay for hospitals.|
+n|sanctions|Sanktionen|3|The EU imposed economic {sanctions} on the country after it attacked its neighbour.|
+n|protest|Protest, Demonstration|1|Thousands of students took part in a {protest} against higher fees.|
+n|demonstration|Demonstration, Kundgebung|2|Ten thousand people marched through the capital in a peaceful {demonstration}.|
+n|riot|Krawall, Ausschreitung|2|Shops were looted and cars set on fire during the {riot}.|
+n|strike|Streik|2|There are no trains today because the drivers are on {strike}.|be / go on strike
+n|petition|Petition|2|Over 5,000 residents signed a {petition} to save the local library.|
+n|revolution|Revolution|1|The French {Revolution} began in 1789 and cost the king his head.|
+n|rebellion|Aufstand, Rebellion|2|The farmers' {rebellion} was crushed by the king's soldiers.|
+n|civil disobedience|ziviler Ungehorsam|3|Gandhi used {civil disobedience} instead of violence against British rule.|
+n|activist|Aktivist|2|A climate {activist} chained herself to the gates of the coal mine.|
+n|slogan|Parole, Slogan|1|The crowd shouted {slogans} and waved banners outside the embassy.|
+n|trade union|Gewerkschaft|2|The {trade union} is demanding higher wages for all nurses.|
+v|to emigrate|auswandern|2|My great-grandparents {emigrated} to Canada in search of a better life.|emigrate = aus-, immigrate = einwandern
+v|to flee|fliehen, flüchten|2|Families had to {flee} their homes when the bombing started.|flee – fled – fled
+v|to deport|ausweisen, abschieben|3|Criminals without a valid visa may be {deported} to their country of origin.|
+v|to integrate|sich integrieren|2|Joining a sports club helped the family to {integrate} into village life.|integrate into
+v|to discriminate|diskriminieren|2|It is illegal to {discriminate} against people because of their religion.|discriminate against sb
+v|to oppress|unterdrücken|3|The dictator {oppressed} his people for decades.|
+v|to persecute|verfolgen (aus religiösen oder politischen Gründen)|3|The Nazis {persecuted} Jews throughout occupied Europe.|prosecute = strafrechtlich verfolgen
+v|to protest|protestieren|1|Farmers are {protesting} against cheap imports by blocking the roads.|
+v|to demonstrate|demonstrieren|2|Over a million people {demonstrated} in London against the war in Iraq.|
+v|to rebel|sich auflehnen, rebellieren|2|The slaves {rebelled} against their cruel masters.|
+v|to invade|einmarschieren in, überfallen|2|The Romans {invaded} Britain and stayed for almost 400 years.|ohne Präposition: invade a country
+v|to defend|verteidigen|1|The soldiers {defended} the bridge against the enemy for three days.|
+v|to defeat|besiegen|2|Nelson's navy {defeated} the French at the Battle of Trafalgar.|
+v|to surrender|sich ergeben, kapitulieren|2|Surrounded and out of food, the army finally had to {surrender}.|
+v|to conquer|erobern|2|William of Normandy {conquered} England in 1066.|Aussprache: «konker»
+v|to occupy|besetzen|2|German troops {occupied} Paris during the Second World War.|
+v|to torture|foltern|2|Prisoners were {tortured} until they gave away their friends' names.|
+adj|homeless|obdachlos|1|{Homeless} people were sleeping in shop doorways in the freezing cold.|
+adj|privileged|privilegiert|2|The {privileged} few send their children to boarding schools like Eton.|
+adj|underprivileged|benachteiligt|3|The scholarship is meant for {underprivileged} children from the inner city.|
+adj|diverse|vielfältig, bunt gemischt|2|Our school is very {diverse}, with pupils from over forty nations.|
+adj|racist|rassistisch|1|He was thrown out of the stadium for shouting {racist} insults.|
+phr|to go on strike|in Streik treten|2|The pilots voted to {go on strike} for better pay.|
+phr|to declare war on|den Krieg erklären|2|Britain {declared war on} Germany in September 1939.|
+phr|to stand up for|einstehen für, sich einsetzen für|2|Rosa Parks {stood up for} her rights by refusing to give up her seat.|

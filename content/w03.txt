@@ -1,0 +1,285 @@
+n|landlord|Vermieter|1|Our {landlord} refuses to repair the heating but still wants the rent on time.
+n|tenant|Mieter|2|The previous {tenant} moved out without paying the last three months' rent.|Aussprache: kurzes e, wie in "ten"
+n|mortgage|Hypothek|2|They took out a {mortgage} to buy a small terraced house in Leeds.|Aussprache: das t ist stumm
+n|deposit|Kaution, Anzahlung|2|You will get your {deposit} back if you leave the flat in good condition.
+n|lease|Mietvertrag, Pachtvertrag|3|Read the {lease} carefully before you sign it and move into the flat.
+n|household chores|Hausarbeiten, Ämtli|1|My brothers and I share the {household chores}, so nobody has to clean alone.
+n|utility bill|Strom-, Gas- oder Wasserrechnung|3|To prove your address, please bring a recent {utility bill}, such as one for electricity.
+n|flatmate|Mitbewohner, WG-Kollege|1|My {flatmate} never washes up, and the kitchen we share is always a mess.|amerikanisch: roommate
+n|accommodation|Unterkunft|1|Finding affordable student {accommodation} in London can take several months.|zwei c und zwei m; im britischen Englisch unzählbar
+n|suburb|Vorort|1|They left the city centre for a quiet {suburb} with gardens and good schools.
+n|neighbourhood|Quartier, Nachbarschaft|1|There are three bakeries and a small park in our {neighbourhood}.
+n|terraced house|Reihenhaus|2|In a {terraced house}, you often hear the neighbours through the walls on both sides.
+n|detached house|frei stehendes Haus, Einfamilienhaus|2|They dream of a {detached house} with garden on all sides and no shared walls.
+n|storey|Stockwerk, Geschoss|2|The lift was broken, so we climbed to the top {storey} of the building on foot.|Plural: storeys; nicht verwechseln mit "story"
+n|loft|Dachboden, Estrich|2|We keep our old toys and Christmas decorations up in the {loft}.
+n|attic|Estrich, Dachstock|2|Grandma climbed the ladder to the {attic} and found old letters under the roof.
+n|cellar|Keller|1|He stores his best wine in the cool, dark {cellar} beneath the house.
+n|basement|Untergeschoss|1|The washing machines are down in the {basement}, two floors below my flat.
+n|ceiling|Zimmerdecke|1|The kitchen is so low that my uncle can touch the {ceiling} with his hand.
+n|tap|Wasserhahn|1|Please turn off the {tap} while you are brushing your teeth.|amerikanisch: faucet
+n|plumber|Sanitärinstallateur, Klempner|2|Water was dripping through the floor, so we called a {plumber} at once.|Aussprache: das b ist stumm
+n|drain|Abfluss|2|The shower {drain} is blocked with hair and the water won't run away.
+n|leak|Leck, undichte Stelle|2|There must be a {leak} in the pipe, because the carpet is soaking wet.
+n|appliance|Haushaltgerät|2|Unplug every electrical {appliance}, including the toaster, before you go on holiday.
+n|bedding|Bettwäsche, Bettzeug|2|Guests should bring their own {bedding}, as we only provide mattresses.
+n|duvet|Bettdecke, Duvet|2|On cold mornings she pulls the {duvet} over her head and refuses to get up.|Aussprache: DUU-vei
+n|cupboard|Schrank|1|The plates are in the {cupboard} above the sink.|Aussprache: "kabberd", das p ist stumm
+n|wardrobe|Kleiderschrank, Garderobe|1|Her {wardrobe} is full of dresses, yet she says she has nothing to wear.
+n|chest of drawers|Kommode|2|He keeps his socks and T-shirts in a wooden {chest of drawers} beside the bed.
+n|clutter|Krimskrams, Durcheinander|3|She cleared all the {clutter} off her desk and finally had space to work.
+n|stain|Fleck|2|The red wine left a dark {stain} on the white tablecloth.
+n|dust|Staub|1|Nobody had lived there for years, and a thick layer of {dust} covered the furniture.
+n|mould|Schimmel|3|Open the windows every day, or {mould} will grow on the damp bathroom walls.|amerikanisch: mold
+n|washing-up liquid|Abwaschmittel, Spülmittel|2|There is no {washing-up liquid} left, so I can't clean the greasy pans.
+n|dishwasher|Geschirrspüler, Abwaschmaschine|1|Put your dirty plates in the {dishwasher} instead of leaving them on the table.
+n|refurbishment|Renovation, Sanierung|3|The flat was empty for six months during its complete {refurbishment}.
+v|to rent|mieten|1|While he was studying, he {rented} a tiny room near the university.|vermieten = to rent out, to let
+v|to let|vermieten|2|My aunt {lets} the top floor of her house to foreign students.|"To let" auf einem Schild = zu vermieten
+v|to furnish|möblieren, einrichten|2|They {furnished} their first flat with second-hand sofas and tables.
+v|to renovate|renovieren|1|My parents bought an old farmhouse and spent two years {renovating} it.
+v|to redecorate|neu streichen, neu tapezieren|3|We are {redecorating} the living room, so the walls smell of fresh paint.
+v|to declutter|ausmisten, entrümpeln|3|She {decluttered} her flat and gave ten bags of unused things to charity.
+v|to tidy up|aufräumen|1|You can't go out until you have {tidied up} your bedroom.
+v|to hoover|staubsaugen|2|I {hoovered} the carpet because it was covered in biscuit crumbs.|vom Markennamen "Hoover"; auch: to vacuum
+v|to sweep|fegen, wischen (mit dem Besen)|2|He took a broom and {swept} the kitchen floor.|sweep – swept – swept; feucht aufnehmen = to mop
+v|to mop|feucht aufnehmen|2|Someone had spilt juice, so I had to {mop} the floor with hot water.
+v|to scrub|schrubben|2|She {scrubbed} the burnt pan for ten minutes until it was shiny again.
+v|to rinse|abspülen, ausspülen|2|{Rinse} the salad under cold water to remove any soil.
+v|to iron|bügeln, glätten|1|He {ironed} his white shirt before the wedding because it was full of creases.|Aussprache: "ai-en", das r ist stumm
+v|to fold|falten, zusammenlegen|1|Please {fold} the towels neatly and put them on the shelf.
+v|to polish|polieren|2|My grandfather {polishes} his leather shoes every Sunday until they shine.
+v|to wipe|abwischen|1|She {wiped} the crumbs off the table with a damp cloth.
+v|to unplug|den Stecker ziehen, ausstecken|2|{Unplug} the kettle before you try to repair it.
+v|to flood|überfluten, unter Wasser setzen|2|He forgot to turn the bath off and {flooded} the flat downstairs.
+v|to evict|zwangsräumen, aus der Wohnung weisen|3|The family was {evicted} because they had not paid the rent for months.
+phr|to move house|umziehen, zügeln|1|We {moved house} last month, and half our things are still in boxes.|nicht "to change house"
+phr|to settle in|sich einleben|2|It took us a few weeks to {settle in} after we moved to our new home.
+phr|to do the laundry|die Wäsche machen|1|I need to {do the laundry} tonight because I have no clean socks left.
+phr|to hang out the washing|die Wäsche aufhängen|2|It was sunny and windy, so Dad {hung out the washing} in the garden.
+phr|to take out the rubbish|den Abfall hinausbringen|1|Whose turn is it to {take out the rubbish}? The bin is full.
+phr|to do the washing-up|abwaschen, das Geschirr spülen|1|If you cook dinner, I'll {do the washing-up} afterwards.
+phr|to lay the table|den Tisch decken|1|Could you {lay the table}? We need knives and forks for six people.|lay – laid – laid; amerikanisch: set the table
+phr|to put up shelves|Regale anbringen|2|He borrowed a drill to {put up shelves} for all his books.
+phr|to be on the property ladder|Wohneigentum besitzen|3|With house prices this high, few people under thirty {are on the property ladder}.
+phr|to make ends meet|finanziell über die Runden kommen|3|With two children and one small wage, they can hardly {make ends meet}.
+adj|spacious|geräumig|2|The living room is so {spacious} that twenty guests can dance in it.
+adj|cosy|gemütlich|1|We sat in a {cosy} little room with a fire and thick cushions.|amerikanisch: cozy
+adj|cramped|eng, beengt|3|Five of us shared a {cramped} flat with only one bedroom.
+adj|draughty|zugig|3|The old cottage is so {draughty} that the curtains move even when the windows are closed.|Aussprache: "drahfti"; amerikanisch: drafty
+adj|damp|feucht|2|The clothes were still {damp}, so I left them on the line for another hour.|false friend: Dampf = steam
+adj|furnished|möbliert|1|I'm looking for a {furnished} room because I don't own a bed or a desk.
+adj|spotless|blitzsauber, makellos|3|After three hours of cleaning, the kitchen was absolutely {spotless}.
+adj|filthy|dreckig, völlig verschmutzt|2|Take off those {filthy} boots before you walk on the clean carpet!
+adj|shabby|schäbig, heruntergekommen|3|The hotel looked elegant online, but our room was {shabby}, with torn curtains.
+adj|run-down|heruntergekommen, verlottert|2|The council wants to rebuild this {run-down} area full of empty, crumbling houses.
+adj|derelict|verfallen, leer stehend|3|The {derelict} factory has had no roof and no windows for twenty years.
+adj|soundproof|schalldicht|2|The drummer practises in a {soundproof} room so as not to disturb the neighbours.
+adj|homely|heimelig, behaglich|3|With its old sofas and smell of fresh bread, the guest house felt {homely}.|im amerikanischen Englisch: unattraktiv
+n|homelessness|Obdachlosigkeit|2|Rising rents have led to more {homelessness}, and many people now sleep in shelters.
+n|residential area|Wohnquartier, Wohngebiet|2|Lorries are not allowed to drive through this quiet {residential area} at night.
+n|council flat|Sozialwohnung|3|She grew up in a {council flat} because her parents couldn't afford a private rent.|council = Gemeinderat, Gemeinde
+n|caretaker|Hauswart, Hausmeister|2|Ask the {caretaker} of the building to replace the broken light on the stairs.
+n|housewarming party|Einweihungsparty|2|We're having a {housewarming party} on Saturday to celebrate our new flat.
+n|power cut|Stromausfall|2|During the {power cut} we had to cook on a camping stove by candlelight.
+n|light bulb|Glühbirne|1|I need a ladder to change the {light bulb} in the hall.
+n|fuse|Sicherung|3|The lights went out because the old heater had blown a {fuse}.
+n|spare room|Gästezimmer|1|You can sleep in our {spare room} when you visit us in Manchester.
+n|doorstep|Türschwelle|2|The postman left the parcel on the {doorstep} because nobody was in.
+n|fire escape|Feuertreppe, Fluchttreppe|2|When the alarm rang, everyone climbed down the {fire escape} at the back of the hotel.
+n|kettle|Wasserkocher|1|Put the {kettle} on and I'll make us both a cup of tea.
+n|saucepan|Pfanne mit Stiel, Kochtopf|2|Heat the milk in a small {saucepan}, but don't let it boil.|Bratpfanne = frying pan
+n|cutlery|Besteck|2|The {cutlery} is in the top drawer: knives on the left, spoons on the right.
+n|crockery|Geschirr|3|All the {crockery} was broken in the move, so we ate off paper plates.
+n|leftovers|Reste (Essen)|2|We heated up the {leftovers} from Sunday's roast for lunch on Monday.
+n|ingredient|Zutat|1|The main {ingredient} of this soup is pumpkin, but it also contains ginger.
+n|recipe|Rezept (Kochen)|1|I followed my grandmother's {recipe}, but my cake didn't taste like hers.|Arztrezept = prescription
+n|flavour|Geschmack, Aroma|1|My favourite ice cream {flavour} is lemon, but the shop only had vanilla.
+n|dairy products|Milchprodukte|2|He can't eat cheese, yoghurt or any other {dairy products}.|nicht verwechseln mit "diary" (Tagebuch)
+n|poultry|Geflügel|3|She eats fish and {poultry}, such as chicken and turkey, but no red meat.
+n|wholemeal bread|Vollkornbrot|2|{Wholemeal bread} contains more fibre than white toast and keeps you full for longer.
+n|ready meal|Fertiggericht|2|He never cooks; he just puts a {ready meal} in the microwave.
+n|takeaway|Essen zum Mitnehmen, Take-away|1|Nobody wanted to cook, so we ordered a Chinese {takeaway}.
+n|nutrition|Ernährung|2|Good {nutrition} is essential for athletes who train twice a day.
+n|diet|Ernährung, Diät|1|A balanced {diet} includes plenty of fruit, vegetables and whole grains.|on a diet = auf Diät
+n|starter|Vorspeise|1|I'll have tomato soup as a {starter} and then the grilled salmon.|amerikanisch: appetizer
+n|side dish|Beilage|2|The steak comes with a {side dish} of your choice: chips, rice or salad.
+n|seasoning|Würze, Gewürzmischung|3|The stew tasted bland, so she added more {seasoning}, mainly salt and pepper.
+n|best-before date|Mindesthaltbarkeitsdatum|2|The yoghurt is still fine, even though the {best-before date} was yesterday.
+n|binge drinking|Rauschtrinken, Komasaufen|3|The hospital treats many teenagers for alcohol poisoning after {binge drinking} at parties.
+v|to chop|hacken, klein schneiden|1|{Chop} the onions finely and fry them in a little oil.
+v|to peel|schälen|1|He {peeled} the potatoes with a small, sharp knife.
+v|to stir|umrühren|2|{Stir} the sauce constantly, or it will stick to the bottom of the pan.
+v|to simmer|köcheln lassen, leise kochen|3|Turn down the heat and let the soup {simmer} gently for half an hour.
+v|to grate|reiben, raffeln|3|She {grated} some cheese over the hot pasta.
+v|to season|würzen|2|{Season} the fish with salt, pepper and a little lemon juice.
+v|to swallow|schlucken|1|My throat was so sore that I could hardly {swallow} my tea.
+v|to chew|kauen|1|The meat was so tough that I had to {chew} every bite for ages.
+v|to gobble|hinunterschlingen|3|The hungry boys {gobbled} their burgers in less than a minute.
+v|to nibble|knabbern|3|She wasn't very hungry and just {nibbled} at a biscuit.
+v|to sip|in kleinen Schlucken trinken|2|He {sipped} his hot coffee slowly while reading the paper.
+v|to devour|verschlingen|3|The hikers {devoured} the whole pizza as if they hadn't eaten for days.
+v|to starve|hungern, verhungern|2|Millions of people would {starve} if the harvest failed again.|to be starving (ugs.) = einen Riesenhunger haben
+v|to defrost|auftauen|2|Take the chicken out of the freezer now so that it can {defrost} overnight.
+v|to crave|Heisshunger haben auf, sich sehnen nach|3|When she was pregnant, she {craved} pickles in the middle of the night.|ohne Präposition: to crave something
+phr|to eat out|auswärts essen|1|We rarely {eat out} because restaurants in Zurich are so expensive.
+phr|to go off|schlecht werden, verderben|2|Put the milk in the fridge, or it will {go off} in this heat.
+phr|to cut down on|einschränken, weniger konsumieren|2|My dentist told me to {cut down on} sweets and fizzy drinks.
+phr|to grab a bite|schnell etwas essen|2|We only have twenty minutes, so let's {grab a bite} at the station.
+adj|bland|fad, geschmacklos|3|Hospital food is often {bland}, so I always bring some chilli sauce.
+adj|savoury|salzig, pikant|2|I prefer {savoury} snacks like crisps to chocolate or cake.|Gegenteil: sweet
+adj|sour|sauer|1|These cherries aren't ripe yet, and they taste terribly {sour}.
+adj|ripe|reif (Frucht)|2|The bananas are still green, so wait until they are {ripe}.|reif (Person) = mature
+adj|stale|altbacken, abgestanden|3|The bread had gone {stale}, so we fed it to the ducks.
+adj|rotten|faul, verfault|2|There was a terrible smell coming from the {rotten} eggs in the bin.
+adj|raw|roh|1|Sushi is often made with {raw} fish, so it must be very fresh.
+adj|rare|blutig (Fleisch)|2|He likes his steak {rare}, still red in the middle.|sonst: selten; medium = rosa, well done = durchgebraten
+adj|greasy|fettig|2|The chips were so {greasy} that the paper bag became transparent.
+adj|nutritious|nahrhaft|2|Lentils are cheap and highly {nutritious}, with lots of protein and iron.
+adj|peckish|leicht hungrig|3|I'm not ready for dinner, but I'm a bit {peckish}, so I'll have an apple.
+adj|mouth-watering|appetitlich, verlockend|2|A {mouth-watering} smell of fresh pastries drew us into the bakery.
+n|limb|Glied (Arm oder Bein)|3|After the long hike, every {limb} of her body ached.|Aussprache: das b ist stumm
+n|spine|Wirbelsäule|3|Sitting badly for hours every day can damage your {spine}.
+n|rib|Rippe|2|He broke a {rib} and now it hurts every time he laughs.
+n|kidney|Niere|2|He gave one of his {kidneys} to his sister, whose own had stopped working.
+n|liver|Leber|2|Drinking too much alcohol over many years can destroy your {liver}.
+n|wrist|Handgelenk|1|She wears a silver watch on her left {wrist}.|Aussprache: das w ist stumm
+n|ankle|Fussknöchel|1|He twisted his {ankle} on the stairs and could hardly put his foot down.
+n|elbow|Ellbogen|1|Sit up straight and keep your {elbows} off the table while you're eating!
+n|forehead|Stirn|2|Mum put her hand on my {forehead} to see if I had a temperature.
+n|thigh|Oberschenkel|2|After so many squats, the muscles in her {thighs} were burning.|Aussprache: gh ist stumm
+n|calf|Wade|3|The footballer had a painful cramp in his left {calf}, just below the knee.|Plural: calves; auch: Kalb
+n|jaw|Kiefer|2|The boxer broke his {jaw} and could only eat soup for weeks.
+n|cheek|Wange|1|A single tear ran down her {cheek}.
+n|eyelid|Augenlid|3|I was so tired that my {eyelids} kept closing during the film.
+n|palm|Handfläche|2|He held out his {palm} and showed me the tiny shell lying in it.
+n|vein|Vene, Ader|2|The nurse couldn't find a {vein} in my arm to take blood from.
+n|artery|Arterie, Schlagader|3|A blocked {artery} can stop blood from reaching the heart.
+n|pulse|Puls|2|The doctor held his wrist and counted his {pulse} for a minute.
+n|posture|Körperhaltung|3|Yoga improved her {posture}, and she no longer sits bent over her desk.
+n|disease|Krankheit|1|Malaria is a dangerous {disease} that is spread by mosquitoes.|disease: konkret benannt; illness: Kranksein allgemein
+n|illness|Krankheit, Erkrankung|1|He missed two weeks of school because of a long {illness}.
+n|ailment|Leiden, Beschwerde|3|Grandpa complains about every minor {ailment}, from a stiff neck to cold feet.
+n|cough|Husten|1|Her {cough} kept the whole family awake all night.|Aussprache: "koff"
+n|sore throat|Halsschmerzen|1|Hot lemon and honey helps when you have a {sore throat}.
+n|flu|Grippe|1|She's in bed with {flu}: she has a high temperature and aching muscles.
+n|fever|Fieber|1|The child had a {fever} of forty degrees, so they rushed to the hospital.
+n|rash|Ausschlag|2|The new washing powder gave me an itchy red {rash} on my arms.
+n|bruise|blauer Fleck, Prellung|2|She bumped into the table and now has a blue {bruise} on her leg.|Aussprache: "bruhs"
+n|wound|Wunde|2|The nurse cleaned the {wound} and put a bandage on it.|Aussprache: "wuhnd"
+n|injury|Verletzung|1|A serious knee {injury} ended the skier's career at twenty-five.
+n|scar|Narbe|2|The operation left a small {scar} on his stomach.
+n|fracture|Bruch, Fraktur|3|The X-ray showed a {fracture} in her left arm.
+n|concussion|Gehirnerschütterung|3|After hitting his head on the ice, he was treated for {concussion}.
+n|heart attack|Herzinfarkt|2|His grandfather had a {heart attack} but survived thanks to a quick ambulance.
+n|stroke|Schlaganfall|2|After her {stroke}, she had to learn to speak and walk again.
+n|cancer|Krebs (Krankheit)|1|If {cancer} is discovered early, many patients can be cured.|Krebs (Tier) = crab, crayfish
+n|infection|Infektion, Entzündung|1|Wash your hands before touching the cut, or you may get an {infection}.
+n|hay fever|Heuschnupfen|2|Every spring, {hay fever} makes my eyes itch and my nose run.
+n|eating disorder|Essstörung|3|She developed an {eating disorder} and lost a dangerous amount of weight.
+n|insomnia|Schlaflosigkeit|3|He suffers from {insomnia} and often lies awake until four in the morning.
+n|addiction|Sucht, Abhängigkeit|2|It took him years to overcome his {addiction} to cigarettes.|addiction to
+n|side effect|Nebenwirkung|2|One common {side effect} of this medicine is tiredness, so don't drive.
+n|symptom|Symptom, Krankheitszeichen|1|A runny nose is usually the first {symptom} of a cold.
+n|treatment|Behandlung|1|The new {treatment} helped most patients to walk without pain again.
+n|cure|Heilmittel, Heilung|2|Scientists have still not found a {cure} for the common cold.|a cure for; false friend: Kur = course of treatment
+n|prescription|Arztrezept|2|You can't get antibiotics at the chemist's without a doctor's {prescription}.|Kochrezept = recipe
+n|painkiller|Schmerzmittel|1|She took a {painkiller} because her head was throbbing.
+n|ointment|Salbe|3|Rub a little of this {ointment} on the burn twice a day.
+n|vaccination|Impfung|2|Babies receive their first {vaccination} against measles at about twelve months.
+n|surgery|Operation, Chirurgie|2|He needed {surgery} on his knee after the skiing accident.|auch: Arztpraxis (britisch)
+n|general practitioner|Hausarzt, Allgemeinmediziner|2|See your {general practitioner} first; she can send you to a specialist if necessary.|meist abgekürzt: GP
+n|surgeon|Chirurg|2|The {surgeon} washed her hands and began the four-hour operation.
+n|ward|Abteilung, Station (Spital)|3|Visitors may enter the children's {ward} of the hospital until 7 p.m.
+n|recovery|Genesung, Erholung|2|The nurses were amazed by his quick {recovery} after such a serious operation.
+n|wellbeing|Wohlbefinden|2|Regular exercise and enough sleep are good for both physical and mental {wellbeing}.
+n|first aid|Erste Hilfe|1|Thanks to her {first aid} course, she knew how to stop the bleeding.
+n|health insurance|Krankenversicherung|1|In Switzerland, everyone must have basic {health insurance} to cover medical costs.
+n|life expectancy|Lebenserwartung|3|Thanks to better medicine, {life expectancy} has risen to over eighty years.
+v|to suffer from|leiden an, leiden unter|1|My aunt {suffers from} terrible headaches whenever the weather changes.|suffer from (nicht "on" oder "under")
+v|to recover|sich erholen, genesen|2|It took her two weeks to {recover} from the flu.|recover from
+v|to heal|heilen, verheilen|2|The cut on my finger should {heal} within a few days.
+v|to cure|heilen|2|This medicine relieves the pain, but it won't {cure} the disease.
+v|to sneeze|niesen|1|Pepper always makes me {sneeze}, so please pass me a tissue.
+v|to faint|ohnmächtig werden|2|It was so hot in the church that two guests {fainted}.
+v|to vomit|erbrechen, sich übergeben|2|He {vomited} twice after eating the bad oysters.
+v|to bleed|bluten|1|Press a clean cloth on your nose until it stops {bleeding}.|bleed – bled – bled
+v|to sprain|verstauchen|3|She {sprained} her ankle playing volleyball, but luckily nothing was broken.
+v|to itch|jucken|2|The mosquito bites on my legs {itched} all night.
+v|to scratch|kratzen|2|Don't {scratch} the spots, even if they itch.
+v|to ache|schmerzen, wehtun|2|My back {aches} from carrying heavy boxes all day.|Aussprache: "eik"
+v|to diagnose|diagnostizieren|2|Doctors {diagnosed} her with diabetes when she was ten.|diagnose somebody with something
+v|to inject|spritzen, injizieren|3|He has to {inject} himself with insulin four times a day.
+v|to prescribe|verschreiben, verordnen|2|The doctor {prescribed} antibiotics for her ear infection.
+v|to relieve|lindern|3|A hot bath can {relieve} the pain in your muscles.
+v|to breathe|atmen|1|The air was so smoky that we could hardly {breathe}.|Verb mit "th" stimmhaft; Nomen: breath
+v|to sweat|schwitzen|1|The players were {sweating} heavily after an hour in the midday sun.
+v|to shiver|zittern, frösteln|2|She stood {shivering} at the bus stop without a coat.
+v|to blink|blinzeln|2|He {blinked} as he stepped out of the dark cinema into the bright sunshine.
+v|to yawn|gähnen|2|The lesson was so dull that half the class was {yawning}.
+v|to snore|schnarchen|2|My husband {snores} so loudly that I sleep in another room.
+v|to doze|dösen|3|Grandad was {dozing} in his armchair with the newspaper on his knees.
+phr|to come down with|erkranken an (Grippe, Erkältung)|2|I feel hot and weak; I think I'm {coming down with} flu.
+phr|to pass out|ohnmächtig werden, das Bewusstsein verlieren|3|He {passed out} at the sight of blood and woke up on the floor.
+phr|to throw up|sich übergeben, erbrechen|2|The boy ate too much candyfloss and {threw up} behind the roller coaster.
+phr|to work out|trainieren, Fitness machen|1|She {works out} at the gym three times a week.
+phr|to keep fit|fit bleiben, sich fit halten|1|My grandmother swims every morning to {keep fit}.
+phr|to put on weight|zunehmen|1|He {put on weight} over Christmas, and now his trousers are too tight.|Gegenteil: to lose weight
+phr|under the weather|angeschlagen, nicht ganz gesund|3|I'm feeling a bit {under the weather}, so I'll stay in bed today.
+phr|to have a lie-in|ausschlafen|2|It's Sunday tomorrow, so I'm going to {have a lie-in} until eleven.
+phr|to nod off|einnicken|3|He {nodded off} on the train and missed his stop.
+adj|contagious|ansteckend|2|Chickenpox is highly {contagious}, so keep your son away from other children.
+adj|dizzy|schwindlig|2|I felt {dizzy} when I stood up too quickly.
+adj|sore|wund, schmerzend|1|My feet were {sore} after a whole day of walking in new shoes.
+adj|swollen|geschwollen|2|Her ankle was so {swollen} that she couldn't get her shoe on.
+adj|numb|taub, gefühllos|3|My fingers went {numb} because I had forgotten my gloves.|Aussprache: das b ist stumm; taub (Gehör) = deaf
+adj|exhausted|erschöpft|1|After the marathon she was too {exhausted} to climb the stairs.
+adj|drowsy|schläfrig|3|These tablets can make you {drowsy}, so don't ride your bike after taking them.
+adj|overweight|übergewichtig|1|The vet says our cat is {overweight} and must eat less.
+adj|obese|fettleibig, stark übergewichtig|3|Children who live on fast food and never exercise risk becoming {obese}.
+adj|frail|gebrechlich, schwach|3|At ninety-five, she was too {frail} to live alone.
+adj|short-sighted|kurzsichtig|2|I'm {short-sighted}, so I can't read the board without my glasses.|Gegenteil: long-sighted
+adj|disabled|behindert|2|The new entrance has a ramp for {disabled} visitors who use wheelchairs.
+adj|deaf|gehörlos, taub|2|She has been {deaf} since birth and communicates in sign language.
+adj|unwell|unwohl, krank|2|He felt {unwell} during the exam and was allowed to go home.
+n|bargain|Schnäppchen|1|These boots were a real {bargain}: they cost only ten pounds in the sale.
+n|receipt|Quittung, Kassenzettel|1|Keep the {receipt} in case you want to bring the shoes back.|Aussprache: das p ist stumm; false friend: Rezept
+n|refund|Rückerstattung|2|The kettle didn't work, so I took it back and asked for a {refund}.
+n|voucher|Gutschein|2|She gave me a £20 book {voucher} for my birthday.
+n|queue|Warteschlange|1|There was a long {queue} at the checkout, so we waited for ages.|Aussprache wie der Buchstabe Q; amerikanisch: line
+n|discount|Rabatt|1|Students get a ten per cent {discount} on all books in this shop.
+n|groceries|Lebensmittel, Einkäufe|1|He carried two heavy bags of {groceries} home from the supermarket.
+n|corner shop|Quartierladen, Tante-Emma-Laden|2|The supermarket was closed, so I got some milk at the {corner shop}.
+n|checkout|Kasse|2|I was already at the {checkout} when I realised I had left my purse at home.
+n|purse|Portemonnaie (für Frauen)|1|She opened her {purse} and counted her last few coins.|amerikanisch: Handtasche
+n|allowance|Taschengeld, Zulage|2|Her parents give her a monthly {allowance} of fifty francs for clothes and outings.|Taschengeld britisch auch: pocket money
+n|savings|Ersparnisse|1|He spent all his {savings} on a second-hand motorbike.
+n|expenses|Ausgaben, Auslagen|2|Write down all your monthly {expenses}, from rent to coffee.
+n|debt|Schulden, Schuld|2|She paid with credit cards for years and is now deeply in {debt}.|Aussprache: das b ist stumm
+n|cost of living|Lebenshaltungskosten|2|Wages are high in Zurich, but so is the {cost of living}.
+v|to afford|sich leisten|1|We can't {afford} a new car on one salary.|afford + to-Infinitiv: can't afford to go
+v|to haggle|feilschen|3|At the market you can {haggle} with the sellers to get a lower price.|haggle over the price
+v|to squander|verschwenden, verprassen|3|He {squandered} his grandmother's money on parties and fast cars.
+v|to lend|ausleihen (jemandem), leihen|1|Can you {lend} me ten pounds? I'll pay you back tomorrow.|lend = geben; borrow = nehmen
+v|to owe|schulden|2|You still {owe} me twenty francs for the concert ticket.
+phr|to be broke|pleite sein|2|I {am broke} until payday, so I can't come to the cinema.
+phr|to be worth the money|sein Geld wert sein|2|The trainers were expensive, but they {were worth the money}: I still wear them daily.
+phr|to run out of|ausgehen, nicht mehr haben|1|We've {run out of} coffee, so could you buy some on your way home?
+phr|to try on|anprobieren|1|You should {try on} the jeans before you buy them.
+phr|to treat oneself to|sich etwas gönnen|3|After her exams, she {treated herself to} a weekend at a spa.
+phr|to splash out on|viel Geld ausgeben für|3|They {splashed out on} a five-star hotel for their anniversary.
+adj|affordable|erschwinglich, bezahlbar|2|Young families are leaving the city because there are no {affordable} flats.
+adj|overpriced|überteuert|2|Seven pounds for a sandwich? The food at this airport is {overpriced}!
+adj|second-hand|gebraucht, aus zweiter Hand|1|She buys only {second-hand} clothes because they are cheaper and better for the planet.
+v|to stroll|schlendern, spazieren|2|On Sunday afternoon we {strolled} along the lake and ate ice cream.
+v|to stumble|stolpern|2|He {stumbled} over a tree root and nearly fell.
+v|to crawl|kriechen, krabbeln|2|Our baby can't walk yet, but she {crawls} all over the house.
+v|to limp|hinken, humpeln|3|The player {limped} off the pitch, holding his injured knee.
+v|to rush|eilen, hetzen|1|I overslept and had to {rush} to the station without breakfast.
+v|to kneel|knien|2|She {knelt} down to tie the little boy's shoelaces.|kneel – knelt – knelt; das k ist stumm
+v|to lean|sich lehnen, anlehnen|2|He was {leaning} against the wall with his hands in his pockets.
+v|to stretch|sich strecken, dehnen|2|Always {stretch} your legs before you go running.
+v|to tiptoe|auf Zehenspitzen gehen|3|I {tiptoed} past the bedroom so as not to wake the baby.
+v|to leap|springen, einen Satz machen|2|The cat {leapt} onto the kitchen table and stole a piece of ham.|leap – leapt – leapt
+v|to grab|greifen, packen|1|She {grabbed} her keys and ran out of the door.
+v|to stagger|taumeln, wanken|3|The drunk man {staggered} across the street and fell into a hedge.

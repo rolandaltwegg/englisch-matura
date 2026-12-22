@@ -1,0 +1,285 @@
+n|environment|Umwelt|1|Plastic bags harm the {environment} because they take centuries to break down.|natürliche Umwelt immer mit Artikel: the environment
+adj|environmental|Umwelt-, ökologisch|2|Greenpeace is one of the best-known {environmental} organisations in the world.
+n|environmentalist|Umweltschützer, Umweltschützerin|2|The {environmentalist} chained herself to a tree to stop the loggers.
+adj|environmentally friendly|umweltfreundlich|1|Cycling to work is more {environmentally friendly} than driving a petrol car.
+n|climate change|Klimawandel|1|Most scientists agree that human activity is the main cause of {climate change}.
+n|global warming|Erderwärmung, globale Erwärmung|1|Because of {global warming}, the polar ice caps are melting faster every decade.
+n|greenhouse gas|Treibhausgas|2|Methane is a {greenhouse gas} that traps far more heat than carbon dioxide.
+n|greenhouse effect|Treibhauseffekt|2|Without the natural {greenhouse effect}, our planet would be too cold for life.
+n|carbon footprint|CO2-Fussabdruck|2|She stopped flying in order to reduce her {carbon footprint}.
+n|carbon dioxide|Kohlendioxid|1|Trees absorb {carbon dioxide} from the air and release oxygen.
+n|emission|Ausstoss, Emission|2|The new law forces car makers to cut the {emission} of harmful gases.|meist im Plural: carbon emissions
+adj|carbon-neutral|klimaneutral, CO2-neutral|3|By planting forests to offset its pollution, the firm hopes to become {carbon-neutral}.
+v|to offset|ausgleichen, kompensieren|3|Some passengers pay extra to {offset} the carbon produced by their flight.|unregelmässig: offset, offset, offset
+n|fossil fuel|fossiler Brennstoff|2|Coal is the {fossil fuel} that does the most damage to the climate.
+adj|renewable|erneuerbar|2|Wind and solar power are {renewable} sources of energy that will never run out.
+n|solar panel|Sonnenkollektor, Solarzelle|1|The {solar panel} on our roof produces enough electricity to heat the water.
+n|wind turbine|Windrad, Windturbine|2|The blades of the {wind turbine} turned slowly in the sea breeze.
+n|power station|Kraftwerk|2|The old coal-fired {power station} supplied electricity to half the city.|amerikanisch: power plant
+n|nuclear energy|Kernenergie, Atomenergie|2|After the Fukushima disaster, Germany decided to give up {nuclear energy}.
+n|hydropower|Wasserkraft|3|Thanks to its many mountain dams, Switzerland gets most of its electricity from {hydropower}.
+v|to pollute|verschmutzen|1|Factories that {pollute} the river with chemicals should pay heavy fines.
+n|pollution|Verschmutzung, Umweltverschmutzung|1|Air {pollution} in the city is so bad that many people wear masks.|unzählbar, kein Plural
+n|pollutant|Schadstoff|3|Nitrogen dioxide is a dangerous {pollutant} found in exhaust fumes.
+n|exhaust fumes|Abgase|2|Cyclists stuck behind the bus had to breathe in its {exhaust fumes}.
+n|smog|Smog|2|A thick layer of {smog} from traffic and factories hung over the capital.
+n|acid rain|saurer Regen|2|In the 1980s, {acid rain} caused by industrial gases killed whole forests.
+n|oil spill|Ölpest, Ölteppich|2|After the tanker sank, volunteers cleaned seabirds covered in the {oil spill}.
+n|toxic waste|Giftmüll|2|The chemical company had secretly buried {toxic waste} near the village well.
+v|to contaminate|verseuchen, verunreinigen|3|Radiation leaking from the reactor could {contaminate} the soil for centuries.
+n|landfill|Mülldeponie, Deponie|3|Millions of old phones end up buried in {landfill} instead of being recycled.
+n|litter|Abfall, herumliegender Müll|1|After the festival, the park was covered in {litter} such as cans and wrappers.|Abfall, der am Boden herumliegt; unzählbar
+v|to litter|Abfall liegen lassen, vermüllen|2|Tourists who {litter} on the beach can be fined on the spot.
+v|to dump|abladen, wegwerfen|2|It is illegal to {dump} old fridges and mattresses in the woods.
+n|packaging|Verpackung|1|The shop sells pasta and rice without any plastic {packaging}.
+adj|disposable|Einweg-, Wegwerf-|2|Bring your own mug instead of using a {disposable} coffee cup.
+adj|reusable|wiederverwendbar|2|She always carries a {reusable} bottle, which she refills at public fountains.
+adj|single-use|Einweg-, zum einmaligen Gebrauch|2|The government has banned {single-use} plastics such as straws and cutlery.
+adj|biodegradable|biologisch abbaubar|3|These bags are {biodegradable}, so they rot away in the compost within weeks.
+v|to recycle|wiederverwerten, recyceln|1|We {recycle} glass, paper and aluminium at the collection point near the station.
+v|to decompose|sich zersetzen, verrotten|3|Banana skins {decompose} within months, but a plastic bottle lasts for centuries.
+n|sewage|Abwasser|3|Swimming was forbidden because untreated {sewage} had flowed into the bay.|unzählbar
+adj|sustainable|nachhaltig|2|Overfishing is not {sustainable}: soon there will be no cod left to catch.
+n|sustainability|Nachhaltigkeit|2|The hotel takes {sustainability} seriously and uses only local food and green energy.
+v|to conserve|sparen, schonen, erhalten|2|During the drought, residents were asked to {conserve} water by taking shorter showers.
+n|conservation|Naturschutz, Erhaltung|2|Thanks to decades of {conservation}, the number of mountain gorillas is rising again.
+n|conservationist|Naturschützer, Naturschützerin|3|A local {conservationist} is campaigning to protect the last nesting sites of the turtles.
+v|to preserve|bewahren, erhalten|2|The park was created to {preserve} the ancient forest for future generations.|false friend: preservative = Konservierungsmittel
+v|to deplete|aufbrauchen, erschöpfen|3|If we continue to {deplete} groundwater at this rate, the wells will run dry.
+n|depletion|Abbau, Erschöpfung|3|Chemicals in old spray cans contributed to the {depletion} of the ozone layer.
+n|ozone layer|Ozonschicht|2|The {ozone layer} protects us from the sun's harmful ultraviolet rays.
+adj|scarce|knapp, spärlich|2|In the desert, water is so {scarce} that every drop is collected.
+n|scarcity|Knappheit, Mangel|3|Water {scarcity} could lead to conflicts between countries sharing the same river.
+n|natural resources|natürliche Ressourcen, Bodenschätze|2|The country is rich in {natural resources} such as oil, timber and copper.
+n|raw material|Rohstoff|2|Lithium is an essential {raw material} for the batteries in electric cars.
+n|crude oil|Rohöl|3|Tankers carry {crude oil} from the Gulf to refineries all over the world.
+n|biodiversity|Artenvielfalt, Biodiversität|2|The Amazon is famous for its {biodiversity}, with thousands of plants found nowhere else.
+n|ecosystem|Ökosystem|2|Removing a single predator can upset the balance of an entire {ecosystem}.
+n|habitat|Lebensraum|2|Orangutans are losing their natural {habitat} as the rainforest is cut down.
+n|species|Art, Spezies|2|The blue whale is the largest {species} of animal ever to have lived.|Singular und Plural gleich: one species, two species
+adj|endangered|gefährdet, vom Aussterben bedroht|2|The snow leopard is an {endangered} animal, with only a few thousand left.
+adj|extinct|ausgestorben|2|Dinosaurs became {extinct} about sixty-six million years ago.|become extinct = aussterben
+n|extinction|Aussterben|2|Hunters drove the dodo to {extinction} in the seventeenth century.
+v|to die out|aussterben|2|Without protection, these rare frogs will {die out} within ten years.
+v|to threaten|bedrohen|2|Rising sea levels {threaten} low-lying islands such as the Maldives.
+n|threat|Bedrohung, Gefahr|2|Plastic in the oceans is a serious {threat} to turtles and seabirds.|a threat to sth
+n|deforestation|Abholzung, Entwaldung|2|Cattle farming is the main cause of {deforestation} in the Amazon.
+v|to cut down|fällen, abholzen|1|They had to {cut down} the old oak after it was hit by lightning.
+n|logging|Holzfällen, Holzschlag|3|Illegal {logging} has destroyed huge areas of rainforest in Borneo.
+n|rainforest|Regenwald|1|Parrots, monkeys and jaguars all live in the {rainforest}.
+n|soil|Erde, Boden|2|Nothing grows here because the {soil} is too dry and sandy.
+adj|fertile|fruchtbar|2|The {fertile} land along the Nile has fed Egyptians for thousands of years.
+adj|barren|karg, unfruchtbar|3|Nothing but a few thorny bushes grew on the {barren} hillside.
+v|to erode|abtragen, auswaschen|3|Year after year the waves {erode} the chalk cliffs along the south coast.
+n|erosion|Erosion, Abtragung|2|Planting trees on the slope prevents {erosion} because the roots hold the ground together.
+n|desertification|Wüstenbildung, Versteppung|3|Overgrazing has led to {desertification}, turning green pastures into sand.
+n|pesticide|Schädlingsbekämpfungsmittel, Pestizid|2|The farmer sprayed his crops with a {pesticide} that also killed the bees.
+n|fertiliser|Dünger|2|Too much artificial {fertiliser} from the fields ends up in our lakes.
+n|organic farming|Bio-Landwirtschaft, Biolandbau|2|In {organic farming}, chemical sprays are banned and animals live outdoors.
+adj|genetically modified|gentechnisch verändert|3|Many shoppers avoid {genetically modified} crops because they distrust scientists altering plants.
+n|harvest|Ernte|1|Heavy hail in August ruined the wheat {harvest}.
+v|to harvest|ernten|2|In September, whole families help to {harvest} the grapes.
+n|irrigation|Bewässerung|3|Without {irrigation}, farmers could not grow vegetables in such a dry region.
+v|to flood|überschwemmen, überfluten|1|If it keeps raining, the river will {flood} the lower part of town.
+n|drought|Dürre|2|After three years of {drought}, the reservoir was almost empty.|Aussprache: «draut»
+n|famine|Hungersnot|3|The crops failed and the {famine} that followed killed thousands.
+n|natural disaster|Naturkatastrophe|1|An earthquake is a {natural disaster} that strikes almost without warning.
+n|earthquake|Erdbeben|1|The {earthquake} shook the city for a minute and destroyed hundreds of buildings.
+n|landslide|Erdrutsch|2|After days of rain, a {landslide} buried the mountain road under tons of mud.
+n|avalanche|Lawine|2|The skiers triggered an {avalanche} when they left the marked slope.
+n|volcano|Vulkan|1|The {volcano} sent a cloud of ash ten kilometres into the sky.
+v|to erupt|ausbrechen|2|When Vesuvius {erupted} in AD 79, it buried the city of Pompeii.|erupt nur für Vulkane, Gewalt usw.; ausbrechen aus Haft = escape
+n|eruption|Ausbruch|2|The {eruption} covered the villages around the volcano in ash and lava.
+n|wildfire|Waldbrand, Flächenbrand|2|A single cigarette started the {wildfire} that burned for three weeks in California.
+n|flood|Überschwemmung, Flut|1|The {flood} left the ground floor under a metre of water.
+n|hurricane|Hurrikan, Wirbelsturm|2|The {hurricane} reached Florida with winds of over 200 kilometres an hour.
+n|tide|Gezeiten, Flut|2|The {tide} comes in fast here, so don't walk too far out on the sand.|high tide = Flut, low tide = Ebbe
+n|sea level|Meeresspiegel|2|The Dead Sea lies more than 400 metres below {sea level}.
+n|glacier|Gletscher|1|The Aletsch {glacier} is shrinking every year as its ice melts.
+v|to melt|schmelzen|1|The snowman began to {melt} as soon as the sun came out.
+n|iceberg|Eisberg|1|The Titanic sank after hitting an {iceberg} in the North Atlantic.
+n|heatwave|Hitzewelle|1|During the {heatwave}, temperatures stayed above thirty-five degrees for two weeks.
+n|weather forecast|Wettervorhersage, Wetterbericht|1|According to the {weather forecast}, it will be sunny all weekend.
+adj|mild|mild|1|Roses were still blooming in December because the winter was unusually {mild}.
+adj|chilly|kühl, frisch|2|Take a jumper, because it gets {chilly} by the lake in the evening.
+adj|freezing|eiskalt|1|It was {freezing} on the platform, and we could see our own breath.
+adj|humid|feucht, schwül|2|In the hot and {humid} air of the jungle, our clothes never dried.
+adj|damp|feucht, klamm|2|The tent was still {damp} from the morning dew when we packed it.|damp = unangenehm feucht und kühl; humid = feuchte, warme Luft
+adj|overcast|bedeckt, bewölkt|3|The sky was {overcast}, and not a single ray of sunshine came through.
+n|drizzle|Nieselregen|3|It was only a light {drizzle}, so nobody bothered to open an umbrella.
+n|shower|Regenschauer, Schauer|1|We sheltered under a tree until the short {shower} was over.
+v|to pour|in Strömen regnen, giessen|2|It began to {pour}, and within seconds we were soaked to the skin.
+n|downpour|Platzregen, Wolkenbruch|3|The sudden {downpour} turned the football pitch into a lake.
+adj|soaked|durchnässt, klatschnass|2|I had forgotten my raincoat and arrived at school completely {soaked}.
+n|thunderstorm|Gewitter|1|The dog hides under the bed whenever there is a {thunderstorm}.
+n|lightning|Blitz, Blitzschlag|1|A flash of {lightning} lit up the dark sky.|unzählbar: a flash/bolt of lightning
+n|thunder|Donner|1|We heard {thunder} rumbling in the distance and hurried back to the hut.
+n|hail|Hagel|2|The {hail} was as big as golf balls and dented our car.
+n|breeze|Brise, leichter Wind|2|A gentle {breeze} from the sea made the heat bearable.
+n|gust of wind|Windstoss, Windböe|3|A sudden {gust of wind} blew his hat into the river.
+n|blizzard|Schneesturm|3|The climbers lost their way in a {blizzard} and could not see their own hands.
+n|frost|Frost, Reif|2|A late {frost} in April killed the blossom on the cherry trees.
+adj|foggy|neblig|1|On {foggy} mornings, drivers can hardly see the road ahead.
+n|mist|leichter Nebel, Dunst|2|In the early morning, a thin {mist} floated above the lake.|false friend: Mist = manure; umgangssprachlich rubbish
+v|to clear up|aufklaren, sich aufhellen|2|Let's wait until the weather {clears up} before we set off.
+adj|icy|vereist, eisig|1|Drive slowly tonight, because the roads are {icy} and very slippery.
+n|landscape|Landschaft|1|The painter loved the {landscape} of Provence with its hills and lavender fields.
+n|scenery|Landschaft|2|The train ride over the Bernina Pass offers breathtaking {scenery}.|unzählbar; the scenery is ... (kein Plural)
+adj|scenic|landschaftlich schön, malerisch|3|Instead of the motorway, we took the {scenic} route along the coast.
+n|countryside|Land, ländliche Gegend|1|They left the noisy city and bought a cottage in the {countryside}.
+n|wilderness|Wildnis|2|They hiked for ten days through the Alaskan {wilderness} without meeting anyone.
+adj|remote|abgelegen, entlegen|2|In this {remote} mountain village, the post arrives only once a week.
+adj|rural|ländlich|2|Many {rural} areas have no doctor and hardly any public transport.
+adj|urban|städtisch|2|Foxes have adapted to {urban} life and search for food in dustbins.
+n|outskirts|Stadtrand|3|Rents are lower on the {outskirts} than in the centre of London.|nur Plural; on the outskirts of
+n|peak|Bergspitze, Gipfel|2|From the snow-covered {peak}, the hikers could see over twenty lakes.
+n|summit|Gipfel|2|Edmund Hillary and Tenzing Norgay reached the {summit} of Everest in 1953.
+n|slope|Hang, Abhang, Piste|2|Beginners should practise on a gentle {slope} before skiing down the mountain.
+adj|steep|steil|1|We stopped for breath every few minutes as we climbed the {steep} path.
+n|valley|Tal|1|A river winds through the {valley} between the two mountains.
+n|ridge|Grat, Bergkamm|3|They walked along the narrow {ridge}, with a steep drop on either side.
+n|gorge|Schlucht|3|Over thousands of years, the river has carved a deep {gorge} into the rock.
+n|cliff|Klippe, Felswand|1|Do not go near the edge of the {cliff}, or you might fall into the sea.
+n|cave|Höhle|1|The explorers found prehistoric paintings on the walls of the {cave}.
+n|waterfall|Wasserfall|1|We could hear the {waterfall} roaring long before we saw it.
+n|stream|Bach|2|The children built a little dam across the {stream} behind the farm.
+n|shore|Ufer, Küste|2|The swimmer was exhausted when he finally reached the {shore}.
+n|coast|Küste|1|We spent a week exploring fishing villages on the {coast} of Cornwall.
+n|coastline|Küstenlinie, Küste|2|Scotland's rugged {coastline} is thousands of kilometres long.
+n|bay|Bucht|2|The yacht dropped anchor in a quiet {bay} protected from the wind.
+n|coral reef|Korallenriff|2|Divers come from all over the world to see the colourful {coral reef}.
+n|swamp|Sumpf|3|Alligators were hiding in the muddy water of the {swamp}.
+n|meadow|Wiese|2|Cows were grazing in a {meadow} full of wild flowers.
+n|pasture|Weide, Weideland|3|In summer, the farmers take their cattle up to the alpine {pasture}.
+n|wood|Wald, Wäldchen|1|They got lost while picking mushrooms in the {wood} behind the village.|oft im Plural: in the woods; forest = grosser Wald
+n|bush|Busch, Strauch|1|The cat was hiding under a {bush} at the end of the garden.
+n|branch|Ast, Zweig|1|A {branch} broke off the tree in the storm and fell on the car.
+n|trunk|Baumstamm, Stamm|2|Someone had carved two initials into the {trunk} of the old beech.|auch: Rüssel des Elefanten
+n|root|Wurzel|2|She tripped over the {root} of a tree and twisted her ankle.
+v|to blossom|blühen|2|The cherry trees {blossom} in April and turn the whole valley white.
+v|to wither|verwelken, verdorren|3|Without rain, the flowers began to {wither} and lose their petals.
+n|weed|Unkraut|2|My grandfather pulled up every {weed} that dared to grow among his carrots.
+n|crop|Feldfrucht, Ernte|2|Rice is the most important {crop} in many parts of Asia.
+n|flora and fauna|Pflanzen- und Tierwelt|3|The guide knew everything about the {flora and fauna} of the national park.
+n|wildlife|Tierwelt, wild lebende Tiere|2|On safari we saw lions, zebras and all kinds of other {wildlife}.|unzählbar, kein Plural
+n|creature|Lebewesen, Geschöpf|1|A strange {creature} with eight legs crawled out from under the rock.
+n|mammal|Säugetier|2|A dolphin is not a fish but a {mammal} that feeds its young with milk.
+n|reptile|Reptil|2|A snake is a {reptile}, so it needs the sun to warm its body.
+n|insect|Insekt|1|I was bitten by an {insect}, and now my arm is itching.
+n|predator|Raubtier|2|The wolf is a {predator} that usually hunts deer in packs.
+n|prey|Beute|3|The eagle circled above the field, looking for {prey} such as mice.|unzählbar; gleiche Aussprache wie pray
+n|herd|Herde|2|A {herd} of elephants was drinking at the waterhole.
+n|flock|Schwarm, Schafherde|3|A {flock} of geese flew south in a perfect V shape.|flock: Vögel, Schafe; herd: Kühe, Elefanten; shoal: Fische
+n|pack|Rudel, Meute|2|The hikers were followed by a {pack} of hungry wolves.
+n|poacher|Wilderer|3|The {poacher} was arrested with ten illegal elephant tusks in his truck.
+n|ivory|Elfenbein|3|Elephants are killed for the {ivory} of their tusks.
+v|to hunt|jagen|1|Owls {hunt} at night, when mice come out to feed.
+v|to breed|sich fortpflanzen, züchten|2|Pandas rarely {breed} in captivity, so every cub is celebrated.|unregelmässig: breed, bred, bred
+v|to hatch|schlüpfen|3|The chicks will {hatch} after the hen has sat on the eggs for three weeks.
+n|captivity|Gefangenschaft|3|Lions born in {captivity} often cannot survive if they are released into the wild.
+v|to tame|zähmen|2|It took the girl months to {tame} the wild horse.
+adj|tame|zahm|2|The squirrels in the park are {tame} and will even eat from your hand.
+n|livestock|Vieh, Nutztiere|3|Farmers keep dogs to protect their {livestock} from wolves.
+n|cattle|Rinder, Vieh|2|The {cattle} are brought down from the Alps in September.|Pluralwort: the cattle are ...
+n|animal testing|Tierversuche|2|The cosmetics brand promises that no {animal testing} was done on rabbits.
+n|animal rights|Tierrechte|2|As a defender of {animal rights}, she refuses to wear fur or leather.
+n|factory farming|Massentierhaltung|3|In {factory farming}, thousands of chickens are crammed into windowless sheds.
+v|to feed|füttern, ernähren|1|Please do not {feed} the monkeys, as human food makes them ill.|unregelmässig: feed, fed, fed
+n|public transport|öffentlicher Verkehr, öffentliche Verkehrsmittel|1|She sold her car and now relies on {public transport}, mostly trams and buses.|unzählbar; amerikanisch: public transportation
+n|means of transport|Verkehrsmittel|2|In Amsterdam, the bicycle is the most popular {means of transport}.|Singular und Plural gleich: a means, two means
+n|vehicle|Fahrzeug|2|An abandoned {vehicle} was blocking the entrance to the car park.
+n|traffic jam|Stau|1|We were stuck in a {traffic jam} outside the Gotthard tunnel for three hours.
+adj|congested|verstopft, überlastet|3|Cycling is often faster than driving on the {congested} roads of central London.
+n|congestion|Verkehrsüberlastung, Stau|3|London charges drivers a fee in order to reduce {congestion} in the centre.
+n|rush hour|Stosszeit, Hauptverkehrszeit|1|Avoid the Tube during {rush hour}, when everybody is travelling home from work.
+v|to commute|pendeln|2|Many people {commute} from Olten to Zurich every working day.
+n|commuter|Pendler, Pendlerin|2|The delayed train was full of angry {commuters} who were late for work.
+n|motorway|Autobahn|1|The speed limit on a British {motorway} is seventy miles per hour.|amerikanisch: highway, freeway
+n|junction|Kreuzung, Autobahnanschluss|3|Turn left at the next {junction}, where the two main roads meet.
+n|crossroads|Strassenkreuzung, Kreuzung|2|When you come to the {crossroads}, go straight on towards the church.|Singular endet auch auf -s: a crossroads
+n|roundabout|Kreisel, Kreisverkehr|2|Take the third exit at the {roundabout} and follow the signs to Bath.
+n|pavement|Trottoir, Gehsteig|2|Cyclists must use the road and not ride on the {pavement}.|amerikanisch: sidewalk; dort heisst pavement Strassenbelag
+n|pedestrian|Fussgänger, Fussgängerin|2|The driver stopped to let a {pedestrian} cross the road.
+n|traffic lights|Ampel|1|Wait until the {traffic lights} turn green before you cross.|im Englischen meist Plural
+n|speed limit|Tempolimit, Höchstgeschwindigkeit|1|He was fined for driving at twice the {speed limit} outside a school.
+n|driving licence|Führerausweis, Führerschein|1|You must pass a theory test and a practical one to get your {driving licence}.|amerikanisch: driver's license
+v|to overtake|überholen|2|It is dangerous to {overtake} a lorry on a narrow mountain road.|overtake = überholen; take over = übernehmen
+v|to brake|bremsen|2|The driver had to {brake} hard when a deer jumped onto the road.|gleiche Aussprache wie to break
+v|to accelerate|beschleunigen|2|The plane began to {accelerate} down the runway and lifted off.
+v|to steer|steuern, lenken|2|The captain managed to {steer} the ship safely between the rocks.
+v|to skid|schleudern, ins Rutschen geraten|3|The motorbike started to {skid} on the wet road and hit a fence.
+v|to collide|zusammenstossen, kollidieren|3|Two ships {collided} in the fog, but fortunately nobody was injured.
+n|collision|Zusammenstoss, Kollision|2|The head-on {collision} between the two cars left four people injured.
+v|to crash|verunglücken, abstürzen, zusammenstossen|1|The helicopter {crashed} in the mountains shortly after take-off.
+v|to run over|überfahren|2|He almost {ran over} a hedgehog while backing out of the drive.
+n|breakdown|Panne|2|We had a {breakdown} on the motorway and had to be towed to a garage.|Verb: to break down
+n|petrol station|Tankstelle|1|We stopped at a {petrol station} to fill up the tank.|amerikanisch: gas station
+n|puncture|Reifenpanne, Platten|3|I got a {puncture} when I cycled over some broken glass.
+n|lorry|Lastwagen|2|A huge {lorry} was unloading crates of fruit outside the supermarket.|amerikanisch: truck
+n|electric vehicle|Elektrofahrzeug|2|The biggest problem with an {electric vehicle} is finding somewhere to charge it.
+n|charging station|Ladestation|2|She drank a coffee while her Tesla was plugged in at the {charging station}.
+n|carpooling|Bildung von Fahrgemeinschaften|3|Thanks to {carpooling}, four colleagues now share one car to work.
+n|lift|Mitfahrgelegenheit|2|My neighbour offered me a {lift} to the station in her car.|to give sb a lift = jdn mitnehmen; auch: Aufzug
+v|to hitchhike|per Anhalter fahren, Autostopp machen|2|As students, they used to {hitchhike} across Europe because they couldn't afford trains.
+n|cycle lane|Velostreifen, Radweg|2|A car was parked in the {cycle lane}, so I had to swerve into the traffic.
+n|railway|Eisenbahn, Bahn|1|The {railway} from Zermatt up to the Gornergrat was opened in 1898.
+n|platform|Bahnsteig, Perron|1|The train to Edinburgh leaves from {platform} nine.
+n|carriage|Eisenbahnwagen, Kutsche|2|We found two empty seats in the last {carriage} of the train.
+n|connection|Anschluss|2|Our train was late, so we missed our {connection} in Milan.
+n|return ticket|Hin- und Rückfahrkarte, Retourbillett|1|A {return ticket} is cheaper than buying two singles.|einfache Fahrt: single ticket
+n|fare|Fahrpreis|2|The taxi driver charged us double the normal {fare}.|fare = Fahrpreis; fee = Gebühr; price = Warenpreis
+n|timetable|Fahrplan|1|According to the {timetable}, the last bus leaves at 11.45 pm.|auch: Stundenplan
+v|to delay|verzögern, aufhalten|2|Heavy snow {delayed} all flights from Zurich by several hours.
+n|delay|Verspätung|1|The loudspeaker announced a {delay} of forty minutes because of a signal failure.|Personen: be late (nicht «have delay»)
+v|to cancel|annullieren, streichen, absagen|1|The airline had to {cancel} the flight because the crew were on strike.
+v|to board|einsteigen, an Bord gehen|2|Passengers with small children may {board} the plane first.
+n|boarding pass|Bordkarte|1|Please have your passport and {boarding pass} ready at the gate.
+n|departure|Abflug, Abfahrt|1|You should be at the airport two hours before {departure}.
+n|arrival|Ankunft|1|On {arrival} at the hotel, each guest was given a glass of champagne.
+v|to take off|abheben, starten|1|Please fasten your seat belts, as the plane is about to {take off}.|Substantiv: take-off
+v|to land|landen|1|The pilot managed to {land} the damaged plane on a river.
+n|runway|Start- und Landebahn, Piste|3|The jet raced down the {runway} and rose into the air.
+n|cabin crew|Flugbegleiter, Kabinenpersonal|2|The {cabin crew} served drinks shortly after take-off.
+n|aisle|Gang|2|I prefer a seat on the {aisle} so that I can stretch my legs.|Aussprache: «ail», s ist stumm
+n|turbulence|Turbulenzen|2|My coffee spilled when the plane hit some {turbulence} over the Alps.|unzählbar, kein Plural
+n|hand luggage|Handgepäck|1|Liquids over 100 millilitres are not allowed in {hand luggage}.
+n|luggage|Gepäck|1|Our {luggage} was sent to Rome by mistake, so we had no clean clothes.|unzählbar: a piece of luggage
+n|customs|Zoll|2|He was stopped at {customs} with six bottles of whisky in his suitcase.|nur Plural; custom = Brauch
+n|border|Grenze|1|You need to show your passport when you cross the {border}.
+adj|jet-lagged|vom Jetlag geplagt|3|She was so {jet-lagged} after flying from Tokyo that she woke at three.
+n|stopover|Zwischenhalt, Zwischenstopp|3|On our way to Sydney, we had a two-day {stopover} in Singapore.
+adj|seasick|seekrank|2|The ferry rolled so much that half the passengers were {seasick}.
+n|voyage|Seereise, lange Reise|2|Darwin's {voyage} on the Beagle lasted nearly five years.
+n|cruise|Kreuzfahrt|2|My grandparents went on a {cruise} and visited a different port every day.
+n|journey|Reise, Fahrt|1|The train {journey} from Geneva to Paris takes just over three hours.|journey = von A nach B; trip = Reise samt Aufenthalt
+n|harbour|Hafen|2|Dozens of small fishing boats were tied up in the {harbour}.
+n|ferry|Fähre|1|We took the {ferry} from Dover to Calais instead of the tunnel.
+n|tourism|Tourismus|1|The island lives mainly from {tourism}, with two million visitors a year.
+n|mass tourism|Massentourismus|2|Venice suffers from {mass tourism}, with cruise ships unloading thousands of visitors daily.
+n|tourist trap|Touristenfalle|3|The restaurant next to the Colosseum is an overpriced {tourist trap}.
+n|destination|Reiseziel, Ziel|2|Bali is a popular {destination} for surfers and honeymoon couples.
+n|sight|Sehenswürdigkeit|2|The Tower of London is a {sight} that no first-time visitor should miss.|meist Plural: see the sights
+n|sightseeing|Besichtigungen, Sightseeing|1|After a day of {sightseeing} in Rome, our feet were aching.
+n|landmark|Wahrzeichen|3|The Eiffel Tower is the most famous {landmark} in Paris.
+n|souvenir|Souvenir, Andenken|1|I bought a small wooden camel as a {souvenir} of Egypt.
+n|accommodation|Unterkunft|2|The price includes flights and {accommodation} in a three-star hotel.|britisch unzählbar; Schreibung: cc und mm
+n|youth hostel|Jugendherberge|2|We shared a dormitory with six Australians at the {youth hostel}.
+n|campsite|Zeltplatz, Campingplatz|2|We put up our tent at a {campsite} right by the river.|nicht «camping»
+n|package holiday|Pauschalreise|3|A {package holiday} includes the flight, the hotel and all meals.
+n|travel agency|Reisebüro|1|Few young people book their holidays at a {travel agency} these days.
+n|itinerary|Reiseroute, Reiseplan|3|Our {itinerary} includes three days in Kyoto and two in Osaka.
+v|to book|buchen, reservieren|1|If you {book} the flight three months in advance, it costs half as much.
+v|to go abroad|ins Ausland gehen|2|After her final exams, she wants to {go abroad} for a year.
+v|to set off|aufbrechen, sich auf den Weg machen|2|We {set off} before sunrise to avoid the midday heat.
+v|to check in|einchecken|1|You can {check in} online and go straight to security.
+v|to explore|erkunden, erforschen|1|We rented bikes to {explore} the island on our own.
+n|expedition|Expedition|2|Shackleton's {expedition} to the Antarctic ended when ice crushed the ship.
+adj|adventurous|abenteuerlustig|2|My {adventurous} aunt has crossed the Sahara on a camel.
+adj|exotic|exotisch|1|The market sold {exotic} fruit I had never seen before.
+adj|picturesque|malerisch|3|Tourists love the {picturesque} village with its flower-filled balconies and cobbled streets.|Aussprache: «piktscher-ESK»
+adj|unspoilt|unberührt, unverdorben|3|Few tourists know this {unspoilt} beach, where there is not a single hotel.
+adj|breathtaking|atemberaubend|2|The view from the top of the tower was {breathtaking}.
+adj|crowded|überfüllt, voller Menschen|1|We couldn't find space for our towels on the {crowded} beach.
+phr|off the beaten track|abseits der Touristenpfade|3|We prefer small villages {off the beaten track} to busy holiday resorts.
+n|backpacker|Rucksacktourist, Rucksacktouristin|2|The young {backpacker} travelled through Vietnam on ten dollars a day.
+n|resort|Ferienort, Urlaubsort|2|Davos is a famous ski {resort} in the Swiss Alps.|false friend: Ressort = department

@@ -1,0 +1,18 @@
+const L = require('../logic.js'), A = require('assert'), fs = require('fs'), D = f => JSON.parse(fs.readFileSync(__dirname + '/../data/' + f));
+let S = L.fresh(), t = 20000;
+L.grade(S, 'w', 'a', true, t); A.deepStrictEqual(S.w.a, [t, 1, t + 1, t, 0]);
+L.grade(S, 'w', 'a', true, t); A.equal(S.w.a[1], 1, 'gleicher Tag zählt nur einmal');
+L.grade(S, 'w', 'a', true, t + 1); L.grade(S, 'w', 'a', true, t + 2); A.equal(S.w.a[1], 2, 'zu früh richtig ändert die Stufe nicht');
+L.grade(S, 'w', 'a', true, t + 4); A(L.safe(S.w.a)); A.equal(S.w.a[2], t + 11);
+L.grade(S, 'w', 'a', false, t + 5); A(!L.safe(S.w.a) && L.weak(S.w.a)); A.deepStrictEqual(L.due(S, 'w', t + 6), ['a']); A.deepStrictEqual(L.due(S, 'w', t + 5), []);
+L.grade(S, 'w', 'k', true, t, true); A(L.safe(S.w.k)); A.equal(S.days[t].w, 2); L.grade(S, 'w', 'b_x', true, t); A.equal(S.days[t].w, 2, 'Basiswörter zählen nicht zum Tagesziel');
+S = L.fresh(); for (const d of [0, 1, 2, 4, 5]) S.days[t + d] = { q: 12 }; A.equal(L.streak(S, t + 5), 5, 'ein Ruhetag erlaubt'); A.equal(L.streak(S, t + 9), 0); S.days[t + 8] = { q: 12 }; A.equal(L.streak(S, t + 8), 1);
+A.equal(L.dayOf(L.dateOf(t)), t); A.equal(L.dayOf(new Date(2027, 2, 28, 23, 59)) + 1, L.dayOf(new Date(2027, 2, 29, 0, 1)), 'Sommerzeit');
+const p = L.plan(L.fresh(), 3000, 96, L.dayOf(new Date(2027, 0, 4))); A.equal(L.dateOf(p.end).toLocaleDateString('sv'), '2027-10-23'); A.equal(p.weeks, 16);
+A(L.same("He's gone.", 'he has gone')); A(L.same("I don't know", 'I do not know!')); A(L.same('She’d go', 'she would go')); A(!L.same('he is gone', 'he was gone'));
+A.equal(L.typed('blame', 'blamed', 'to blame'), 'form'); A.equal(L.typed('recieve', 'receive', 'to receive'), 'no'); A.equal(L.typed('Blamed ', 'blamed', 'to blame'), 'ok'); A.equal(L.typed('blamd', 'blamed', 'to blame'), 'near');
+A(L.valid(L.fresh())); A(!L.valid({ v: 1 })); A(!L.valid({ ...L.fresh(), w: { a: '<b>' } }));
+const all = D('words.json').map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })), W = all.filter(w => w.t), B = all.filter(w => !w.t), G = D('grammar.json');
+A.equal(W.length, 3000); for (let i = 1; i < 13; i++) A.equal(W.filter(w => w.t === i).length, 250, 'Thema ' + i); A.equal(new Set(all.map(w => w.id)).size, all.length); A.equal(G.length, 96); A.equal(G.reduce((a, g) => a + g.q.length, 0), 576);
+for (const w of W) { A.equal(L.others(w, W, 3, true).length, 3, w.en); A.equal(L.others(w, W, 3).length, 3, w.en); } for (const w of B) A.equal(L.others(w, B, 3).length, 3, w.en);
+console.log('Alle Prüfungen bestanden:', W.length, 'Wörter,', G.length, 'Regeln');

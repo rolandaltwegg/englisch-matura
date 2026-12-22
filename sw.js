@@ -1,0 +1,10 @@
+// Offline-Speicher. V wird von tools/build.py gesetzt: neuer Inhalt = neuer Speicher.
+const V = 'edbe12df97';
+const FILES = ['./', 'index.html', 'style.css', 'logic.js', 'app.js', 'manifest.webmanifest', 'data/words.json', 'data/grammar.json', 'fonts/figtree.woff2', 'fonts/gabarito.woff2', 'icons/180.png', 'icons/192.png', 'icons/512.png'];
+const NAME = 'englisch-matura-' + V;
+self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('englisch-matura-') && n !== NAME).map(n => caches.delete(n)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(caches.open(NAME).then(c => c.match(e.request, { ignoreSearch: true })).then(r => r || fetch(e.request)));
+});

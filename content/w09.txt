@@ -1,0 +1,285 @@
+n|narrator|Erzähler, Erzählerin|1|The {narrator} tells us from the start that he cannot be trusted.|nicht mit author verwechseln: der Autor ist nicht der Erzähler
+n|plot|Handlung|1|The {plot} is simple: two brothers set out to find their missing father.
+n|subplot|Nebenhandlung|2|A comic {subplot} about the servants runs alongside the main love story.
+n|protagonist|Hauptfigur, Protagonist|2|The {protagonist} is a lonely teenager who runs away from boarding school.
+n|antagonist|Gegenspieler, Antagonist|2|Every hero needs a worthy {antagonist} who stands in his way.
+n|villain|Bösewicht, Schurke|1|In the final chapter the {villain} is caught and punished for his crimes.
+n|setting|Schauplatz, Ort und Zeit der Handlung|1|The {setting} of the novel is a remote Scottish island in the 1930s.|umfasst Ort, Zeit und Milieu
+n|main character|Hauptfigur|1|By the end, the {main character} has learned to forgive her mother.
+n|minor character|Nebenfigur|2|The postman is a {minor character} who appears in only two scenes.
+n|point of view|Erzählperspektive, Standpunkt|1|The story is told from the {point of view} of a six-year-old child.
+n|first-person narrator|Ich-Erzähler|2|Because it has a {first-person narrator}, we only know what “I” can see.
+n|third-person narrator|Er-Erzähler, Erzähler in der dritten Person|2|A {third-person narrator} refers to all the characters as “he”, “she” or “they”.
+adj|omniscient|allwissend|3|The {omniscient} narrator knows the secret thoughts of every character.|Aussprache: om-NISS-i-ent
+adj|unreliable|unzuverlässig|2|We begin to suspect that the {unreliable} narrator is lying about the murder.
+n|narrative|Erzählung, erzählender Text|2|The {narrative} jumps back and forth between 1914 and the present day.
+adj|narrative|erzählerisch, Erzähl-|2|Letters and diary entries are a common {narrative} technique in Gothic novels.
+v|to narrate|erzählen|2|The second half of the book is {narrated} by the murdered girl’s sister.
+n|storyline|Handlungsstrang, Handlung|2|The film keeps the book’s main {storyline} but changes the ending.
+n|plot twist|überraschende Wendung|1|Nobody expected the {plot twist} in which the detective turns out to be the killer.
+n|turning point|Wendepunkt|2|The death of her father is the {turning point} that changes everything for Emma.
+n|climax|Höhepunkt|2|The tension builds steadily until it reaches its {climax} in the courtroom.|Aussprache: KLAI-max
+n|exposition|Exposition, Einführung in die Handlung|3|The {exposition} introduces the family and explains why they have moved to Alaska.
+n|rising action|steigende Handlung|3|During the {rising action}, one conflict after another pushes the hero towards disaster.
+n|falling action|fallende Handlung|3|The {falling action} follows the climax and leads calmly towards the ending.
+n|resolution|Auflösung, Lösung des Konflikts|3|The {resolution} is satisfying because every conflict is finally settled.
+n|cliffhanger|offenes, spannendes Ende|1|The chapter ends on a {cliffhanger}, with the hero hanging from the window ledge.
+n|flashback|Rückblende|1|In a {flashback}, we learn what happened to Tom as a child.
+n|foreshadowing|Vorausdeutung|3|The dead bird in chapter one is clever {foreshadowing} of the tragedy to come.
+v|to foreshadow|andeuten, vorausdeuten auf|3|The storm in the opening scene {foreshadows} the family’s violent collapse.
+n|suspense|Spannung|2|Hitchcock creates {suspense} by showing us the bomb long before it explodes.|Spannung beim Lesen; tension = Spannung zwischen Figuren
+n|genre|Gattung, Genre|1|Crime fiction is the most popular {genre} in our school library.|Aussprache französisch: ZHON-ruh
+n|short story|Kurzgeschichte|1|A {short story} can usually be read in a single sitting.
+n|novella|Novelle, kurzer Roman|2|At barely a hundred pages, it is a {novella} rather than a full-length novel.|novel = Roman, novella = Novelle
+n|novelist|Romanautor, Romanautorin|2|Jane Austen is the {novelist} who wrote six much-loved books about love and class.
+n|playwright|Dramatiker, Dramatikerin|2|Shakespeare was a {playwright} whose works are still performed all over the world.|Schreibung: -wright, nicht -write
+n|poet|Dichter, Dichterin|1|The {poet} read three of her latest verses aloud to a silent audience.
+n|poem|Gedicht|1|We had to learn a {poem} of four verses by heart.
+n|poetry|Lyrik, Dichtung|1|He writes {poetry} full of unusual images, but never bothers with rhyme.|unzählbar; ein einzelnes Gedicht = a poem
+n|prose|Prosa|2|She has published poems and plays, but she is best known for her {prose}.
+n|drama|Drama, Schauspiel|1|We study poetry in spring and {drama}, including two Shakespeare plays, in autumn.
+n|fiction|erzählende Literatur, Fiktion|1|She prefers {fiction} to biographies because she loves invented worlds.|unzählbar; Gegenteil: non-fiction
+n|non-fiction|Sachliteratur|1|Biographies and travel books are shelved under {non-fiction}.
+adj|fictional|fiktiv, erfunden|2|The novel takes place in a {fictional} town that you won’t find on any map.
+adj|literary|literarisch|2|The Booker Prize is one of the most famous {literary} awards in the world.
+adj|fictitious|erfunden, frei erfunden|3|All names in this report are {fictitious} to protect the people involved.
+n|coming-of-age novel|Entwicklungsroman|2|In this {coming-of-age novel}, a shy boy grows into a confident young man.
+n|dystopia|Dystopie|2|The novel describes a {dystopia} in which books are burned and thinking is a crime.
+adj|dystopian|dystopisch|2|Orwell’s “1984” is a {dystopian} novel about total surveillance.
+n|satire|Satire|2|“Animal Farm” is a political {satire} that mocks the leaders of the Russian Revolution.
+adj|satirical|satirisch|3|His {satirical} portrait of the royal family made readers laugh and politicians furious.
+v|to satirise|satirisch darstellen, verspotten|3|The play {satirises} rich people who pretend to care about the poor.
+n|tragedy|Tragödie, Trauerspiel|1|“Romeo and Juliet” is a {tragedy} that ends with the deaths of both lovers.
+adj|tragic|tragisch|1|The novel comes to a {tragic} end when the young couple drown.
+n|comedy|Komödie, Lustspiel|1|A Shakespearean {comedy} usually ends with at least one wedding.
+n|allegory|Allegorie, Sinnbild|3|The story of the farm animals is an {allegory} of the Russian Revolution.
+n|fable|Fabel|2|In the {fable}, a slow tortoise beats an overconfident hare.
+n|fairy tale|Märchen|1|Like a {fairy tale}, the story begins with a poor girl and a cruel stepmother.
+n|myth|Mythos, Sage|2|The Greek {myth} of Icarus warns us not to fly too close to the sun.
+n|legend|Legende, Sage|1|According to {legend}, King Arthur pulled a sword from a stone.
+n|epic|Epos|3|Homer’s {epic} about the Trojan War runs to more than fifteen thousand lines.
+n|ballad|Ballade|2|The old {ballad} tells the story of a sailor in twenty rhyming verses.
+n|sonnet|Sonett|2|A {sonnet} always has fourteen lines and often deals with love.
+n|biography|Biografie|1|She spent ten years researching her {biography} of Virginia Woolf.
+n|autobiography|Autobiografie|2|In his {autobiography}, Mandela describes his own childhood and his years in prison.
+n|memoir|Erinnerungen, Memoiren|3|Her {memoir} covers only the two years she spent in Paris after the war.|Aussprache: MEM-wahr
+n|crime novel|Kriminalroman, Krimi|1|In a classic {crime novel}, the detective reveals the murderer on the last pages.
+n|science fiction|Science-Fiction|1|Time travel and alien planets are typical of {science fiction}.
+adj|Gothic|Schauer-, schauerromantisch|3|A ruined castle at midnight is a perfect setting for a {Gothic} novel.
+n|Romanticism|Romantik (Epoche)|3|Poets of {Romanticism} such as Wordsworth found inspiration in wild nature.|Epoche; romance = Romanze, Liebesgeschichte
+n|modernism|Moderne, Modernismus|3|Virginia Woolf is a key figure of literary {modernism} in the 1920s.
+n|realism|Realismus|2|The {realism} of the novel lies in its honest picture of factory life.
+adj|Victorian|viktorianisch|2|Dickens wrote about poverty in {Victorian} London, during the reign of Queen Victoria.
+adj|Elizabethan|elisabethanisch|3|In {Elizabethan} theatre, all female roles were played by boys.
+n|Enlightenment|Aufklärung|3|Writers of the {Enlightenment} placed reason above superstition and tradition.|immer mit the und gross geschrieben
+n|literary movement|literarische Strömung|3|The Beat Generation was a {literary movement} that rejected the values of 1950s America.
+n|contemporary literature|Gegenwartsliteratur|2|Our course covers {contemporary literature}, with books published in the last ten years.
+n|canon|Kanon, anerkannte Werke|3|For centuries, very few women were admitted to the literary {canon}.
+n|masterpiece|Meisterwerk|2|Critics immediately recognised the novel as a {masterpiece}, the finest of the century.
+n|classic|Klassiker|1|“Pride and Prejudice” is a {classic} that has been read for over two centuries.|the classics = auch: Altphilologie
+n|bestseller|Bestseller|1|Her first novel became a {bestseller}, with two million copies sold in a year.
+n|metaphor|Metapher, bildlicher Ausdruck|2|The journey in the poem is a {metaphor} for life itself.
+adj|metaphorical|metaphorisch, bildlich|3|The prison is {metaphorical}: she is trapped in her marriage, not in a cell.
+n|simile|Vergleich mit «like» oder «as»|2|“As cold as ice” is a {simile} because it compares two things directly.|Aussprache: SIM-i-li
+n|personification|Personifikation|2|“The wind whispered” is an example of {personification}.
+v|to personify|personifizieren, vermenschlichen|3|The poet {personifies} death as a polite gentleman who stops his carriage.
+n|imagery|Bildsprache, sprachliche Bilder|2|The poem’s {imagery} of rust and dead leaves suggests decay.|unzählbar
+n|symbol|Symbol|1|The white dove is a {symbol} of peace throughout the novel.
+n|symbolism|Symbolik|2|The {symbolism} of the green light has been discussed by generations of Gatsby readers.
+adj|symbolic|symbolisch|2|The locked door is {symbolic} of the secrets that divide the family.
+v|to symbolise|symbolisieren, versinnbildlichen|2|In the story, the caged bird {symbolises} the wife’s lack of freedom.
+n|irony|Ironie|2|The {irony} is that the fire station itself burns down.
+adj|ironic|ironisch|2|It is {ironic} that the marriage counsellor has been divorced three times.
+n|dramatic irony|dramatische Ironie|3|There is {dramatic irony} when the audience knows Juliet is alive but Romeo doesn’t.
+n|sarcasm|Sarkasmus|2|“What a brilliant idea,” she said with heavy {sarcasm} as the boat sank.
+n|exaggeration|Übertreibung|2|“I’ve told you a million times” is an obvious {exaggeration}.
+n|hyperbole|Hyperbel, starke Übertreibung|3|When he claims he could eat a horse, the author is using {hyperbole}.|Aussprache: hai-PER-bo-li
+n|understatement|Untertreibung|2|Calling the hurricane “a bit of wind” is a typically British {understatement}.
+n|alliteration|Alliteration, Stabreim|2|“Peter Piper picked a peck” is a playful example of {alliteration}.
+n|repetition|Wiederholung|2|The {repetition} of “never” at the start of each line expresses her anger.
+n|contrast|Gegensatz, Kontrast|1|There is a sharp {contrast} between the rich uncle and his starving nephew.
+v|to juxtapose|nebeneinanderstellen, gegenüberstellen|3|The author {juxtaposes} scenes of luxury with scenes of extreme poverty.
+n|oxymoron|Oxymoron|3|“Deafening silence” is an {oxymoron}, as it joins two opposite ideas.
+n|paradox|Paradox, Widerspruch|3|It is a {paradox} that the narrator feels loneliest in a crowd.
+n|pun|Wortspiel|2|The {pun} works because “sole” means both a fish and part of a shoe.
+n|ambiguity|Mehrdeutigkeit|3|The {ambiguity} of the ending allows readers to interpret it in several ways.
+adj|ambiguous|mehrdeutig, zweideutig|2|The ending is deliberately {ambiguous}: we never learn whether she survives.
+n|euphemism|Euphemismus, beschönigender Ausdruck|3|“To pass away” is a common {euphemism} for “to die”.
+n|allusion|Anspielung|3|The title “Brave New World” is an {allusion} to Shakespeare’s “The Tempest”.|allusion to; nicht mit illusion verwechseln
+v|to allude to|anspielen auf|3|The speaker {alludes to} the Bible when she mentions a forbidden apple.
+n|rhetorical question|rhetorische Frage|2|“Who wouldn’t want to be free?” is a {rhetorical question} that needs no answer.
+n|stylistic device|Stilmittel|2|Repetition is a {stylistic device} that can make a speech more memorable.
+n|motif|Motiv, wiederkehrendes Element|3|Water is a recurring {motif} that appears in nearly every chapter.|motif = wiederkehrendes Element; motive = Beweggrund
+n|motive|Beweggrund, Motiv|2|The detective cannot find a {motive}: nobody had any reason to kill the baker.|Handlungsgrund; literarisches Motiv = motif
+n|theme|Thema, Grundgedanke|1|The central {theme} of the novel is the struggle for freedom.|theme = Grundgedanke; topic = Gesprächsthema
+n|tone|Ton, Tonfall|2|The {tone} of the letter shifts from friendly to threatening.
+n|mood|Stimmung|1|Fog, silence and empty streets create a gloomy {mood} in the opening scene.
+n|atmosphere|Atmosphäre, Stimmung|1|Dark corridors and strange noises give the house a frightening {atmosphere}.
+n|style|Stil|1|Hemingway’s {style} is famous for its short, simple sentences.
+n|diction|Wortwahl, Ausdrucksweise|3|Her formal {diction}, full of Latin words, sets her apart from the villagers.
+n|choice of words|Wortwahl|2|The politician’s {choice of words}, such as “flood” and “invasion”, reveals his prejudice.
+n|register|Sprachebene, Stilebene|3|The servant switches to a more formal {register} when his master enters.
+adj|colloquial|umgangssprachlich|3|Words like “gonna” and “mate” give the dialogue a {colloquial} feel.
+n|slang|Slang, Jugend- oder Gruppensprache|1|The teenagers in the novel speak a {slang} that their parents cannot understand.
+n|dialogue|Dialog, Gespräch|1|The {dialogue} between the two sisters sounds completely natural.
+n|monologue|Monolog|2|The old man delivers a long {monologue} while everyone else remains silent.
+n|soliloquy|Selbstgespräch auf der Bühne, Monolog|3|Alone on stage, Hamlet begins his famous {soliloquy}, “To be, or not to be”.|Aussprache: suh-LIL-uh-kwi
+n|interior monologue|innerer Monolog|3|Through {interior monologue}, we hear the character’s thoughts exactly as they occur to her.
+n|stream of consciousness|Bewusstseinsstrom|3|Joyce uses {stream of consciousness} to show thoughts flowing without punctuation or order.
+n|stage direction|Regieanweisung|2|A {stage direction} tells the actor to exit slowly, looking back once.
+n|act|Akt|1|The murder takes place in the second {act} of the play, just before the interval.
+n|scene|Szene|1|In the opening {scene}, three witches meet on a stormy heath.|Schreibung: sc-; screen = Bildschirm
+n|stanza|Strophe|2|The poem consists of five {stanzas} of four lines each.|bei Liedern: verse
+n|verse|Vers, Dichtung in Versen|2|Shakespeare’s nobles usually speak in {verse}, while his servants speak in prose.
+n|rhyme|Reim|2|The poet uses a simple {rhyme}: “night” goes with “light”.|Schreibung: rhy-
+v|to rhyme|sich reimen|1|The words “cough” and “though” look similar but do not {rhyme}.
+n|rhyme scheme|Reimschema|2|The sonnet’s {rhyme scheme} is ABAB CDCD EFEF GG.
+n|metre|Versmass, Metrum|3|The regular {metre}, with five stresses per line, sounds like a heartbeat.
+n|rhythm|Rhythmus|2|The quick {rhythm} of the lines imitates the sound of a galloping horse.
+n|free verse|freier Vers|3|The poem is written in {free verse}, with no regular rhyme or metre.
+n|enjambement|Zeilensprung, Enjambement|3|Through {enjambement}, the sentence runs on into the next line without a pause.|engl. auch enjambment
+n|speaker|Sprecher, lyrisches Ich|2|The {speaker} in this poem should not be confused with the poet herself.
+n|excerpt|Auszug, Textausschnitt|2|Read the {excerpt} from chapter three and answer the questions below.
+n|passage|Textstelle, Abschnitt|1|The teacher read out a short {passage} describing the hero’s arrival in London.
+n|paragraph|Absatz, Abschnitt|1|Start a new {paragraph} for every new idea in your essay.|false friend: nicht Gesetzesparagraf
+n|quotation|Zitat|1|Support each point with a short {quotation} from the text.|false friend: nicht Quote (= rate, quota)
+v|to quote|zitieren|1|She {quoted} two lines from Hamlet to support her argument.
+n|quotation marks|Anführungszeichen|2|Always put {quotation marks} around words taken directly from the text.|immer Plural
+v|to paraphrase|umschreiben, mit eigenen Worten wiedergeben|3|Don’t copy the sentence; try to {paraphrase} it in your own words.
+v|to summarise|zusammenfassen|1|{Summarise} the first chapter in no more than one hundred words.
+n|summary|Zusammenfassung|1|A good {summary} mentions only the main events and leaves out all details.
+n|synopsis|Inhaltsangabe, Übersicht|3|The programme includes a brief {synopsis} of the opera’s complicated story.
+n|character sketch|Kurzcharakterisierung|3|Write a {character sketch} of Mr Darcy, describing his main qualities in one paragraph.
+n|analysis|Analyse|1|Her {analysis} of the poem examines its structure, language and imagery.|Plural: analyses (-iiz)
+v|to analyse|analysieren, untersuchen|1|In your essay, {analyse} how the writer uses language to create fear.|amerikanisch: analyze
+n|interpretation|Interpretation, Deutung|2|There is no single correct {interpretation} of Kafka’s strange story.
+v|to interpret|interpretieren, deuten|2|Many readers {interpret} the ghost as a sign of the governess’s madness.
+n|close reading|genaue Textanalyse|3|A {close reading} of the first paragraph reveals details most readers miss.
+v|to depict|darstellen, schildern|2|The novel {depicts} life in the trenches with brutal honesty.
+v|to portray|porträtieren, darstellen|2|Dickens {portrays} the factory owner as a cold and greedy man.|portray sb as + Adjektiv/Nomen
+n|portrayal|Darstellung, Porträt|3|The film was criticised for its one-sided {portrayal} of immigrants.
+v|to characterise|charakterisieren, kennzeichnen|2|The author {characterises} the aunt through her endless complaints and sharp voice.
+n|characterisation|Figurenzeichnung, Charakterisierung|3|The plot is thin, but the {characterisation} is so rich that every figure seems alive.
+n|direct speech|direkte Rede|1|The writer uses {direct speech}, so we hear the characters’ exact words.
+v|to convey|vermitteln, zum Ausdruck bringen|2|The short, broken sentences {convey} the soldier’s panic.
+v|to evoke|hervorrufen, heraufbeschwören|3|The smell of bread in the first line {evokes} memories of childhood.
+v|to imply|andeuten, implizieren|2|The narrator never says so, but he {implies} that the marriage is unhappy.|Autor implies, Leser infers
+v|to infer|schliessen, folgern|3|From her trembling hands, the reader can {infer} that she is terrified.|infer sth from sth
+v|to highlight|hervorheben, betonen|2|The contrast between the two houses {highlights} the gap between rich and poor.
+v|to emphasise|betonen, hervorheben|2|The author repeats the word “alone” to {emphasise} the girl’s isolation.
+n|emphasis|Betonung, Nachdruck|2|By placing “never” first, the poet gives the word special {emphasis}.|emphasis on; Plural: emphases
+v|to underline|unterstreichen, betonen|2|The grey sky and bare trees {underline} the hopelessness of the scene.
+v|to reveal|enthüllen, offenbaren|1|Only on the last page does the author {reveal} who wrote the letters.
+n|revelation|Enthüllung, Offenbarung|2|The shocking {revelation} that they are siblings destroys the couple’s plans.|Verb: to reveal
+v|to illustrate|veranschaulichen, verdeutlichen|2|The dinner scene {illustrates} how little the couple have to say to each other.
+v|to reflect|widerspiegeln|2|The stormy weather {reflects} the king’s troubled state of mind.
+v|to contrast|gegenüberstellen, kontrastieren|2|The writer {contrasts} the peaceful village with the noisy, dangerous city.
+v|to criticise|kritisieren|1|In “Hard Times”, Dickens openly {criticises} the cruel conditions in the factories.
+v|to mock|verspotten, sich lustig machen über|2|The clown {mocks} the king by walking around with a paper crown.
+v|to ridicule|lächerlich machen|3|The author {ridicules} snobs by giving them absurd names and silly voices.
+v|to denounce|anprangern, öffentlich verurteilen|3|In this angry poem, Owen {denounces} the lie that dying in war is glorious.
+v|to address|sich wenden an, ansprechen|2|In the last line, the narrator {addresses} the reader directly: “And you?”|Schreibung mit dd
+v|to engage the reader|den Leser fesseln|3|A mysterious first sentence is a good way to {engage the reader}.
+v|to identify with|sich identifizieren mit|1|Many teenagers {identify with} Holden because they feel just as lost.
+v|to empathise with|sich einfühlen in, mitfühlen mit|3|The diary form helps us to {empathise with} a girl whose life is so different.
+v|to sympathise with|Mitleid haben mit, Verständnis haben für|2|Although he is a thief, we {sympathise with} him because his children are starving.|false friend: nicht «sympathisch finden»
+n|author|Autor, Autorin|1|The {author} signed copies of her new novel for three hours.
+n|writer|Schriftsteller, Schriftstellerin|1|As a struggling {writer}, he finished two novels before anyone published him.
+n|publisher|Verlag, Verleger|2|After twelve rejections, a small {publisher} finally agreed to print her novel.
+v|to publish|veröffentlichen|1|The Brontë sisters {published} their novels under male names.|publish = veröffentlichen; publisher = Verlag
+n|publication|Veröffentlichung|2|The book caused a scandal soon after its {publication} in 1928.
+n|chapter|Kapitel|1|I stopped reading after the first {chapter} because nothing had happened.|ohne Artikel: in chapter three
+n|preface|Vorwort|3|In the {preface}, the author explains why she decided to write the book.|vom Autor; foreword = Vorwort von anderen
+n|epilogue|Epilog, Nachwort|2|The {epilogue} shows us the same characters twenty years after the final chapter.
+n|prologue|Prolog, Vorspiel|2|The play opens with a {prologue} that tells us how it will end.
+n|title|Titel|1|The {title} on the cover was so strange that I bought the book.
+n|draft|Entwurf, Fassung|2|He threw his first {draft} away and rewrote the novel from scratch.
+n|manuscript|Manuskript|2|The original {manuscript}, covered in handwritten corrections, is kept in the British Library.
+n|edition|Ausgabe, Auflage|2|This annotated {edition} explains difficult words at the bottom of each page.
+n|literary critic|Literaturkritiker|2|A well-known {literary critic} called the novel “the disappointment of the year”.
+n|review|Rezension, Kritik|1|The newspaper printed a glowing {review} of her latest thriller.|Theater- oder Buchkritik; critique = ausführliche Analyse
+n|critic|Kritiker, Kritikerin|2|One {critic} praised the acting but found the play itself boring.|critic = Person; criticism = Kritik
+n|adaptation|Adaption, Bearbeitung|2|The television {adaptation} leaves out several characters from the novel.
+v|to adapt|bearbeiten, adaptieren|2|Many of Stephen King’s novels have been {adapted} for the cinema.|adapt = anpassen; adopt = adoptieren, übernehmen
+v|to be set in|spielen in (Ort, Zeit)|1|The novel {is set in} Paris during the French Revolution.|nicht «plays in»
+v|to be based on|beruhen auf, basieren auf|1|The film {is based on} a true story about two mountaineers.
+v|to deal with|handeln von, behandeln|1|The novel {deals with} racism in the American South.
+v|to unfold|sich entfalten, sich entwickeln|2|As the story {unfolds}, we discover that every neighbour has something to hide.
+v|to culminate in|gipfeln in|3|The quarrel between the brothers {culminates in} a deadly fight on the bridge.
+v|to build up tension|Spannung aufbauen|2|The director uses silence and long shadows to {build up tension}.
+n|tension|Spannung, Anspannung|2|You can feel the {tension} between father and son during the silent meal.
+n|conflict|Konflikt|1|The central {conflict} is between a strict father and his rebellious daughter.
+n|inner conflict|innerer Konflikt|2|Torn between love and duty, Hamlet suffers from a deep {inner conflict}.
+n|outcome|Ausgang, Ergebnis|2|The audience already knows the tragic {outcome}, yet still hopes for a miracle.
+n|happy ending|Happy End|1|There is no {happy ending}: the lovers never see each other again.|nicht «happy end»
+n|open ending|offenes Ende|2|The {open ending} leaves us wondering whether she ever returns home.
+adj|predictable|vorhersehbar|2|The plot is so {predictable} that I guessed the murderer on page ten.
+adj|far-fetched|weit hergeholt, unglaubwürdig|3|The idea that all five strangers are secretly related seems rather {far-fetched}.
+adj|believable|glaubwürdig, glaubhaft|1|The characters are {believable} because they make the same mistakes as we do.
+adj|gripping|packend, fesselnd|2|The thriller was so {gripping} that I read it in one night.
+adj|compelling|fesselnd, überzeugend|3|With its fast pace and complex heroine, the novel makes {compelling} reading.
+adj|moving|bewegend, ergreifend|1|The farewell scene was so {moving} that half the audience cried.
+adj|poignant|ergreifend, wehmütig|3|The old woman’s {poignant} letter to her dead husband brought tears to my eyes.|Aussprache: POIN-jent, stummes g
+adj|haunting|eindringlich, unvergesslich|3|Its {haunting} final image stayed in my mind for weeks.
+adj|thought-provoking|zum Nachdenken anregend|2|It is a {thought-provoking} novel that raises difficult questions about justice.
+adj|humorous|humorvoll, witzig|1|Despite its serious subject, the book contains many {humorous} scenes.
+adj|witty|geistreich, witzig|2|Oscar Wilde’s plays are full of {witty} remarks that make audiences laugh.
+adj|gloomy|düster, trübsinnig|2|The {gloomy} description of the grey, silent village prepares us for bad news.
+adj|bleak|trostlos, düster|3|The novel paints a {bleak} picture of a future without hope.
+adj|eerie|unheimlich, schaurig|3|An {eerie} silence lay over the abandoned house in the woods.
+adj|sinister|unheimlich, finster|2|The butler’s {sinister} smile suggests that he knows about the murder.
+adj|vivid|lebendig, anschaulich|2|Her {vivid} description of the market makes you smell the spices.
+adj|realistic|realistisch, wirklichkeitsnah|1|The dialogue sounds {realistic} because the author recorded real conversations.
+adj|sentimental|sentimental, rührselig|2|I found the ending too {sentimental}, with everybody hugging and crying.
+adj|comic|komisch, Komödien-|2|The drunken porter provides a {comic} moment in the middle of the tragedy.
+n|comic relief|komische Auflockerung|3|The clumsy servant provides {comic relief} after the terrible death scene.
+adj|figurative|bildlich, übertragen|3|In its {figurative} sense, “to break the ice” has nothing to do with winter.
+adj|literal|wörtlich|2|The {literal} meaning of the phrase is quite different from its figurative one.|Adverb literally = buchstäblich
+adj|verbose|weitschweifig, wortreich|3|His {verbose} style takes three pages to say what fits in one line.
+adj|concise|knapp, prägnant|2|Hemingway’s {concise} sentences never contain a single unnecessary word.
+adj|elaborate|ausgefeilt, kunstvoll|3|The poet builds {elaborate} metaphors that stretch over several stanzas.
+adj|descriptive|beschreibend|2|The first chapter is mainly {descriptive}, with long passages about the landscape.
+adj|chronological|chronologisch, zeitlich geordnet|2|The events are not told in {chronological} order but jump between decades.|Aussprache: ch = k
+adj|fragmented|bruchstückhaft, zersplittert|3|The {fragmented} structure mirrors the narrator’s damaged memory.
+n|structure|Aufbau, Struktur|1|The {structure} of the novel is unusual: each chapter covers exactly one hour.
+n|pace|Tempo, Erzähltempo|2|The {pace} quickens in the last chapters, when events follow one another rapidly.
+n|perspective|Perspektive, Blickwinkel|1|Telling the war from a child’s {perspective} makes it even more shocking.
+n|focus|Schwerpunkt, Fokus|1|In the second part, the {focus} shifts from the parents to their son.
+n|narrative technique|Erzähltechnik|2|Changing narrators in every chapter is a {narrative technique} that keeps readers alert.
+n|message|Botschaft, Aussage|1|The {message} of the play is that love is stronger than hatred.
+n|moral|Moral, Lehre|2|The {moral} of the fable is that hard work pays off.
+n|undertone|Unterton|3|Behind the cheerful words there is a threatening {undertone}.
+n|connotation|Konnotation, Nebenbedeutung|3|The word “cheap” often has a negative {connotation} of poor quality.
+n|subtext|Subtext, unterschwellige Bedeutung|3|They only talk about the weather, but the {subtext} is their failing marriage.
+n|archetype|Archetyp, Urbild|3|The wise old teacher is an {archetype} found in stories from every culture.|Aussprache: AR-ki-taip (ch = k)
+n|stereotype|Stereotyp, Klischee|2|The absent-minded professor is a {stereotype} that appears in countless films.
+n|cliché|Klischee, abgedroschene Wendung|2|The line “love is blind” has become a tired {cliché}.
+n|hero|Held|1|The {hero} saves the village but refuses to accept any reward.|Plural: heroes
+n|heroine|Heldin|1|Jane Eyre is a {heroine} who refuses to give up her independence.|Aussprache wie heroin: HE-ro-in
+n|anti-hero|Antiheld|2|He is an {anti-hero}: a lazy, selfish coward whom we somehow still like.
+n|tragic hero|tragischer Held|3|Macbeth is a {tragic hero} whose own ambition destroys him.
+n|tragic flaw|tragischer Charakterfehler|3|Othello’s jealousy is the {tragic flaw} that leads to his downfall.
+n|downfall|Untergang, Sturz|2|Pride leads to the king’s {downfall}, and he dies alone and powerless.
+n|outcast|Aussenseiter, Ausgestossener|3|Rejected by the whole village, the monster lives as an {outcast} in the forest.
+n|foil|Kontrastfigur|3|Calm and sensible, Dr Watson serves as a {foil} to the eccentric Holmes.|sonst auch: Folie (tin foil)
+n|round character|vielschichtige Figur|3|Elizabeth is a {round character} with strengths, weaknesses and the ability to change.
+n|flat character|eindimensionale Figur|3|The greedy landlord is a {flat character} with only one trait and no development.
+adj|multi-faceted|vielschichtig, facettenreich|3|She is a {multi-faceted} character: a loving mother, a liar and a brave spy.
+adj|one-dimensional|eindimensional|2|The villain is disappointingly {one-dimensional}: he is simply evil, nothing more.
+n|character development|Figurenentwicklung|2|Scrooge’s change from miser to generous friend is a classic case of {character development}.
+v|to undergo|durchmachen, erleben|3|During the war, the spoilt young heroine {undergoes} a remarkable transformation.|undergo – underwent – undergone
+v|to transform into|sich verwandeln in, umwandeln in|2|One morning, Gregor finds that he has {transformed into} a giant insect.
+v|to rebel against|sich auflehnen gegen|1|The heroine {rebels against} her parents by refusing to marry the rich landowner.|Verb betont auf der 2. Silbe: re-BEL
+n|quest|Suche, Abenteuerreise|2|The knights set out on a dangerous {quest} for the Holy Grail.
+n|fate|Schicksal|2|Romeo believes that {fate}, written in the stars, controls his life.|fate = oft unabwendbar, düster; destiny = eher Bestimmung
+n|destiny|Schicksal, Bestimmung|2|The boy learns that it is his {destiny} to become king.
+n|revenge|Rache|1|Hamlet wants {revenge} for the murder of his father.|take revenge on sb for sth
+v|to betray|verraten|2|Brutus {betrays} his friend Caesar and joins the men who plan to kill him.|Nomen: betrayal
+n|betrayal|Verrat|2|Her best friend’s {betrayal} hurts her more than the enemy’s cruelty.
+n|guilt|Schuld, Schuldgefühl|2|Lady Macbeth keeps washing her hands because of her overwhelming {guilt}.
+n|innocence|Unschuld|2|After witnessing the murder, the children lose their {innocence} for ever.
+n|temptation|Versuchung|2|Faust cannot resist the {temptation} of unlimited knowledge offered by the devil.
+n|redemption|Erlösung, Wiedergutmachung|3|By sacrificing his life for others, the former criminal finally finds {redemption}.
+n|corruption|Verdorbenheit, Korruption|3|“Lord of the Flies” explores the moral {corruption} of boys left without adults.
+n|power struggle|Machtkampf|2|After the old king’s death, a bitter {power struggle} breaks out between his sons.
+v|to sacrifice|opfern|2|In the final scene, the mother {sacrifices} her own life to save her child.

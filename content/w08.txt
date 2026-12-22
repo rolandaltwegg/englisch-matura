@@ -1,0 +1,285 @@
+n|culture|Kultur|1|Living in Japan taught him to respect a {culture} very different from his own.
+adj|cultural|kulturell|1|Bowing instead of shaking hands is a {cultural} difference that surprises many visitors.
+n|heritage|Erbe, Kulturerbe|2|The old town of Bern is part of the world's cultural {heritage}.|unzählbar; persönliche Erbschaft = inheritance
+n|custom|Brauch, Sitte|2|It is a Swiss {custom} to kiss friends three times on the cheek.|false friend: customs = Zoll, costume = Kostüm
+n|tradition|Tradition, Brauch|1|Eating turkey at Christmas is a family {tradition} that goes back generations.
+adj|traditional|traditionell, herkömmlich|1|The dancers wore {traditional} costumes that their great-grandmothers had sewn.
+v|to hand down|weitergeben, überliefern|2|The villagers {hand down} these songs from one generation to the next.
+n|ritual|Ritual|2|The tea ceremony is an ancient {ritual} in which every movement has a meaning.
+n|ceremony|Zeremonie, Feier|1|The wedding {ceremony} took place in a tiny chapel by the sea.
+n|festival|Fest, Festival|1|Diwali is the Hindu {festival} of lights.
+n|folklore|Folklore, Volksüberlieferung|3|In Irish {folklore}, leprechauns hide their gold at the end of the rainbow.
+n|superstition|Aberglaube|2|It is a common {superstition} that a black cat brings bad luck.
+adj|superstitious|abergläubisch|2|My {superstitious} grandmother never walks under a ladder.
+n|taboo|Tabu|2|In many cultures, talking openly about death is still a {taboo}.
+n|convention|Konvention, gesellschaftliche Regel|3|Defying social {convention}, she refused to wear white on her wedding day.
+n|way of life|Lebensweise|2|The nomads fear that modern cities will destroy their {way of life}.
+n|identity|Identität|1|For many Scots, wearing a kilt is a proud expression of national {identity}.
+v|to identify with|sich identifizieren mit|2|Born in Leeds to Pakistani parents, he does not fully {identify with} either country.|im Englischen ohne Reflexivpronomen
+n|belonging|Zugehörigkeit|3|The choir gave the lonely newcomer a sense of {belonging}.|belongings (Plural) = Habseligkeiten
+v|to belong to|gehören zu, angehören|1|She spoke with an accent, so she never felt she {belonged to} the group.
+v|to fit in|sich einfügen, dazupassen|2|He changed the way he dressed because he desperately wanted to {fit in}.
+n|outsider|Aussenseiter, Aussenseiterin|1|Even after twenty years in the village, he was still treated as an {outsider}.
+n|roots|Wurzeln, Herkunft|2|She travelled to Ghana to discover her African {roots}.
+n|origin|Herkunft, Ursprung|2|People of Asian {origin} make up almost a third of the city's population.
+n|background|Herkunft, Hintergrund|2|The class includes pupils from every social and ethnic {background}.
+n|ancestor|Vorfahre, Vorfahrin|2|His {ancestor} sailed to America on the Mayflower in 1620.
+n|ancestry|Abstammung, Herkunft|3|A DNA test revealed that she had Viking {ancestry} on her father's side.
+n|descendant|Nachkomme|2|She claims to be a direct {descendant} of Queen Victoria.
+v|to descend from|abstammen von|3|Many Australians {descend from} convicts who were sent there from Britain.|oft: be descended from
+adj|ethnic|ethnisch|2|Nigeria is home to more than 250 different {ethnic} groups.
+n|tribe|Stamm, Volksstamm|2|The {tribe} has lived in the rainforest for centuries without contact with outsiders.
+adj|tribal|Stammes-|3|After the chief died, the {tribal} elders met to choose his successor.
+adj|indigenous|indigen, einheimisch|3|The {indigenous} people of Australia had lived there for 60,000 years before Europeans arrived.
+adj|native|einheimisch, gebürtig|2|The settlers brought diseases that killed much of the {native} population.
+n|native speaker|Muttersprachler, Muttersprachlerin|1|Her French is so good that everyone takes her for a {native speaker}.
+n|mother tongue|Muttersprache|1|His {mother tongue} is Romansh, but he learnt German at school.
+adj|bilingual|zweisprachig|1|Growing up with an English father and a Swiss mother, she is {bilingual}.
+adj|multilingual|mehrsprachig|2|In {multilingual} Switzerland, food labels are printed in German, French and Italian.
+n|dialect|Dialekt, Mundart|1|People from Valais speak a {dialect} that even other Swiss Germans struggle to understand.
+n|accent|Akzent|1|You could tell from his strong {accent} that he came from Glasgow.
+n|slang|Slang, Umgangssprache|2|Teenagers use {slang} that their parents cannot understand.|unzählbar
+n|lingua franca|Verkehrssprache, Lingua franca|3|English serves as a {lingua franca} between scientists from different countries.
+n|loanword|Lehnwort|3|The word «kindergarten» is a {loanword} that English took from German.
+adj|fluent|fliessend|1|After a year in Madrid, he was {fluent} in Spanish.|fluent in + Sprache
+v|to translate|übersetzen|1|It took her three years to {translate} the Russian novel into English.
+n|interpreter|Dolmetscher, Dolmetscherin|2|The refugee spoke to the judge through an {interpreter}.|schriftlich: translator
+n|proverb|Sprichwort|2|The {proverb} «Too many cooks spoil the broth» exists in many languages.
+n|dead language|tote Sprache|2|Latin is a {dead language}, but thousands of pupils still learn it at school.
+n|language barrier|Sprachbarriere|2|Despite the {language barrier}, the two girls became friends using gestures and drawings.
+adj|multicultural|multikulturell|2|London is a {multicultural} city where over 300 languages are spoken.
+n|melting pot|Schmelztiegel|3|New York is often described as a {melting pot} of peoples and cultures.
+n|cultural diversity|kulturelle Vielfalt|2|The street food market reflects the {cultural diversity} of the neighbourhood.
+n|culture shock|Kulturschock|2|Moving from a quiet Alpine village to Mumbai was a real {culture shock}.
+v|to assimilate|sich anpassen, sich assimilieren|3|Some immigrants {assimilate} so completely that their grandchildren forget the old language.
+v|to adopt|übernehmen, annehmen|2|Many newcomers {adopt} local habits, such as drinking tea at four o'clock.|auch: adoptieren; to adapt = sich anpassen
+v|to abandon|aufgeben, verlassen|2|The missionaries forced the islanders to {abandon} their old gods.
+n|stereotype|Klischee, Stereotyp|2|The film repeats the {stereotype} that all Italians talk with their hands.
+adj|stereotypical|klischeehaft, stereotyp|3|The advert shows a {stereotypical} Swiss man with a cow, a watch and chocolate.
+adj|narrow-minded|engstirnig|2|His {narrow-minded} neighbours refused to accept any customs but their own.
+adj|open-minded|aufgeschlossen, offen|1|Travelling made her more {open-minded} towards other ways of living.
+adj|cosmopolitan|weltoffen, kosmopolitisch|3|Geneva is a {cosmopolitan} city, with residents from almost every country on earth.
+n|homeland|Heimat, Heimatland|2|The exiled poet dreamed of returning to his {homeland} one day.
+adj|patriotic|patriotisch|2|The crowd waved flags and sang {patriotic} songs on National Day.
+n|national anthem|Nationalhymne|2|The players put their hands on their hearts during the {national anthem}.
+n|minority|Minderheit|2|The Sorbs are a small Slavic {minority} living in eastern Germany.
+n|empire|Weltreich, Reich, Imperium|1|At its height, the British {Empire} covered a quarter of the world.
+n|emperor|Kaiser|2|Napoleon crowned himself {emperor} of the French in 1804.|Kaiserin = empress
+adj|imperial|kaiserlich, imperial|3|Visitors to Vienna can still admire the {imperial} palace of the Habsburgs.
+n|imperialism|Imperialismus|3|Orwell's experiences as a policeman in Burma turned him against British {imperialism}.
+n|colony|Kolonie|1|India was a British {colony} until it became independent in 1947.
+adj|colonial|kolonial, Kolonial-|2|The grand white villas in the old town date from {colonial} times.
+n|colonialism|Kolonialismus|2|The novel shows how European {colonialism} destroyed traditional African societies.
+v|to colonise|kolonisieren, besiedeln|3|The Spanish began to {colonise} South America in the sixteenth century.
+adj|postcolonial|postkolonial, nachkolonial|3|{Postcolonial} writers such as Chinua Achebe describe Africa after European rule.
+n|coloniser|Kolonialherr, Kolonisator|3|The {coloniser} imposed his own language and laws on the conquered people.
+n|settler|Siedler, Siedlerin|2|Each {settler} was given a piece of land taken from the Native Americans.
+v|to settle|sich niederlassen, siedeln|2|The Vikings {settled} in Normandy and gave the region its name.
+n|settlement|Siedlung|2|Jamestown was the first permanent English {settlement} in America.
+v|to conquer|erobern|2|William of Normandy {conquered} England in 1066 after the Battle of Hastings.|Aussprache: «KON-ker»
+n|conquest|Eroberung|3|The Norman {conquest} of England brought thousands of French words into the language.
+n|conqueror|Eroberer, Erobererin|3|Genghis Khan was a ruthless {conqueror} who built the largest land empire in history.
+v|to invade|einmarschieren in, überfallen|2|Hitler {invaded} Poland in September 1939, and the Second World War began.|ohne Präposition: invade a country
+v|to exploit|ausbeuten|2|European companies {exploited} the workers on their rubber plantations without mercy.
+n|exploitation|Ausbeutung|3|The {exploitation} of Congolese workers made King Leopold enormously rich.
+n|oppression|Unterdrückung|3|After decades of {oppression} under foreign rule, the people finally rose up.
+v|to oppress|unterdrücken|3|The rulers used secret police to {oppress} anyone who spoke the forbidden language.
+n|slavery|Sklaverei|2|Britain finally abolished {slavery} in most of its colonies in 1833.
+n|slave|Sklave, Sklavin|1|Frederick Douglass was born a {slave} but escaped to freedom in New York.
+n|slave trade|Sklavenhandel|2|Liverpool grew rich from the {slave trade} between Africa and the Americas.
+n|plantation|Plantage|2|Hundreds of enslaved people picked cotton on the {plantation} from dawn to dusk.
+v|to liberate|befreien|2|Allied soldiers {liberated} Paris from the Nazis in August 1944.
+n|independence|Unabhängigkeit|1|Americans celebrate their {independence} from Britain on the fourth of July.|independent of/from
+v|to gain independence|die Unabhängigkeit erlangen|2|Kenya {gained independence} in 1963, after almost seventy years of British rule.
+adj|historic|historisch bedeutsam, geschichtsträchtig|2|The moon landing was a {historic} moment watched by millions.|historic = bedeutend; historical = die Geschichte betreffend
+adj|historical|historisch, geschichtlich|2|The film is full of {historical} errors: nobody wore wristwatches in ancient Rome.
+n|historian|Historiker, Historikerin|2|The {historian} spent years studying letters from soldiers of the First World War.
+adj|prehistoric|prähistorisch, urgeschichtlich|2|Stonehenge is a {prehistoric} monument built thousands of years before the Romans came.
+adj|ancient|uralt, antik|1|The {ancient} Greeks held the first Olympic Games in 776 BC.
+adj|medieval|mittelalterlich|2|The {medieval} castle has thick walls, a drawbridge and a dungeon.
+n|Middle Ages|Mittelalter|1|In the {Middle Ages}, knights fought in armour and most peasants could not read.|im Englischen Plural
+n|Stone Age|Steinzeit|1|People in the {Stone Age} made their tools from flint.
+n|Renaissance|Renaissance|2|Leonardo da Vinci and Michelangelo were the great artists of the Italian {Renaissance}.
+n|Enlightenment|Aufklärung|3|Thinkers of the {Enlightenment}, such as Voltaire, believed in reason rather than blind faith.
+n|Reformation|Reformation|3|Zwingli was the leader of the {Reformation} in Zurich.
+n|Industrial Revolution|industrielle Revolution|2|During the {Industrial Revolution}, thousands left the countryside to work in cotton mills.
+n|era|Ära, Zeitalter|2|The fall of the Berlin Wall marked the end of an {era}.
+n|age|Zeitalter, Epoche|2|Shakespeare lived in the {age} of Queen Elizabeth the First.
+n|century|Jahrhundert|1|The Black Death killed a third of Europe in the fourteenth {century}.
+n|decade|Jahrzehnt|1|The sixties were a {decade} of pop music, protest and social change.
+adj|contemporary|zeitgenössisch, heutig|2|Banksy is one of the most famous {contemporary} artists in Britain.|contemporary = heutig oder aus derselben Zeit
+adj|Victorian|viktorianisch|2|Dickens described the poverty of {Victorian} London in many of his novels.
+adj|Elizabethan|elisabethanisch|3|In {Elizabethan} theatre, all female roles were played by boys.
+n|predecessor|Vorgänger, Vorgängerin|3|The new king was far more popular than his cruel {predecessor}.
+n|successor|Nachfolger, Nachfolgerin|2|Elizabeth the Second's {successor} was her eldest son, Charles.
+n|reign|Herrschaft, Regierungszeit|2|Queen Victoria's {reign} lasted more than sixty-three years.|Aussprache wie rain; g ist stumm
+v|to reign|herrschen, regieren|3|Louis the Fourteenth {reigned} over France for seventy-two years.
+n|throne|Thron|1|Charles came to the {throne} when his mother died in 2022.
+n|crown|Krone|1|The king wore a golden {crown} covered in diamonds and rubies.
+n|coronation|Krönung|3|Millions watched the {coronation} of Charles the Third in Westminster Abbey.
+n|monarchy|Monarchie|2|Britain is still a {monarchy}, but the king has very little real power.
+n|dynasty|Dynastie, Herrscherhaus|3|The Tudor {dynasty} ruled England from 1485 to 1603.
+n|heir|Erbe, Thronfolger|3|Prince William is the {heir} to the British throne.|h ist stumm: klingt wie air; an heir
+n|nobility|Adel|3|Members of the French {nobility} lost their titles and lands in the Revolution.
+n|nobleman|Adliger, Edelmann|2|The wealthy {nobleman} owned three castles and most of the villages around them.
+n|peasant|Bauer, Kleinbauer|2|A medieval {peasant} had to give part of his harvest to his lord.|nur historisch; heutiger Landwirt = farmer
+n|servant|Diener, Dienerin, Bediensteter|1|In rich Victorian households, a {servant} lit the fires every morning.
+n|knight|Ritter|1|The {knight} put on his armour and mounted his horse.|k ist stumm: klingt wie night
+n|warrior|Krieger, Kriegerin|2|The Zulu {warrior} carried a shield and a short spear.|heutiger Soldat = soldier
+n|battle|Schlacht|1|Wellington defeated Napoleon at the {Battle} of Waterloo.
+n|sword|Schwert|1|King Arthur pulled the magic {sword} out of the stone.|w ist stumm
+n|castle|Burg, Schloss|1|The {castle} on the hill was built to defend the town against enemies.|t ist stumm
+n|ruin|Ruine|1|The old abbey has been a {ruin} since Henry the Eighth destroyed it.
+n|fortress|Festung|3|The enemy army could not break through the massive walls of the {fortress}.
+n|treasure|Schatz|1|The pirates buried their {treasure} of gold coins on a desert island.
+n|archaeologist|Archäologe, Archäologin|2|An {archaeologist} discovered Roman coins while digging in a field near York.
+n|excavation|Ausgrabung|3|The {excavation} at Pompeii brought whole streets and houses back to light.
+v|to dig up|ausgraben|2|Workers building a car park {dug up} the bones of King Richard the Third.
+n|artefact|Artefakt, Kulturgegenstand|3|Greece wants every stolen {artefact} in the British Museum to be returned.
+n|remains|Überreste|2|You can still see the {remains} of a Roman bath beneath the church.|nur Plural
+n|tomb|Grab, Grabmal|2|Howard Carter opened the {tomb} of Tutankhamun in 1922.|b ist stumm: «tuum»
+n|pyramid|Pyramide|1|The Great {Pyramid} of Giza was built as a burial place for a pharaoh.
+n|monument|Denkmal|1|The {monument} in the square honours the soldiers who died in the war.
+n|memorial|Gedenkstätte, Mahnmal|2|Visitors to the Holocaust {memorial} in Berlin walk between grey concrete blocks.
+v|to commemorate|gedenken, erinnern an|3|On 11 November, the British wear poppies to {commemorate} those who fell in war.
+n|anniversary|Jahrestag|2|Fireworks lit up Paris on the two-hundredth {anniversary} of the French Revolution.|Geburtstag = birthday
+n|archive|Archiv|2|She found her great-grandfather's birth certificate in the town {archive}.
+n|manuscript|Handschrift, Manuskript|3|The monks spent years copying the {manuscript} by hand.
+n|primary source|Primärquelle, Originalquelle|3|Anne Frank's diary is an important {primary source} for students of the Holocaust.
+n|legacy|Vermächtnis, Erbe|3|English-speaking schools in Kenya are a {legacy} of British rule.
+n|civilisation|Zivilisation, Hochkultur|2|The Maya {civilisation} built great cities in the jungle and then collapsed.
+n|golden age|Blütezeit, goldenes Zeitalter|2|With painters like Rembrandt and Vermeer, the seventeenth century was a {golden age} for Holland.
+n|turning point|Wendepunkt|2|The Battle of Stalingrad was a {turning point} in the Second World War.
+n|milestone|Meilenstein|2|Votes for women were a {milestone} on the road to equality.
+n|rise and fall|Aufstieg und Niedergang|3|The documentary traces the {rise and fall} of the Roman Empire.
+n|downfall|Untergang, Sturz|3|Napoleon's disastrous Russian campaign led to his {downfall}.
+v|to flourish|blühen, gedeihen|3|Under the Medici family, art and learning {flourished} in Florence.
+v|to overthrow|stürzen|3|In 1917, revolutionaries {overthrew} the Russian Tsar.|unregelmässig: overthrow, overthrew, overthrown
+n|uprising|Aufstand|3|British troops crushed the Dublin {uprising} of Easter 1916 within a week.
+n|discovery|Entdeckung|1|The {discovery} of gold in 1848 brought thousands of people to California.
+n|explorer|Entdecker, Forschungsreisender|2|The {explorer} James Cook mapped the coast of New Zealand in 1769.
+v|to date back to|zurückgehen auf, stammen aus|2|The oldest parts of the cathedral {date back to} the twelfth century.
+v|to come of age|volljährig werden, erwachsen werden|2|In Japan, young people who {come of age} wear a kimono to a special ceremony.
+n|rite of passage|Übergangsritual|3|For the young Maasai, leaving the village alone was a {rite of passage} into manhood.
+n|upbringing|Erziehung, Kinderstube|2|His strict Catholic {upbringing} still influences the way he thinks about marriage.
+n|generation gap|Generationenkonflikt, Generationenkluft|2|Arguments about music and clothes show the {generation gap} between immigrants and their children.
+adj|old-fashioned|altmodisch|1|My grandfather's {old-fashioned} manners include standing up when a lady enters the room.
+adj|outdated|veraltet, überholt|2|Many people consider the monarchy an {outdated} institution in a modern democracy.
+adj|time-honoured|altehrwürdig, althergebracht|3|Every summer the shepherds follow the {time-honoured} practice of blessing their flocks.
+v|to revive|wiederbeleben|3|Schools in Wales have helped to {revive} the Welsh language.
+n|revival|Wiederbelebung, Comeback|3|Folk music is enjoying a {revival} among young people who were raised on pop.
+v|to bury|begraben, beerdigen|1|The Vikings used to {bury} their chiefs in ships filled with weapons and gold.|Aussprache wie berry
+n|religion|Religion|1|Islam is the second-largest {religion} in the world after Christianity.
+adj|religious|religiös, gläubig|1|My grandparents are very {religious} and go to church every Sunday.
+n|faith|Glaube|2|Even in prison, she never lost her {faith} in God.|faith in; nicht verwechseln mit fate (Schicksal)
+n|belief|Glaube, Überzeugung|2|The Egyptians buried food with the dead because of their {belief} in an afterlife.|belief in; Verb: to believe
+n|believer|Gläubiger, Gläubige|2|As a strict {believer}, he prays five times a day.
+n|atheist|Atheist, Atheistin|2|He is an {atheist} and does not believe in any god.
+adj|secular|weltlich, säkular|3|France is a {secular} state, so religious symbols are banned in its schools.
+adj|sacred|heilig|2|The cow is a {sacred} animal in Hinduism and must not be killed.
+adj|holy|heilig|1|Jerusalem is a {holy} city for Jews, Christians and Muslims.
+v|to worship|anbeten, verehren|3|The Aztecs {worshipped} the sun and offered it human sacrifices.
+v|to pray|beten|1|The monks get up at four every morning to {pray} in the chapel.
+n|prayer|Gebet|1|The whole congregation bowed their heads and said a {prayer}.
+n|pilgrim|Pilger, Pilgerin|2|The {pilgrim} walked eight hundred kilometres to Santiago de Compostela.
+n|pilgrimage|Pilgerreise, Wallfahrt|2|Every Muslim should make a {pilgrimage} to Mecca once in a lifetime.
+n|sacrifice|Opfer|2|The priest killed a goat as a {sacrifice} to the gods.|Opfer eines Unfalls/Verbrechens = victim
+n|priest|Priester, Pfarrer|1|A Catholic {priest} is not allowed to marry.
+n|monk|Mönch|2|The Buddhist {monk} wore an orange robe and had shaved his head.
+n|nun|Nonne|2|Mother Teresa was a {nun} who cared for the poor of Calcutta.
+n|monastery|Kloster|2|Visitors to the {monastery} can buy beer brewed by the monks.|Frauenkloster = convent
+n|cathedral|Kathedrale, Dom|1|The bishop held the Easter service in the {cathedral}.
+n|mosque|Moschee|1|You have to take off your shoes before entering a {mosque}.
+n|synagogue|Synagoge|2|The Jewish community meets in the {synagogue} on Saturday mornings.
+n|temple|Tempel|1|The Greeks built this marble {temple} in honour of the goddess Athena.
+v|to convert to|konvertieren zu, übertreten zu|3|He decided to {convert to} Judaism before marrying his Jewish fiancée.
+v|to preach|predigen|2|Martin Luther King used to {preach} at a Baptist church in Atlanta.
+n|sermon|Predigt|3|The vicar's long {sermon} sent half the congregation to sleep.
+n|sin|Sünde|2|According to the Church, stealing is a {sin} that must be confessed.|vor Gott; gegen das Gesetz = crime
+n|heaven|Himmel, Paradies|1|The little boy was sure that his dead grandfather was now in {heaven}.|sky = Himmel über uns; heaven = im religiösen Sinn
+n|hell|Hölle|1|The painting shows devils torturing sinners in the flames of {hell}.
+n|soul|Seele|2|Hindus believe that the {soul} is reborn in another body after death.
+n|afterlife|Leben nach dem Tod, Jenseits|3|Pharaohs were buried with gold and servants for use in the {afterlife}.
+n|goddess|Göttin|1|Aphrodite was the Greek {goddess} of love.
+n|myth|Mythos, Sage|2|According to Greek {myth}, Icarus flew too close to the sun.
+n|mythology|Mythologie|2|In Norse {mythology}, Thor is the god of thunder.
+n|legend|Legende, Sage|1|According to {legend}, William Tell shot an apple off his son's head.
+n|heretic|Ketzer, Ketzerin|3|The Church burned Jan Hus at the stake as a {heretic}.
+v|to persecute|verfolgen|3|The Romans {persecuted} the early Christians and threw them to the lions.|persecute = unterdrücken; pursue = nachjagen, anstreben
+n|crusade|Kreuzzug|3|King Richard the Lionheart led a {crusade} to win back Jerusalem.
+n|witch-hunt|Hexenverfolgung, Hexenjagd|3|Nineteen innocent people were hanged during the Salem {witch-hunt} of 1692.
+n|Bible|Bibel|1|The most famous book that Gutenberg printed was the {Bible}.
+n|Christianity|Christentum|2|{Christianity} spread through the Roman Empire after the death of Jesus.
+n|Lent|Fastenzeit|3|Many Catholics give up chocolate or alcohol during {Lent}.
+v|to fast|fasten|2|During Ramadan, Muslims {fast} from sunrise to sunset.
+n|Easter|Ostern|1|At {Easter}, the children hunt for chocolate eggs in the garden.
+n|carnival|Karneval, Fasnacht|1|During {carnival}, the people of Basel march through the streets in masks.
+n|funeral|Beerdigung, Begräbnis|1|Everyone at the {funeral} wore black and laid a rose on the coffin.
+n|art gallery|Kunstmuseum, Kunstgalerie|1|The {art gallery} is showing a collection of paintings by Monet.
+n|exhibition|Ausstellung|1|The museum's new {exhibition} brings together forty portraits by Rembrandt.
+v|to exhibit|ausstellen|3|The Louvre {exhibits} the Mona Lisa behind bulletproof glass.
+n|exhibit|Ausstellungsstück, Exponat|3|Please do not touch any {exhibit} in this museum.
+n|masterpiece|Meisterwerk|2|Picasso's Guernica is considered a {masterpiece} of modern art.
+n|work of art|Kunstwerk|1|Thieves stole a valuable {work of art} from the museum, cutting it from its frame.
+n|sculpture|Skulptur, Plastik|2|Rodin's most famous {sculpture} shows a naked man deep in thought.
+n|sculptor|Bildhauer, Bildhauerin|3|The {sculptor} carved the statue from a single block of marble.
+n|statue|Statue|1|The {Statue} of Liberty was a present from France to the United States.
+n|portrait|Porträt|1|Holbein painted a famous {portrait} of Henry the Eighth.
+n|self-portrait|Selbstbildnis, Selbstporträt|2|Van Gogh painted this {self-portrait} after cutting off part of his ear.
+n|oil painting|Ölgemälde|1|Above the fireplace hung an {oil painting} of the family's ancestors.
+n|still life|Stillleben|3|The artist painted a {still life} of apples and a wine jug.|Plural: still lifes
+n|sketch|Skizze|2|He made a quick pencil {sketch} before starting on the painting.
+n|brushstroke|Pinselstrich|3|Look closely and you can see every single {brushstroke} on the canvas.
+n|canvas|Leinwand|2|The painter stood in front of the blank {canvas} with a brush in her hand.|Kinoleinwand = screen
+v|to depict|darstellen, abbilden|2|The ceiling paintings {depict} scenes from the Old Testament.
+adj|abstract|abstrakt|2|His {abstract} paintings consist only of coloured lines and squares.
+n|Impressionism|Impressionismus|3|{Impressionism} got its name from a painting of a sunrise by Monet.
+n|craftsmanship|Handwerkskunst|3|The carved wooden altar is a fine example of medieval {craftsmanship}.
+n|craft|Handwerk, Kunsthandwerk|2|She learnt the {craft} of basket weaving from her grandmother.
+n|pottery|Töpferware, Keramik|2|The museum displays Greek {pottery}, mostly vases painted in red and black.|unzählbar
+v|to weave|weben|3|The women {weave} colourful carpets on wooden looms.|unregelmässig: weave, wove, woven
+adj|priceless|unbezahlbar, von unschätzbarem Wert|2|The fire destroyed {priceless} paintings that can never be replaced.|nicht «wertlos» (= worthless)
+v|to restore|restaurieren, wiederherstellen|2|Experts spent twenty years {restoring} the ceiling of the Sistine Chapel.
+n|forgery|Fälschung|3|The museum paid millions for a Vermeer that turned out to be a {forgery}.
+n|patron|Mäzen, Gönner|3|The duke was a generous {patron} who supported poets and painters.|false friend: Patrone = cartridge
+n|composer|Komponist, Komponistin|2|Beethoven was a brilliant {composer} who went on writing symphonies after going deaf.
+v|to compose|komponieren|2|Mozart {composed} his first pieces when he was only five.
+n|conductor|Dirigent, Dirigentin|2|The {conductor} raised his baton and the orchestra began to play.|auch: Schaffner
+n|orchestra|Orchester|1|She plays the violin in the school {orchestra}.
+n|choir|Chor|1|The {choir} sang carols by candlelight on Christmas Eve.|Aussprache: «kwaier»
+n|tune|Melodie|1|He whistled a cheerful {tune} while washing up.
+n|lyrics|Liedtext, Songtext|2|I love the melody, but the {lyrics} of the song make no sense.|nur Plural; Lyrik = poetry
+n|string instrument|Streichinstrument, Saiteninstrument|2|The cello is a {string instrument} that is larger than the violin.
+adj|classical|klassisch|1|He prefers {classical} music, especially Bach and Haydn, to jazz.|classical music, aber: a classic film
+n|audience|Publikum, Zuschauer|1|The {audience} clapped for ten minutes at the end of the concert.|beim Sport: spectators
+v|to applaud|applaudieren, klatschen|2|Everyone stood up to {applaud} the pianist after her final piece.
+n|performance|Aufführung, Auftritt|1|Tonight's {performance} of Swan Lake is sold out.
+v|to perform|auftreten, aufführen|1|The band will {perform} on the main stage at midnight.
+n|rehearsal|Probe|2|The actors still forgot their lines at the final {rehearsal} before opening night.
+v|to rehearse|proben, einstudieren|2|The dancers {rehearse} six hours a day before the premiere.
+n|stage|Bühne|1|The singer walked onto the {stage} and the crowd went wild.
+n|costume|Kostüm|1|The actor's {costume} consisted of a wig, a velvet coat and white stockings.|Damenkostüm (Jacke und Jupe) = suit
+n|encore|Zugabe|3|The fans cheered until the band came back to play an {encore}.|Aussprache: «ONG-koor»
+n|premiere|Premiere, Uraufführung|2|All the stars walked down the red carpet at the film's {premiere}.
+n|musical|Musical|1|My favourite {musical} is Les Misérables, because the songs always make me cry.
+n|street performer|Strassenkünstler, Strassenkünstlerin|2|A {street performer} was juggling burning torches in front of the station.
+n|blues|Blues|2|The {blues} grew out of the songs of black workers in the American South.
+n|architecture|Architektur, Baukunst|1|Barcelona is famous for the unusual {architecture} of Antoni Gaudí.
+adj|Gothic|gotisch|3|Pointed arches and tall windows are typical of {Gothic} cathedrals.
+n|column|Säule|2|A row of marble {columns} supports the roof of the Parthenon.|auch: Zeitungskolumne, Spalte
+n|stained glass|Buntglas, Glasmalerei|3|Sunlight shone through the {stained glass} and coloured the church floor red and blue.
+adj|influential|einflussreich|2|The Beatles were probably the most {influential} band of the twentieth century.
+n|influence|Einfluss|1|The {influence} of African rhythms can be heard in jazz and samba.|influence on
+adj|highbrow|intellektuell, anspruchsvoll|3|The festival offers {highbrow} entertainment such as modern opera and experimental poetry.
+n|pop culture|Popkultur|2|Superheroes, K-pop and memes are all part of today's {pop culture}.
+n|subculture|Subkultur|3|Punk began as a {subculture} of angry young people with spiky hair.
+n|cultural appropriation|kulturelle Aneignung|3|Wearing a Native American headdress as a party outfit is criticised as {cultural appropriation}.
+n|globalisation|Globalisierung|2|Because of {globalisation}, you find the same coffee shops in Bangkok and Berlin.
+v|to bless|segnen|2|The Pope raised his hand to {bless} the crowd in St Peter's Square.
+v|to inherit|erben|2|He will {inherit} the family castle when his father dies.|Nomen: inheritance
+n|folk tale|Volksmärchen, Volkserzählung|2|The Brothers Grimm wrote down every {folk tale} that old villagers could tell them.
+n|armour|Rüstung|2|A knight in full {armour} could not get dressed without help.|unzählbar: a suit of armour
+n|shrine|Schrein, Heiligtum|2|Worshippers leave flowers and rice at the small Shinto {shrine}.
+v|to chant|singen, im Chor rezitieren|3|In the candlelit abbey, the monks {chant} ancient psalms in Latin.
+n|coat of arms|Wappen|3|The bear on Bern's {coat of arms} recalls the legend of the city's foundation.
+n|Commonwealth|Commonwealth, Staatenbund|2|Canada and many other former British colonies are members of the {Commonwealth}.

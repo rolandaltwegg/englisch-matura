@@ -1,0 +1,60 @@
+v|to borrow|ausleihen (von jemandem)|1|Can I {borrow} your pen for a minute? I'll give it back.|borrow = sich leihen, lend = verleihen
+v|to lend|leihen (jemandem)|1|Could you {lend} me ten pounds until Friday?|
+v|to forget|vergessen|1|Don't {forget} your keys when you leave the house.|
+v|to choose|wählen, auswählen|1|You can {choose} between soup and salad as a starter.|
+v|to explain|erklären|1|Our teacher can {explain} difficult things in simple words.|explain sth to sb
+v|to arrive|ankommen|1|The train will {arrive} at platform three at ten o'clock.|
+v|to spend|ausgeben, verbringen|1|I don't want to {spend} all my money on clothes.|
+v|to win|gewinnen|1|Our team needs one more goal to {win} the match.|
+v|to lose|verlieren|1|Hold your ticket tight so you don't {lose} it.|lose = verlieren, loose = locker
+v|to worry|sich Sorgen machen|1|Don't {worry}, the doctor says it is nothing serious.|
+v|to invite|einladen|1|We want to {invite} thirty people to the party.|
+v|to decide|entscheiden|1|I can't {decide} which of the two jackets I like better.|
+v|to hurt|weh tun, verletzen|1|My feet {hurt} after the long walk.|
+v|to carry|tragen|1|The bag is too heavy for me to {carry} upstairs.|carry = transportieren, wear = Kleidung tragen
+v|to wear|tragen (Kleidung)|1|You have to {wear} a helmet when you ride a motorbike.|
+v|to become|werden|1|She wants to {become} a doctor after her studies.|become = werden, nicht «bekommen»
+v|to receive|erhalten|1|You will {receive} a letter from the school next week.|
+v|to follow|folgen|1|Please {follow} me, I will show you to your room.|
+v|to improve|verbessern|1|Reading every day will {improve} your English.|
+v|to share|teilen|1|The two sisters {share} a bedroom.|
+n|neighbour|Nachbar|1|Our {neighbour} next door waters the plants when we are away.|
+n|weather|Wetter|1|The {weather} was so bad that we stayed indoors.|weather = Wetter, whether = ob
+n|health|Gesundheit|1|Smoking is bad for your {health}.|
+n|advice|Rat, Ratschlag|1|Let me give you some good {advice} before you go.|unzählbar: a piece of advice
+n|mistake|Fehler|1|I made a spelling {mistake} in the first sentence.|
+n|knowledge|Wissen, Kenntnisse|1|His {knowledge} of history is excellent.|unzählbar
+n|customer|Kunde|1|The {customer} asked the shop assistant for a bigger size.|
+n|kitchen|Küche|1|Mum is cooking dinner in the {kitchen}.|
+n|meal|Mahlzeit|1|Breakfast is the first {meal} of the day.|
+n|journey|Reise|1|The {journey} by train takes about four hours.|
+n|luggage|Gepäck|1|Please put your {luggage} on the rack above your seat.|unzählbar
+n|village|Dorf|1|Only two hundred people live in this small {village}.|
+n|flight|Flug|1|Our {flight} to London leaves at six in the morning.|
+n|reason|Grund|1|What is the {reason} for your bad mood?|the reason for
+n|truth|Wahrheit|1|Stop lying and tell me the {truth}.|
+n|dream|Traum|1|Last night I had a strange {dream} about flying.|
+n|noise|Lärm, Geräusch|1|The {noise} from the street kept me awake all night.|
+n|size|Grösse|1|These shoes are too small, do you have a bigger {size}?|
+n|half|Hälfte|1|She ate one {half} of the apple and gave me the other.|
+n|enemy|Feind|1|He was once my friend, but now he is my {enemy}.|
+adj|dangerous|gefährlich|1|It is {dangerous} to swim here because of the sharks.|
+adj|careful|vorsichtig|1|Be {careful}, the plate is very hot!|
+adj|quiet|ruhig, still|1|Please be {quiet}, the baby is sleeping.|quiet = ruhig, quite = ziemlich
+adj|empty|leer|1|The fridge is {empty}, so we need to go shopping.|
+adj|heavy|schwer (Gewicht)|1|This suitcase is so {heavy} that I can't lift it.|
+adj|proud|stolz|1|Her parents are {proud} of her good marks.|proud of
+adj|strange|seltsam|1|I heard a {strange} noise in the dark.|
+adj|similar|ähnlich|1|The twins look very {similar}, but not exactly the same.|similar to
+adj|possible|möglich|1|Is it {possible} to change my ticket to a later train?|
+adj|angry|wütend|1|He got {angry} and shouted at everybody.|angry with sb
+adj|lazy|faul|1|My brother is too {lazy} to tidy his room.|
+adj|tired|müde|1|I was so {tired} that I fell asleep on the sofa.|
+adj|clever|klug, schlau|1|She is so {clever} that she solved the puzzle in seconds.|
+adj|alive|am Leben|1|The fish is still {alive}: look, it is moving!|
+adv|already|schon, bereits|1|I have {already} done my homework, so I can go out.|
+adv|almost|fast, beinahe|1|We are {almost} there, only five more minutes.|
+adv|together|zusammen|1|Let's work on the project {together}.|
+adv|suddenly|plötzlich|1|We were eating outside when {suddenly} it began to rain.|
+adv|often|oft|1|How {often} do you go to the gym?|
+adv|instead|stattdessen|1|There was no coffee, so I had tea {instead}.|

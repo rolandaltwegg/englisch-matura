@@ -1,0 +1,285 @@
+n|emotion|Gefühl, Emotion|1|His voice shook with {emotion} as he thanked his parents.
+n|mood|Laune, Stimmung|1|She is always in a bad {mood} before her first coffee.
+n|temper|Temperament, Beherrschung|2|He has a terrible {temper} and throws things when he is angry.|to lose one's temper = die Beherrschung verlieren
+n|temperament|Wesensart, Temperament|3|With her calm {temperament}, she is perfect for working with nervous animals.
+n|trait|Charakterzug, Eigenschaft|2|Honesty is the character {trait} I value most in people.
+n|personality|Persönlichkeit|1|She has such a warm {personality} that everyone feels welcome around her.
+n|character|Charakter, Wesen|1|Telling lies is completely out of {character} for him.|auch: Figur (in einem Buch)
+n|virtue|Tugend|2|Patience is a {virtue}, especially when you are waiting for a bus.
+n|vice|Laster|3|His only {vice} was gambling, but it cost him everything.
+n|flaw|Fehler, Schwäche|2|His greatest {flaw} is that he never listens to advice.
+n|weakness|Schwäche|1|Chocolate is my {weakness}; I can never stop after one piece.|a weakness for sth
+n|strength|Stärke|1|Staying calm under pressure is her greatest {strength}.
+n|joy|Freude|1|She jumped for {joy} when she heard that she had passed.
+n|happiness|Glück, Zufriedenheit|1|Studies suggest that money alone does not bring lasting {happiness}.|Glück im Sinn von Zufall = luck
+n|delight|Freude, Entzücken|2|To the children's {delight}, it started to snow on Christmas Eve.
+n|bliss|Seligkeit, Glückseligkeit|3|After a stressful year, two weeks without any emails were pure {bliss}.
+n|contentment|Zufriedenheit|3|The cat lay purring by the fire with a look of deep {contentment}.
+n|satisfaction|Befriedigung, Zufriedenheit|2|Finishing the difficult puzzle gave him a real sense of {satisfaction}.
+n|excitement|Aufregung, Vorfreude|1|The children could not sleep for {excitement} the night before the trip.
+n|enthusiasm|Begeisterung|2|She talks about beetles with such {enthusiasm} that everyone starts to listen.|enthusiasm for sth
+n|relief|Erleichterung|2|What a {relief}! The doctor says it is nothing serious.
+n|gratitude|Dankbarkeit|2|He sent the nurses flowers to express his {gratitude}.
+n|pride|Stolz|2|Her eyes shone with {pride} as her daughter received the prize.|Adjektiv: proud of
+n|dignity|Würde|3|He accepted his defeat with {dignity} and congratulated the winner.
+n|sorrow|Kummer, Leid|3|Her eyes were full of {sorrow} as she spoke of her lost child.
+n|grief|tiefe Trauer, Kummer|2|Overcome with {grief}, he could not speak at his wife's funeral.
+n|misery|Elend, Unglück|2|Toothache turned her holiday into a week of {misery}.
+n|despair|Verzweiflung|2|In {despair}, the parents asked the public to help find their son.
+n|desperation|Verzweiflung|3|In sheer {desperation}, the trapped man began to dig with his bare hands.|oft Antrieb zum Handeln; despair = Hoffnungslosigkeit
+n|loneliness|Einsamkeit|2|Moving to a city where he knew nobody, he suffered from {loneliness}.
+n|solitude|Alleinsein, Einsamkeit (angenehm)|3|The writer enjoys the {solitude} of her remote cabin in the woods.|positiv; loneliness = schmerzliche Einsamkeit
+n|homesickness|Heimweh|2|During her first weeks at boarding school, she cried from {homesickness}.
+n|boredom|Langeweile|1|He nearly died of {boredom} during the three-hour speech.
+n|anger|Wut, Ärger|1|His face turned red with {anger} when he saw his scratched car.
+n|rage|Rage, rasende Wut|2|In a fit of {rage}, he smashed the window with his fist.
+n|fury|Wut, Raserei|3|She was speechless with {fury} when she discovered he had read her diary.
+n|frustration|Frust, Frustration|2|He kicked the printer in {frustration} when it jammed yet again.
+n|resentment|Groll, Verbitterung|3|Years of unfair treatment had filled him with bitter {resentment}.
+n|hatred|Hass|2|Her {hatred} of spiders is so strong that she refuses to enter the cellar.|hatred of/for sb
+n|contempt|Verachtung|3|He looked at the cowardly liar with undisguised {contempt}.|contempt for sb/sth
+n|disgust|Ekel, Abscheu|2|She pushed the mouldy sandwich away in {disgust}.
+n|envy|Neid|2|He was green with {envy} when he saw his neighbour's new sports car.
+n|jealousy|Eifersucht|2|Mad with {jealousy}, Othello believes that his wife loves another man.
+n|greed|Gier, Habgier|2|It was pure {greed} that made the rich man steal even more.
+n|fear|Angst, Furcht|1|He refuses to fly because of his {fear} of heights.|fear of sth
+n|anxiety|Angst, innere Unruhe|2|Many pupils suffer from {anxiety} before important exams.|Aussprache: /æŋˈzaɪəti/
+n|dread|Furcht, Grauen|3|He opened the letter from the hospital with a feeling of {dread}.
+n|terror|panische Angst, Entsetzen|2|The passengers screamed in {terror} as the plane suddenly dropped.
+n|panic|Panik|1|When the fire alarm rang, people ran for the exits in {panic}.
+n|worry|Sorge|1|Paying the rent is her biggest {worry} at the moment.
+n|concern|Besorgnis, Anliegen|2|Her parents' main {concern} is that she walks home alone at night.
+n|shame|Scham|2|He hung his head in {shame} after being caught stealing.|What a shame! = Wie schade!
+n|guilt|Schuldgefühl, Schuld|2|Overcome by {guilt}, she finally confessed that she had broken the vase.
+n|remorse|Reue|3|The murderer showed no {remorse} and even smiled at the victim's family.
+n|regret|Bedauern, Reue|2|My biggest {regret} is that I never learned to play the piano.
+n|embarrassment|Verlegenheit, Peinlichkeit|2|She blushed with {embarrassment} when she called the teacher "Mum".
+n|disappointment|Enttäuschung|1|To our great {disappointment}, the concert was cancelled at the last minute.
+n|surprise|Überraschung|1|Imagine my {surprise} when I found a frog in my shoe!
+n|astonishment|Erstaunen|3|To everyone's {astonishment}, the shy boy gave a brilliant speech.
+n|awe|Ehrfurcht|3|The tourists gazed in {awe} at the enormous cathedral.
+n|curiosity|Neugier|2|Out of {curiosity}, she opened the mysterious box in the attic.
+n|longing|Sehnsucht|3|Far from home, he looked at the photo of the sea with {longing}.|longing for sth
+n|desire|Wunsch, Verlangen|2|She had a burning {desire} to become a surgeon.
+n|passion|Leidenschaft|1|Her {passion} for the violin began when she was four.|passion for sth
+n|hope|Hoffnung|1|The rescuers never gave up {hope} of finding survivors.
+n|compassion|Mitgefühl|3|The nurse treated every dying patient with patience and {compassion}.
+n|sympathy|Anteilnahme, Mitgefühl|2|We sent the widow a card to express our {sympathy}.|false friend: jemand ist sympathisch = likeable
+n|empathy|Einfühlungsvermögen|2|A good therapist needs {empathy} to understand how patients feel.
+n|pity|Mitleid|2|He felt {pity} for the stray dog shivering in the rain.|What a pity! = Schade!
+n|mercy|Gnade, Erbarmen|3|The prisoner fell to his knees and begged the king for {mercy}.
+n|kindness|Freundlichkeit, Güte|1|I will never forget the {kindness} of the woman who paid for my ticket.
+n|generosity|Grosszügigkeit|2|Thanks to the {generosity} of a rich donor, the library could stay open.
+n|honesty|Ehrlichkeit|1|I appreciate your {honesty}, even if the truth hurts.|Aussprache: h ist stumm
+n|integrity|Integrität, Rechtschaffenheit|3|A judge of real {integrity} can never be bribed.
+n|loyalty|Treue, Loyalität|2|The dog showed its {loyalty} by waiting at the station every day.
+n|modesty|Bescheidenheit|2|With typical {modesty}, she said that her team deserved all the praise.
+n|humility|Demut, Bescheidenheit|3|A great scientist needs the {humility} to admit that she was wrong.
+n|arrogance|Arroganz|2|His {arrogance} is unbearable: he thinks everyone else is stupid.
+n|vanity|Eitelkeit|3|Out of pure {vanity}, he refuses to wear his glasses in public.
+n|selfishness|Egoismus, Selbstsucht|2|Taking the last three biscuits without asking was sheer {selfishness}.
+n|stubbornness|Sturheit|2|Out of sheer {stubbornness}, he refused to ask for directions for two hours.
+n|laziness|Faulheit|1|Because of his {laziness}, the dishes had been standing there for a week.
+n|courage|Mut|1|It took a lot of {courage} to speak in front of a thousand people.
+n|bravery|Tapferkeit|2|The firefighter received a medal for {bravery} after saving two children.
+n|cowardice|Feigheit|3|The soldier who ran away from battle was accused of {cowardice}.
+n|cruelty|Grausamkeit|2|He was fined for {cruelty} to animals after leaving his dog without water.
+n|determination|Entschlossenheit|2|Through sheer {determination}, she learned to walk again after the accident.
+n|willpower|Willenskraft|2|It takes a lot of {willpower} to stop smoking.
+n|perseverance|Ausdauer, Beharrlichkeit|3|After forty rejections, her {perseverance} finally paid off and a publisher said yes.
+n|patience|Geduld|1|Teaching small children to read requires a great deal of {patience}.
+n|self-confidence|Selbstvertrauen|1|Winning the debate gave the shy girl a lot of {self-confidence}.
+n|self-esteem|Selbstwertgefühl|2|Constant criticism from his father destroyed the boy's {self-esteem}.
+n|self-control|Selbstbeherrschung|2|It took all her {self-control} not to shout at the rude customer.
+n|insecurity|Unsicherheit|2|Behind his loud jokes he hides a deep {insecurity} about his looks.
+n|conscience|Gewissen|2|He returned the stolen wallet because his {conscience} was troubling him.|a guilty conscience = ein schlechtes Gewissen
+n|consciousness|Bewusstsein|3|He hit his head and lost {consciousness} for several minutes.|nicht verwechseln mit conscience = Gewissen
+n|state of mind|Gemütsverfassung, Geisteszustand|2|In his present {state of mind}, he should not make any big decisions.
+n|attitude|Einstellung, Haltung|1|With her positive {attitude}, she sees every problem as a challenge.|attitude to/towards sth
+n|behaviour|Verhalten, Benehmen|1|The pupil was sent out because of his rude {behaviour}.|AE: behavior; unzählbar
+n|habit|Gewohnheit|1|Biting your nails is a bad {habit} that is hard to break.
+n|instinct|Instinkt|2|My first {instinct} was to run when I saw the bear.
+n|intuition|Intuition, Eingebung|3|She had no proof, but her {intuition} told her he was lying.
+n|impulse|Impuls, spontane Regung|2|On a sudden {impulse}, he quit his job and booked a flight to Peru.
+n|motive|Motiv, Beweggrund|2|Jealousy was the {motive} for the crime.|Motiv in Kunst oder Literatur = motif
+n|intention|Absicht|2|I had no {intention} of hurting you; it was an accident.
+n|ambition|Ehrgeiz, Ambition|2|Driven by {ambition}, Macbeth kills the king to take his place.
+n|imagination|Fantasie, Vorstellungskraft|1|There is no monster under the bed; it is only your {imagination}.|fantasy = Fantasiewelt, Tagtraum
+n|wit|Witz, Schlagfertigkeit|3|Oscar Wilde was famous for his brilliant {wit} and clever remarks.
+n|optimism|Optimismus|2|Despite three failures, she is full of {optimism} about the next attempt.
+n|coward|Feigling|2|Don't be such a {coward}! The spider is smaller than your fingernail.
+n|hypocrite|Heuchler, Heuchlerin|3|What a {hypocrite}! He preaches about the climate but flies everywhere by private jet.
+adj|cheerful|fröhlich, heiter|1|The {cheerful} postman whistles and jokes even when it rains.
+adj|delighted|hocherfreut, entzückt|2|We were {delighted} to hear that you are expecting a baby.
+adj|thrilled|begeistert, überglücklich|2|She was {thrilled} when she got front-row tickets for her favourite band.
+adj|ecstatic|überglücklich, ausser sich vor Freude|3|The fans were {ecstatic} when their team won the cup in the final second.
+adj|content|zufrieden|2|He is perfectly {content} with a simple life and a good book.|Adjektiv: Betonung auf der 2. Silbe
+adj|satisfied|zufrieden|1|If you are not {satisfied} with the product, we will return your money.|satisfied with
+adj|relieved|erleichtert|1|I was so {relieved} when I finally found my lost passport.
+adj|grateful|dankbar|1|I am very {grateful} to you for all your help.|grateful to sb for sth
+adj|proud|stolz|1|Her parents were {proud} of her when she graduated.|proud of
+adj|enthusiastic|begeistert|2|The {enthusiastic} audience clapped and cheered for ten minutes.|enthusiastic about
+adj|carefree|sorglos, unbeschwert|2|He misses the {carefree} summers of childhood, with no bills and no deadlines.
+adj|miserable|elend, unglücklich|2|Cold, wet and hungry, we felt utterly {miserable}.
+adj|heartbroken|untröstlich, todtraurig|2|He was {heartbroken} when his girlfriend left him.
+adj|devastated|am Boden zerstört|3|The family were {devastated} by the news of her sudden death.
+adj|melancholy|schwermütig, melancholisch|3|Grey November days always put her in a {melancholy} mood.
+adj|gloomy|düster, trübsinnig|2|Don't look so {gloomy}! Things will soon get better.
+adj|depressed|deprimiert, depressiv|1|He felt so {depressed} after losing his job that he stayed in bed all day.
+adj|desperate|verzweifelt|2|The lost hikers grew {desperate} when their water ran out.|desperate for sth = etwas dringend brauchen
+adj|lonely|einsam|1|Since his wife died, the old man has been very {lonely}.|alone = allein (ohne Wertung)
+adj|homesick|voller Heimweh, heimwehkrank|2|On exchange in Canada, she felt {homesick} for the Alps and her family.
+adj|nostalgic|nostalgisch, wehmütig|2|Old songs make him feel {nostalgic} about his student days.
+adj|annoyed|verärgert, genervt|1|She was {annoyed} because her flatmate had eaten her yoghurt again.|annoyed with sb, about sth
+adj|irritated|gereizt, verärgert|2|He became {irritated} when people kept interrupting him.|nicht: irritiert (= confused)
+adj|furious|wütend, rasend|2|My father was {furious} when he saw the huge phone bill.
+adj|outraged|empört, entrüstet|3|Residents were {outraged} that the playground would become a car park.
+adj|bitter|verbittert|2|Even years later, he is still {bitter} about losing his job so unfairly.
+adj|resentful|voller Groll, nachtragend|3|She felt {resentful} because her brother always got more attention.
+adj|frustrated|frustriert|1|He was {frustrated} because the computer kept crashing.
+adj|disgusted|angewidert, empört|2|We were {disgusted} by the filthy toilets at the campsite.
+adj|jealous|eifersüchtig, neidisch|1|He gets {jealous} whenever his girlfriend talks to other boys.|jealous of
+adj|envious|neidisch|2|I am {envious} of your long summer holidays.|envious of
+adj|terrified|voller Angst, zu Tode erschrocken|2|My little brother is {terrified} of dogs and hides when he sees one.|nicht verwechseln: terrific = grossartig
+adj|frightened|verängstigt, erschrocken|1|The {frightened} kitten hid under the sofa during the storm.|frightened of
+adj|anxious|besorgt, ängstlich|2|She gets {anxious} when her teenage son is not home by midnight.|anxious about
+adj|tense|angespannt|2|He was so {tense} before the interview that his shoulders hurt.
+adj|restless|unruhig, rastlos|2|After two hours in the car, the children became {restless}.
+adj|uneasy|unbehaglich, beunruhigt|3|She felt {uneasy} walking through the dark, empty car park.
+adj|ashamed|beschämt|2|He was deeply {ashamed} of having cheated in the test.|ashamed of; peinlich berührt = embarrassed
+adj|embarrassed|verlegen, peinlich berührt|1|I was so {embarrassed} when my phone rang during the funeral.
+adj|guilty|schuldbewusst, schuldig|1|She felt {guilty} about eating the last piece of her sister's birthday cake.
+adj|disappointed|enttäuscht|1|He was bitterly {disappointed} not to be chosen for the team.|disappointed with/in sb, by/about sth
+adj|astonished|erstaunt|2|I was {astonished} to see a cow walking down the high street.
+adj|bewildered|verwirrt, verdutzt|3|The {bewildered} tourist turned the map round and round.
+adj|puzzled|verwirrt, ratlos|2|Doctors are {puzzled} by her symptoms and have ordered more tests.
+adj|overwhelmed|überwältigt, überfordert|2|She felt {overwhelmed} by the hundreds of kind messages she received.
+adj|indifferent|gleichgültig|3|He seems completely {indifferent} to other people's suffering.|indifferent to
+adj|numb|betäubt, wie gelähmt|3|After hearing the terrible news, she just sat there feeling {numb}.|Aussprache: b ist stumm
+adj|moody|launisch|2|He is so {moody}: friendly in the morning and silent by lunchtime.
+adj|bad-tempered|schlecht gelaunt, übellaunig|2|The {bad-tempered} old man shouted at every child who passed his garden.
+adj|even-tempered|ausgeglichen|3|She is so {even-tempered} that nobody has ever seen her angry.
+adj|easy-going|unkompliziert, gelassen|2|Our {easy-going} landlord doesn't mind parties or pets.
+adj|outgoing|kontaktfreudig, aufgeschlossen|2|My {outgoing} sister chats to strangers wherever she goes.
+adj|sociable|gesellig|2|He is a {sociable} person who hates eating alone.
+adj|talkative|gesprächig|2|The {talkative} taxi driver told us his entire life story.
+adj|shy|schüchtern|1|She was too {shy} to ask the boy to dance.
+adj|reserved|zurückhaltend, reserviert|2|He is rather {reserved} and rarely talks about his feelings.
+adj|timid|ängstlich, schüchtern|3|The {timid} child hid behind her mother and whispered her name.
+adj|reckless|leichtsinnig, rücksichtslos|2|His {reckless} driving on the icy road nearly killed us all.
+adj|cautious|vorsichtig|2|Be {cautious} about giving your bank details to strangers.|cautious about/of
+adj|brave|mutig, tapfer|1|The {brave} girl jumped into the icy river to save her dog.|nicht: brav (= well-behaved)
+adj|bold|kühn, mutig|2|It was a {bold} decision to sail around the world alone at sixteen.
+adj|fearless|furchtlos|2|The {fearless} climber hung from the cliff by one hand.
+adj|determined|entschlossen|2|She was {determined} to finish the marathon despite the pain in her knee.|determined to do sth
+adj|ambitious|ehrgeizig|1|The {ambitious} young lawyer wants to be a partner by thirty.
+adj|stubborn|stur, dickköpfig|2|He is too {stubborn} to admit that he is wrong.
+adj|obstinate|störrisch, starrsinnig|3|The {obstinate} donkey refused to move, however hard we pulled.
+adj|patient|geduldig|1|The {patient} teacher explained the rule for the fifth time without complaining.
+adj|impatient|ungeduldig|1|The {impatient} driver behind us kept sounding his horn.
+adj|tolerant|tolerant|1|Living in a multicultural city has made him more {tolerant} of other lifestyles.|tolerant of
+adj|narrow-minded|engstirnig|2|He is so {narrow-minded} that he rejects anything unfamiliar.
+adj|open-minded|aufgeschlossen, unvoreingenommen|2|Be {open-minded} and try the dish before you say you dislike it.
+adj|generous|grosszügig|1|It was very {generous} of him to pay for everybody's dinner.
+adj|mean|gemein|1|It was {mean} of you to laugh at her drawing.|BE auch: geizig
+adj|stingy|geizig, knauserig|3|He is so {stingy} that he reuses his tea bags three times.
+adj|greedy|gierig, habgierig|2|The {greedy} landlord raised the rent for the third time that year.
+adj|selfish|egoistisch, selbstsüchtig|1|It is {selfish} to take the biggest slice without asking the others.
+adj|considerate|rücksichtsvoll|2|A {considerate} neighbour turns down the music after ten o'clock.|nicht verwechseln: considerable = beträchtlich
+adj|thoughtful|aufmerksam, rücksichtsvoll|2|How {thoughtful} of you to remember that I don't eat meat!|auch: nachdenklich
+adj|caring|fürsorglich, liebevoll|2|A {caring} nurse sat with the old man all night.
+adj|gentle|sanft, behutsam|1|Be {gentle} with the kitten; it is only three weeks old.
+adj|ruthless|skrupellos, erbarmungslos|3|The {ruthless} dictator had all his opponents killed.
+adj|cruel|grausam|1|It is {cruel} to keep such a large dog in a tiny cage.
+adj|heartless|herzlos|2|What a {heartless} thing to say to someone who has just lost her father!
+adj|arrogant|arrogant, überheblich|1|The {arrogant} champion claimed that nobody was good enough to play him.
+adj|conceited|eingebildet|3|He is so {conceited} that he expects applause for entering a room.
+adj|vain|eitel|2|She is so {vain} that she checks her reflection in every shop window.|in vain = vergeblich
+adj|modest|bescheiden|2|He is too {modest} to mention that he won the first prize.
+adj|humble|bescheiden, demütig|2|Despite his fame, the actor has remained {humble} and still lives in his village.
+adj|smug|selbstgefällig|3|Wipe that {smug} smile off your face; you only won by luck.
+adj|sincere|aufrichtig|2|Please accept my {sincere} apologies for the misunderstanding.
+adj|dishonest|unehrlich|1|It was {dishonest} of him to keep the money he had found.
+adj|truthful|ehrlich, wahrheitsliebend|2|To be completely {truthful}, I did not enjoy the film at all.
+adj|trustworthy|vertrauenswürdig|2|Leave your key with Anna; she is absolutely {trustworthy}.
+adj|reliable|zuverlässig|1|Our babysitter is very {reliable} and has never been late.|Verb: to rely on
+adj|unpredictable|unberechenbar|2|He is so {unpredictable} that you never know whether he will laugh or shout.
+adj|loyal|treu, loyal|1|She stayed {loyal} to her old friends even after she became famous.|loyal to
+adj|cunning|schlau, listig|3|The {cunning} thief dressed up as a policeman to get into the bank.
+adj|deceitful|hinterlistig, betrügerisch|3|He was a {deceitful} man who had lied to everyone about his past.
+adj|manipulative|manipulativ|3|Her {manipulative} boyfriend always makes her believe that everything is her fault.
+adj|hypocritical|heuchlerisch|3|It is {hypocritical} to criticise smokers while lighting a cigarette yourself.
+adj|gullible|leichtgläubig|3|He is so {gullible} that he believed the moon was made of cheese.
+adj|naive|naiv|1|It was {naive} of me to believe that he would pay me back.
+adj|curious|neugierig|1|The {curious} child asked "why" about everything she saw.|curious about; auch: seltsam
+adj|nosy|neugierig, aufdringlich|2|Our {nosy} neighbour watches everything we do from behind her curtains.|abwertend; curious = wissbegierig
+adj|imaginative|fantasievoll, einfallsreich|2|The {imaginative} boy turned an old box into a spaceship.
+adj|witty|geistreich, witzig|3|His {witty} speech made the wedding guests roar with laughter.
+adj|sensitive|sensibel, empfindlich|2|He is very {sensitive} and cries easily when he is criticised.|false friend: sensible = vernünftig
+adj|touchy|überempfindlich, reizbar|3|Don't mention his weight; he is very {touchy} about it.|touchy about sth
+adj|vulnerable|verletzlich|2|After the divorce, she felt lonely and {vulnerable}.
+adj|self-conscious|gehemmt, befangen|3|He is so {self-conscious} about his teeth that he never smiles in photos.|false friend: selbstbewusst = self-confident
+adj|confident|selbstbewusst, zuversichtlich|1|She is a {confident} speaker who never needs notes.
+adj|insecure|unsicher|2|Like many teenagers, he feels {insecure} about his appearance.
+adj|assertive|bestimmt, durchsetzungsfähig|3|Learn to be more {assertive} and say no when you mean no.
+adj|bossy|herrisch, rechthaberisch|2|My {bossy} older sister always tells everyone what to do.
+adj|aggressive|aggressiv|1|He becomes {aggressive} when he drinks and starts fights in bars.
+adj|hot-headed|hitzköpfig|3|The {hot-headed} young man punched the referee before thinking.
+adj|impulsive|impulsiv, spontan|2|It was an {impulsive} decision; she bought the car without even driving it.
+adj|level-headed|besonnen, vernünftig|3|In an emergency you need a {level-headed} person who does not panic.
+adj|down-to-earth|bodenständig|3|Although she is a millionaire, she is very {down-to-earth} and takes the bus.
+adj|sensible|vernünftig|2|It would be {sensible} to take warm clothes on a mountain hike.|false friend: sensibel = sensitive
+adj|foolish|töricht, dumm|2|It was {foolish} of him to swim so far out alone.
+adj|wise|weise, klug|1|My {wise} old grandmother always knew the right thing to say.
+adj|absent-minded|zerstreut|3|The {absent-minded} professor went to work in his slippers.
+adj|conscientious|gewissenhaft|3|A {conscientious} student, she checks every answer twice.|Ableitung von conscience = Gewissen
+adj|lazy|faul|1|He is too {lazy} to walk to the shop two streets away.
+adj|eccentric|exzentrisch|3|The {eccentric} old lady walks her pet pig through the park every day.
+adj|pessimistic|pessimistisch|1|Don't be so {pessimistic}! You always expect the worst.
+adj|optimistic|optimistisch|1|The doctors are {optimistic} that she will make a full recovery.|optimistic about
+adj|rebellious|rebellisch, aufmüpfig|2|The {rebellious} teenager dyed his hair green to annoy his parents.
+adj|obedient|gehorsam|2|The {obedient} dog sits as soon as its owner raises a finger.
+adj|willing|bereit, gewillt|2|She is {willing} to work weekends if she is paid extra.|willing to do sth
+adj|reluctant|widerwillig, zögerlich|2|He was {reluctant} to lend me his new bike, but finally agreed.|reluctant to do sth
+v|to blush|erröten|2|He {blushed} when the prettiest girl in the class smiled at him.
+v|to weep|weinen|3|The mother {wept} silently over the grave of her son.|weep, wept, wept; gehobener als cry
+v|to sob|schluchzen|2|The little girl {sobbed} loudly because she had lost her teddy.
+v|to sigh|seufzen|2|She {sighed} deeply and closed the heavy book.|Aussprache: /saɪ/
+v|to giggle|kichern|2|The girls at the back {giggled} until the teacher told them to be quiet.
+v|to grin|grinsen|2|He {grinned} from ear to ear when he saw his present.
+v|to frown|die Stirn runzeln|2|She {frowned} in concentration as she read the difficult contract.
+v|to tremble|zittern|2|His hands {trembled} with fear as he opened the door.
+v|to fear|fürchten, befürchten|2|After three days without news, they {feared} the worst.
+v|to panic|in Panik geraten|1|Don't {panic} if you forget a word; simply describe it.|panic, panicked, panicking
+v|to worry|sich Sorgen machen|1|My parents always {worry} when I come home late.|worry about
+phr|to calm down|sich beruhigen|1|Take a deep breath and {calm down} before you answer him.
+phr|to cheer up|fröhlicher werden, aufheitern|2|{Cheer up}! It is only a game, and you will win next time.
+v|to upset|aus der Fassung bringen, verstimmen|2|The sad ending of the film really {upset} the younger children.|upset, upset, upset
+v|to annoy|ärgern, nerven|1|It really {annoys} me when people talk loudly on the train.
+v|to disappoint|enttäuschen|1|I don't want to {disappoint} my parents by failing the exam.
+v|to amaze|erstaunen, verblüffen|2|The magician {amazed} the audience by making a car disappear.
+v|to frighten|erschrecken, Angst machen|1|The loud thunder {frightened} the baby and made him scream.
+v|to embarrass|in Verlegenheit bringen, blamieren|2|My dad always {embarrasses} me by dancing in front of my friends.|Doppel-r und Doppel-s
+v|to despise|verachten|3|She {despises} people who are cruel to animals.
+v|to loathe|verabscheuen|3|I {loathe} getting up at five in the morning in winter.|loathe + -ing
+v|to envy|beneiden|2|I {envy} people who can eat anything without putting on weight.
+v|to resent|übel nehmen, sich ärgern über|3|He {resented} being told what to do by his younger sister.|resent + -ing
+v|to regret|bereuen, bedauern|2|He later {regretted} getting a tattoo of his ex-girlfriend's name.|regret + -ing: etwas Vergangenes bereuen
+phr|to long for|sich sehnen nach|3|After months in the desert, the soldiers {longed for} rain.
+v|to yearn|sich sehnen|3|Locked in her tower, the princess {yearned} for freedom.|yearn for sth / to do sth
+v|to crave|heftig verlangen nach|3|When she was pregnant, she {craved} pickles in the middle of the night.|ohne Präposition: crave sth
+v|to hesitate|zögern|2|She {hesitated} for a moment before jumping into the cold water.
+v|to intend|beabsichtigen, vorhaben|2|I {intend} to finish this essay tonight, however long it takes.|intend to do sth
+v|to pretend|so tun als ob, vorgeben|2|He {pretended} to be asleep when his mother came in.|pretend to do sth; behaupten = to claim
+v|to assume|annehmen, vermuten|2|As the lights were off, I {assumed} that nobody was at home.
+v|to realise|merken, begreifen|1|Halfway to the airport, she {realised} that she had left her passport at home.|auch: verwirklichen
+v|to wonder|sich fragen|1|I {wonder} why she never answered my letter.|sich wundern = to be surprised
+phr|to reflect on|nachdenken über|3|On long walks he likes to {reflect on} his life and the choices he has made.
+phr|to cope with|zurechtkommen mit, bewältigen|2|She found it hard to {cope with} the stress of her new job.
+v|to suppress|unterdrücken|3|He tried to {suppress} a laugh when the headmaster's wig slipped.
+v|to daydream|tagträumen|2|Instead of listening, he stared out of the window and {daydreamed} about the beach.
+v|to contemplate|in Betracht ziehen, nachdenken über|3|After the third burglary, they {contemplated} moving to a safer area.|contemplate + -ing
+phr|to burst into tears|in Tränen ausbrechen|2|When she saw her ruined painting, she {burst into tears}.
+phr|to lose one's temper|die Beherrschung verlieren|2|He {lost his temper} and threw his tennis racket to the ground.
+adj|sulky|schmollend, beleidigt|3|The {sulky} boy refused to speak because he had not got his way.
+adj|affectionate|liebevoll, zärtlich|3|He gave his little daughter an {affectionate} kiss on the forehead.

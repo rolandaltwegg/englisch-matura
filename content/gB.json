@@ -1,0 +1,2985 @@
+[
+ {
+  "id": 33,
+  "level": 2,
+  "rule": "Einige Verben stehen mit -ing und mit to-Infinitiv, bedeuten dann aber etwas anderes. Bei remember und forget blickt -ing zurück (sich an etwas Geschehenes erinnern), der to-Infinitiv nach vorn (daran denken, etwas zu tun). Stop doing heisst mit etwas aufhören, stop to do heisst anhalten, um etwas zu tun. Try doing heisst etwas ausprobieren, try to do heisst sich bemühen.",
+  "form": "stop/remember/forget/try + -ing (zurück, aufhören, ausprobieren) oder + to + Grundform (Ziel, Absicht)",
+  "ex": [
+   {
+    "en": "I remember meeting her in Dublin.",
+    "de": "Ich erinnere mich, sie in Dublin getroffen zu haben."
+   },
+   {
+    "en": "Remember to lock the door.",
+    "de": "Denk daran, die Tür abzuschliessen."
+   },
+   {
+    "en": "He stopped talking and listened.",
+    "de": "Er hörte auf zu reden und hörte zu."
+   },
+   {
+    "en": "She stopped to look at the map.",
+    "de": "Sie hielt an, um auf die Karte zu schauen."
+   }
+  ],
+  "err": {
+   "wrong": "She stopped to eat meat when she was twelve.",
+   "right": "She stopped eating meat when she was twelve.",
+   "why": "«Aufhören zu …» verleitet zum to-Infinitiv. Stop to eat hiesse aber: anhalten, um zu essen."
+  },
+  "tip": "-ing blickt zurück, to blickt nach vorn.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "After three hours on the motorway we were exhausted, so we stopped ___ a coffee.",
+    "h": "have",
+    "o": [
+     "to have",
+     "having",
+     "have",
+     "had"
+    ],
+    "x": "Sie hielten an, um Kaffee zu trinken: stop + to-Infinitiv nennt den Zweck."
+   },
+   {
+    "t": "gap",
+    "s": "I clearly remember ___ the front door, because the key was still in my hand afterwards.",
+    "h": "lock",
+    "o": [
+     "locking",
+     "to lock",
+     "lock",
+     "locked"
+    ],
+    "x": "Die Erinnerung gilt etwas, das schon geschehen ist: remember + -ing."
+   },
+   {
+    "t": "gap",
+    "s": "Please remember ___ Grandma tomorrow; it's her eightieth birthday.",
+    "h": "ring",
+    "o": [
+     "to ring",
+     "ringing",
+     "ring",
+     "rang"
+    ],
+    "x": "Der Anruf liegt noch vor uns, man soll daran denken: remember + to-Infinitiv."
+   },
+   {
+    "t": "error",
+    "s": "My uncle stopped to smoke ten years ago and has felt much healthier since then.",
+    "w": "to smoke",
+    "c": "smoking",
+    "x": "Gemeint ist «mit dem Rauchen aufhören»: stop + -ing."
+   },
+   {
+    "t": "order",
+    "p": [
+     "I",
+     "will never forget",
+     "meeting",
+     "the author",
+     "for the first time"
+    ],
+    "x": "Never forget + -ing: Das Treffen ist geschehen und bleibt in Erinnerung."
+   },
+   {
+    "t": "rewrite",
+    "s": "I didn't post the letter because I didn't think of it.",
+    "i": "Sag dasselbe kürzer. Beginne mit «I forgot».",
+    "a": [
+     "I forgot to post the letter."
+    ],
+    "x": "Vergessen, etwas zu tun: forget + to-Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "level": 1,
+  "rule": "Will man, dass jemand anderes etwas tut, folgt auf das Verb zuerst die Person und dann der to-Infinitiv. So funktionieren want, would like, expect, ask, tell, advise, encourage, allow, persuade und warn. Die Person steht in der Objektform (me, him, her, us, them). Verneint wird mit not vor to: He told us not to wait. Ein that-Satz ist nach want und would like falsch.",
+  "form": "Verb + Person (Objektform) + (not) to + Grundform",
+  "ex": [
+   {
+    "en": "My parents want me to help more.",
+    "de": "Meine Eltern wollen, dass ich mehr helfe."
+   },
+   {
+    "en": "We expect them to arrive at noon.",
+    "de": "Wir erwarten, dass sie am Mittag ankommen."
+   },
+   {
+    "en": "She told him not to worry.",
+    "de": "Sie sagte ihm, er solle sich keine Sorgen machen."
+   }
+  ],
+  "err": {
+   "wrong": "I want that you come with me.",
+   "right": "I want you to come with me.",
+   "why": "Im Deutschen folgt auf «wollen» ein dass-Satz. Englisch want braucht Objekt + to-Infinitiv."
+  },
+  "tip": "Want nie mit that: want somebody to do something.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My parents want ___ medicine, but I would rather become a journalist.",
+    "h": "study",
+    "o": [
+     "me to study",
+     "that I study",
+     "I study",
+     "me study"
+    ],
+    "x": "Want + Person in der Objektform + to-Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Our teacher expects us ___ the whole novel by Monday.",
+    "h": "read",
+    "o": [
+     "to read",
+     "reading",
+     "will read",
+     "that we read"
+    ],
+    "x": "Expect + us + to-Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "The sign warns visitors ___ the monkeys.",
+    "h": "feed",
+    "o": [
+     "not to feed",
+     "don't feed",
+     "not feeding",
+     "not feed"
+    ],
+    "x": "Verneint wird mit not vor dem to-Infinitiv: warn somebody not to do something."
+   },
+   {
+    "t": "error",
+    "s": "I would like that you help me with my essay on Hamlet.",
+    "w": "that you help",
+    "c": "you to help",
+    "x": "Nach would like steht kein that-Satz, sondern Person + to-Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she",
+     "encouraged",
+     "her brother",
+     "to apply",
+     "for the job"
+    ],
+    "x": "Encourage + Person + to-Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Be honest with me. That is what I want.",
+    "i": "Bilde einen einzigen Satz. Beginne mit «I want you».",
+    "a": [
+     "I want you to be honest with me."
+    ],
+    "x": "Want + you + to-Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "level": 2,
+  "rule": "Nach make (veranlassen, zwingen) und let (erlauben, zulassen) stehen Objekt und Grundform ohne to. Nach help ist beides möglich: help somebody do oder help somebody to do. Im Passiv verlangt make den to-Infinitiv: He was made to apologise. Let wird in dieser Bedeutung im Passiv durch be allowed to ersetzt.",
+  "form": "make/let + Objekt + Grundform; help + Objekt + (to) Grundform; be made + to + Grundform",
+  "ex": [
+   {
+    "en": "This song makes me smile.",
+    "de": "Dieses Lied bringt mich zum Lächeln."
+   },
+   {
+    "en": "Let me explain.",
+    "de": "Lass mich erklären."
+   },
+   {
+    "en": "Can you help me find my glasses?",
+    "de": "Kannst du mir helfen, meine Brille zu finden?"
+   },
+   {
+    "en": "They were made to wait outside.",
+    "de": "Man liess sie draussen warten."
+   }
+  ],
+  "err": {
+   "wrong": "The film made me to cry.",
+   "right": "The film made me cry.",
+   "why": "Weil viele Verben Objekt + to verlangen, rutscht das to auch hinter make und let. Dort steht im Aktiv die reine Grundform."
+  },
+  "tip": "Make und let: im Aktiv ohne to; be made: mit to.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "When I was fourteen, my parents never let me ___ out late on school nights.",
+    "h": "stay",
+    "o": [
+     "stay",
+     "to stay",
+     "staying",
+     "stayed"
+    ],
+    "x": "Let + Objekt + Grundform ohne to."
+   },
+   {
+    "t": "gap",
+    "s": "The final scene of the play always makes me ___.",
+    "h": "cry",
+    "o": [
+     "cry",
+     "to cry",
+     "crying",
+     "cried"
+    ],
+    "x": "Make + Objekt + Grundform ohne to."
+   },
+   {
+    "t": "gap",
+    "s": "In those days, prisoners were made ___ in the fields from dawn to dusk.",
+    "h": "work",
+    "o": [
+     "to work",
+     "work",
+     "working",
+     "worked"
+    ],
+    "x": "Im Passiv braucht make den to-Infinitiv: be made to do."
+   },
+   {
+    "t": "error",
+    "s": "My parents don't let me to drive their new car.",
+    "w": "to drive",
+    "c": "drive",
+    "x": "Nach let + Objekt steht die Grundform ohne to."
+   },
+   {
+    "t": "order",
+    "p": [
+     "our neighbour",
+     "helped",
+     "us",
+     "move",
+     "the heavy sofa"
+    ],
+    "x": "Help + Objekt + Grundform (auch to move wäre möglich)."
+   },
+   {
+    "t": "rewrite",
+    "s": "Our teacher allows us to use dictionaries.",
+    "i": "Beginne mit «Our teacher» und verwende «lets».",
+    "a": [
+     "Our teacher lets us use dictionaries."
+    ],
+    "x": "Allow verlangt to, let nicht: let us use."
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "level": 1,
+  "rule": "Der to-Infinitiv sagt, wozu man etwas tut (deutsch «um … zu»). In order to und so as to bedeuten dasselbe, klingen aber formeller. «Um nicht zu» heisst in order not to oder so as not to. For + -ing beschreibt nur, wozu ein Gegenstand dient (a knife for cutting bread), nicht die Absicht einer Person.",
+  "form": "to / in order to / so as to + Grundform; verneint: in order not to / so as not to + Grundform",
+  "ex": [
+   {
+    "en": "I'm calling to ask you for some advice.",
+    "de": "Ich rufe an, um dich um Rat zu fragen."
+   },
+   {
+    "en": "He took a taxi in order to save time.",
+    "de": "Er nahm ein Taxi, um Zeit zu sparen."
+   },
+   {
+    "en": "We whispered so as not to disturb anyone.",
+    "de": "Wir flüsterten, um niemanden zu stören."
+   }
+  ],
+  "err": {
+   "wrong": "I went to London for to learn English.",
+   "right": "I went to London to learn English.",
+   "why": "«Um zu» wird mit for to übersetzt. Im Englischen genügt to."
+  },
+  "tip": "Um zu = to, nie for to.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "She moved to Edinburgh ___ English literature at university.",
+    "h": "study",
+    "o": [
+     "to study",
+     "for to study",
+     "for study",
+     "for studying"
+    ],
+    "x": "Die Absicht einer Person steht im to-Infinitiv, ohne for."
+   },
+   {
+    "t": "gap",
+    "s": "He closed the door very quietly ___ the baby.",
+    "h": "wake",
+    "o": [
+     "so as not to wake",
+     "for not to wake",
+     "in order not wake",
+     "so that not wake"
+    ],
+    "x": "«Um nicht zu wecken»: so as not to + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "The council closed the road in order ___ the old bridge.",
+    "h": "repair",
+    "o": [
+     "to repair",
+     "repairing",
+     "for repairing",
+     "repair"
+    ],
+    "x": "In order verlangt immer to + Grundform."
+   },
+   {
+    "t": "error",
+    "s": "I went to the library for to borrow a biography of George Orwell.",
+    "w": "for to borrow",
+    "c": "to borrow",
+    "x": "Der Zweck wird nur mit to ausgedrückt, for ist überflüssig."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we",
+     "left",
+     "early",
+     "in order to",
+     "avoid",
+     "the traffic"
+    ],
+    "alt": [
+     "in order to avoid the traffic we left early"
+    ],
+    "x": "In order to + Grundform nennt den Zweck."
+   },
+   {
+    "t": "rewrite",
+    "s": "She saved money because she wanted to travel round India.",
+    "i": "Beginne mit «She saved money in order».",
+    "a": [
+     "She saved money in order to travel round India."
+    ],
+    "x": "In order to + Grundform ersetzt «because she wanted to»."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "level": 2,
+  "rule": "Nach einigen festen Wendungen steht immer die -ing-Form, auch wenn das Deutsche «zu» + Infinitiv hat. Dazu gehören it's no use, it's no good, there's no point in, be worth, can't help, be busy, have trouble und feel like. Be worth steht dabei im Aktiv: The film is worth seeing.",
+  "form": "it's no use / there's no point in / be worth / can't help / be busy + -ing",
+  "ex": [
+   {
+    "en": "It's no use crying over spilt milk.",
+    "de": "Es nützt nichts, über Geschehenes zu jammern."
+   },
+   {
+    "en": "I couldn't help smiling.",
+    "de": "Ich musste einfach lächeln."
+   },
+   {
+    "en": "This museum is worth visiting.",
+    "de": "Dieses Museum ist einen Besuch wert."
+   },
+   {
+    "en": "I don't feel like cooking tonight.",
+    "de": "Ich habe heute Abend keine Lust zu kochen."
+   }
+  ],
+  "err": {
+   "wrong": "I can't help to think about it.",
+   "right": "I can't help thinking about it.",
+   "why": "Das deutsche «zu» verleitet zum to-Infinitiv. Can't help im Sinn von «nicht anders können» verlangt -ing."
+  },
+  "tip": "No use, no point, worth, busy, can't help: danach -ing.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "It's no use ___ about the exam now; you can't change the result.",
+    "h": "worry",
+    "o": [
+     "worrying",
+     "to worry",
+     "worry",
+     "worried"
+    ],
+    "x": "Nach it's no use steht die -ing-Form."
+   },
+   {
+    "t": "gap",
+    "s": "His impression of the headmaster was so funny that I couldn't help ___.",
+    "h": "laugh",
+    "o": [
+     "laughing",
+     "to laugh",
+     "laugh",
+     "laughed"
+    ],
+    "x": "Can't help im Sinn von «nicht anders können» verlangt -ing."
+   },
+   {
+    "t": "gap",
+    "s": "The photography exhibition is free and really worth ___.",
+    "h": "visit",
+    "o": [
+     "visiting",
+     "to visit",
+     "visited",
+     "visit"
+    ],
+    "x": "Be worth + -ing."
+   },
+   {
+    "t": "error",
+    "s": "Leonie is busy to prepare her talk on climate change.",
+    "w": "to prepare",
+    "c": "preparing",
+    "x": "Be busy + -ing: mit etwas beschäftigt sein."
+   },
+   {
+    "t": "order",
+    "p": [
+     "there's",
+     "no",
+     "point",
+     "in arguing",
+     "with",
+     "him"
+    ],
+    "x": "There's no point in + -ing: Es hat keinen Sinn.",
+    "alt": [
+     "with him there's no point in arguing"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "It is a good idea to read this novel.",
+    "i": "Beginne mit «This novel is worth».",
+    "a": [
+     "This novel is worth reading."
+    ],
+    "x": "Be worth + -ing, und zwar ohne it am Ende."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "level": 1,
+  "rule": "Can drückt Fähigkeit oder Möglichkeit in der Gegenwart aus, could eine allgemeine Fähigkeit in der Vergangenheit. Can hat weder Infinitiv noch 3. Form. In den übrigen Zeiten steht darum be able to: will be able to, have been able to. Wenn etwas in einer einzelnen früheren Situation gelang, heisst es was/were able to oder managed to, nicht could. Verneint ist couldn't immer möglich.",
+  "form": "can/could + Grundform; Form von be + able to + Grundform",
+  "ex": [
+   {
+    "en": "She could read when she was four.",
+    "de": "Mit vier Jahren konnte sie lesen."
+   },
+   {
+    "en": "We'll be able to see the sea from there.",
+    "de": "Von dort werden wir das Meer sehen können."
+   },
+   {
+    "en": "In the end he was able to fix the computer.",
+    "de": "Schliesslich konnte er den Computer reparieren."
+   }
+  ],
+  "err": {
+   "wrong": "I will can help you tomorrow.",
+   "right": "I will be able to help you tomorrow.",
+   "why": "«Ich werde helfen können» wird wörtlich übersetzt. Nach will kann aber kein can stehen."
+  },
+  "tip": "Wo can keine Form hat, springt be able to ein.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "When she was only four, Clara ___ play short pieces by Mozart on the piano.",
+    "o": [
+     "could",
+     "can",
+     "could to",
+     "was able"
+    ],
+    "x": "Allgemeine Fähigkeit in der Vergangenheit: could + Grundform ohne to."
+   },
+   {
+    "t": "gap",
+    "s": "If I keep practising, I ___ speak Italian fluently by next summer.",
+    "o": [
+     "will be able to",
+     "will can",
+     "will be able",
+     "can to"
+    ],
+    "x": "Nach will ist can unmöglich, darum will be able to."
+   },
+   {
+    "t": "gap",
+    "s": "The hotel fire spread quickly, but luckily all the guests ___ escape.",
+    "o": [
+     "were able to",
+     "could",
+     "can",
+     "were able"
+    ],
+    "x": "Eine einzelne gelungene Handlung in der Vergangenheit: were able to, nicht could."
+   },
+   {
+    "t": "error",
+    "s": "My grandfather has never could swim.",
+    "w": "could",
+    "c": "been able to",
+    "x": "Nach has braucht es eine 3. Form. Can hat keine, darum been able to."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we",
+     "haven't been",
+     "able",
+     "to find",
+     "the missing key"
+    ],
+    "x": "Present perfect von can: have been able to."
+   },
+   {
+    "t": "rewrite",
+    "s": "It will be possible for you to see the lake.",
+    "i": "Beginne mit «You» und verwende «able».",
+    "a": [
+     "You will be able to see the lake."
+    ],
+    "x": "Zukunft von can: will be able to."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "level": 1,
+  "rule": "Must und have to drücken eine Notwendigkeit aus. Must klingt nach dem Willen der sprechenden Person oder nach einer Vorschrift, have to nach äusseren Umständen. Verneint unterscheiden sie sich stark: mustn't heisst «nicht dürfen», don't have to heisst «nicht müssen». Must gibt es so nur in der Gegenwart. Sonst steht had to, will have to, have had to.",
+  "form": "must + Grundform; have/has to + Grundform; mustn't = Verbot; don't/doesn't have to = nicht nötig",
+  "ex": [
+   {
+    "en": "I must finish this essay tonight.",
+    "de": "Ich muss diesen Aufsatz heute Abend fertig schreiben."
+   },
+   {
+    "en": "You mustn't tell anyone.",
+    "de": "Du darfst es niemandem sagen."
+   },
+   {
+    "en": "You don't have to pay; it's free.",
+    "de": "Du musst nicht bezahlen, es ist gratis."
+   },
+   {
+    "en": "We had to wait for an hour.",
+    "de": "Wir mussten eine Stunde warten."
+   }
+  ],
+  "err": {
+   "wrong": "You mustn't come if you are tired. It's your choice.",
+   "right": "You don't have to come if you are tired. It's your choice.",
+   "why": "Mustn't klingt wie «musst nicht», bedeutet aber «darfst nicht»."
+  },
+  "tip": "Mustn't = verboten, don't have to = freiwillig.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tomorrow is a public holiday, so we ___ get up early. We can sleep in!",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must",
+     "not have to"
+    ],
+    "x": "Es ist nicht nötig, aber auch nicht verboten: don't have to."
+   },
+   {
+    "t": "gap",
+    "s": "You ___ touch that wire! It could kill you.",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "must",
+     "don't must"
+    ],
+    "x": "Ein klares Verbot: mustn't."
+   },
+   {
+    "t": "gap",
+    "s": "The last bus had already gone, so we ___ walk home last night.",
+    "o": [
+     "had to",
+     "must",
+     "have to",
+     "must have"
+    ],
+    "x": "In der Vergangenheit steht für must die Form had to."
+   },
+   {
+    "t": "error",
+    "s": "Yesterday I must stay at school until six o'clock.",
+    "w": "must",
+    "c": "had to",
+    "x": "Yesterday verlangt die Vergangenheit: had to."
+   },
+   {
+    "t": "order",
+    "p": [
+     "do",
+     "you",
+     "have to",
+     "wear",
+     "a school uniform"
+    ],
+    "x": "Fragen mit have to werden mit do gebildet."
+   },
+   {
+    "t": "rewrite",
+    "s": "It isn't necessary for us to book a table.",
+    "i": "Beginne mit «We» und verwende eine Form von «have to».",
+    "a": [
+     "We don't have to book a table."
+    ],
+    "x": "Nicht nötig: don't have to."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "level": 2,
+  "rule": "Mit should und ought to gibt man Ratschläge oder sagt, was richtig wäre. Should steht ohne to, ought immer mit to. Had better (kurz: 'd better) ist dringender, weil sonst etwas Unangenehmes droht. Es steht mit der Grundform ohne to und meint trotz had die Gegenwart oder Zukunft. Verneint heisst es shouldn't, ought not to und had better not.",
+  "form": "should + Grundform; ought to + Grundform; had better (not) + Grundform",
+  "ex": [
+   {
+    "en": "You should read more.",
+    "de": "Du solltest mehr lesen."
+   },
+   {
+    "en": "We ought to thank them.",
+    "de": "Wir sollten uns bei ihnen bedanken."
+   },
+   {
+    "en": "You'd better leave now, or you'll be late.",
+    "de": "Du gehst jetzt besser, sonst kommst du zu spät."
+   }
+  ],
+  "err": {
+   "wrong": "You would better go home.",
+   "right": "You had better go home.",
+   "why": "Die Kurzform 'd better wird als would aufgelöst. Es ist aber had better."
+  },
+  "tip": "Ought hat immer to, had better nie.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "You look terrible. You ___ to see a doctor.",
+    "o": [
+     "ought",
+     "should",
+     "had better",
+     "must"
+    ],
+    "x": "Nur ought steht hier mit to, die anderen verlangen die reine Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "It's already ten to eight. We ___ hurry, or we'll miss the train.",
+    "o": [
+     "had better",
+     "would better",
+     "have better",
+     "had better to"
+    ],
+    "x": "Feste Wendung: had better + Grundform ohne to."
+   },
+   {
+    "t": "gap",
+    "s": "You ___ believe everything you read on social media.",
+    "o": [
+     "shouldn't",
+     "don't should",
+     "not should",
+     "shouldn't to"
+    ],
+    "x": "Should wird ohne do verneint und steht ohne to."
+   },
+   {
+    "t": "error",
+    "s": "You had better to apologise before she gets really angry.",
+    "w": "to apologise",
+    "c": "apologise",
+    "x": "Nach had better steht die Grundform ohne to."
+   },
+   {
+    "t": "order",
+    "p": [
+     "you had better",
+     "not",
+     "tell",
+     "anyone",
+     "about this"
+    ],
+    "x": "Verneinung: had better not + Grundform."
+   },
+   {
+    "t": "rewrite",
+    "s": "You should talk to your teacher.",
+    "i": "Ersetze «should» durch einen Ausdruck mit «ought».",
+    "a": [
+     "You ought to talk to your teacher."
+    ],
+    "x": "Ought verlangt to."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "level": 2,
+  "rule": "Mit may, might und could sagt man, dass etwas vielleicht zutrifft oder geschieht. Danach steht die Grundform. Verneint heisst «vielleicht nicht» may not oder might not. Can passt nicht für einzelne Vermutungen über Gegenwart oder Zukunft, nur für allgemeine Möglichkeiten: It can be very cold here in winter. Maybe (ein Wort) ist ein Adverb und bedeutet perhaps.",
+  "form": "may/might/could + Grundform; may/might not + Grundform",
+  "ex": [
+   {
+    "en": "It might snow tonight.",
+    "de": "Vielleicht schneit es heute Nacht."
+   },
+   {
+    "en": "She may be at the library.",
+    "de": "Sie ist vielleicht in der Bibliothek."
+   },
+   {
+    "en": "This could be the answer.",
+    "de": "Das könnte die Antwort sein."
+   },
+   {
+    "en": "I might not have time.",
+    "de": "Ich habe vielleicht keine Zeit."
+   }
+  ],
+  "err": {
+   "wrong": "Take a coat. It can be cold tonight.",
+   "right": "Take a coat. It might be cold tonight.",
+   "why": "«Es kann kalt werden» wird mit can übersetzt. Für eine einzelne Vermutung braucht es may, might oder could."
+  },
+  "tip": "Lässt sich «vielleicht» einsetzen? Dann may, might oder could.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Take an umbrella with you; it ___ rain later.",
+    "o": [
+     "might",
+     "can",
+     "must",
+     "might to"
+    ],
+    "x": "Eine einzelne Vermutung über die Zukunft: might + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "Don't wait for me tonight. I ___ be able to come, because perhaps I'll have to work.",
+    "o": [
+     "may not",
+     "cannot",
+     "might not to",
+     "don't may"
+    ],
+    "x": "«Vielleicht nicht»: may not. Mit do wird may nie verneint."
+   },
+   {
+    "t": "gap",
+    "s": "___ she missed the bus; that would explain why she's late.",
+    "o": [
+     "Maybe",
+     "May be",
+     "Might",
+     "Can be"
+    ],
+    "x": "Vor einem vollständigen Satz steht das Adverb maybe (ein Wort)."
+   },
+   {
+    "t": "error",
+    "s": "Look at those dark clouds! It can snow tonight.",
+    "w": "can",
+    "c": "might",
+    "x": "Eine Vermutung über ein einzelnes Ereignis: might (auch may oder could), nicht can."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we might",
+     "not",
+     "have",
+     "enough",
+     "time",
+     "left"
+    ],
+    "x": "Might not + Grundform: vielleicht nicht."
+   },
+   {
+    "t": "rewrite",
+    "s": "Perhaps Julia is at the library.",
+    "i": "Beginne mit «Julia» und verwende «might».",
+    "a": [
+     "Julia might be at the library."
+    ],
+    "x": "Might + Grundform ersetzt perhaps."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "level": 2,
+  "rule": "Mit must zieht man einen Schluss: Alles spricht dafür, dass etwas zutrifft. Das Gegenteil heisst can't: Es ist unmöglich, dass es zutrifft. Mustn't passt hier nicht, denn es drückt ein Verbot aus. Danach steht die Grundform, bei laufenden Handlungen be + -ing.",
+  "form": "must/can't + Grundform; must/can't be + -ing",
+  "ex": [
+   {
+    "en": "You must be tired after that journey.",
+    "de": "Du bist nach dieser Reise sicher müde."
+   },
+   {
+    "en": "That can't be true!",
+    "de": "Das kann nicht wahr sein!"
+   },
+   {
+    "en": "She must be working late.",
+    "de": "Sie arbeitet bestimmt noch."
+   }
+  ],
+  "err": {
+   "wrong": "That mustn't be Paul. He's in Spain.",
+   "right": "That can't be Paul. He's in Spain.",
+   "why": "Als Gegenteil von must wird mustn't gewählt. Bei Schlussfolgerungen heisst es can't."
+  },
+  "tip": "Sicher ja = must, sicher nein = can't.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "You've been travelling for twenty hours. You ___ be exhausted!",
+    "o": [
+     "must",
+     "can't",
+     "mustn't",
+     "must to"
+    ],
+    "x": "Ein sicherer Schluss aus den Umständen: must."
+   },
+   {
+    "t": "gap",
+    "s": "That ___ be Tom at the door – he's in Australia until May.",
+    "o": [
+     "can't",
+     "must",
+     "don't must",
+     "can"
+    ],
+    "x": "Es ist unmöglich, dass er es ist: can't."
+   },
+   {
+    "t": "gap",
+    "s": "The lights are on and I can hear music, so they ___ at home.",
+    "h": "be",
+    "o": [
+     "must be",
+     "can't be",
+     "must to be",
+     "must being"
+    ],
+    "x": "Alles spricht dafür: must + Grundform ohne to."
+   },
+   {
+    "t": "error",
+    "s": "He owns three hotels and a yacht, so he must to be very rich.",
+    "w": "must to be",
+    "c": "must be",
+    "x": "Nach must steht die Grundform ohne to."
+   },
+   {
+    "t": "order",
+    "p": [
+     "they must",
+     "know",
+     "each other",
+     "very",
+     "well"
+    ],
+    "x": "Schlussfolgerung: must + Grundform."
+   },
+   {
+    "t": "rewrite",
+    "s": "I'm sure that this isn't her real name.",
+    "i": "Beginne mit «This» und verwende «can't».",
+    "a": [
+     "This can't be her real name.",
+     "This cannot be her real name."
+    ],
+    "x": "Sicher nicht: can't + be."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "level": 3,
+  "rule": "Vermutungen über die Vergangenheit bildet man mit Modalverb + have + 3. Form. Must have heisst «ganz sicher», can't have «unmöglich», may/might/could have «vielleicht». Have bleibt bei allen Personen unverändert, auch bei he, she und it.",
+  "form": "must/can't/may/might/could + have + 3. Form",
+  "ex": [
+   {
+    "en": "She must have forgotten the time.",
+    "de": "Sie hat sicher die Zeit vergessen."
+   },
+   {
+    "en": "He can't have seen us.",
+    "de": "Er kann uns unmöglich gesehen haben."
+   },
+   {
+    "en": "They might have taken the wrong train.",
+    "de": "Vielleicht haben sie den falschen Zug genommen."
+   }
+  ],
+  "err": {
+   "wrong": "It must rained last night.",
+   "right": "It must have rained last night.",
+   "why": "«Es muss geregnet haben» endet auf «haben». Im Englischen steht have direkt nach dem Modalverb und geht darum leicht vergessen."
+  },
+  "tip": "Vermutung über gestern: Modalverb + have + 3. Form.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The streets were dry yesterday evening, but now they are wet. It ___ last night.",
+    "h": "rain",
+    "o": [
+     "must have rained",
+     "must rain",
+     "can't have rained",
+     "must has rained"
+    ],
+    "x": "Ein sicherer Schluss über die Vergangenheit: must have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "Shakespeare ___ that line: it contains a word that was only invented in 1920.",
+    "h": "write",
+    "o": [
+     "can't have written",
+     "can't write",
+     "must have written",
+     "can't has written"
+    ],
+    "x": "Unmöglich in der Vergangenheit: can't have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "I can't find my wallet. I ___ it on the bus yesterday, but I'm not sure.",
+    "h": "leave",
+    "o": [
+     "might have left",
+     "might leave",
+     "might had left",
+     "might left"
+    ],
+    "x": "Vielleicht, über früher: might have + 3. Form."
+   },
+   {
+    "t": "error",
+    "s": "Look at this mess! The children must be here while we were out.",
+    "w": "must be",
+    "c": "must have been",
+    "x": "While we were out bezieht sich auf früher: must have been."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she may",
+     "have",
+     "forgotten",
+     "about",
+     "our meeting"
+    ],
+    "x": "May have + 3. Form: Vielleicht hat sie es vergessen."
+   },
+   {
+    "t": "rewrite",
+    "s": "Perhaps they missed the train.",
+    "i": "Beginne mit «They» und verwende «may».",
+    "a": [
+     "They may have missed the train."
+    ],
+    "x": "Vermutung über früher: may have + 3. Form."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "level": 3,
+  "rule": "Should have + 3. Form sagt, dass etwas richtig gewesen wäre, aber nicht geschah. Shouldn't have drückt aus, dass etwas Geschehenes falsch war. So äussert man Kritik oder Bedauern. Needn't have + 3. Form heisst: Man hat etwas getan, es war aber unnötig. Didn't need to sagt nur, dass es nicht nötig war, und lässt meist offen, ob man es getan hat.",
+  "form": "should(n't) have + 3. Form; needn't have + 3. Form",
+  "ex": [
+   {
+    "en": "You should have called me.",
+    "de": "Du hättest mich anrufen sollen."
+   },
+   {
+    "en": "I shouldn't have said that.",
+    "de": "Ich hätte das nicht sagen sollen."
+   },
+   {
+    "en": "You needn't have cooked; we've already eaten.",
+    "de": "Du hättest nicht zu kochen brauchen, wir haben schon gegessen."
+   }
+  ],
+  "err": {
+   "wrong": "I had should learn more.",
+   "right": "I should have learnt more.",
+   "why": "«Ich hätte lernen sollen» wird Wort für Wort übersetzt. Englisch beginnt mit should, dann folgen have und die 3. Form."
+  },
+  "tip": "Hätte … sollen = should have + 3. Form.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The soup I made yesterday was horrible. I ___ so much salt in it.",
+    "h": "put",
+    "o": [
+     "shouldn't have put",
+     "shouldn't put",
+     "should have put",
+     "shouldn't had put"
+    ],
+    "x": "Kritik an einer vergangenen Handlung: shouldn't have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "It was kind of you to bring sandwiches, but you ___ any. There was plenty of food at the party.",
+    "h": "make",
+    "o": [
+     "needn't have made",
+     "needn't make",
+     "should have made",
+     "needn't had made"
+    ],
+    "x": "Getan, aber unnötig: needn't have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "I failed last week's test. I ___ harder the evening before.",
+    "h": "study",
+    "o": [
+     "should have studied",
+     "should study",
+     "should had studied",
+     "must have studied"
+    ],
+    "x": "Bedauern über etwas Versäumtes: should have + 3. Form."
+   },
+   {
+    "t": "error",
+    "s": "You should told me that you were a vegetarian before I cooked the steaks.",
+    "w": "should told",
+    "c": "should have told",
+    "x": "Kritik an früher: should + have + 3. Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we shouldn't",
+     "have",
+     "bought",
+     "such",
+     "an expensive car"
+    ],
+    "x": "Shouldn't have + 3. Form: Es war ein Fehler."
+   },
+   {
+    "t": "rewrite",
+    "s": "It was wrong of you to read my diary.",
+    "i": "Beginne mit «You» und verwende «shouldn't».",
+    "a": [
+     "You shouldn't have read my diary."
+    ],
+    "x": "Falsches Handeln in der Vergangenheit: shouldn't have + 3. Form."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "level": 2,
+  "rule": "Be supposed to sagt, was erwartet wird oder vorgesehen ist (deutsch «sollen»). In der Vergangenheit bedeutet was/were supposed to oft, dass es anders kam. Be allowed to heisst «dürfen» und ersetzt may und can in allen Zeiten: was allowed to, will be allowed to. Bei be allowed to ist das Subjekt normalerweise die Person, die etwas darf; bei be supposed to kann es auch eine Sache sein.",
+  "form": "Form von be + supposed/allowed + to + Grundform",
+  "ex": [
+   {
+    "en": "You're supposed to be in bed!",
+    "de": "Du solltest doch im Bett sein!"
+   },
+   {
+    "en": "The train was supposed to leave at ten.",
+    "de": "Der Zug hätte um zehn fahren sollen."
+   },
+   {
+    "en": "We weren't allowed to use our phones.",
+    "de": "Wir durften unsere Handys nicht benutzen."
+   }
+  ],
+  "err": {
+   "wrong": "It is not allowed to eat here.",
+   "right": "You are not allowed to eat here.",
+   "why": "«Es ist nicht erlaubt» wird wörtlich übersetzt. Vor be allowed to steht im Englischen eine Person."
+  },
+  "tip": "Sollen = be supposed to, dürfen = be allowed to: beide mit be und to.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Yesterday's meeting ___ to start at nine, but the boss overslept.",
+    "o": [
+     "was supposed",
+     "supposed",
+     "is supposed",
+     "was supposing"
+    ],
+    "x": "Vorgesehen, aber anders gekommen: was supposed to."
+   },
+   {
+    "t": "gap",
+    "s": "Are we ___ to use a dictionary in the exam, or is it forbidden?",
+    "o": [
+     "allowed",
+     "allow",
+     "let",
+     "may"
+    ],
+    "x": "Dürfen: be allowed to."
+   },
+   {
+    "t": "gap",
+    "s": "When my grandmother was young, girls ___ to wear trousers at school.",
+    "o": [
+     "weren't allowed",
+     "weren't let",
+     "mustn't",
+     "didn't allow"
+    ],
+    "x": "Durften nicht: weren't allowed to. Mustn't hat keine Vergangenheit und steht ohne to."
+   },
+   {
+    "t": "error",
+    "s": "Visitors are not allowed taking photos in this museum.",
+    "w": "taking",
+    "c": "to take",
+    "x": "Be allowed verlangt to + Grundform."
+   },
+   {
+    "t": "order",
+    "p": [
+     "my brother and I",
+     "were never",
+     "allowed",
+     "to watch",
+     "horror films"
+    ],
+    "x": "Be allowed to in der Vergangenheit, never steht nach were."
+   },
+   {
+    "t": "rewrite",
+    "s": "They didn't let me go to the concert.",
+    "i": "Beginne mit «I» und verwende «allowed».",
+    "a": [
+     "I wasn't allowed to go to the concert.",
+     "I was not allowed to go to the concert."
+    ],
+    "x": "Durfte nicht: wasn't allowed to."
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "level": 1,
+  "rule": "Der zero conditional beschreibt, was immer gilt: In beiden Teilen steht das present simple. Der first conditional beschreibt eine reale Möglichkeit in der Zukunft: Im if-Teil steht das present simple, im Hauptsatz will + Grundform (oder can, may, Imperativ). Im if-Teil steht hier kein will. Ein Komma braucht es nur, wenn der if-Teil vorne steht.",
+  "form": "zero: if + present simple, present simple; first: if + present simple, will + Grundform",
+  "ex": [
+   {
+    "en": "If you mix blue and yellow, you get green.",
+    "de": "Wenn man Blau und Gelb mischt, erhält man Grün."
+   },
+   {
+    "en": "If it rains, we'll stay at home.",
+    "de": "Wenn es regnet, bleiben wir zu Hause."
+   },
+   {
+    "en": "I'll help you if I have time.",
+    "de": "Ich helfe dir, wenn ich Zeit habe."
+   }
+  ],
+  "err": {
+   "wrong": "If I will have time, I'll call you.",
+   "right": "If I have time, I'll call you.",
+   "why": "Weil die Zukunft gemeint ist, setzt man will gern in beide Teile. Es gehört nur in den Hauptsatz."
+  },
+  "tip": "Will kommt nicht in den if-Teil.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "It's basic science: if you heat ice, it ___.",
+    "h": "melt",
+    "o": [
+     "melts",
+     "would melt",
+     "melted",
+     "is melting"
+    ],
+    "x": "Eine allgemeine Tatsache: in beiden Teilen present simple."
+   },
+   {
+    "t": "gap",
+    "s": "If it ___ tomorrow, we'll have the party indoors.",
+    "h": "rain",
+    "o": [
+     "rains",
+     "will rain",
+     "would rain",
+     "rained"
+    ],
+    "x": "Im if-Teil des first conditional steht das present simple."
+   },
+   {
+    "t": "gap",
+    "s": "If you don't leave now, you ___ the beginning of tonight's film.",
+    "h": "miss",
+    "o": [
+     "will miss",
+     "would miss",
+     "missed",
+     "would have missed"
+    ],
+    "x": "Reale Folge in der Zukunft: will + Grundform."
+   },
+   {
+    "t": "error",
+    "s": "If I will see Anna at school tomorrow, I'll give her your message.",
+    "w": "will see",
+    "c": "see",
+    "x": "Im if-Teil steht das present simple, nicht will."
+   },
+   {
+    "t": "order",
+    "p": [
+     "I'll call",
+     "you",
+     "if",
+     "the train",
+     "is",
+     "late"
+    ],
+    "alt": [
+     "if the train is late I'll call you"
+    ],
+    "x": "First conditional: will im Hauptsatz, present simple nach if."
+   },
+   {
+    "t": "rewrite",
+    "s": "Work hard and you will pass the exam.",
+    "i": "Bilde einen Bedingungssatz. Beginne mit «If you work».",
+    "a": [
+     "If you work hard, you will pass the exam."
+    ],
+    "x": "If + present simple, dann will + Grundform."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "level": 1,
+  "rule": "Der second conditional beschreibt etwas, das jetzt nicht so ist oder unwahrscheinlich ist. Im if-Teil steht das past simple, im Hauptsatz would (auch could, might) + Grundform. Trotz Vergangenheitsform geht es um Gegenwart oder Zukunft. Bei be steht vor allem in gepflegtem Englisch für alle Personen were: If I were you …",
+  "form": "if + past simple, would/could/might + Grundform",
+  "ex": [
+   {
+    "en": "If I had more time, I would learn Japanese.",
+    "de": "Wenn ich mehr Zeit hätte, würde ich Japanisch lernen."
+   },
+   {
+    "en": "If I were you, I'd accept.",
+    "de": "An deiner Stelle würde ich annehmen."
+   },
+   {
+    "en": "What would you do if you lost your phone?",
+    "de": "Was würdest du tun, wenn du dein Handy verlieren würdest?"
+   }
+  ],
+  "err": {
+   "wrong": "If I would be rich, I would travel a lot.",
+   "right": "If I were rich, I would travel a lot.",
+   "why": "«Wenn ich reich sein würde» verleitet zu would nach if. Im if-Teil steht das past simple."
+  },
+  "tip": "If und would vertragen sich nicht im gleichen Teilsatz.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "If I ___ a million francs, I would buy a small island in Scotland.",
+    "h": "have",
+    "o": [
+     "had",
+     "have",
+     "would have",
+     "will have"
+    ],
+    "x": "Unwirkliche Bedingung heute: past simple nach if."
+   },
+   {
+    "t": "gap",
+    "s": "If smartphones didn't exist, people ___ to each other more.",
+    "h": "talk",
+    "o": [
+     "would talk",
+     "will talk",
+     "talked",
+     "would talked"
+    ],
+    "x": "Folge im second conditional: would + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "If I ___ you, I'd talk to her before it's too late.",
+    "h": "be",
+    "o": [
+     "were",
+     "am",
+     "would be",
+     "had"
+    ],
+    "x": "Fester Ausdruck für Ratschläge: If I were you."
+   },
+   {
+    "t": "error",
+    "s": "If I would live in London, I would go to the theatre every week.",
+    "w": "would live",
+    "c": "lived",
+    "x": "Im if-Teil steht das past simple, nicht would."
+   },
+   {
+    "t": "order",
+    "p": [
+     "what would",
+     "you do",
+     "if",
+     "somebody",
+     "stole",
+     "your phone"
+    ],
+    "alt": [
+     "if somebody stole your phone what would you do"
+    ],
+    "x": "Would steht im Hauptsatz, past simple nach if."
+   },
+   {
+    "t": "rewrite",
+    "s": "I don't have a car, so I don't drive to school.",
+    "i": "Beginne mit «If I had» und verwende «would».",
+    "a": [
+     "If I had a car, I would drive to school."
+    ],
+    "x": "Unwirklich in der Gegenwart: past simple, would + Grundform."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "level": 2,
+  "rule": "Der third conditional beschreibt, was früher hätte geschehen können, aber nicht geschah. Im if-Teil steht das past perfect, im Hauptsatz would have (auch could have, might have) + 3. Form. Ändern lässt sich daran nichts mehr. Darum eignet er sich für Bedauern, Kritik und Gedankenspiele über die Vergangenheit.",
+  "form": "if + had + 3. Form, would/could/might have + 3. Form",
+  "ex": [
+   {
+    "en": "If I had known, I would have come.",
+    "de": "Wenn ich es gewusst hätte, wäre ich gekommen."
+   },
+   {
+    "en": "We wouldn't have met if you hadn't moved here.",
+    "de": "Wir hätten uns nicht kennengelernt, wenn du nicht hierher gezogen wärst."
+   },
+   {
+    "en": "If he had run faster, he could have won.",
+    "de": "Wenn er schneller gelaufen wäre, hätte er gewinnen können."
+   }
+  ],
+  "err": {
+   "wrong": "If I would have seen you, I would have said hello.",
+   "right": "If I had seen you, I would have said hello.",
+   "why": "Im Deutschen steht «hätte» in beiden Teilen. Im Englischen gehört would have nur in den Hauptsatz."
+  },
+  "tip": "Had nach if, would have im anderen Teil.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "If we ___ a map with us yesterday, we wouldn't have got lost.",
+    "h": "take",
+    "o": [
+     "had taken",
+     "took",
+     "would have taken",
+     "have taken"
+    ],
+    "x": "Unwirkliche Bedingung in der Vergangenheit: past perfect nach if."
+   },
+   {
+    "t": "gap",
+    "s": "If Romeo had received the letter in time, he ___ the poison.",
+    "h": "not drink",
+    "o": [
+     "wouldn't have drunk",
+     "wouldn't drink",
+     "hadn't drunk",
+     "won't have drunk"
+    ],
+    "x": "Folge in der Vergangenheit: would(n't) have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "She ___ last year's short story prize if she had handed in her text on time.",
+    "h": "win",
+    "o": [
+     "would have won",
+     "would win",
+     "had won",
+     "will have won"
+    ],
+    "x": "Der Hauptsatz bezieht sich auf letztes Jahr: would have + 3. Form."
+   },
+   {
+    "t": "error",
+    "s": "If I would have known about the strike, I would have taken the car.",
+    "w": "would have known",
+    "c": "had known",
+    "x": "Nach if steht das past perfect, nicht would have."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we",
+     "would have stayed",
+     "longer",
+     "if",
+     "the weather",
+     "had been",
+     "better"
+    ],
+    "alt": [
+     "if the weather had been better we would have stayed longer"
+    ],
+    "x": "Would have im Hauptsatz, past perfect nach if."
+   },
+   {
+    "t": "rewrite",
+    "s": "I didn't study, so I failed the test.",
+    "i": "Beginne mit «If I had» und verwende «wouldn't».",
+    "a": [
+     "If I had studied, I wouldn't have failed the test."
+    ],
+    "x": "If + past perfect, wouldn't have + 3. Form."
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "level": 3,
+  "rule": "Mixed conditionals verbinden zwei Zeitebenen. Häufig wirkt eine frühere Bedingung bis heute nach: if + past perfect, dann would + Grundform. Umgekehrt kann ein allgemeiner Zustand etwas Früheres beeinflusst haben: if + past simple, dann would have + 3. Form. Entscheidend ist für jeden Teilsatz, ob er früher oder heute meint.",
+  "form": "if + had + 3. Form, would + Grundform (heute); if + past simple, would have + 3. Form (früher)",
+  "ex": [
+   {
+    "en": "If I had gone to bed earlier, I wouldn't be so tired now.",
+    "de": "Wenn ich früher ins Bett gegangen wäre, wäre ich jetzt nicht so müde."
+   },
+   {
+    "en": "If she had taken that job, she would be living in Rome today.",
+    "de": "Wenn sie jene Stelle angenommen hätte, würde sie heute in Rom leben."
+   },
+   {
+    "en": "If I were braver, I would have said something yesterday.",
+    "de": "Wenn ich mutiger wäre, hätte ich gestern etwas gesagt."
+   }
+  ],
+  "err": {
+   "wrong": "If I had eaten something, I wouldn't have been hungry now.",
+   "right": "If I had eaten something, I wouldn't be hungry now.",
+   "why": "Man bleibt automatisch beim third conditional. Weist now auf die Gegenwart, genügt would + Grundform."
+  },
+  "tip": "Jeden Teilsatz einzeln fragen: früher oder heute?",
+  "q": [
+   {
+    "t": "gap",
+    "s": "If I had eaten breakfast this morning, I ___ so hungry now.",
+    "h": "not be",
+    "o": [
+     "wouldn't be",
+     "wouldn't have been",
+     "won't be",
+     "am not"
+    ],
+    "x": "Now zeigt eine Folge in der Gegenwart: would(n't) + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "If he weren't so shy, he ___ to her at the party last night.",
+    "h": "speak",
+    "o": [
+     "would have spoken",
+     "would speak",
+     "had spoken",
+     "will speak"
+    ],
+    "x": "Schüchtern ist er immer, die Folge liegt gestern: would have + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "If my parents ___ to Canada twenty years ago, I would be a Canadian citizen today.",
+    "h": "emigrate",
+    "o": [
+     "had emigrated",
+     "would have emigrated",
+     "have emigrated",
+     "would emigrate"
+    ],
+    "x": "Die Bedingung liegt in der Vergangenheit: past perfect nach if."
+   },
+   {
+    "t": "error",
+    "s": "If he had saved his money when he was young, he would have been rich now.",
+    "w": "would have been",
+    "c": "would be",
+    "x": "Now verlangt eine Folge in der Gegenwart: would be."
+   },
+   {
+    "t": "order",
+    "p": [
+     "we",
+     "would be",
+     "at home by now",
+     "if",
+     "the train",
+     "had been",
+     "on time"
+    ],
+    "alt": [
+     "if the train had been on time we would be at home by now"
+    ],
+    "x": "Folge heute (would be), Bedingung früher (had been)."
+   },
+   {
+    "t": "rewrite",
+    "s": "She didn't take the job, so she isn't rich now.",
+    "i": "Beginne mit «If she had» und verwende «would».",
+    "a": [
+     "If she had taken the job, she would be rich now.",
+     "If she had taken the job, she would now be rich."
+    ],
+    "x": "Bedingung früher: past perfect. Folge heute: would + Grundform."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "level": 2,
+  "rule": "Statt if stehen oft genauere Bindewörter. Unless heisst «ausser wenn» und enthält die Verneinung schon. Provided (that) und as long as heissen «vorausgesetzt, dass» und «solange». In case heisst «für den Fall, dass»: Man sorgt vor. Nach allen steht wie nach if keine Zukunft mit will.",
+  "form": "unless / provided (that) / as long as / in case + present simple",
+  "ex": [
+   {
+    "en": "I won't go unless you come too.",
+    "de": "Ich gehe nicht, ausser du kommst auch."
+   },
+   {
+    "en": "You can stay as long as you're quiet.",
+    "de": "Du kannst bleiben, solange du ruhig bist."
+   },
+   {
+    "en": "Take a jacket in case it gets cold.",
+    "de": "Nimm eine Jacke mit, falls es kalt wird."
+   },
+   {
+    "en": "I'll lend you the money provided that you pay it back.",
+    "de": "Ich leihe dir das Geld, vorausgesetzt, du zahlst es zurück."
+   }
+  ],
+  "err": {
+   "wrong": "We'll be late unless we don't hurry.",
+   "right": "We'll be late unless we hurry.",
+   "why": "Unless wird mit «wenn» gleichgesetzt und nochmals verneint. Das «nicht» steckt schon in unless."
+  },
+  "tip": "Unless = if not, darum keine zweite Verneinung.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "You won't pass the exam ___ you start revising now.",
+    "o": [
+     "unless",
+     "in case",
+     "provided that",
+     "as long as"
+    ],
+    "x": "«Ausser wenn»: unless."
+   },
+   {
+    "t": "gap",
+    "s": "The sky is blue, but I'll take an umbrella with me ___ it rains this afternoon.",
+    "o": [
+     "in case",
+     "unless",
+     "as long as",
+     "provided that"
+    ],
+    "x": "Vorsorge für den Fall, dass es regnet: in case."
+   },
+   {
+    "t": "gap",
+    "s": "You can borrow my bike ___ you bring it back before six.",
+    "o": [
+     "as long as",
+     "unless",
+     "in case",
+     "otherwise"
+    ],
+    "x": "Eine Bedingung für die Erlaubnis: as long as."
+   },
+   {
+    "t": "error",
+    "s": "I won't go to the party unless you will come with me.",
+    "w": "will come",
+    "c": "come",
+    "x": "Nach unless steht das present simple, nicht will."
+   },
+   {
+    "t": "order",
+    "p": [
+     "the picnic",
+     "will take place",
+     "in the park",
+     "unless",
+     "it",
+     "rains"
+    ],
+    "alt": [
+     "unless it rains the picnic will take place in the park",
+     "the picnic in the park will take place unless it rains",
+     "unless it rains the picnic in the park will take place"
+    ],
+    "x": "Unless + present simple: ausser wenn es regnet."
+   },
+   {
+    "t": "rewrite",
+    "s": "You can't enter if you don't have a ticket.",
+    "i": "Beginne mit «You can't enter unless».",
+    "a": [
+     "You can't enter unless you have a ticket.",
+     "You can't enter unless you've got a ticket."
+    ],
+    "x": "Unless enthält die Verneinung, danach steht das Verb ohne not."
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "level": 2,
+  "rule": "Mit wish und if only wünscht man sich, dass die Gegenwart anders wäre. Das Verb danach rückt eine Stufe zurück: past simple für die Gegenwart, could für fehlende Fähigkeiten. Bei be ist were für alle Personen gebräuchlich, umgangssprachlich auch was. If only ist stärker und gefühlvoller als I wish.",
+  "form": "wish / if only + Subjekt + past simple (oder could + Grundform)",
+  "ex": [
+   {
+    "en": "I wish I had a brother.",
+    "de": "Ich wünschte, ich hätte einen Bruder."
+   },
+   {
+    "en": "She wishes she could sing.",
+    "de": "Sie wünschte, sie könnte singen."
+   },
+   {
+    "en": "If only it were Friday!",
+    "de": "Wenn doch nur Freitag wäre!"
+   }
+  ],
+  "err": {
+   "wrong": "I wish I would be taller.",
+   "right": "I wish I were taller.",
+   "why": "«Ich wünschte, ich würde …» führt zu would. Für den eigenen Zustand steht nach wish das past simple."
+  },
+  "tip": "Wunsch für heute: Verb in die Vergangenheit setzen.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "I wish I ___ taller; then I could play in the basketball team.",
+    "h": "be",
+    "o": [
+     "were",
+     "am",
+     "would be",
+     "will be"
+    ],
+    "x": "Wunsch für die Gegenwart: past simple, bei be were."
+   },
+   {
+    "t": "gap",
+    "s": "I love this city. If only the flats ___ so expensive!",
+    "h": "not be",
+    "o": [
+     "weren't",
+     "aren't",
+     "won't be",
+     "don't be"
+    ],
+    "x": "If only + past simple für einen unerfüllten Wunsch heute."
+   },
+   {
+    "t": "gap",
+    "s": "She wishes she ___ play the guitar, but she has never learnt how.",
+    "o": [
+     "could",
+     "can",
+     "will",
+     "is able to"
+    ],
+    "x": "Fehlende Fähigkeit: nach wish steht could statt can."
+   },
+   {
+    "t": "error",
+    "s": "I wish I have more time for my hobbies these days.",
+    "w": "have",
+    "c": "had",
+    "x": "Nach wish steht für die Gegenwart das past simple."
+   },
+   {
+    "t": "order",
+    "p": [
+     "he",
+     "wishes",
+     "his parents",
+     "understood",
+     "him",
+     "better"
+    ],
+    "x": "Wish + Subjekt + past simple.",
+    "alt": [
+     "he wishes his parents better understood him"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "I'm sorry that I don't speak Spanish.",
+    "i": "Drücke das als Wunsch aus. Beginne mit «I wish».",
+    "a": [
+     "I wish I spoke Spanish.",
+     "I wish I could speak Spanish.",
+     "I wish that I spoke Spanish.",
+     "I wish that I could speak Spanish."
+    ],
+    "x": "Wunsch für heute: past simple oder could."
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "level": 3,
+  "rule": "Bedauert man etwas Vergangenes, steht nach wish und if only das past perfect: I wish I had listened. Mit wish + would beklagt man sich über das Verhalten anderer oder wünscht, dass sich etwas ändert: I wish it would stop raining. Über sich selbst sagt man nicht I wish I would, sondern could oder past simple.",
+  "form": "wish / if only + had + 3. Form (früher); wish + andere Person/Sache + would + Grundform (Ärger, Änderung)",
+  "ex": [
+   {
+    "en": "I wish I had studied harder.",
+    "de": "Ich wünschte, ich hätte mehr gelernt."
+   },
+   {
+    "en": "If only we hadn't sold the house!",
+    "de": "Hätten wir das Haus nur nicht verkauft!"
+   },
+   {
+    "en": "I wish you would listen to me.",
+    "de": "Ich wünschte, du würdest mir zuhören."
+   }
+  ],
+  "err": {
+   "wrong": "I wish I would have more patience.",
+   "right": "I wish I had more patience.",
+   "why": "«Ich wünschte, ich würde …» wird direkt übertragen. Wish + would passt nicht, wenn man vom eigenen Zustand spricht."
+  },
+  "tip": "Früher bereut: had + 3. Form; andere nerven: would.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "I wish I ___ that message last night – now everyone is angry with me.",
+    "h": "not send",
+    "o": [
+     "hadn't sent",
+     "didn't send",
+     "haven't sent",
+     "wouldn't send"
+    ],
+    "x": "Bedauern über gestern: past perfect nach wish."
+   },
+   {
+    "t": "gap",
+    "s": "The neighbours' dog has been barking for hours. I wish it ___!",
+    "h": "stop",
+    "o": [
+     "would stop",
+     "will stop",
+     "stops",
+     "would stopped"
+    ],
+    "x": "Ärger über ein Verhalten: wish + would + Grundform."
+   },
+   {
+    "t": "gap",
+    "s": "If only we ___ the tickets last month! Now they're sold out.",
+    "h": "book",
+    "o": [
+     "had booked",
+     "have booked",
+     "would book",
+     "would booked"
+    ],
+    "x": "Bedauern über Vergangenes: if only + past perfect."
+   },
+   {
+    "t": "error",
+    "s": "I wish I listened to your advice before I signed the contract last year.",
+    "w": "listened",
+    "c": "had listened",
+    "x": "Der Wunsch betrifft letztes Jahr: past perfect."
+   },
+   {
+    "t": "order",
+    "p": [
+     "I",
+     "wish",
+     "you",
+     "would stop",
+     "interrupting",
+     "me"
+    ],
+    "x": "Wish + andere Person + would: Ärger über ein Verhalten."
+   },
+   {
+    "t": "rewrite",
+    "s": "I regret that I sold my guitar.",
+    "i": "Drücke das als Wunsch aus. Beginne mit «I wish».",
+    "a": [
+     "I wish I hadn't sold my guitar.",
+     "I wish that I hadn't sold my guitar."
+    ],
+    "x": "Bedauern über früher: wish + past perfect."
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "level": 3,
+  "rule": "In formellem Englisch kann if wegfallen, wenn das Hilfsverb vor das Subjekt rückt. Möglich ist das mit had (third conditional), were (second conditional) und should (falls doch, first conditional). Die Verneinung not steht dann nach dem Subjekt: Had I not seen it … Nach should folgt immer die Grundform.",
+  "form": "Had + Subjekt + 3. Form; Were + Subjekt (+ to + Grundform); Should + Subjekt + Grundform",
+  "ex": [
+   {
+    "en": "Had I known, I would have stayed.",
+    "de": "Hätte ich es gewusst, wäre ich geblieben."
+   },
+   {
+    "en": "Should you have any questions, please contact us.",
+    "de": "Sollten Sie Fragen haben, melden Sie sich bitte bei uns."
+   },
+   {
+    "en": "Were he here, he would agree with me.",
+    "de": "Wäre er hier, würde er mir zustimmen."
+   }
+  ],
+  "err": {
+   "wrong": "Would I have known, I would have helped.",
+   "right": "Had I known, I would have helped.",
+   "why": "«Hätte ich gewusst» wird mit would gebildet. An die Spitze gehört had, das Hilfsverb des past perfect."
+  },
+  "tip": "If streichen, dann Had, Were oder Should an den Anfang.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ I known about your allergy, I would have cooked something else.",
+    "o": [
+     "Had",
+     "If",
+     "Have",
+     "Would"
+    ],
+    "x": "Had I known = If I had known."
+   },
+   {
+    "t": "gap",
+    "s": "___ you need any further information, please do not hesitate to contact us.",
+    "o": [
+     "Should",
+     "Would",
+     "Had",
+     "Are"
+    ],
+    "x": "Should you need = If you should need, typisch für formelle Briefe."
+   },
+   {
+    "t": "gap",
+    "s": "___ I in your position, I would accept the offer.",
+    "o": [
+     "Were",
+     "Would",
+     "If",
+     "Am"
+    ],
+    "x": "Were I in your position = If I were in your position."
+   },
+   {
+    "t": "error",
+    "s": "Should you will need help, just press the red button.",
+    "w": "will need",
+    "c": "need",
+    "x": "Nach should + Subjekt folgt die Grundform."
+   },
+   {
+    "t": "order",
+    "p": [
+     "had",
+     "the weather",
+     "been",
+     "better",
+     "we",
+     "would have gone",
+     "sailing"
+    ],
+    "alt": [
+     "we would have gone sailing had the weather been better"
+    ],
+    "x": "Had vor dem Subjekt ersetzt if."
+   },
+   {
+    "t": "rewrite",
+    "s": "If you had told me, I would have helped.",
+    "i": "Lass «if» weg. Beginne mit «Had».",
+    "a": [
+     "Had you told me, I would have helped."
+    ],
+    "x": "Had rückt vor das Subjekt."
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "level": 1,
+  "rule": "Who steht für Personen, which für Dinge und Tiere. That kann in notwendigen Relativsätzen beide ersetzen. Whose drückt Besitz aus («dessen, deren») und steht direkt vor einem Nomen ohne Artikel. What ist kein Relativpronomen nach einem Nomen.",
+  "form": "Person + who/that; Sache + which/that; Nomen + whose + Nomen",
+  "ex": [
+   {
+    "en": "The woman who called was very polite.",
+    "de": "Die Frau, die anrief, war sehr höflich."
+   },
+   {
+    "en": "I need a bag which fits under the seat.",
+    "de": "Ich brauche eine Tasche, die unter den Sitz passt."
+   },
+   {
+    "en": "That's the boy whose bike was stolen.",
+    "de": "Das ist der Junge, dessen Velo gestohlen wurde."
+   }
+  ],
+  "err": {
+   "wrong": "The man which lives here is a poet.",
+   "right": "The man who lives here is a poet.",
+   "why": "Deutsch macht bei «der, die, das» keinen Unterschied zwischen Person und Sache. Für Personen steht aber who, nicht which."
+  },
+  "tip": "Who = Mensch, which = Ding, whose = dessen/deren.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "That's the girl ___ brother plays for FC Basel.",
+    "o": [
+     "whose",
+     "who's",
+     "who",
+     "which"
+    ],
+    "x": "«Deren Bruder»: whose. Who's ist die Kurzform von who is."
+   },
+   {
+    "t": "gap",
+    "s": "The novel ___ won the prize last year is set in Nigeria.",
+    "o": [
+     "which",
+     "who",
+     "what",
+     "whose"
+    ],
+    "x": "Ein Roman ist eine Sache: which (oder that)."
+   },
+   {
+    "t": "gap",
+    "s": "Do you know anyone ___ could help me with my maths homework?",
+    "o": [
+     "who",
+     "which",
+     "what",
+     "whose"
+    ],
+    "x": "Anyone meint eine Person: who (oder that)."
+   },
+   {
+    "t": "error",
+    "s": "The people which live upstairs are very noisy.",
+    "w": "which",
+    "c": "who",
+    "x": "Für Personen steht who (oder that), nicht which."
+   },
+   {
+    "t": "order",
+    "p": [
+     "there's",
+     "somebody",
+     "who",
+     "wants",
+     "to talk",
+     "to you"
+    ],
+    "x": "Somebody ist eine Person, darum who. Der Relativsatz folgt direkt darauf.",
+    "alt": [
+     "the actress who won an award played Juliet"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "I met a boy. His father is a famous writer.",
+    "i": "Verbinde die Sätze mit «whose». Beginne mit «I met».",
+    "a": [
+     "I met a boy whose father is a famous writer."
+    ],
+    "x": "Whose ersetzt his."
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "level": 2,
+  "rule": "Notwendige Relativsätze sagen, welche Person oder Sache gemeint ist. Sie stehen ohne Komma, und that ist möglich. Nicht notwendige geben nur eine Zusatzinformation, etwa nach Eigennamen. Sie stehen zwischen Kommas, that ist verboten, und das Pronomen darf nicht wegfallen. Im Deutschen steht immer ein Komma, im Englischen macht es einen Unterschied.",
+  "form": "notwendig: Nomen + who/which/that …; nicht notwendig: Nomen, who/which/whose …, Hauptsatz",
+  "ex": [
+   {
+    "en": "The students who failed can try again.",
+    "de": "Diejenigen Studierenden, die durchfielen, können es nochmals versuchen."
+   },
+   {
+    "en": "My mother, who is a doctor, works at night.",
+    "de": "Meine Mutter, die übrigens Ärztin ist, arbeitet nachts."
+   },
+   {
+    "en": "Bern, which is the capital, is quite small.",
+    "de": "Bern, die Hauptstadt, ist recht klein."
+   }
+  ],
+  "err": {
+   "wrong": "The car, that I bought last week, is already broken.",
+   "right": "The car that I bought last week is already broken.",
+   "why": "Im Deutschen steht vor jedem Relativsatz ein Komma. Im Englischen fehlt es bei notwendigen Relativsätzen, und that steht nie nach einem solchen Komma."
+  },
+  "tip": "Mit Komma kein that.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "My mother, ___ was born in Dublin, still has a slight Irish accent.",
+    "o": [
+     "who",
+     "that",
+     "which",
+     "whose"
+    ],
+    "x": "Zusatzinformation zwischen Kommas über eine Person: who, nie that."
+   },
+   {
+    "t": "gap",
+    "s": "Frankenstein, ___ was first published in 1818, is still widely read today.",
+    "o": [
+     "which",
+     "that",
+     "what",
+     "it"
+    ],
+    "x": "Zusatzinformation zu einem Buch zwischen Kommas: which, nie that."
+   },
+   {
+    "t": "gap",
+    "s": "London, ___, is my favourite city.",
+    "o": [
+     "which I visited last year",
+     "that I visited last year",
+     "what I visited last year",
+     "I visited last year"
+    ],
+    "x": "Im nicht notwendigen Relativsatz darf which weder durch that ersetzt noch weggelassen werden."
+   },
+   {
+    "t": "error",
+    "s": "Zadie Smith, that wrote White Teeth, grew up in London.",
+    "w": "that",
+    "c": "who",
+    "x": "Nach einem Eigennamen mit Komma steht who, nicht that."
+   },
+   {
+    "t": "order",
+    "p": [
+     "Emma,",
+     "whose",
+     "parents",
+     "are Irish,",
+     "has",
+     "two passports"
+    ],
+    "x": "Die Zusatzinformation mit whose steht zwischen zwei Kommas."
+   },
+   {
+    "t": "rewrite",
+    "s": "Mr Hill is retiring. He taught me Latin.",
+    "i": "Verbinde die Sätze. Beginne mit «Mr Hill, who taught».",
+    "a": [
+     "Mr Hill, who taught me Latin, is retiring."
+    ],
+    "x": "Nicht notwendiger Relativsatz: who zwischen Kommas."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "level": 2,
+  "rule": "Ist das Relativpronomen Objekt des Relativsatzes, kann es in notwendigen Relativsätzen wegfallen: the film (that) we saw. Ist es Subjekt, muss es bleiben: the man who called. Probe: Folgt auf das Pronomen gleich ein neues Subjekt (I, she, Tom), ist es Objekt und kann fehlen. In Relativsätzen mit Komma fällt es nie weg.",
+  "form": "Nomen + (who/which/that) + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "The book I'm reading is brilliant.",
+    "de": "Das Buch, das ich lese, ist grossartig."
+   },
+   {
+    "en": "Is that the girl you met in Rome?",
+    "de": "Ist das das Mädchen, das du in Rom kennengelernt hast?"
+   },
+   {
+    "en": "The man who sold it to me was friendly.",
+    "de": "Der Mann, der es mir verkaufte, war freundlich."
+   }
+  ],
+  "err": {
+   "wrong": "The woman lives next door is a lawyer.",
+   "right": "The woman who lives next door is a lawyer.",
+   "why": "Hier ist who Subjekt und darf nicht wegfallen. Weglassen kann man nur Objektpronomen."
+  },
+  "tip": "Folgt ein neues Subjekt, darf das Pronomen weg.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The film ___ yesterday was far too long.",
+    "o": [
+     "we saw",
+     "we saw it",
+     "what we saw",
+     "saw we"
+    ],
+    "x": "Das Objektpronomen which/that fällt weg, und it darf nicht zusätzlich stehen."
+   },
+   {
+    "t": "gap",
+    "s": "The woman ___ this letter must be very brave.",
+    "h": "write",
+    "o": [
+     "who wrote",
+     "wrote",
+     "she wrote",
+     "which wrote"
+    ],
+    "x": "Who ist hier Subjekt und darf nicht fehlen."
+   },
+   {
+    "t": "gap",
+    "s": "Is that the bag ___ for your birthday?",
+    "h": "get",
+    "o": [
+     "you got",
+     "you got it",
+     "got you",
+     "what you got"
+    ],
+    "x": "Kontaktsatz ohne Pronomen: Nomen + Subjekt + Verb, ohne it."
+   },
+   {
+    "t": "error",
+    "s": "The book I'm reading it is about slavery in the nineteenth century.",
+    "w": "reading it",
+    "c": "reading",
+    "x": "The book ist schon das Objekt von reading, it ist überflüssig."
+   },
+   {
+    "t": "order",
+    "p": [
+     "the photos",
+     "you",
+     "took in Scotland",
+     "look",
+     "amazing"
+    ],
+    "x": "Which/that ist Objekt und fehlt: the photos you took."
+   },
+   {
+    "t": "rewrite",
+    "s": "The song which she sang was beautiful.",
+    "i": "Schreib den Satz ohne Relativpronomen.",
+    "a": [
+     "The song she sang was beautiful."
+    ],
+    "x": "Which ist Objekt und kann wegfallen."
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "level": 3,
+  "rule": "Gehört zum Verb im Relativsatz eine Präposition, steht sie im Alltag am Ende: the friend I travelled with. In formellem Englisch kann sie vor dem Relativpronomen stehen. Dann sind nur whom (Personen) und which (Sachen) möglich, nie that oder who, und das Pronomen darf nicht wegfallen. Where kann in which oder at which ersetzen.",
+  "form": "Nomen + (who/which/that) + Subjekt + Verb + Präposition; formell: Nomen + Präposition + whom/which + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "The hotel we stayed at was lovely.",
+    "de": "Das Hotel, in dem wir wohnten, war sehr schön."
+   },
+   {
+    "en": "The colleague with whom I share an office is on holiday.",
+    "de": "Die Person, mit der ich das Büro teile, ist in den Ferien."
+   },
+   {
+    "en": "The century in which he lived was violent.",
+    "de": "Das Jahrhundert, in dem er lebte, war gewalttätig."
+   }
+  ],
+  "err": {
+   "wrong": "The town in that I grew up is tiny.",
+   "right": "The town in which I grew up is tiny.",
+   "why": "Deutsch «in dem» wird mit in that übersetzt. Nach einer Präposition steht aber nur which oder whom."
+  },
+  "tip": "Präposition vorne: nur whom oder which.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The people with ___ I work are very friendly.",
+    "o": [
+     "whom",
+     "who",
+     "that",
+     "which"
+    ],
+    "x": "Nach der Präposition steht für Personen whom."
+   },
+   {
+    "t": "gap",
+    "s": "The flat ___ is far too small for five people.",
+    "o": [
+     "we live in",
+     "we live",
+     "in we live",
+     "in that we live"
+    ],
+    "x": "Die Präposition darf nicht fehlen und steht ohne Pronomen am Ende."
+   },
+   {
+    "t": "gap",
+    "s": "This is the house in ___ Charles Dickens was born.",
+    "o": [
+     "which",
+     "that",
+     "where",
+     "whom"
+    ],
+    "x": "Nach einer Präposition steht für Sachen which. Where enthält in schon."
+   },
+   {
+    "t": "error",
+    "s": "The topic about that she spoke was fascinating.",
+    "w": "that",
+    "c": "which",
+    "x": "Nach einer Präposition ist that nicht möglich."
+   },
+   {
+    "t": "order",
+    "p": [
+     "the girl",
+     "he",
+     "is talking",
+     "to",
+     "comes",
+     "from Canada"
+    ],
+    "x": "Die Präposition to steht am Ende des Relativsatzes."
+   },
+   {
+    "t": "rewrite",
+    "s": "This is the friend I travelled with.",
+    "i": "Formuliere formeller. Beginne mit «This is the friend with».",
+    "a": [
+     "This is the friend with whom I travelled."
+    ],
+    "x": "Präposition vorne, dann whom für Personen."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "level": 2,
+  "rule": "Which mit Komma kann sich auf den ganzen vorangehenden Satz beziehen: He lied, which surprised me. What bedeutet «das, was» und braucht kein Bezugswort: What he said was true. Nach all, everything, something und nothing steht that, nie what. Als Objekt kann that wegfallen (all I know), als Subjekt nicht (everything that happened).",
+  "form": "ganzer Satz, + which + Verb; what + (Subjekt +) Verb = das, was; everything/nothing + (that)",
+  "ex": [
+   {
+    "en": "She won, which made us proud.",
+    "de": "Sie gewann, was uns stolz machte."
+   },
+   {
+    "en": "I don't believe what he told me.",
+    "de": "Ich glaube nicht, was er mir erzählt hat."
+   },
+   {
+    "en": "That's all (that) I know.",
+    "de": "Das ist alles, was ich weiss."
+   }
+  ],
+  "err": {
+   "wrong": "He was late, what annoyed me.",
+   "right": "He was late, which annoyed me.",
+   "why": "Deutsch «was» steht für beides. Bezieht es sich auf den ganzen Satz davor, heisst es which."
+  },
+  "tip": "Komma und «was» = which; «das, was» = what.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "He arrived an hour late, ___ made his boss furious.",
+    "o": [
+     "which",
+     "what",
+     "that",
+     "who"
+    ],
+    "x": "Bezug auf den ganzen Satz davor: which mit Komma."
+   },
+   {
+    "t": "gap",
+    "s": "The microphone was broken, so I didn't hear ___ the speaker said.",
+    "o": [
+     "what",
+     "which",
+     "that what",
+     "that"
+    ],
+    "x": "«Das, was» ohne Bezugswort: what."
+   },
+   {
+    "t": "gap",
+    "s": "Nothing ___ he said could change her mind.",
+    "o": [
+     "that",
+     "what",
+     "who",
+     "whose"
+    ],
+    "x": "Nach nothing steht that oder nichts, nie what."
+   },
+   {
+    "t": "error",
+    "s": "She passed all her exams, what surprised everyone.",
+    "w": "what",
+    "c": "which",
+    "x": "Gemeint ist die ganze Aussage davor: which."
+   },
+   {
+    "t": "order",
+    "p": [
+     "what",
+     "he",
+     "told",
+     "me",
+     "sounded",
+     "very strange"
+    ],
+    "x": "What he told me = das, was er mir erzählte.",
+    "alt": [
+     "he told me what sounded very strange"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "He never says thank you. This annoys me.",
+    "i": "Verbinde die Sätze mit «which». Beginne mit «He never».",
+    "a": [
+     "He never says thank you, which annoys me."
+    ],
+    "x": "Which bezieht sich auf den ganzen ersten Satz."
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "level": 3,
+  "rule": "Ein Relativsatz lässt sich oft mit einem Partizip verkürzen. Die -ing-Form ersetzt einen aktiven Relativsatz: the man (who is) standing there. Die 3. Form ersetzt einen passiven: the car (which was) stolen last night. Relativpronomen und be fallen weg. Das Partizip mit seinen Ergänzungen steht nach dem Nomen.",
+  "form": "Nomen + -ing-Form (aktiv); Nomen + 3. Form (passiv)",
+  "ex": [
+   {
+    "en": "The people living upstairs are noisy.",
+    "de": "Die Leute, die oben wohnen, sind laut."
+   },
+   {
+    "en": "a poem written by Sylvia Plath",
+    "de": "ein Gedicht, das von Sylvia Plath geschrieben wurde"
+   },
+   {
+    "en": "Students arriving late must wait outside.",
+    "de": "Studierende, die zu spät kommen, müssen draussen warten."
+   }
+  ],
+  "err": {
+   "wrong": "The in 1920 built house is empty.",
+   "right": "The house built in 1920 is empty.",
+   "why": "Im Deutschen steht «das 1920 gebaute Haus» vor dem Nomen. Im Englischen folgt das Partizip mit seiner Ergänzung nach dem Nomen."
+  },
+  "tip": "Tut es selbst etwas: -ing; geschieht ihm etwas: 3. Form.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The woman ___ at the bus stop over there is my aunt.",
+    "h": "wait",
+    "o": [
+     "waiting",
+     "waited",
+     "waits",
+     "is waiting"
+    ],
+    "x": "Aktiv: waiting ersetzt who is waiting."
+   },
+   {
+    "t": "gap",
+    "s": "Most of the cars ___ in this factory are exported to Asia.",
+    "h": "build",
+    "o": [
+     "built",
+     "building",
+     "are built",
+     "build"
+    ],
+    "x": "Passiv: built ersetzt which are built."
+   },
+   {
+    "t": "gap",
+    "s": "Anyone ___ to join the drama club should speak to Ms Reed.",
+    "h": "wish",
+    "o": [
+     "wishing",
+     "wished",
+     "wishes",
+     "is wishing"
+    ],
+    "x": "Aktiv: wishing ersetzt who wishes."
+   },
+   {
+    "t": "error",
+    "s": "The paintings stealing from the museum last year have finally been found.",
+    "w": "stealing",
+    "c": "stolen",
+    "x": "Die Bilder wurden gestohlen, also passiv: 3. Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "the boy",
+     "sitting",
+     "next to me",
+     "smelt",
+     "of garlic"
+    ],
+    "x": "Sitting next to me verkürzt who was sitting next to me.",
+    "alt": [
+     "sitting next to me the boy smelt of garlic"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "The man who is wearing a hat is my uncle.",
+    "i": "Verkürze den Relativsatz zu einem Partizip.",
+    "a": [
+     "The man wearing a hat is my uncle."
+    ],
+    "x": "Who is fällt weg, die -ing-Form bleibt."
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "level": 3,
+  "rule": "Partizipialsätze verkürzen Nebensätze der Zeit oder des Grundes, vor allem in geschriebenem Englisch. Die -ing-Form steht für Gleichzeitiges oder einen Grund, having + 3. Form für etwas, das vorher abgeschlossen war. Die 3. Form allein ist passiv: Seen from above … Beide Teile müssen dasselbe Subjekt haben. Verneint wird mit not davor.",
+  "form": "-ing …, Hauptsatz; Having + 3. Form …, Hauptsatz; 3. Form (passiv) …, Hauptsatz",
+  "ex": [
+   {
+    "en": "Having finished the book, she went to bed.",
+    "de": "Nachdem sie das Buch fertig gelesen hatte, ging sie ins Bett."
+   },
+   {
+    "en": "Not knowing the way, we asked a policeman.",
+    "de": "Da wir den Weg nicht kannten, fragten wir einen Polizisten."
+   },
+   {
+    "en": "Written in simple language, the text is easy to follow.",
+    "de": "Da der Text in einfacher Sprache geschrieben ist, ist er leicht verständlich."
+   }
+  ],
+  "err": {
+   "wrong": "Walking home, the rain started.",
+   "right": "When I was walking home, the rain started.",
+   "why": "Der Regen geht nicht nach Hause. Ohne gleiches Subjekt braucht es einen vollständigen Nebensatz."
+  },
+  "tip": "Vorher abgeschlossen = having + 3. Form, gleiches Subjekt in beiden Teilen.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ her homework, Lea went for a swim in the lake.",
+    "h": "finish",
+    "o": [
+     "Having finished",
+     "Having finish",
+     "Have finished",
+     "Finished"
+    ],
+    "x": "Zuerst abgeschlossen, dann das Nächste: having + 3. Form."
+   },
+   {
+    "t": "gap",
+    "s": "Not ___ what to say, he just smiled.",
+    "h": "know",
+    "o": [
+     "knowing",
+     "known",
+     "know",
+     "knew"
+    ],
+    "x": "Grund in verkürzter Form: not + -ing."
+   },
+   {
+    "t": "gap",
+    "s": "___ from the top of the tower, the people in the square look like ants.",
+    "h": "see",
+    "o": [
+     "Seen",
+     "Seeing",
+     "Having seen",
+     "Saw"
+    ],
+    "x": "Die Leute werden gesehen, also passiv: 3. Form."
+   },
+   {
+    "t": "error",
+    "s": "Having spend all his money, he had to walk home.",
+    "w": "spend",
+    "c": "spent",
+    "x": "Nach having steht die 3. Form: spent."
+   },
+   {
+    "t": "order",
+    "p": [
+     "having",
+     "lost",
+     "her key",
+     "she",
+     "had to climb",
+     "through the window"
+    ],
+    "alt": [
+     "she had to climb through the window having lost her key",
+     "she having lost her key had to climb through the window"
+    ],
+    "x": "Having + 3. Form: Der Verlust geschah vorher."
+   },
+   {
+    "t": "rewrite",
+    "s": "Because she felt tired, Mia went to bed.",
+    "i": "Verkürze den Nebensatz. Beginne mit «Feeling».",
+    "a": [
+     "Feeling tired, Mia went to bed.",
+     "Feeling tired, she went to bed."
+    ],
+    "x": "Die -ing-Form ersetzt because she felt."
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "level": 1,
+  "rule": "Adjektive auf -ing beschreiben, was ein Gefühl auslöst: a boring film. Adjektive auf -ed beschreiben, wer das Gefühl hat: I was bored. Meist sind Dinge und Situationen -ing, Personen -ed. Auch Personen können aber eine Wirkung auf andere haben: He is boring heisst, er langweilt andere.",
+  "form": "Auslöser + be + -ing-Adjektiv; Person mit Gefühl + be + -ed-Adjektiv",
+  "ex": [
+   {
+    "en": "The story was fascinating.",
+    "de": "Die Geschichte war faszinierend."
+   },
+   {
+    "en": "We were fascinated by the story.",
+    "de": "Wir waren von der Geschichte fasziniert."
+   },
+   {
+    "en": "I'm interested in politics.",
+    "de": "Ich interessiere mich für Politik."
+   }
+  ],
+  "err": {
+   "wrong": "I'm very interesting in history.",
+   "right": "I'm very interested in history.",
+   "why": "Interesting und interested klingen ähnlich. Wer das Interesse hat, ist interested. I'm interesting hiesse «Ich bin eine interessante Person»."
+  },
+  "tip": "-ing löst das Gefühl aus, -ed fühlt es.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "I was so ___ during the lecture that I nearly fell asleep.",
+    "h": "bore",
+    "o": [
+     "bored",
+     "boring",
+     "bore",
+     "boredom"
+    ],
+    "x": "Die Person hat das Gefühl: bored."
+   },
+   {
+    "t": "gap",
+    "s": "It's ___ that so few young people vote.",
+    "h": "shock",
+    "o": [
+     "shocking",
+     "shocked",
+     "shock",
+     "shockingly"
+    ],
+    "x": "Die Tatsache löst das Gefühl aus: shocking."
+   },
+   {
+    "t": "gap",
+    "s": "The instructions were so ___ that nobody could put the shelf together.",
+    "h": "confuse",
+    "o": [
+     "confusing",
+     "confused",
+     "confuse",
+     "confusion"
+    ],
+    "x": "Die Anleitung verwirrt andere: confusing."
+   },
+   {
+    "t": "error",
+    "s": "I'm really exciting about our trip to Ireland.",
+    "w": "exciting",
+    "c": "excited",
+    "x": "Die Person fühlt die Vorfreude: excited."
+   },
+   {
+    "t": "order",
+    "p": [
+     "everyone",
+     "seemed",
+     "disappointed",
+     "with",
+     "the ending",
+     "of the film"
+    ],
+    "x": "Personen fühlen die Enttäuschung: disappointed."
+   },
+   {
+    "t": "rewrite",
+    "s": "This book interests me.",
+    "i": "Beginne mit «I find this book» und verwende ein Adjektiv von «interest».",
+    "a": [
+     "I find this book interesting."
+    ],
+    "x": "Das Buch löst das Interesse aus: interesting."
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "level": 1,
+  "rule": "Although und though heissen «obwohl», even though ist stärker («obwohl doch»). Danach steht ein ganzer Satz mit Subjekt und Verb. Im zweiten Teil steht kein but. Though kann in der gesprochenen Sprache auch am Satzende stehen und heisst dann «allerdings». Even if ist nicht gleich even though: Es bedeutet «selbst wenn».",
+  "form": "although / though / even though + Subjekt + Verb, Hauptsatz; Satz, though.",
+  "ex": [
+   {
+    "en": "Although it was late, we kept talking.",
+    "de": "Obwohl es spät war, redeten wir weiter."
+   },
+   {
+    "en": "She helped me even though she was busy.",
+    "de": "Sie half mir, obwohl sie doch beschäftigt war."
+   },
+   {
+    "en": "The food was good. It was expensive, though.",
+    "de": "Das Essen war gut. Es war allerdings teuer."
+   }
+  ],
+  "err": {
+   "wrong": "Although he is rich, but he isn't happy.",
+   "right": "Although he is rich, he isn't happy.",
+   "why": "Die Verstärkung «obwohl …, aber doch» wird übertragen. Im Englischen genügt ein Bindewort."
+  },
+  "tip": "Although und but nie im gleichen Satzpaar.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ he had trained for months, he didn't finish the marathon.",
+    "o": [
+     "Although",
+     "Despite",
+     "However",
+     "But"
+    ],
+    "x": "Vor einem ganzen Satz mit Subjekt und Verb: although."
+   },
+   {
+    "t": "gap",
+    "s": "I enjoyed the play. I didn't understand every word, ___.",
+    "o": [
+     "though",
+     "although",
+     "even though",
+     "despite"
+    ],
+    "x": "Nur though kann am Satzende stehen."
+   },
+   {
+    "t": "gap",
+    "s": "She went to school ___ she had a high temperature.",
+    "o": [
+     "even though",
+     "even",
+     "despite",
+     "in spite of"
+    ],
+    "x": "Ein ganzer Satz folgt, das heisst «obwohl doch»: even though."
+   },
+   {
+    "t": "error",
+    "s": "Although it was raining, but we went for a walk by the lake.",
+    "w": "but we",
+    "c": "we",
+    "x": "Nach einem although-Satz steht im Hauptsatz kein but."
+   },
+   {
+    "t": "order",
+    "p": [
+     "although",
+     "the hotel",
+     "was",
+     "expensive",
+     "we",
+     "enjoyed",
+     "our stay"
+    ],
+    "alt": [
+     "we enjoyed our stay although the hotel was expensive",
+     "although we enjoyed our stay the hotel was expensive",
+     "the hotel was expensive although we enjoyed our stay"
+    ],
+    "x": "Although + ganzer Satz mit Subjekt und Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "The book was long, but I finished it.",
+    "i": "Beginne mit «Although the book».",
+    "a": [
+     "Although the book was long, I finished it."
+    ],
+    "x": "Although ersetzt but und leitet den Nebensatz ein."
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "level": 2,
+  "rule": "Despite und in spite of heissen beide «trotz». Danach steht ein Nomen, ein Pronomen oder die -ing-Form, kein ganzer Satz. Despite steht immer ohne of, in spite immer mit of. Soll ein ganzer Satz folgen, braucht es the fact that oder although.",
+  "form": "despite / in spite of + Nomen oder -ing; despite / in spite of the fact that + Satz",
+  "ex": [
+   {
+    "en": "Despite the rain, we had fun.",
+    "de": "Trotz des Regens hatten wir Spass."
+   },
+   {
+    "en": "In spite of being tired, she went out.",
+    "de": "Obwohl sie müde war, ging sie aus."
+   },
+   {
+    "en": "He came despite the fact that he was ill.",
+    "de": "Er kam, obwohl er krank war."
+   }
+  ],
+  "err": {
+   "wrong": "Despite he was ill, he came to work.",
+   "right": "Despite being ill, he came to work.",
+   "why": "Despite wird wie «obwohl» verwendet. Es ist aber eine Präposition und steht nicht vor einem ganzen Satz."
+  },
+  "tip": "Despite ohne of, in spite mit of.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ the heavy rain, the open-air concert went ahead.",
+    "o": [
+     "Despite",
+     "Although",
+     "In spite",
+     "Despite of"
+    ],
+    "x": "Vor einem Nomen steht despite, ohne of."
+   },
+   {
+    "t": "gap",
+    "s": "In spite of ___ very little money, they travelled round the world.",
+    "h": "have",
+    "o": [
+     "having",
+     "have",
+     "they had",
+     "had"
+    ],
+    "x": "Nach in spite of steht die -ing-Form."
+   },
+   {
+    "t": "gap",
+    "s": "She kept smiling ___ she was in pain.",
+    "o": [
+     "despite the fact that",
+     "despite",
+     "in spite of",
+     "despite of"
+    ],
+    "x": "Vor einem ganzen Satz braucht despite den Zusatz the fact that."
+   },
+   {
+    "t": "error",
+    "s": "Despite of his age, my grandfather still goes skiing.",
+    "w": "Despite of",
+    "c": "Despite",
+    "x": "Despite steht immer ohne of."
+   },
+   {
+    "t": "order",
+    "p": [
+     "she",
+     "passed",
+     "the exam",
+     "in spite of",
+     "being",
+     "very nervous"
+    ],
+    "alt": [
+     "in spite of being very nervous she passed the exam",
+     "she in spite of being very nervous passed the exam"
+    ],
+    "x": "In spite of + -ing."
+   },
+   {
+    "t": "rewrite",
+    "s": "Although the weather was bad, we went swimming.",
+    "i": "Beginne mit «Despite the bad».",
+    "a": [
+     "Despite the bad weather, we went swimming."
+    ],
+    "x": "Nach despite steht ein Nomen, kein ganzer Satz."
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "level": 1,
+  "rule": "Because, as und since leiten einen ganzen Satz mit Subjekt und Verb ein. As und since stehen oft am Satzanfang, wenn der Grund schon bekannt ist («da»). Because of und due to stehen vor einem Nomen («wegen»). Due to steht häufig nach be: The delay was due to snow.",
+  "form": "because / as / since + Subjekt + Verb; because of / due to + Nomen",
+  "ex": [
+   {
+    "en": "I stayed in because I was ill.",
+    "de": "Ich blieb zu Hause, weil ich krank war."
+   },
+   {
+    "en": "We were late because of the traffic.",
+    "de": "Wir kamen wegen des Verkehrs zu spät."
+   },
+   {
+    "en": "Since you're here, you can help me.",
+    "de": "Da du schon hier bist, kannst du mir helfen."
+   },
+   {
+    "en": "His success is due to hard work.",
+    "de": "Sein Erfolg ist harter Arbeit zu verdanken."
+   }
+  ],
+  "err": {
+   "wrong": "We stayed at home because the bad weather.",
+   "right": "We stayed at home because of the bad weather.",
+   "why": "«Weil» und «wegen» klingen im Englischen fast gleich. Vor einem Nomen ohne Verb braucht es because of."
+  },
+  "tip": "Mit Verb because, nur mit Nomen because of.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "The match was cancelled ___ the snow.",
+    "o": [
+     "because of",
+     "because",
+     "since",
+     "as"
+    ],
+    "x": "Vor einem Nomen ohne Verb steht because of."
+   },
+   {
+    "t": "gap",
+    "s": "___ nobody answered the door, we left the parcel with the neighbours.",
+    "o": [
+     "Since",
+     "Because of",
+     "Due to",
+     "Therefore"
+    ],
+    "x": "Vor einem ganzen Satz steht since im Sinn von «da»."
+   },
+   {
+    "t": "gap",
+    "s": "The delay was ___ a technical problem.",
+    "o": [
+     "due to",
+     "because",
+     "since",
+     "as"
+    ],
+    "x": "Nach be und vor einem Nomen steht due to."
+   },
+   {
+    "t": "error",
+    "s": "Many families left Ireland in the 1840s because the terrible famine.",
+    "w": "because",
+    "c": "because of",
+    "x": "The terrible famine ist nur ein Nomen, darum because of."
+   },
+   {
+    "t": "order",
+    "p": [
+     "as",
+     "the lift",
+     "was",
+     "out of order",
+     "we",
+     "had to use",
+     "the stairs"
+    ],
+    "alt": [
+     "we had to use the stairs as the lift was out of order"
+    ],
+    "x": "As im Sinn von «da» leitet einen ganzen Satz ein."
+   },
+   {
+    "t": "rewrite",
+    "s": "Because it was foggy, our flight was late.",
+    "i": "Beginne mit «Because of the fog».",
+    "a": [
+     "Because of the fog, our flight was late."
+    ],
+    "x": "Because of steht vor einem Nomen."
+   }
+  ]
+ }
+]

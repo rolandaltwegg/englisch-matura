@@ -47,6 +47,6 @@ row=lambda w:[w['id'],w['pos'],w['en'],w['de'],w['lv'],w['ex'],w['n'],w['t']]
 def dump(o,f):open(f,'w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in o)+'\n]\n')
 dump([row(w) for w in base+out],'data/words.json');dump(gr,'data/grammar.json')
 h=hashlib.sha1()
-for f in ['index.html','style.css','logic.js','app.js','data/words.json','data/grammar.json']: h.update(open(f,'rb').read())
+for f in ['index.html','style.css','icons.js','logic.js','fonts/figtree.woff2','icons/180.png','app.js','data/words.json','data/grammar.json']: h.update(open(f,'rb').read())
 s=open('sw.js',encoding='utf-8').read();s=re.sub(r"const V = '.*?'","const V = '"+h.hexdigest()[:10]+"'",s);open('sw.js','w',encoding='utf-8').write(s)
 print(len(out),'Wörter,',len(base),'Basiswörter,',len(gr),'Regeln')

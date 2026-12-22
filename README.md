@@ -27,4 +27,4 @@ python3 tools/check_words.py content/w*.txt && python3 tools/check_grammar.py co
 
 `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
 
-Schriften: Figtree und Gabarito (SIL Open Font License, `fonts/LICENSE.txt`).
+Schrift: Figtree (SIL Open Font License), Symbole: Lucide (ISC-Lizenz), siehe `fonts/LICENSE.txt`.

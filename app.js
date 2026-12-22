@@ -1,6 +1,8 @@
 'use strict';
 const THEMES = ['Menschen und Beziehungen', 'Gefühle und Charakter', 'Alltag, Wohnen, Gesundheit', 'Schule, Arbeit, Zukunft', 'Gesellschaft und Politik', 'Medien und Technik', 'Umwelt und Reisen', 'Kultur, Geschichte, Identität', 'Literatur: Figuren, Stil, Motive', 'Meinung und Argumentation', 'Phrasal verbs und Wendungen', 'Kollokationen, Wortfamilien, false friends'];
-const TABS = [['home', 'Übersicht'], ['words', 'Wörter'], ['gram', 'Grammatik'], ['samp', 'Stichprobe'], ['plan', 'Plan']];
+const LOOK = [['users', '#d6246e'], ['heart', '#d92d3a'], ['soup', '#c2500a'], ['briefcase', '#9a6700'], ['landmark', '#2563c9'], ['smartphone', '#6d3be0'], ['leaf', '#1c8048'], ['globe', '#0b7f88'], ['feather', '#8f2bc9'], ['message-circle', '#1f6fb5'], ['zap', '#b8450f'], ['puzzle', '#4a4fd0']];
+const tile = (n, c) => `<span class="tile" style="--c:${c}">${icon(n)}</span>`;
+const TABS = [['home', 'Übersicht', 'house'], ['words', 'Wörter', 'book-open'], ['gram', 'Grammatik', 'pencil-ruler'], ['samp', 'Stichprobe', 'shuffle'], ['plan', 'Plan', 'calendar-days']];
 const EXAMS = [['2027-08-12', 'Sommer 2027, ab 12. August'], ['2028-02-14', 'Winter 2028, ab 14. Februar']];
 const KEY = 'englisch-matura', REVIEW_MAX = 60;
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -45,9 +47,9 @@ function todo() {
 }
 
 /* ---------- Ansichten ---------- */
-const ring = (n, t, z, l) => `<div class="ring"><svg viewBox="0 0 200 200" role="img" aria-label="${n} von ${t} ${l} abgefragt, ${z} sitzen"><g fill="none" stroke-width="16" transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="86" stroke="var(--line)"/>${n ? `<circle cx="100" cy="100" r="86" pathLength="100" stroke="var(--red)" stroke-dasharray="${n / t * 100} 100"/>` : ''}</g><text x="100" y="107" text-anchor="middle" style="font:800 50px Gabarito,sans-serif" fill="var(--ink)">${n}</text><text x="100" y="132" text-anchor="middle" font-size="17" fill="var(--soft)">von ${t}</text></svg><strong>${l} abgefragt</strong><small>${z} sitzen</small></div>`;
+const ring = (n, t, z, l) => `<div class="ring"><svg viewBox="0 0 200 200" role="img" aria-label="${n} von ${t} ${l} abgefragt, ${z} sitzen"><g fill="none" stroke-width="16" transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="86" stroke="var(--line)"/>${n ? `<circle cx="100" cy="100" r="86" pathLength="100" stroke="var(--acc)" stroke-dasharray="${n / t * 100} 100"/>` : ''}</g><text x="100" y="107" text-anchor="middle" style="font:800 50px Figtree,sans-serif" fill="var(--ink)">${n}</text><text x="100" y="132" text-anchor="middle" font-size="17" fill="var(--soft)">von ${t}</text></svg><div><strong>${l} abgefragt</strong><small>${z} sitzen</small></div></div>`;
 const bar = (a, s, n) => `<span class="bar"><i style="width:${a / n * 100}%"></i><i style="width:${s / n * 100}%"></i></span>`;
-const themeBtns = () => map(THEMES, (n, i) => { const a = W.filter(w => w.t === i + 1), s = a.filter(w => S.w[w.id]).length; return `<button data-theme-open="${i + 1}"><span>${n} <small>${s}/${a.length}</small></span>${bar(s, a.filter(w => L.safe(S.w[w.id])).length, a.length || 1)}</button>`; });
+const themeBtns = () => map(THEMES, (n, i) => { const a = W.filter(w => w.t === i + 1), s = a.filter(w => S.w[w.id]).length; return `<button data-theme-open="${i + 1}">${tile(...LOOK[i])}<span>${n} <small>${s} von ${a.length}</small></span>${bar(s, a.filter(w => L.safe(S.w[w.id])).length, a.length || 1)}</button>`; });
 const V = {
   home() {
     const t = todo(), n = t.w + t.r, rv = t.dw.length + t.dg.length, d = today(), wd = (L.dateOf(d).getDay() + 6) % 7, sw = seenW(), sg = seenG(), st = L.streak(S, d), bl = baseLeft().length;
@@ -55,18 +57,17 @@ const V = {
     return `${saveOk ? '' : '<p class="err">Der Lernstand konnte nicht gespeichert werden. Bitte im Plan eine Sicherung erstellen.</p>'}
     ${ios && inst ? '<div class="note"><h3>Zuerst installieren</h3><p>In Safari auf «Teilen» tippen, dann «Zum Home-Bildschirm». Danach immer über das neue Symbol starten, denn der Lernstand im Browser wird nicht in die installierte App übernommen.</p></div>' : ''}
     ${S.placed ? '' : `<div class="note"><h3>Einstufungstest</h3><p>48 kurze Fragen, etwa 5 Minuten. Danach weiss die App, womit sie beginnen soll.</p><button class="go" data-a="place">Test starten</button></div>`}
-    <h1>Englisch für die Matura</h1>
-    <div class="ov">${ring(sw.length, W.length, sw.filter(w => L.safe(S.w[w.id])).length, 'Wörter')}${ring(sg.length, G.length, sg.filter(g => L.safe(S.g[g.id])).length, 'Regeln')}
-    <div><h3>Heute</h3><p style="margin:6px 0 12px">${n || rv ? [t.w && pl(t.w, 'neues Wort', 'neue Wörter'), t.r && pl(t.r, 'neue Regel', 'neue Regeln'), rv && pl(rv, 'Wiederholung', 'Wiederholungen'), t.w && bl && 'dazu Basiswörter'].filter(Boolean).join('<br>') : 'Tagesziel erreicht. Sehr gut!'}</p>
-    <button class="go" data-a="${n || rv ? 'learn' : 'more'}">${n || rv ? 'Lernen' : '5 Wörter mehr'}</button>
-    <p class="sm" style="margin:18px 0 6px">${st ? `Serie: ${pl(st, 'Lerntag', 'Lerntage')}` : 'Diese Woche'}</p>
-    <div class="wk">${map(['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'], (x, i) => { const k = L.learned(S.days[d - wd + i]); return `<span class="${k ? 'd' : ''}" aria-label="${x}${k ? ', gelernt' : ''}">${x}</span>`; })}</div></div></div>
+    <section class="hero"><div><h1>Englisch für die Matura</h1><p>${n || rv ? 'Heute: ' + [t.w && pl(t.w, 'neues Wort', 'neue Wörter'), t.r && pl(t.r, 'neue Regel', 'neue Regeln'), rv && pl(rv, 'Wiederholung', 'Wiederholungen'), t.w && bl && 'dazu Basiswörter'].filter(Boolean).join(', ') : 'Tagesziel erreicht. Sehr gut!'}</p>
+    <button class="go" data-a="${n || rv ? 'learn' : 'more'}">${n || rv ? 'Lernen' : '5 Wörter mehr'}</button></div>
+    <div><div class="serie">${st ? `${icon('flame')} Serie: ${pl(st, 'Lerntag', 'Lerntage')}` : 'Diese Woche'}</div>
+    <div class="wk">${map(['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'], (x, i) => { const k = L.learned(S.days[d - wd + i]); return `<span class="${k ? 'd' : ''}" aria-label="${x}${k ? ', gelernt' : ''}">${x}</span>`; })}</div></div></section>
+    <div class="ov">${ring(sw.length, W.length, sw.filter(w => L.safe(S.w[w.id])).length, 'Wörter')}${ring(sg.length, G.length, sg.filter(g => L.safe(S.g[g.id])).length, 'Regeln')}</div>
     <h2>Themen</h2><div class="th">${themeBtns()}</div>`;
   },
   words() {
     const n = seenW().length;
     return `<h1>Wörter</h1><p>${n < 8 ? 'Sobald 8 Wörter abgefragt sind, stehen hier alle Spiele bereit.' : 'Freies Üben mit Wörtern, die schon abgefragt wurden.'}</p>
-    <div class="games">${map([['gap', 'Lücke im Satz', 'Welches Wort passt?'], ['pairs', 'Paare finden', 'Englisch und Deutsch verbinden'], ['type', 'Eintippen', 'Wort selbst schreiben'], ['hear', 'Hören', voice ? 'Gehörtes Wort erkennen' : 'Keine englische Stimme gefunden'], ['blitz', 'Blitzrunde', S.blitz ? `60 Sekunden, Rekord ${S.blitz}` : '60 Sekunden auf Zeit']], g => `<button data-game="${g[0]}" ${n < 8 || (g[0] === 'hear' && !voice) ? 'disabled' : ''}><b>${g[1]}</b><small>${g[2]}</small></button>`)}</div>
+    <div class="games">${map([['gap', 'Lücke im Satz', 'Welches Wort passt?', 'text-cursor-input', '#6d3be0'], ['pairs', 'Paare finden', 'Englisch und Deutsch verbinden', 'copy-check', '#0b7f88'], ['type', 'Eintippen', 'Wort selbst schreiben', 'keyboard', '#d6246e'], ['hear', 'Hören', voice ? 'Gehörtes Wort erkennen' : 'Keine englische Stimme gefunden', 'ear', '#2563c9'], ['blitz', 'Blitzrunde', S.blitz ? `60 Sekunden, Rekord ${S.blitz}` : '60 Sekunden auf Zeit', 'zap', '#c2500a']], g => `<button data-game="${g[0]}" ${n < 8 || (g[0] === 'hear' && !voice) ? 'disabled' : ''}>${tile(g[3], g[4])}<span><b>${g[1]}</b><small>${g[2]}</small></span></button>`)}</div>
     <h2>Wort suchen</h2><input type="search" id="find" placeholder="Englisch oder Deutsch" aria-label="Wort suchen" autocomplete="off"><ul class="list" id="found"></ul>
     <h2>Themen</h2><p>Neue Wörter kommen zurzeit aus «${THEMES[S.theme - 1]}».</p><div class="th">${themeBtns()}</div>`;
   },
@@ -77,17 +78,17 @@ const V = {
   },
   samp() {
     const o = V.o, pool = sampPool(), pill = (k, a) => map(a, ([v, t]) => `<button class="pill" data-o="${k}" data-v="${v}" aria-pressed="${String(o[k]) === String(v)}">${t}</button>`);
-    return `<h1>Stichprobe</h1><p>Zufällige Fragen aus allem, was schon abgefragt wurde. Fehler kommen am nächsten Tag wieder.</p>
+    return `<h1>Stichprobe</h1><p>Zufällige Fragen aus allem, was schon abgefragt wurde. Fehler kommen am nächsten Tag wieder.</p><div class="box">
     <fieldset><legend>Was?</legend><div class="row">${pill('what', [['both', 'Beides'], ['w', 'Wörter'], ['g', 'Grammatik']])}</div></fieldset>
     <fieldset><legend>Woraus?</legend><div class="row">${pill('from', [['all', 'Alles Abgefragte'], ['weak', 'Schwachstellen'], ['old', 'Lange nicht gesehen']])}</div></fieldset>
     ${o.what === 'g' ? '' : `<fieldset><legend>Thema</legend><select id="sth" aria-label="Thema">${map(['Alle Themen', ...THEMES], (t, i) => `<option value="${i}" ${o.th === i ? 'selected' : ''}>${t}</option>`)}</select></fieldset>`}
     <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50]])}</div></fieldset>
-    <div class="row"><button class="go" data-a="sample" ${pool.length ? '' : 'disabled'}>Stichprobe starten</button><span class="sm">${pool.length ? `${pl(pool.length, 'Eintrag', 'Einträge')} zur Auswahl` : 'Dafür ist noch nichts abgefragt worden.'}</span></div>
+    <div class="row"><button class="go" data-a="sample" ${pool.length ? '' : 'disabled'}>Stichprobe starten</button><span class="sm">${pool.length ? `${pl(pool.length, 'Eintrag', 'Einträge')} zur Auswahl` : 'Dafür ist noch nichts abgefragt worden.'}</span></div></div>
     ${S.samples.length ? `<h2>Letzte Stichproben</h2><ul class="list">${map(S.samples.slice(-8).reverse(), s => `<li class="row sp" style="padding:10px 0"><span>${fdate(s[0])}</span><strong>${s[1]} von ${s[2]} richtig</strong></li>`)}</ul>` : ''}`;
   },
   plan() {
     const s = S.set, own = !EXAMS.some(e => e[0] === s.exam);
-    return `<h1>Tagesplan</h1><div class="two"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
+    return `<h1>Tagesplan</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
     <div><label for="ex">Prüfungstermin</label><select id="ex" style="margin:8px 0 12px">${map(EXAMS, e => `<option value="${e[0]}" ${e[0] === s.exam ? 'selected' : ''}>${e[1]}</option>`)}<option value="own" ${own ? 'selected' : ''}>Anderes Datum</option></select>
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
     <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button>
@@ -113,14 +114,14 @@ function sampPool() {
   return a;
 }
 const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(w.en) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
-const nav = () => { $('#nav').innerHTML = map(TABS, ([k, t]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}>${t}</button>`); };
+const nav = () => { $('#nav').innerHTML = map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
 function show(t = tab, keep) { tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); }
 function openTheme(t) {
   const a = W.filter(w => w.t === t), n = a.filter(w => !S.w[w.id]).length;
-  $('#main').innerHTML = `<button class="link" data-tab="${tab}">Zurück</button><h1>${THEMES[t - 1]}</h1><div class="row" style="margin-bottom:18px">${n ? `<button class="go" data-learn-theme="${t}">Neue Wörter aus diesem Thema lernen</button>` : '<strong>Alle Wörter abgefragt.</strong>'}</div><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0;
+  $('#main').innerHTML = `<button class="link" data-tab="${tab}">Zurück</button><h1 class="row">${tile(...LOOK[t - 1])}${THEMES[t - 1]}</h1><div class="row" style="margin-bottom:18px">${n ? `<button class="go" data-learn-theme="${t}">Neue Wörter aus diesem Thema lernen</button>` : '<strong>Alle Wörter abgefragt.</strong>'}</div><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0;
 }
 const ruleHTML = g => `<h1 style="margin:0">${esc(g.title)}</h1><p style="margin:0">${esc(g.rule)}</p><p class="form" style="margin:0">${esc(g.form)}</p><ul class="ex2">${map(g.ex, e => `<li><strong lang="en">${esc(e.en)}</strong><span>${esc(e.de)}</span></li>`)}</ul><div class="note" style="margin:0"><h3>Typischer Fehler</h3><p style="margin:6px 0 0"><span class="wr" lang="en">${esc(g.err.wrong)}</span><br><span class="ri" lang="en">${esc(g.err.right)}</span></p><p>${esc(g.err.why)}</p></div><p style="margin:0"><strong>Merkhilfe:</strong> ${esc(g.tip)}</p>`;
-function openRule(id) { const g = rule[id]; $('#main').innerHTML = `<button class="link" data-tab="gram">Zurück</button><div style="display:grid;gap:16px">${ruleHTML(g)}<div><button class="go" data-practise="${id}">Regel üben</button></div></div>`; $('#main').scrollTop = 0; }
+function openRule(id) { const g = rule[id]; $('#main').innerHTML = `<button class="link" data-tab="gram">Zurück</button><div class="box" style="display:grid;gap:16px">${ruleHTML(g)}<div><button class="go" data-practise="${id}">Regel üben</button></div></div>`; $('#main').scrollTop = 0; }
 
 /* ---------- Lerneinheit ---------- */
 let X = null;
@@ -181,7 +182,7 @@ function result(s, ok, html, over) {        // Antwort werten und Rückmeldung z
   if ($('#ovr')) $('#ovr').onclick = () => { v = true; d.className = 'fb y'; $('#ovr').remove(); };
   $('#nx').focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest' });
 }
-function help(g) { const o = $('#help'); if (o) return o.remove(); const d = document.createElement('div'); d.id = 'help'; d.className = 'note'; d.style.cssText = 'display:grid;gap:12px;margin:0;background:var(--bg);border:2px solid var(--line)'; d.innerHTML = ruleHTML(g); $('#step').append(d); d.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+function help(g) { const o = $('#help'); if (o) return o.remove(); const d = document.createElement('div'); d.id = 'help'; d.className = 'note'; d.style.cssText = 'display:grid;gap:12px;margin:0;background:var(--card);border:2px solid var(--line)'; d.innerHTML = ruleHTML(g); $('#step').append(d); d.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
 const about = w => `<p><strong lang="en">${esc(w.en)}</strong> = ${esc(w.de)}</p><p lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}`;
 function options(list, right, cb, lang) {   // list = Texte, right = richtiger Text
   const b = document.createElement('div'); b.className = 'opts'; if (lang) b.lang = lang; b.innerHTML = map(list, x => `<button>${esc(x)}</button>`); $('#step').append(b);
@@ -191,7 +192,7 @@ const dunno = cb => { $('#foot').innerHTML = '<button class="pill" id="dk">Weiss
 const cap = (t, on) => on ? t[0].toUpperCase() + t.slice(1) : t;
 const STEP = {
   intro(s, e) {
-    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">${w.t ? 'Neues Wort' : 'Basiswort'}</p><div class="card"><div class="en" lang="en">${esc(w.en)}</div>${ear(w.en)}<p class="de">${esc(w.de)}</p><p class="ex" lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}</div>`; auto(w.en);
+    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">${w.t ? 'Neues Wort' : 'Basiswort'}</p><div class="card"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en" lang="en">${esc(w.en)}</div>${ear(w.en)}<p class="de">${esc(w.de)}</p><p class="ex" lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}</div>`; auto(w.en);
     foot('Weiter', next, '<button class="pill" id="kn">Kenne ich schon</button>');
     $('#kn').onclick = () => { X.steps = X.steps.filter((x, i) => i <= X.i || x.w !== w).map(x => x.k === 'pairs' && x.ws.includes(w) && X.steps.indexOf(x) > X.i ? { ...x, ws: x.ws.filter(y => y !== w) } : x).filter((x, i) => i <= X.i || x.k !== 'pairs' || x.ws.length > 1); X.steps.splice(X.i + 1, 0, { k: 'type', w, score: true, known: true }); next(); };
   },

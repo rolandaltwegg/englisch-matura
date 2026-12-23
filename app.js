@@ -20,19 +20,47 @@ function load() {
 const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late } }; };
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
 
-/* ---------- Ton ---------- */
-let voice = null;
+/* ---------- Ton ----------
+   Eigenheiten von iPadOS: speak() direkt nach cancel() wird verschluckt, manche gelistete Stimmen bleiben stumm,
+   die Stimmenliste kommt verspätet, und nach einem App-Wechsel kann die Ausgabe hängen bleiben.
+   Darum: kurze Pause nach cancel(), Kontrolle, ob wirklich gesprochen wird, sonst neuer Versuch mit anderer Stimme. */
+const TTS = 'speechSynthesis' in window ? speechSynthesis : null, mute = new Set();
+let voice = null, talk = null, talkNo = 0;
 function findVoice() {
-  if (!('speechSynthesis' in window)) return;
-  const v = speechSynthesis.getVoices(), gb = v.filter(x => /^en[-_]GB/i.test(x.lang));
-  voice = gb.find(x => /premium|enhanced|siri/i.test(x.name)) || gb.find(x => /daniel|kate|serena|martha|arthur/i.test(x.name)) || gb[0] || v.find(x => /^en/i.test(x.lang)) || null;
+  if (!TTS) return null;
+  const rank = v => (mute.has(v.voiceURI) ? 50 : 0) + (/^en[-_]GB/i.test(v.lang) ? 0 : 10) + (/siri/i.test(v.name) ? 5 : /daniel|kate|serena|martha|arthur|google/i.test(v.name) ? 0 : 2) + (v.localService === false ? 3 : 0);
+  return voice = TTS.getVoices().filter(v => /^en/i.test(v.lang)).sort((a, b) => rank(a) - rank(b))[0] || null;
 }
-findVoice(); if ('speechSynthesis' in window && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', findVoice);
-function say(t) { if (!voice) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t.replace(/\bsb\b/g, 'somebody').replace(/\bsth\b/g, 'something')); u.voice = voice; u.lang = voice.lang; u.rate = .92; speechSynthesis.speak(u); }
+findVoice(); if (TTS && TTS.addEventListener) TTS.addEventListener('voiceschanged', findVoice);
+for (const ms of [300, 1000, 3000]) setTimeout(findVoice, ms);
+const talkUI = (text, on) => $$('[data-say]').forEach(b => b.classList.toggle('on', on && b.dataset.say === text));
+function hush() { talkNo++; clearTimeout(talk && talk.timer); talk = null; talkUI('', false); if (TTS) TTS.cancel(); }
+function say(text, done) {
+  if (!TTS) return done && done(false);
+  const busy = TTS.speaking || TTS.pending || talk; if (busy) hush();
+  const no = ++talkNo, words = text.replace(/\bsb\b/g, 'somebody').replace(/\bsth\b/g, 'something'); talkUI(text, true);
+  const end = ok => { if (no !== talkNo) return; clearTimeout(talk && talk.timer); talk = null; talkUI('', false); if (done) done(ok); };
+  const attempt = n => {
+    if (no !== talkNo) return;
+    findVoice(); if (TTS.paused) TTS.resume();
+    const u = new SpeechSynthesisUtterance(words), v = n < 3 ? voice : null; let began = false, waited = 0;
+    if (v) u.voice = v; u.lang = v ? v.lang.replace('_', '-') : 'en-GB'; u.rate = .92;
+    const again = () => { if (no !== talkNo) return; clearTimeout(talk.timer); if (n === 1 && v) mute.add(v.voiceURI); TTS.cancel(); if (n >= 3) return end(false); talk.timer = setTimeout(() => attempt(n + 1), 200); };
+    u.onstart = () => { began = true; if (v) mute.delete(v.voiceURI); };
+    u.onend = () => { if (talk && talk.u === u) began ? end(true) : again(); };
+    u.onerror = e => { if (talk && talk.u === u && !/cancel|interrupt/.test(e.error)) again(); };
+    const watch = () => { if (no !== talkNo || began) return; waited += 600; if (TTS.speaking && waited < 1800) talk.timer = setTimeout(watch, 600); else again(); };
+    talk = { u, timer: setTimeout(watch, 600) };   // Verweis behalten, sonst räumt Safari die Ausgabe weg
+    TTS.speak(u);
+  };
+  if (busy) { talk = { timer: setTimeout(() => attempt(0), 150) }; } else attempt(0);   // beim ersten Mal ohne Pause, damit der Fingertipp als Erlaubnis gilt
+}
 const auto = t => S.set.sound && say(t);
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>';
-const ear = t => voice ? `<button class="ic" data-say="${esc(t)}" aria-label="Anhören">${ICO}</button>` : '';
-document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.stopPropagation(); say(b.dataset.say); } });
+const ear = t => TTS ? `<button class="ic" data-say="${esc(t)}" aria-label="Anhören">${ICO}</button>` : '';
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.stopPropagation(); say(b.dataset.say, ok => { if (!ok) toast('Kein Ton möglich. Tippe nochmals auf den Lautsprecher oder prüfe unter «Plan» die Aussprache.'); }); } });
+
+function toast(t) { let d = $('#toast'); if (!d) { d = document.createElement('div'); d.id = 'toast'; d.setAttribute('role', 'status'); document.body.append(d); } d.textContent = t; d.hidden = false; clearTimeout(d.timer); d.timer = setTimeout(() => { d.hidden = true; }, 6000); }
 
 /* ---------- Bestand ---------- */
 const seenW = () => W.filter(w => S.w[w.id]), seenG = () => G.filter(g => S.g[g.id]);
@@ -91,7 +119,7 @@ const V = {
     return `<h1>Tagesplan</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
     <div><label for="ex">Prüfungstermin</label><select id="ex" style="margin:8px 0 12px">${map(EXAMS, e => `<option value="${e[0]}" ${e[0] === s.exam ? 'selected' : ''}>${e[1]}</option>`)}<option value="own" ${own ? 'selected' : ''}>Anderes Datum</option></select>
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
-    <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button>
+    <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button> <button class="pill" data-a="tone">Ton testen</button><p id="tone" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Sicherung</h2><p>Der Lernstand liegt nur auf diesem Gerät. Eine Sicherung pro Monat genügt.</p>
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand löschen</button></div>`;
@@ -159,7 +187,7 @@ function placement() {
 }
 function start(steps, opt) { X = { steps, i: 0, res: [], retry: new Set(), ...opt }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); step(); }
 function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
-function quit() { clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; if ('speechSynthesis' in window) speechSynthesis.cancel(); save(); show(tab); }
+function quit() { clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; hush(); save(); show(tab); }
 const foot = (label, fn, left = '') => { $('#foot').innerHTML = `${left ? `<span class="l">${left}</span>` : ''}<button class="go" id="nx">${label}</button>`; $('#nx').onclick = fn; };
 const next = () => { X.i++; step(); };
 function step() {
@@ -282,6 +310,10 @@ function confirmBtn(b, text, fn) { if (b.dataset.sure) return fn(); const o = b.
 const ACT = {
   learn: () => learn(), more: () => learn(0, 5), place: placement, sample, quit,
   sound() { S.set.sound = !S.set.sound; save(); show(tab, true); },
+  tone() {
+    const m = $('#tone'); m.textContent = 'Spricht …';
+    say('Can you hear me? This is your English voice.', ok => { if (m.isConnected) m.textContent = ok ? `Die Sprachausgabe läuft${voice ? ` (Stimme: ${voice.name})` : ''}. Nichts gehört? Dann im Kontrollzentrum den Stummmodus ausschalten, lauter stellen und prüfen, ob Kopfhörer verbunden sind.` : 'Die Sprachausgabe startet nicht. Die App ganz schliessen und neu öffnen. Hilft das nicht: Einstellungen, Bedienungshilfen, Gesprochene Inhalte, Stimmen, Englisch, und dort «Daniel» laden.'; });
+  },
   async export() {
     const name = `englisch-sicherung-${new Date().toLocaleDateString('sv')}.json`, file = new File([JSON.stringify(S)], name, { type: 'application/json' });
     try { if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file] }); else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9e3); } $('#msg').textContent = 'Sicherung erstellt.'; } catch (e) { $('#msg').textContent = e.name === 'AbortError' ? 'Abgebrochen.' : 'Die Sicherung konnte nicht erstellt werden.'; }
@@ -308,7 +340,7 @@ document.addEventListener('change', async e => {
   if (t.id === 'file' && t.files[0]) { try { const o = JSON.parse(await t.files[0].text()); if (!L.valid(o)) throw 0; const n = Object.keys(o.w).length; S = merge(o); save(); show('plan', true); $('#msg').textContent = `Sicherung eingelesen: ${pl(n, 'Wort', 'Wörter')}.`; } catch (x) { $('#msg').textContent = 'Diese Datei ist keine gültige Sicherung. Der Lernstand wurde nicht verändert.'; } t.value = ''; }
 });
 if (window.visualViewport) visualViewport.addEventListener('resize', () => { $('#sess').style.bottom = Math.max(0, innerHeight - visualViewport.height) + 'px'; });   // Bildschirmtastatur
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') save(); else if (!X && lastDay !== today()) { lastDay = today(); show(tab); } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { save(); hush(); } else if (!X && lastDay !== today()) { lastDay = today(); show(tab); } });
 
 (async () => {
   try {

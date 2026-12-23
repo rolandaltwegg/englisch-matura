@@ -35,6 +35,15 @@ for t,v in raw.items():
         w['id']=wid(w);assert w['id'] not in ids,w;ids.add(w['id']);w['t']=t
         out.append(w)
 out.sort(key=lambda w:(w['t'],w['lv'],w['id']))
+# Zusatzwortschatz Business und Banking (Themen 13 bis 16): was gleichbedeutend schon vorkommt, fällt weg
+have=collections.defaultdict(set);mean=lambda s:{x.strip().lower() for x in re.sub(r'\([^)]*\)','',s).split(',')};xkey=lambda w:re.sub(r'^to ','',w['en'].lower())
+for w in out: have[xkey(w)]|=mean(w['de'])
+weg=[]
+for t in range(13,17):
+    for w in read(f'content/x{t}.txt'):
+        if have[xkey(w)]&mean(w['de']): weg.append(w['en']);continue
+        have[xkey(w)]|=mean(w['de']);w['id']='z_'+wid(w);assert w['id'] not in ids,w;ids.add(w['id']);w['t']=t;out.append(w)
+print('Business: schon vorhanden:',', '.join(weg))
 base=[]
 for w in read('content/base.txt'): w['id']='b_'+wid(w);w['t']=0;base.append(w)
 rules=[l.strip().split('|') for l in open('tools/rules-num.txt',encoding='utf-8')]
@@ -49,4 +58,4 @@ dump([row(w) for w in base+out],'data/words.json');dump(gr,'data/grammar.json')
 h=hashlib.sha1()
 for f in ['index.html','style.css','icons.js','logic.js','fonts/figtree.woff2','icons/180.png','audio.js','app.js','data/words.json','data/grammar.json','data/audio.json']: h.update(open(f,'rb').read())
 s=open('sw.js',encoding='utf-8').read();s=re.sub(r"const V = '.*?'","const V = '"+h.hexdigest()[:10]+"'",s);open('sw.js','w',encoding='utf-8').write(s)
-print(len(out),'Wörter,',len(base),'Basiswörter,',len(gr),'Regeln')
+print(sum(w['t']<13 for w in out),'Wörter,',sum(w['t']>12 for w in out),'Business-Wörter,',len(base),'Basiswörter,',len(gr),'Regeln')

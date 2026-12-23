@@ -4,7 +4,7 @@ const L = (() => {
   const SAFE = 3;                          // «sitzt» = an 3 verschiedenen Tagen richtig
   const dayOf = d => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
   const dateOf = n => { const d = new Date(n * 864e5); return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); };
-  const fresh = () => ({ v: 1, set: { w: 12, r: 1, d: 6, exam: '2028-02-14', sound: true }, w: {}, g: {}, days: {}, theme: 1, late: { w: [], g: [] }, base: false, placed: 0, samples: [], blitz: 0, qi: {}, k: {}, kd: {}, kp: {} });
+  const fresh = () => ({ v: 1, set: { w: 12, r: 1, d: 6, exam: '2028-02-14', sound: true, pack: 'm' }, w: {}, g: {}, days: {}, theme: 1, late: { w: [], g: [] }, base: false, placed: 0, samples: [], blitz: 0, qi: {}, k: {}, kd: {}, kp: {} });
   // Eintrag: [erster Tag, Stufe, fällig, zuletzt, Fehler]
   function grade(S, kind, id, ok, today, known) {
     let e = S[kind][id]; const isNew = !e;
@@ -66,7 +66,7 @@ const L = (() => {
   const shuffle = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   function others(w, all, n, byForm) {   // Ablenker: gleiche Wortart, keine überlappende Bedeutung
     const T = shape(target(w)), long = w.en.split(' ').length > 2, out = [];
-    const pool = shuffle(all.filter(x => x.id !== w.id && x.pos === w.pos)).map(x => [(byForm && shape(target(x)) !== T ? 4 : 0) + (Math.abs(x.lv - w.lv)) + ((x.en.split(' ').length > 2) !== long ? 2 : 0), x]).sort((a, b) => a[0] - b[0]);
+    const pool = shuffle(all.filter(x => x.id !== w.id)).map(x => [(x.pos === w.pos ? 0 : 20) + (byForm && shape(target(x)) !== T ? 4 : 0) + (Math.abs(x.lv - w.lv)) + ((x.en.split(' ').length > 2) !== long ? 2 : 0), x]).sort((a, b) => a[0] - b[0]);
     for (const [, x] of pool) {
       if (clash(x, w) || out.some(o => clash(o, x)) || (byForm && [w, ...out].some(o => tidy(target(o)) === tidy(target(x))))) continue;
       out.push(x); if (out.length === n) break;

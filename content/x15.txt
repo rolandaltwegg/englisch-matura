@@ -1,0 +1,107 @@
+n|current account|Girokonto, Privatkonto|1|My salary is paid into my {current account} every month.|US: checking account
+n|savings account|Sparkonto|1|She put her birthday money into a {savings account}.|
+n|bank statement|Kontoauszug|1|I check my {bank statement} for mistakes at the end of each month.|
+n|account holder|Kontoinhaber|2|Only the {account holder} may close the account.|
+n|overdraft|Kontoüberzug, Überziehungskredit|2|He had spent too much and used his {overdraft} to pay the rent.|
+n|standing order|Dauerauftrag|2|I pay my rent by {standing order} on the first of every month.|
+n|direct debit|Lastschriftverfahren|2|The phone company collects the money each month by {direct debit}.|
+n|bank transfer|Banküberweisung|1|Please pay the invoice by {bank transfer} within thirty days.|
+n|cash machine|Geldautomat, Bancomat|1|Is there a {cash machine} near here? I only have two francs.|US: ATM
+n|cash|Bargeld|1|The market stall only accepts {cash}, not cards.|
+n|note|Banknote|1|The machine would not accept my old ten-pound {note}.|US: bill
+n|currency|Währung|1|The Swiss franc is one of the most stable {currencies} in the world.|
+n|exchange rate|Wechselkurs|1|The {exchange rate} was so bad that our holiday cost far more than planned.|
+n|foreign exchange|Devisen, Devisenhandel|3|He works in {foreign exchange} and trades dollars and yen all day.|
+n|withdrawal|Bezug, Abhebung|2|There is a daily limit of one thousand francs for each {withdrawal}.|
+n|deposit|Einlage, Einzahlung|2|If a bank fails, every {deposit} is protected up to a certain amount.|auch: Anzahlung, Kaution
+n|lender|Kreditgeber|2|The {lender} wanted to see my last three salary slips.|
+n|borrower|Kreditnehmer|2|A {borrower} with a steady job usually pays less interest.|to borrow = ausleihen (von), to lend = ausleihen (an)
+n|mortgage|Hypothek|2|They took out a {mortgage} to buy a flat in Winterthur.|Aussprache: das t ist stumm
+n|fixed-rate mortgage|Festhypothek|3|With a {fixed-rate mortgage}, your monthly costs stay the same for ten years.|
+n|down payment|Anzahlung|2|They saved for years to make a {down payment} on their first house.|
+n|repayment|Rückzahlung|2|The {repayment} of the student debt took him fifteen years.|
+n|collateral|Sicherheit, Pfand|3|The bank accepted his house as {collateral} for the credit.|«Kollateralschaden» = collateral damage
+n|creditworthiness|Kreditwürdigkeit, Bonität|3|The bank checks the {creditworthiness} of every customer before lending money.|
+n|credit rating|Kreditrating, Bonitätseinstufung|2|A poor {credit rating} makes it hard to borrow money.|
+n|instalment|Rate, Teilzahlung|2|You can pay for the sofa in twelve monthly {instalments}.|US: installment
+n|interest|Zins, Zinsen|1|The bank charges five per cent {interest} on small loans.|immer Einzahl: interest is paid
+n|compound interest|Zinseszins|3|Thanks to {compound interest}, even small savings grow large over forty years.|
+n|principal|Kapitalbetrag, Kreditsumme|3|At first you pay mostly interest and very little of the {principal}.|auch: Schulleiter
+n|private banking|Privatkundengeschäft für Vermögende|2|She works in {private banking} and looks after very wealthy families.|
+n|retail banking|Privatkundengeschäft, Massengeschäft|3|In {retail banking}, millions of customers hold small accounts.|
+n|corporate client|Firmenkunde|2|He advises every {corporate client} from the building industry in the region.|
+n|wealth management|Vermögensverwaltung|2|The Geneva bank specialises in {wealth management} for rich foreigners.|
+n|relationship manager|Kundenberater, Kundenbetreuer|2|Her {relationship manager} at the bank called to discuss her pension.|
+n|high-net-worth individual|vermögende Privatperson|3|Every {high-net-worth individual} is looked after by a personal adviser.|Abkürzung: HNWI
+n|cantonal bank|Kantonalbank|1|A {cantonal bank} often belongs to the canton and serves local people.|
+n|central bank|Zentralbank|1|The {central bank} raised interest rates to fight inflation.|
+n|investment bank|Investmentbank|2|An {investment bank} helped the company to sell its first shares.|
+n|asset|Vermögenswert|2|The old factory building is the most valuable {asset} the firm owns.|auch für Personen: she is a real asset
+n|asset management|Vermögensverwaltung, Anlagegeschäft|2|The {asset management} division invests money for large pension funds.|
+n|portfolio|Portfolio, Anlagebestand|2|His {portfolio} contains shares, bonds and a little gold.|
+n|fund manager|Fondsmanager|2|The {fund manager} decides which shares to buy and sell.|
+n|mutual fund|Anlagefonds|3|Thousands of small investors put their money into the same {mutual fund}.|GB auch: investment fund, unit trust
+n|pension fund|Pensionskasse|2|Your employer pays part of your salary into a {pension fund}.|
+n|hedge fund|Hedgefonds|2|A {hedge fund} takes high risks and charges high fees.|
+n|stock exchange|Börse|2|The company has been listed on the {stock exchange} since 1998.|
+n|share price|Aktienkurs|1|The {share price} fell by a third after the scandal.|
+n|dividend|Dividende|2|Shareholders will receive a {dividend} of two francs per share.|
+n|bond|Obligation, Anleihe|2|A government {bond} is safer than a share but earns less.|auch: Bindung
+n|yield|Rendite, Ertrag|3|The {yield} on Swiss government bonds was below zero for years.|
+n|return on investment|Kapitalrendite|3|The solar panels bring a {return on investment} of six per cent a year.|Abkürzung: ROI
+n|equity|Eigenkapital|3|The buyers need at least twenty per cent {equity} to get a mortgage.|private equity = Beteiligungskapital
+n|securities|Wertschriften, Wertpapiere|3|Shares and bonds are both examples of {securities}.|in diesem Sinn meist Mehrzahl
+n|broker|Börsenmakler, Makler|2|I called my {broker} and told him to sell everything.|
+n|bull market|Börsenhausse, steigender Markt|3|In a {bull market}, prices rise and everyone feels like a genius.|
+n|bear market|Börsenbaisse, fallender Markt|3|During the {bear market}, many frightened investors sold at the lowest price.|
+n|volatility|Schwankungsanfälligkeit, Volatilität|3|High {volatility} means that prices jump up and down every day.|
+n|commodity|Rohstoff, Handelsware|3|Coffee is a {commodity} that is traded all over the world.|
+n|real estate|Immobilien, Liegenschaften|2|Many Swiss insurers invest in {real estate} such as office buildings.|GB auch: property
+n|safe haven|sicherer Hafen|3|In times of crisis, investors see the Swiss franc as a {safe haven}.|
+n|venture capital|Risikokapital|3|The young inventors raised {venture capital} to build their first robot.|
+n|initial public offering|Börsengang|3|The {initial public offering} made the founders rich overnight.|Abkürzung: IPO
+n|teller|Schalterangestellter|2|The {teller} counted the notes twice before handing them to me.|GB auch: cashier
+n|safe-deposit box|Schliessfach, Banktresorfach|2|Grandmother kept her jewels in a {safe-deposit box} at the bank.|
+n|fee|Gebühr|1|The bank charges a {fee} of five francs for each paper statement.|
+n|payment method|Zahlungsart|1|Which {payment method} do you prefer, card or invoice?|
+n|cryptocurrency|Kryptowährung|2|Bitcoin is the best-known {cryptocurrency}.|
+n|financial adviser|Finanzberater|2|My {financial adviser} told me to start saving for my old age.|
+n|inheritance|Erbschaft|2|She invested her {inheritance} in shares instead of buying a car.|
+n|bank run|Ansturm auf die Bank|3|The rumours caused a {bank run}, and long queues formed outside the branches.|
+v|to withdraw|abheben, beziehen|2|I need to {withdraw} some money before we go to the market.|
+v|to deposit|einzahlen|2|He {deposited} the day's takings at the bank every evening.|
+v|to transfer|überweisen|1|Can you {transfer} the money to my account today?|
+v|to lend|ausleihen, verleihen|1|The bank refused to {lend} him any more money.|lend = geben, borrow = nehmen
+v|to borrow|ausleihen, aufnehmen (Geld)|1|They {borrowed} half a million francs to build a house.|borrow from sb
+v|to repay|zurückzahlen|2|You must {repay} the loan within five years.|
+v|to overdraw|überziehen (Konto)|3|Be careful not to {overdraw} your account, because it is expensive.|
+v|to open an account|ein Konto eröffnen|1|You need your passport to {open an account} at this bank.|
+v|to take out a loan|einen Kredit aufnehmen|2|She had to {take out a loan} to pay for the new roof.|
+v|to default on|in Verzug geraten mit, nicht zurückzahlen|3|If you {default on} your mortgage, the bank can sell your house.|
+v|to mature|fällig werden|3|The bond will {mature} in ten years, and then you get your money back.|auch: reifen
+v|to issue|ausgeben, herausgeben|2|Only the central bank may {issue} banknotes.|
+v|to yield|abwerfen (Ertrag)|3|The shares {yield} four per cent a year.|
+v|to speculate|spekulieren|2|He lost a fortune when he {speculated} on rising oil prices.|
+v|to hedge against|sich absichern gegen|3|Exporters {hedge against} changes in the exchange rate.|
+v|to rebalance|neu gewichten, umschichten|3|We {rebalance} the portfolio once a year by selling what has grown most.|
+v|to safeguard|schützen, sichern|3|The new rules should {safeguard} the savings of ordinary people.|
+adj|wealthy|vermögend, wohlhabend|1|The {wealthy} widow left her millions to an animal home.|
+adj|creditworthy|kreditwürdig|3|People with a regular income are considered {creditworthy}.|
+adj|solvent|zahlungsfähig|3|The insurer is {solvent} and can pay all its customers.|
+adj|insolvent|zahlungsunfähig|3|The airline became {insolvent} and cancelled all its flights.|
+adj|liquid|flüssig, liquid|3|A house is not a {liquid} asset, because selling it takes months.|
+adj|volatile|schwankungsanfällig, unbeständig|3|Tech shares are {volatile}: up ten per cent today, down twelve tomorrow.|
+adj|risk-averse|risikoscheu|3|{Risk-averse} investors prefer bonds to shares.|
+adj|bullish|optimistisch (Börse)|3|Analysts are {bullish} and expect the shares to rise further.|Gegenteil: bearish
+adj|tax-free|steuerfrei|1|Up to a certain amount, the gift is {tax-free}.|
+adj|cashless|bargeldlos|2|Sweden is almost a {cashless} society; even churches take cards.|
+adj|unsecured|ungesichert|3|An {unsecured} loan is expensive because the bank has no guarantee.|
+phr|to be in the red|in den roten Zahlen sein|2|My account {is in the red} again, and payday is a week away.|
+phr|to be in the black|schwarze Zahlen schreiben|2|After three years of losses, the hotel {is in the black} at last.|
+phr|to make ends meet|über die Runden kommen|2|With two children and one salary, they can hardly {make ends meet}.|
+phr|to put all your eggs in one basket|alles auf eine Karte setzen|2|Buy different shares and do not {put all your eggs in one basket}.|
+phr|to live beyond your means|über seine Verhältnisse leben|3|With three cars and huge debts, they clearly {live beyond their means}.|
+phr|to cost a fortune|ein Vermögen kosten|1|The new kitchen {cost a fortune}, but it looks wonderful.|
+phr|to tighten your belt|den Gürtel enger schnallen|2|Since I lost my job, we have had to {tighten our belts}.|
+phr|to have a stake in|beteiligt sein an|3|The brothers still {have a stake in} the brewery their father founded.|
+phr|to set aside|zurücklegen, beiseitelegen|2|Try to {set aside} a tenth of your salary every month.|

@@ -37,7 +37,8 @@ def spoken(t):
 # Eigennamen: überall dieselbe Aussprache
 NAMES={'excerpt':'ˈɛksɜːpt','terraced':'tˈɛɹəst','savoury':'sˈeɪvəɹi','coursework':'kˈɔːswɜːk','Achebe':'ətʃˈeɪbeɪ','Chinua':'tʃˈɪnuːə','Eyre':'ˈɛː','Gutenberg':'ɡˈuːtənbɜːɡ','Hus':'hˈʊs','Icarus':'ˈɪkəɹəs','Kyoto':'kiˈəʊtəʊ','Maldives':'mˈɔːldiːvz','Pompeii':'pɒmpˈeɪ','Rembrandt':'ɹˈɛmbɹant','Tutankhamun':'tˌuːtənkˈɑːmən','Wilde':'wˈaɪld','Lucerne':'luːsˈɜːn','Fukushima':'fˌuːkuːʃˈiːmə','Lisa':'lˈiːzə'}
 # Gleich geschrieben, anders gesprochen: (Textstelle, falsch, richtig). «=» am Anfang: der ganze Eintrag.
-FIX=[('=to insult','ˈɪnsʌlt','ɪnsˈʌlt'),('=row','ɹˈəʊ','ɹˈaʊ'),('=to have a row','ɹˈəʊ','ɹˈaʊ'),('huge row last','ɹˈəʊ','ɹˈaʊ'),('had a row last','ɹˈəʊ','ɹˈaʊ'),
+FIX=[('=articulate','ɑːtˈɪkjʊlˌeɪt','ɑːtˈɪkjʊlət'),('was articulate','ɑːtˈɪkjʊlˌeɪt','ɑːtˈɪkjʊlət'),('=to overdraw','ˈəʊvədɹˌɔː','ˌəʊvədɹˈɔː'),('not to overdraw','ˈəʊvədɹˌɔː','ˌəʊvədɹˈɔː'),('no longer use','jˈuːs','jˈuːz'),('FINMA is','fˈɪnməɹ','fˈɪnmə'),
+('=to insult','ˈɪnsʌlt','ɪnsˈʌlt'),('=row','ɹˈəʊ','ɹˈaʊ'),('=to have a row','ɹˈəʊ','ɹˈaʊ'),('huge row last','ɹˈəʊ','ɹˈaʊ'),('had a row last','ɹˈəʊ','ɹˈaʊ'),
 ('=content','kˈɒntɛnt','kəntˈɛnt'),('=elaborate','ɪlˈabəɹˌeɪt','ɪlˈabəɹət'),('elaborate metaphors','ɪlˈabəɹˌeɪt','ɪlˈabəɹət'),("devil's advocate",'ˈadvəkˌeɪt','ˈadvəkət'),
 ('to read twenty','ɹˈɛd','ɹˈiːd'),('partner read','ɹˈiːd','ɹˈɛd'),('I read the paragraph','ɹˈiːd','ɹˈɛd'),('I read an','ɹˈiːd','ɹˈɛd'),('page read','ɹˈiːd','ɹˈɛd'),('I read in','ɹˈiːd','ɹˈɛd'),('poet read','ɹˈiːd','ɹˈɛd'),('teacher read','ɹˈiːd','ɹˈɛd'),('I read it','ɹˈiːd','ɹˈɛd'),
 ('grandparents live','lˈaɪv','lˈɪv'),('animals live','lˈaɪv','lˈɪv'),('women live','lˈaɪv','lˈɪv'),('governments use','jˈuːs','jˈuːz'),('Teenagers use','jˈuːs','jˈuːz'),('suspect arson','sˈʌspɛkt','səspˈɛkt')]

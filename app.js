@@ -1,6 +1,6 @@
 'use strict';
-const THEMES = ['Menschen und Beziehungen', 'Gefühle und Charakter', 'Alltag, Wohnen, Gesundheit', 'Schule, Arbeit, Zukunft', 'Gesellschaft und Politik', 'Medien und Technik', 'Umwelt und Reisen', 'Kultur, Geschichte, Identität', 'Literatur: Figuren, Stil, Motive', 'Meinung und Argumentation', 'Phrasal verbs und Wendungen', 'Kollokationen, Wortfamilien, false friends'];
-const LOOK = [['users', '#d6246e'], ['heart', '#d92d3a'], ['soup', '#c2500a'], ['briefcase', '#9a6700'], ['landmark', '#2563c9'], ['smartphone', '#6d3be0'], ['leaf', '#1c8048'], ['globe', '#0b7f88'], ['feather', '#8f2bc9'], ['message-circle', '#1f6fb5'], ['zap', '#b8450f'], ['puzzle', '#4a4fd0']];
+const THEMES = ['Menschen und Beziehungen', 'Gefühle und Charakter', 'Alltag, Wohnen, Gesundheit', 'Schule, Arbeit, Zukunft', 'Gesellschaft und Politik', 'Medien und Technik', 'Umwelt und Reisen', 'Kultur, Geschichte, Identität', 'Literatur: Figuren, Stil, Motive', 'Meinung und Argumentation', 'Phrasal verbs und Wendungen', 'Kollokationen, Wortfamilien, false friends', 'Führung und Strategie', 'Sitzung, Verhandlung, Korrespondenz', 'Banking und Anlagen', 'Finanzzahlen, Risiko, Regulierung'];
+const LOOK = [['users', '#d6246e'], ['heart', '#d92d3a'], ['soup', '#c2500a'], ['briefcase', '#9a6700'], ['landmark', '#2563c9'], ['smartphone', '#6d3be0'], ['leaf', '#1c8048'], ['globe', '#0b7f88'], ['feather', '#8f2bc9'], ['message-circle', '#1f6fb5'], ['zap', '#b8450f'], ['puzzle', '#4a4fd0'], ['target', '#a3275f'], ['handshake', '#0b7285'], ['piggy-bank', '#1c7a4a'], ['chart-line', '#3b4bc8']];
 const tile = (n, c) => `<span class="tile" style="--c:${c}">${icon(n)}</span>`;
 const TABS = [['home', 'Übersicht', 'house'], ['words', 'Wörter', 'book-open'], ['cards', 'Karten', 'layers'], ['gram', 'Grammatik', 'pencil-ruler'], ['samp', 'Stichprobe', 'shuffle'], ['plan', 'Plan', 'calendar-days']];
 const EXAMS = [['2027-08-12', 'Sommer 2027, ab 12. August'], ['2028-02-14', 'Winter 2028, ab 14. Februar']];
@@ -11,26 +11,55 @@ const map = (a, f) => a.map(f).join('');
 const pl = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const today = () => L.dayOf(new Date());
 const fdate = n => L.dateOf(n).toLocaleDateString('de-CH', { day: 'numeric', month: 'long', year: 'numeric' });
-let S = L.fresh(), W = [], BASE = [], G = [], byId = {}, rule = {}, tab = 'home', saveOk = true, lastDay = today();
+let S = L.fresh(), ALL = [], W = [], BASE = [], G = [], byId = {}, rule = {}, tab = 'home', saveOk = true, lastDay = today();
 
 /* ---------- Speichern ---------- */
 // Personen: Liste unter KEY-personen, je Person ein eigener Lernstand. Person 1 nutzt den Schlüssel von früher, so bleibt der bisherige Stand erhalten.
-let P = { cur: 1, list: [] }; const LISTE = KEY + '-personen', keyOf = id => id === 1 ? KEY : `${KEY}-p${id}`, me = () => P.list.find(p => p.id === P.cur);
+let P = { cur: 1, list: [], t: 0 }, inn = false, auth = { m: 'in', n: '' }; const PAUSE = 18e5; const LISTE = KEY + '-personen', keyOf = id => id === 1 ? KEY : `${KEY}-p${id}`, me = () => P.list.find(p => p.id === P.cur);
 const peek = id => { try { const o = JSON.parse(localStorage.getItem(keyOf(id))); return L.valid(o) ? o : null; } catch (e) { return null; } };
-function persons() { try { const o = JSON.parse(localStorage.getItem(LISTE)); if (o && Array.isArray(o.list) && o.list.length && o.list.every(p => Number.isInteger(p.id) && p.id > 0 && typeof p.n === 'string' && p.n)) P = { cur: o.list.some(p => p.id === o.cur) ? o.cur : o.list[0].id, list: o.list }; } catch (e) { /* neu fragen */ } }
+function persons() { try { const o = JSON.parse(localStorage.getItem(LISTE)); if (o && Array.isArray(o.list) && o.list.length && o.list.every(p => Number.isInteger(p.id) && p.id > 0 && typeof p.n === 'string' && p.n)) { P = { cur: o.list.some(p => p.id === o.cur) ? o.cur : o.list[0].id, list: o.list, t: +o.t || 0 }; inn = !!me().pw && Math.abs(Date.now() - P.t) < PAUSE; auth.n = me().n; } } catch (e) { /* neu fragen */ } }
 const saveP = () => { try { localStorage.setItem(LISTE, JSON.stringify(P)); saveOk = true; } catch (e) { saveOk = false; } return saveOk; };
 function load() {
   S = L.fresh(); const k = keyOf(P.cur);
   try { const o = JSON.parse(localStorage.getItem(k)); if (L.valid(o)) S = merge(o); else if (o) localStorage.setItem(k + '-defekt', JSON.stringify(o)); } catch (e) { /* neuer Start */ }
+  usePack();
 }
-function enter(id) { P.cur = id; saveP(); load(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; lastDay = today(); show('home'); }
+// Wortschatz je Person: m = Matura, mb = Matura und Business, b = nur Business (Themen 13 bis 16)
+const PACKS = [['m', 'Matura'], ['mb', 'Matura und Business'], ['b', 'Nur Business']], packOf = o => PACKS.some(p => p[0] === (o && o.set.pack)) ? o.set.pack : 'm';
+function usePack() { const k = S.set.pack = packOf(S); W = ALL.filter(w => w.t && (w.t > 12 ? k !== 'm' : k !== 'b')); if (W.length && !W.some(w => w.t === S.theme)) S.theme = W[0].t; }
+const inPack = w => !!w && (!w.t || (w.t > 12 ? S.set.pack !== 'm' : S.set.pack !== 'b')), themes = () => THEMES.map((n, i) => [i + 1, n]).filter(x => W.some(w => w.t === x[0]));
+Sound.want = f => +f.slice(1) < 13 || P.list.some(p => packOf(p.id === P.cur ? S : peek(p.id)) !== 'm');   // Business-Aufnahmen nur laden, wenn sie jemand braucht
+// Passwort: nur als Prüfwert (PBKDF2 mit Zufallswert) auf dem Gerät. Es ordnet Lernstände zu, ein Tresor ist es nicht.
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+async function digest(pw, salt) { const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(pw.normalize('NFC')), 'PBKDF2', false, ['deriveBits']); return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: e.encode(salt), iterations: 120000 }, k, 256)); }
+async function lock(p, pw) { const s = hex(crypto.getRandomValues(new Uint8Array(16))); p.pw = { s, h: await digest(pw, s) }; }
+const badPw = (a, b) => a.length < 4 ? 'Das Passwort braucht mindestens 4 Zeichen.' : a !== b ? 'Die beiden Passwörter sind nicht gleich.' : '';
+const byName = n => P.list.find(p => p.n.toLowerCase() === n.replace(/\s+/g, ' ').trim().toLowerCase());
+function logout() { if (inn) save(); inn = false; P.t = 0; saveP(); auth = { m: 'in', n: me().n }; Sound.stop(); show('who'); }
+async function submitAuth() {
+  const n = $('#pn').value, a = $('#pw').value, b = $('#pw2') ? $('#pw2').value : a, say = t => { if ($('#pmsg')) $('#pmsg').textContent = t; };
+  if (!n.trim()) { say('Bitte den Namen eingeben.'); return $('#pn').focus(); }
+  let p = byName(n); const m = P.list.length ? auth.m : 'new';
+  if (m === 'in') {
+    if (!p) return say(`«${n.trim()}» gibt es auf diesem Gerät nicht.`);
+    if (!p.pw) { auth = { m: 'set', n: p.n }; return show('who'); }
+    if (await digest(a, p.pw.s) !== p.pw.h) { say('Das Passwort stimmt nicht.'); $('#pw').value = ''; return $('#pw').focus(); }
+  } else {
+    if (m === 'new' && p) return say(`«${p.n}» gibt es schon.`); if (m !== 'new' && !p) return say(`«${n.trim()}» gibt es auf diesem Gerät nicht.`);
+    const e = badPw(a, b); if (e) return say(e);
+    if (m === 'new') { const x = addPerson(n); if (x) return say(x); p = byName(n); }
+    await lock(p, a);
+  }
+  enter(p.id);
+}
+function enter(id) { inn = true; P.cur = id; P.t = Date.now(); auth = { m: 'in', n: me().n }; saveP(); Sound.store(sndUI); load(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; lastDay = today(); show('home'); }
 function addPerson(name) {               // liefert eine Fehlermeldung oder nichts
   const n = name.replace(/\s+/g, ' ').trim(); if (!n) return 'Bitte einen Namen eingeben.'; if (P.list.some(p => p.n.toLowerCase() === n.toLowerCase())) return `«${n}» gibt es schon.`;
   let id = 1; if (P.list.length) while (P.list.some(p => p.id === id) || localStorage.getItem(keyOf(id))) id++;
   P.list.push({ id, n }); if (P.list.length === 1) P.cur = id; if (!saveP()) { P.list.pop(); return 'Der Name konnte nicht gespeichert werden.'; }
 }
 const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late }, k: { ...o.k }, kd: { ...o.kd }, kp: { ...o.kp } }; };
-function save() { try { localStorage.setItem(keyOf(P.cur), JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
+function save() { try { if (inn && Date.now() - P.t > 6e4) { P.t = Date.now(); localStorage.setItem(LISTE, JSON.stringify(P)); } localStorage.setItem(keyOf(P.cur), JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
 
 /* ---------- Ton: fertige Aufnahmen, siehe audio.js ---------- */
 const W_ = w => 'w:' + w.id, S_ = w => 's:' + w.id;
@@ -45,35 +74,41 @@ function toast(t) { let d = $('#toast'); if (!d) { d = document.createElement('d
 
 /* ---------- Bestand ---------- */
 const seenW = () => W.filter(w => S.w[w.id]), seenG = () => G.filter(g => S.g[g.id]);
-const newWords = t => { const l = new Set(S.late.w), r = W.filter(w => !S.w[w.id]), k = w => (l.has(w.lv) ? 100 : 0) + (w.t - (t || S.theme) + 12) % 12; return r.map((w, i) => [k(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]); };
+const newWords = t => { const l = new Set(S.late.w), n = THEMES.length, r = W.filter(w => !S.w[w.id]), k = w => (l.has(w.lv) && w.t < 13 ? 100 : 0) + (w.t - (t || S.theme) + n) % n; return r.map((w, i) => [k(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]); };
 const newRules = () => { const l = new Set(S.late.g); return G.filter(g => !S.g[g.id]).sort((a, b) => (l.has(a.level) - l.has(b.level)) || a.level - b.level || a.id - b.id); };
-const baseLeft = () => S.base ? BASE.filter(w => !S.w[w.id]) : [];
+const baseLeft = () => S.base && S.set.pack !== 'b' ? BASE.filter(w => !S.w[w.id]) : [];
 const ex = (w, blank) => blank ? esc(w.ex).replace(/\{(.+?)\}/, '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>') : esc(w.ex).replace(/\{(.+?)\}/, '<em>$1</em>');
 const plain = w => w.ex.replace(/[{}]/g, '');
 function todo() {
   const t = today(), d = S.days[t] || { w: 0, r: 0 };
-  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => byId[i]), dg: L.due(S, 'g', t).filter(i => rule[i]) };
+  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => inPack(byId[i])), dg: L.due(S, 'g', t).filter(i => rule[i]) };
 }
 
 /* ---------- Ansichten ---------- */
 const ring = (n, t, z, l) => `<div class="ring"><svg viewBox="0 0 200 200" role="img" aria-label="${n} von ${t} ${l} abgefragt, ${z} sitzen"><g fill="none" stroke-width="16" transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="86" stroke="var(--line)"/>${n ? `<circle cx="100" cy="100" r="86" pathLength="100" stroke="var(--acc)" stroke-dasharray="${n / t * 100} 100"/>` : ''}</g><text x="100" y="107" text-anchor="middle" style="font:800 50px Figtree,sans-serif" fill="var(--ink)">${n}</text><text x="100" y="132" text-anchor="middle" font-size="17" fill="var(--soft)">von ${t}</text></svg><div><strong>${l} abgefragt</strong><small>${z} sitzen</small></div></div>`;
 const bar = (a, s, n) => `<span class="bar"><i style="width:${a / n * 100}%"></i><i style="width:${s / n * 100}%"></i></span>`;
-const themeBtns = () => map(THEMES, (n, i) => { const a = W.filter(w => w.t === i + 1), s = a.filter(w => S.w[w.id]).length; return `<button data-theme-open="${i + 1}">${tile(...LOOK[i])}<span>${n} <small>${s} von ${a.length}</small></span>${bar(s, a.filter(w => L.safe(S.w[w.id])).length, a.length || 1)}</button>`; });
+const themeBtns = () => map(themes(), ([t, n]) => { const i = t - 1, a = W.filter(w => w.t === t), s = a.filter(w => S.w[w.id]).length; return `<button data-theme-open="${i + 1}">${tile(...LOOK[i])}<span>${n} <small>${s} von ${a.length}</small></span>${bar(s, a.filter(w => L.safe(S.w[w.id])).length, a.length || 1)}</button>`; });
 const face = p => `<span class="face" style="--c:${LOOK[(p.id * 5 + 1) % 12][1]}" aria-hidden="true">${esc([...p.n][0].toUpperCase())}</span>`;
 const V = {
   who() {
-    const o = P.list.length ? null : peek(1), n = o ? Object.keys(o.w).length : 0;
-    const form = (l, b) => `<form id="addp" class="box"><label for="pn">${l}</label><div class="row" style="margin-top:8px"><input type="text" id="pn" maxlength="20" placeholder="Vorname" autocomplete="off" autocorrect="off" spellcheck="false"><button class="go">${b}</button></div><p id="pmsg" class="err" role="alert" style="margin:10px 0 0"></p></form>`;
-    if (!P.list.length) return n ? `<h1>Wem gehört der bisherige Lernstand?</h1><p>Neu können mehrere Personen mit der App lernen. Auf diesem Gerät sind schon ${pl(n, 'Wort', 'Wörter')} abgefragt. Sie bleiben bei der Person, die du jetzt einträgst. Weitere Personen kommen danach.</p>${form('Vorname dieser Person', 'Weiter')}` : `<h1>Wer lernt mit dieser App?</h1><p>Jede Person hat ihren eigenen Lernstand. Weitere Personen kommen danach.</p>${form('Vorname der ersten Person', 'Weiter')}`;
-    return `<h1>Wer lernt?</h1><div class="who">${map(P.list, p => { const s = peek(p.id), k = s ? Object.keys(s.w).filter(i => byId[i] && byId[i].t).length : 0; return `<button data-person="${p.id}">${face(p)}<b>${esc(p.n)}</b><small>${pl(k, 'Wort', 'Wörter')} abgefragt</small><small>${s && L.learned(s.days[today()]) ? 'heute schon gelernt' : 'heute noch nicht gelernt'}</small></button>`; })}</div><h2>Weitere Person</h2>${form('Vorname', 'Hinzufügen')}`;
+    const m = P.list.length ? auth.m : 'new', o = P.list.length ? null : peek(1), n = o ? Object.keys(o.w).length : 0, two = m !== 'in';
+    const txt = { in: ['Anmelden', ''], new: n ? ['Wem gehört der bisherige Lernstand?', `Auf diesem Gerät sind schon ${pl(n, 'Wort', 'Wörter')} abgefragt. Sie bleiben bei der Person, die du jetzt einträgst. Weitere Personen kommen danach.`] : [P.list.length ? 'Neue Person' : 'Wer lernt mit dieser App?', 'Jede Person hat ihren eigenen Lernstand.'], set: ['Passwort festlegen', `${esc(auth.n)} hat noch kein Passwort. Der Lernstand bleibt erhalten.`], forgot: ['Neues Passwort setzen', 'Der Lernstand bleibt erhalten.'] }[m];
+    const pw = (id, l, ac) => `<label for="${id}">${l}</label><input type="password" id="${id}" autocomplete="${ac}" autocapitalize="off" autocorrect="off">`;
+    return `<div class="login"><h1>${txt[0]}</h1>${txt[1] ? `<p>${txt[1]}</p>` : ''}
+    ${m === 'in' ? `<div class="who">${map(P.list, p => `<button data-person="${p.id}" aria-pressed="${p.n === auth.n}">${face(p)}<b>${esc(p.n)}</b></button>`)}</div>` : ''}
+    <form id="addp" class="box"><label for="pn">Name</label><input type="text" id="pn" maxlength="20" autocomplete="username" autocorrect="off" spellcheck="false" value="${m === 'new' ? '' : esc(auth.n)}" ${m === 'set' ? 'readonly' : ''}>
+    ${pw('pw', two ? 'Neues Passwort' : 'Passwort', two ? 'new-password' : 'current-password')}${two ? pw('pw2', 'Passwort wiederholen', 'new-password') : ''}
+    <p id="pmsg" class="err" role="alert"></p><button class="go">${m === 'in' ? 'Anmelden' : m === 'new' ? 'Weiter' : 'Speichern und anmelden'}</button>
+    ${two ? '<p class="sm">Bitte kein Passwort, das du auch anderswo brauchst. Es ordnet nur die Lernstände auf diesem Gerät zu.</p>' : ''}</form>
+    <div class="row">${m === 'in' ? '<button class="link" data-auth="new">Neue Person</button><button class="link" data-auth="forgot">Passwort vergessen?</button>' : P.list.length ? '<button class="link" data-auth="in">Zurück zur Anmeldung</button>' : ''}</div></div>`;
   },
   home() {
     const t = todo(), n = t.w + t.r, rv = t.dw.length + t.dg.length, d = today(), wd = (L.dateOf(d).getDay() + 6) % 7, sw = seenW(), sg = seenG(), st = L.streak(S, d), bl = baseLeft().length;
     const ios = /iPad|iPhone|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1, inst = !(navigator.standalone || matchMedia('(display-mode: standalone)').matches);
     return `${saveOk ? '' : '<p class="err">Der Lernstand konnte nicht gespeichert werden. Bitte im Plan eine Sicherung erstellen.</p>'}
     ${ios && inst ? '<div class="note"><h3>Zuerst installieren</h3><p>In Safari auf «Teilen» tippen, dann «Zum Home-Bildschirm». Danach immer über das neue Symbol starten, denn der Lernstand im Browser wird nicht in die installierte App übernommen.</p></div>' : ''}
-    ${S.placed ? '' : `<div class="note"><h3>Einstufungstest</h3><p>48 kurze Fragen, etwa 5 Minuten. Danach weiss die App, womit sie beginnen soll.</p><button class="go" data-a="place">Test starten</button></div>`}
-    <button class="pill me" data-tab="who">${face(me())}${esc(me().n)}, Person wechseln</button>
+    ${S.placed || S.set.pack === 'b' ? '' : `<div class="note"><h3>Einstufungstest</h3><p>48 kurze Fragen, etwa 5 Minuten. Danach weiss die App, womit sie beginnen soll.</p><button class="go" data-a="place">Test starten</button></div>`}
+    <button class="pill me" data-a="out">${face(me())}${esc(me().n)}, abmelden</button>
     <section class="hero"><div><h1>Hallo ${esc(me().n)}</h1><p>${n || rv ? 'Heute: ' + [t.w && pl(t.w, 'neues Wort', 'neue Wörter'), t.r && pl(t.r, 'neue Regel', 'neue Regeln'), rv && pl(rv, 'Wiederholung', 'Wiederholungen'), t.w && bl && 'dazu Basiswörter'].filter(Boolean).join(', ') : 'Tagesziel erreicht. Sehr gut!'}</p>
     <button class="go" data-a="${n || rv ? 'learn' : 'more'}">${n || rv ? 'Lernen' : '5 Wörter mehr'}</button></div>
     <div><div class="serie">${st ? `${icon('flame')} Serie: ${pl(st, 'Lerntag', 'Lerntage')}` : 'Diese Woche'}</div>
@@ -96,7 +131,7 @@ const V = {
     <div class="piles">${map([['x', 'Falsch', n('x')], ['o', 'Noch offen', n('o')], ['r', 'Richtig', n('r')]], ([k, t, m]) => `<button class="pile ${k}" data-pile="${k}" ${m ? '' : 'disabled'} aria-label="Stapel ${t}: ${pl(m, 'Karte', 'Karten')}"><b>${m}</b><span>${t}</span></button>`)}</div>
     <div class="box"><fieldset><legend>Welche Karten?</legend><div class="row">${pill('m', [['seq', 'Der Reihe nach'], ['rnd', 'Zufällig'], ['bad', 'Nur Stapel «Falsch»']])}</div></fieldset>
     <fieldset><legend>Wann gelernt?</legend><div class="row">${pill('z', ZEIT.map(([v, t]) => [v, v === 'all' ? t : `${t} (${cardPool(c.th, v).length})`]))}</div></fieldset>
-    <fieldset><legend>Thema</legend><select id="cth" aria-label="Thema">${map([['-1', 'Alle Themen'], ...THEMES.map((t, i) => [i + 1, t]), ['0', 'Basiswörter']], ([v, t]) => { const m = cardPool(+v).length; return m || +v === c.th ? `<option value="${v}" ${+v === c.th ? 'selected' : ''}>${t} (${m})</option>` : ''; })}</select></fieldset>
+    <fieldset><legend>Thema</legend><select id="cth" aria-label="Thema">${map([['-1', 'Alle Themen'], ...themes(), ['0', 'Basiswörter']], ([v, t]) => { const m = cardPool(+v).length; return m || +v === c.th ? `<option value="${v}" ${+v === c.th ? 'selected' : ''}>${t} (${m})</option>` : ''; })}</select></fieldset>
     <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50], [0, 'Alle']])}</div></fieldset>
     <div class="row"><button class="go" data-a="cards" ${dk.length ? '' : 'disabled'}>Karten starten</button><span class="sm">${!a.length ? 'Für diese Auswahl gibt es keine Karten.' : c.m === 'bad' ? (dk.length ? `${pl(dk.length, 'Karte', 'Karten')} auf dem Stapel «Falsch»` : 'Auf dem Stapel «Falsch» liegt nichts.') : c.m === 'rnd' ? `${pl(a.length, 'Karte', 'Karten')} zur Auswahl` : left && left < a.length ? `Weiter im Durchgang: noch ${left} von ${pl(a.length, 'Karte', 'Karten')}` : `Neuer Durchgang mit ${pl(a.length, 'Karte', 'Karten')}`}</span></div></div>`;
   },
@@ -110,7 +145,7 @@ const V = {
     return `<h1>Stichprobe</h1><p>Zufällige Fragen aus allem, was schon abgefragt wurde. Fehler kommen am nächsten Tag wieder.</p><div class="box">
     <fieldset><legend>Was?</legend><div class="row">${pill('what', [['both', 'Beides'], ['w', 'Wörter'], ['g', 'Grammatik']])}</div></fieldset>
     <fieldset><legend>Woraus?</legend><div class="row">${pill('from', [['all', 'Alles Abgefragte'], ['weak', 'Schwachstellen'], ['old', 'Lange nicht gesehen']])}</div></fieldset>
-    ${o.what === 'g' ? '' : `<fieldset><legend>Thema</legend><select id="sth" aria-label="Thema">${map(['Alle Themen', ...THEMES], (t, i) => `<option value="${i}" ${o.th === i ? 'selected' : ''}>${t}</option>`)}</select></fieldset>`}
+    ${o.what === 'g' ? '' : `<fieldset><legend>Thema</legend><select id="sth" aria-label="Thema">${map([[0, 'Alle Themen'], ...themes()], ([i, t]) => `<option value="${i}" ${o.th === i ? 'selected' : ''}>${t}</option>`)}</select></fieldset>`}
     <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50]])}</div></fieldset>
     <div class="row"><button class="go" data-a="sample" ${pool.length ? '' : 'disabled'}>Stichprobe starten</button><span class="sm">${pool.length ? `${pl(pool.length, 'Eintrag', 'Einträge')} zur Auswahl` : 'Dafür ist noch nichts abgefragt worden.'}</span></div></div>
     ${S.samples.length ? `<h2>Letzte Stichproben</h2><ul class="list">${map(S.samples.slice(-8).reverse(), s => `<li class="row sp" style="padding:10px 0"><span>${fdate(s[0])}</span><strong>${s[1]} von ${s[2]} richtig</strong></li>`)}</ul>` : ''}`;
@@ -120,11 +155,12 @@ const V = {
     return `<h1>Tagesplan von ${esc(me().n)}</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
     <div><label for="ex">Prüfungstermin</label><select id="ex" style="margin:8px 0 12px">${map(EXAMS, e => `<option value="${e[0]}" ${e[0] === s.exam ? 'selected' : ''}>${e[1]}</option>`)}<option value="own" ${own ? 'selected' : ''}>Anderes Datum</option></select>
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
+    <h2>Wortschatz</h2><p>Business und Banking umfasst ${ALL.filter(w => w.t > 12).length} zusätzliche Wörter in vier Themen. Die Wahl gilt nur für ${esc(me().n)}.</p><div class="row">${map(PACKS, ([v, t]) => `<button class="pill" data-pack="${v}" aria-pressed="${s.pack === v}">${t}</button>`)}</div>
     <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button> <button class="pill" data-a="tone">Ton testen</button><p id="tone" class="sm" role="status" style="margin-top:10px"></p><p id="snd" class="sm"></p>
     <h2>Sicherung</h2><p>Der Lernstand von ${esc(me().n)} liegt nur auf diesem Gerät. Jede Person sichert ihren eigenen. Eine Sicherung pro Monat genügt.</p>
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand von ${esc(me().n)} löschen</button></div>
-    <h2>Person</h2><form id="renp" class="row"><input type="text" id="rn" maxlength="20" aria-label="Vorname" value="${esc(me().n)}" autocomplete="off" autocorrect="off" spellcheck="false"><button class="pill">Name ändern</button></form><p id="rmsg" class="sm" role="status" style="margin:10px 0"></p><div class="row"><button class="pill" data-tab="who">Person wechseln</button>${P.list.length > 1 ? `<button class="pill" data-a="delp">${esc(me().n)} entfernen</button>` : ''}</div>`;
+    <h2>Anmeldung</h2><p>Angemeldet ist ${esc(me().n)}.</p><form id="renp" class="row"><input type="text" id="rn" maxlength="20" aria-label="Vorname" value="${esc(me().n)}" autocomplete="off" autocorrect="off" spellcheck="false"><button class="pill">Name ändern</button></form><form id="pwp" class="row" style="margin-top:12px"><input type="password" id="np" aria-label="Neues Passwort" placeholder="Neues Passwort" autocomplete="new-password"><input type="password" id="np2" aria-label="Neues Passwort wiederholen" placeholder="Wiederholen" autocomplete="new-password"><button class="pill">Passwort ändern</button></form><p id="rmsg" class="sm" role="status" style="margin:10px 0"></p><div class="row"><button class="pill" data-a="out">Abmelden</button>${P.list.length > 1 ? `<button class="pill" data-a="delp">${esc(me().n)} entfernen</button>` : ''}</div>`;
   },
   o0: { what: 'both', from: 'all', n: 10, th: 0 }, c0: { m: 'seq', n: 20, th: -1, z: 'all' }
 };
@@ -163,8 +199,8 @@ function cards(list) {
 const PILE = { x: 'Falsch', o: 'Noch offen', r: 'Richtig' };
 function openPile(p) { const a = cardPool(-1, 'all').filter(w => pile(w) === p); $('#main').innerHTML = `<button class="link" data-tab="cards">Zurück</button><h1>Stapel «${PILE[p]}»</h1><p>${pl(a.length, 'Karte', 'Karten')}</p><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0; }
 const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(W_(w)) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
-const nav = () => { $('#nav').hidden = tab === 'who'; if (tab !== 'who') $('#nav').innerHTML = `<button class="mine" data-tab="who" aria-label="${esc(me().n)}, Person wechseln">${face(me())}<em>${esc(me().n)}</em></button>` + map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
-function show(t = tab, keep) { if (t === 'who' && P.list.length && tab !== 'who') save(); tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); sndUI(); }
+const nav = () => { $('#nav').hidden = tab === 'who'; if (tab !== 'who') $('#nav').innerHTML = `<button class="mine" data-a="out" aria-label="${esc(me().n)} abmelden">${face(me())}<em>${esc(me().n)}</em><small>Abmelden</small></button>` + map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
+function show(t = tab, keep) { if (!inn) t = 'who'; else if (t === 'who') t = 'home'; tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); sndUI(); }
 function openTheme(t) {
   const a = W.filter(w => w.t === t), n = a.filter(w => !S.w[w.id]).length;
   $('#main').innerHTML = `<button class="link" data-tab="${tab}">Zurück</button><h1 class="row">${tile(...LOOK[t - 1])}${THEMES[t - 1]}</h1><div class="row" style="margin-bottom:18px">${n ? `<button class="go" data-learn-theme="${t}">Neue Wörter aus diesem Thema lernen</button>` : '<strong>Alle Wörter abgefragt.</strong>'}</div><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0;
@@ -202,12 +238,12 @@ function game(g) {
 }
 const distinct = (a, n) => a.reduce((o, w) => o.length < n && !o.some(x => L.clash(x, w)) ? [...o, w] : o, []);
 function placement() {
-  const pick = (a, n) => L.shuffle(a).slice(0, n), q = [...pick(BASE, 12).map(w => [w, 'b']), ...[1, 2, 3].flatMap(l => pick(W.filter(w => w.lv === l), 9).map(w => [w, 'w' + l]))];
+  const pick = (a, n) => L.shuffle(a).slice(0, n), q = [...pick(BASE, 12).map(w => [w, 'b']), ...[1, 2, 3].flatMap(l => pick(ALL.filter(w => w.t && w.t < 13 && w.lv === l), 9).map(w => [w, 'w' + l]))];
   const st = q.map(([w, b]) => ({ k: 'mean', w, place: b })), gs = pick(G.filter(g => g.level === 1), 9).map(g => ({ k: 'gq', g, qi: g.q.findIndex(x => x.t === 'gap'), place: 'g1' }));
   start([...st, ...gs], { title: 'Einstufung', place: { b: [0, 0], w1: [0, 0], w2: [0, 0], w3: [0, 0], g1: [0, 0] } });
 }
 function start(steps, opt) { X = { steps, i: 0, res: [], retry: new Set(), ...opt }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); step(); }
-function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
+function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span><span class="nm">${face(me())}<b>${esc(me().n)}</b></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
 function quit() { if (X && X.pend) X.pend(); clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); }
 const foot = (label, fn, left = '') => { $('#foot').innerHTML = `${left ? `<span class="l">${left}</span>` : ''}<button class="go" id="nx">${label}</button>`; $('#nx').onclick = fn; };
 const next = () => { X.i++; step(); };
@@ -359,20 +395,29 @@ const ACT = {
     try { if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file] }); else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9e3); } $('#msg').textContent = 'Sicherung erstellt.'; } catch (e) { $('#msg').textContent = e.name === 'AbortError' ? 'Abgebrochen.' : 'Die Sicherung konnte nicht erstellt werden.'; }
   },
   import() { $('#file').click(); },
-  reset(b) { confirmBtn(b, 'Wirklich alles löschen?', () => { S = L.fresh(); save(); show('home'); }); },
-  delp(b) { confirmBtn(b, 'Mit Lernstand löschen?', () => { const id = P.cur; P.list = P.list.filter(p => p.id !== id); P.cur = P.list[0].id; if (!saveP()) return; localStorage.removeItem(keyOf(id)); load(); tab = 'who'; show('who'); }); }
+  reset(b) { confirmBtn(b, 'Wirklich alles löschen?', () => { S = L.fresh(); usePack(); save(); show('home'); }); },
+  out: logout,
+  delp(b) { confirmBtn(b, 'Mit Lernstand löschen?', () => { const id = P.cur; P.list = P.list.filter(p => p.id !== id); P.cur = P.list[0].id; if (!saveP()) return; localStorage.removeItem(keyOf(id)); inn = false; load(); auth = { m: 'in', n: '' }; show('who'); }); }
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (d.a) ACT[d.a](b); else if (d.person) enter(+d.person); else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
+  if (d.a) ACT[d.a](b); else if (d.person && !P.list.find(p => p.id === +d.person).pw) { auth = { m: 'set', n: P.list.find(p => p.id === +d.person).n }; show('who'); $('#pw').focus(); }
+  else if (d.person) { auth.n = P.list.find(p => p.id === +d.person).n; $('#pn').value = auth.n; $$('[data-person]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#pw').focus(); }
+  else if (d.auth) { auth = { m: d.auth, n: d.auth === 'new' ? '' : $('#pn').value }; show('who'); }
+  else if (d.pack) { S.set.pack = d.pack; if (d.pack !== 'm' && S.theme < 13) S.theme = 13; usePack(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; save(); show('plan', true); Sound.store(sndUI); } else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
   else if (d.practise) start(ruleSteps(rule[d.practise], 6, true), { title: 'Üben' });
   else if (d.pile) openPile(d.pile);
   else if (d.c) { V.c[d.c] = d.c === 'n' ? +d.v : d.v; show(tab, true); }
   else if (d.o) { V.o[d.o] = d.o === 'n' ? +d.v : d.v; show(tab, true); }
 });
-document.addEventListener('submit', e => {
-  if (e.target.id === 'addp') { e.preventDefault(); const m = addPerson($('#pn').value); if (m) { $('#pmsg').textContent = m; $('#pn').focus(); } else { if (P.list.length === 1) load(); show('who'); } }
-  if (e.target.id === 'renp') { e.preventDefault(); const n = $('#rn').value.replace(/\s+/g, ' ').trim(), dup = P.list.some(p => p.id !== P.cur && p.n.toLowerCase() === n.toLowerCase()); if (!n || dup) { $('#rmsg').textContent = n ? `«${n}» gibt es schon.` : 'Bitte einen Namen eingeben.'; return; } me().n = n; saveP(); show('plan', true); $('#rmsg').textContent = 'Name geändert.'; }
+let busy = false;
+document.addEventListener('submit', async e => {
+  const id = e.target.id; if (!['addp', 'renp', 'pwp'].includes(id)) return; e.preventDefault(); if (busy) return; busy = true;
+  try {
+    if (id === 'addp') await submitAuth();
+    if (id === 'renp') { const n = $('#rn').value.replace(/\s+/g, ' ').trim(), o = byName(n); if (!n || (o && o !== me())) $('#rmsg').textContent = n ? `«${n}» gibt es schon.` : 'Bitte einen Namen eingeben.'; else { me().n = n; saveP(); show('plan', true); $('#rmsg').textContent = 'Name geändert.'; } }
+    if (id === 'pwp') { const m = badPw($('#np').value, $('#np2').value); if (!m) { await lock(me(), $('#np').value); saveP(); e.target.reset(); } $('#rmsg').textContent = m || 'Passwort geändert.'; }
+  } catch (x) { console.error(x); toast('Das hat nicht geklappt. Bitte nochmals versuchen.'); } finally { busy = false; }
 });
 document.addEventListener('input', e => {
   const t = e.target;
@@ -385,19 +430,19 @@ document.addEventListener('change', async e => {
   if (t.id === 'cth') { V.c.th = +t.value; show(tab, true); }
   if (t.id === 'ex') { if (t.value === 'own') { $('#exd').hidden = false; $('#exd').focus(); return; } S.set.exam = t.value; $('#exd').hidden = true; $('#exd').value = t.value; save(); $('#fc').innerHTML = forecast(); }
   if (t.id === 'exd' && t.value) { S.set.exam = t.value; save(); $('#fc').innerHTML = forecast(); }
-  if (t.id === 'file' && t.files[0]) { try { const o = JSON.parse(await t.files[0].text()); if (!L.valid(o)) throw 0; const n = Object.keys(o.w).length, von = typeof o.person === 'string' ? o.person : '', take = () => { const { person, ...rest } = o; S = merge(rest); save(); show('plan', true); $('#msg').textContent = `Sicherung eingelesen: ${pl(n, 'Wort', 'Wörter')}.`; };
+  if (t.id === 'file' && t.files[0]) { try { const o = JSON.parse(await t.files[0].text()); if (!L.valid(o)) throw 0; const n = Object.keys(o.w).length, von = typeof o.person === 'string' ? o.person : '', take = () => { const { person, ...rest } = o; S = merge(rest); usePack(); save(); show('plan', true); $('#msg').textContent = `Sicherung eingelesen: ${pl(n, 'Wort', 'Wörter')}.`; };
     if (von && von.toLowerCase() !== me().n.toLowerCase()) { $('#msg').innerHTML = `<span class="err">Diese Sicherung gehört ${esc(von)}. Sie würde den Lernstand von ${esc(me().n)} ersetzen.</span> <button class="pill" id="takeit">Trotzdem einlesen</button>`; $('#takeit').onclick = take; } else take(); } catch (x) { $('#msg').textContent = 'Diese Datei ist keine gültige Sicherung. Der Lernstand wurde nicht verändert.'; } t.value = ''; }
 });
 if (window.visualViewport) visualViewport.addEventListener('resize', () => { $('#sess').style.bottom = Math.max(0, innerHeight - visualViewport.height) + 'px'; });   // Bildschirmtastatur
-let away = Date.now();   // nach einer halben Stunde Pause wieder fragen, wer lernt
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { away = Date.now(); if (P.list.length) save(); Sound.stop(); } else if (!X && P.list.length && (lastDay !== today() || Date.now() - away > 18e5)) { lastDay = today(); show(P.list.length > 1 ? 'who' : tab); } });
+let away = Date.now();   // nach einer halben Stunde Pause wieder anmelden
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { away = Date.now(); if (inn) { P.t = away; saveP(); save(); } Sound.stop(); } else if (!X && inn) { if (Date.now() - away > PAUSE) logout(); else if (lastDay !== today()) { lastDay = today(); show(tab); } } });
 
 (async () => {
   try {
     const [w, g, snd] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
-    const o = w.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })); W = o.filter(x => x.t); BASE = o.filter(x => !x.t); G = g;
+    const o = w.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })); ALL = o; BASE = o.filter(x => !x.t); G = g;
     for (const x of o) byId[x.id] = x; for (const x of g) rule[x.id] = x;
-    Sound.index = snd; persons(); if (P.list.length) load(); show(P.list.length === 1 ? 'home' : 'who');
+    Sound.index = snd; persons(); if (P.list.length) load(); show('home');
   } catch (e) { $('#main').innerHTML = '<p class="load">Die Lerninhalte konnten nicht geladen werden. Bitte beim ersten Start mit dem Internet verbinden und neu öffnen.</p>'; console.error(e); return; }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});

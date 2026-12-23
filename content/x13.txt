@@ -1,0 +1,103 @@
+n|strategy|Strategie|1|The board approved a new {strategy} for the next five years.|
+n|objective|Ziel, Zielsetzung|2|Our main {objective} this year is to win younger customers.|
+n|milestone|Meilenstein|2|Reaching one million users was an important {milestone} for the young firm.|
+n|stakeholder|Anspruchsgruppe, Interessenvertreter|3|A good leader listens to every {stakeholder}, from staff to local residents.|nicht verwechseln mit shareholder = Aktionär
+n|line manager|direkter Vorgesetzter, Linienvorgesetzter|2|Please discuss your holiday dates with your {line manager} first.|
+n|senior management|Geschäftsleitung, oberes Kader|2|The proposal must be signed off by {senior management} before Friday.|
+n|executive board|Geschäftsleitung, Konzernleitung|2|She was the first woman to join the {executive board} of the bank.|board of directors = Verwaltungsrat
+n|chairman|Verwaltungsratspräsident, Vorsitzender|2|The {chairman} opened the annual general meeting with a short speech.|neutral: chair oder chairperson
+n|subsidiary|Tochtergesellschaft|3|The group runs its Asian business through a {subsidiary} in Singapore.|
+n|parent company|Muttergesellschaft|2|The {parent company} in Zurich owns all the shares in the Austrian firm.|
+n|joint venture|Gemeinschaftsunternehmen|3|The two carmakers set up a {joint venture} to build batteries together.|
+n|takeover|Übernahme|2|Hundreds of jobs were lost after the {takeover} by a foreign rival.|
+n|acquisition|Übernahme, Erwerb|3|The {acquisition} of the software firm cost the group ninety million francs.|
+n|market share|Marktanteil|2|Our {market share} has grown from ten to fifteen per cent.|
+n|competitive advantage|Wettbewerbsvorteil|3|Fast delivery gives the online shop a clear {competitive advantage}.|
+n|business model|Geschäftsmodell|2|Streaming destroyed the {business model} of the old video shops.|
+n|core business|Kerngeschäft|2|The company sold its hotels to focus on its {core business}, railways.|
+n|value proposition|Nutzenversprechen, Wertversprechen|3|Our {value proposition} is simple: personal advice at a fair price.|
+n|roadmap|Fahrplan, Umsetzungsplan|2|The project leader presented a {roadmap} with all the steps until launch.|
+n|roll-out|Einführung, flächendeckende Einführung|3|The {roll-out} of the new app will start in Bern and Basel.|
+n|change management|Veränderungsmanagement|2|Without good {change management}, staff will resist the new structure.|
+n|restructuring|Umstrukturierung, Restrukturierung|2|Two departments were merged during the {restructuring} last spring.|
+n|headcount|Personalbestand|3|The firm has frozen its {headcount}, so nobody new will be hired.|
+n|succession planning|Nachfolgeplanung|3|The founder is seventy, so {succession planning} has become urgent.|
+n|talent pool|Talentpool, Bewerberkreis|2|Working with universities gives us access to a larger {talent pool}.|
+n|performance review|Mitarbeitergespräch, Leistungsbeurteilung|2|In her annual {performance review}, she asked for more responsibility.|
+n|job description|Stellenbeschreibung, Pflichtenheft|1|Making coffee for the boss is not in my {job description}.|
+n|accountability|Rechenschaftspflicht, Verantwortlichkeit|3|Clear {accountability} means that everyone knows who answers for the result.|accountability = für das Ergebnis geradestehen
+n|empowerment|Befähigung, Stärkung der Eigenverantwortung|3|Real {empowerment} means letting teams make their own decisions.|
+n|mindset|Denkweise, Haltung|2|Digital change requires a new {mindset}, not just new computers.|
+n|vision|Vision, Zukunftsbild|1|The founder had a clear {vision} of a world without cash.|
+n|mission statement|Leitbild|2|Our {mission statement} hangs in the lobby, but nobody remembers a word of it.|
+n|corporate culture|Unternehmenskultur|2|An open {corporate culture} encourages people to admit mistakes.|
+n|silo thinking|Silodenken, Gärtlidenken|3|Because of {silo thinking}, sales and marketing never shared their data.|
+n|bottleneck|Engpass|3|The legal department is the {bottleneck}; every contract waits there for weeks.|
+n|streamlining|Straffung, Verschlankung|3|The {streamlining} of our processes cut waiting times by half.|
+n|cost-cutting|Kostensenkung, Sparmassnahmen|2|After months of {cost-cutting}, even the plants in the office disappeared.|
+n|economies of scale|Skaleneffekte, Grössenvorteile|3|Large factories benefit from {economies of scale} and can sell more cheaply.|
+n|supply chain|Lieferkette|2|A fire at one factory interrupted the whole {supply chain}.|
+n|procurement|Beschaffung, Einkauf|3|The head of {procurement} negotiates prices with all our suppliers.|
+n|key account|Schlüsselkunde, Grosskunde|2|Losing this {key account} would cost us a fifth of our sales.|
+n|customer retention|Kundenbindung|3|Good service improves {customer retention} more than expensive adverts do.|
+n|target group|Zielgruppe|1|Our {target group} is families with young children.|
+n|competition|Konkurrenz, Wettbewerb|1|The local bakery faces strong {competition} from the supermarkets.|
+n|sustainability|Nachhaltigkeit|2|The annual report has a whole chapter on {sustainability} and climate goals.|
+n|governance|Unternehmensführung, Führungsstruktur|3|Poor {governance} allowed the owner to hide the losses for years.|
+n|remit|Aufgabenbereich, Zuständigkeit|3|Choosing the new logo is outside the {remit} of the finance team.|
+n|span of control|Führungsspanne|3|With thirty direct reports, her {span of control} was far too wide.|
+n|quick win|schneller Erfolg|2|Repairing the broken website was a {quick win} for the new manager.|
+n|setback|Rückschlag|2|The delay was a {setback}, but the team soon recovered.|
+v|to lead by example|mit gutem Beispiel vorangehen|2|Managers should {lead by example} and switch off their phones in meetings.|
+v|to oversee|beaufsichtigen, leiten|2|She will {oversee} the construction of the new branch in Lugano.|to overlook = übersehen
+v|to restructure|umstrukturieren, neu ordnen|2|The new boss {restructured} the company and closed two departments.|
+v|to streamline|straffen, verschlanken|3|We have {streamlined} the process from twelve steps to four.|
+v|to leverage|nutzen, wirksam einsetzen|3|The bank wants to {leverage} its good name to attract foreign clients.|Modewort; im Alltag einfach «use»
+v|to align|abstimmen, in Einklang bringen|3|We need to {align} the goals of both teams before we start.|
+v|to empower|befähigen, ermächtigen|3|The new rules {empower} staff to solve complaints without asking a manager.|
+v|to mentor|als Mentor betreuen|2|Experienced engineers {mentor} the young trainees during their first year.|
+v|to appraise|beurteilen, bewerten|3|Every manager must {appraise} the work of their team once a year.|
+v|to lay off|entlassen (aus wirtschaftlichen Gründen)|2|The airline had to {lay off} a thousand workers during the crisis.|to fire = wegen Fehlverhaltens entlassen
+v|to acquire|übernehmen, erwerben|2|The food giant {acquired} a small chocolate maker from Fribourg.|
+v|to merge|fusionieren|2|The two village banks {merged} to save costs.|
+v|to diversify|diversifizieren|3|The farm {diversified} and now offers holiday flats as well as milk.|
+v|to scale up|ausbauen, hochfahren|3|After the successful pilot, we want to {scale up} production quickly.|
+v|to phase out|schrittweise abschaffen, auslaufen lassen|3|The bank will {phase out} paper statements by the end of next year.|
+v|to roll out|einführen, flächendeckend einführen|3|The retailer will {roll out} the new tills in all its branches.|
+v|to spearhead|anführen, federführend leiten|3|She was chosen to {spearhead} the digital transformation of the group.|
+v|to drive change|Wandel vorantreiben|2|It takes courage to {drive change} in a company with a long tradition.|
+v|to benchmark|vergleichen, messen an|3|We {benchmark} our service against the best hotels in the country.|benchmark sth against sth
+v|to reshuffle|umbilden, neu besetzen|3|After the poor results, the owner {reshuffled} the entire management team.|
+v|to steer|steuern, lenken|2|He managed to {steer} the company safely through the crisis.|
+v|to outperform|übertreffen, besser abschneiden als|3|The small Swiss firm has {outperformed} its much larger rivals again.|
+v|to take the lead|die Führung übernehmen|2|Someone has to {take the lead}, or this project will never start.|
+v|to report to|unterstellt sein, berichten an|2|In her new role, she will {report to} the chief executive directly.|
+v|to hand over|übergeben|2|He will {hand over} the business to his daughter in January.|
+adj|strategic|strategisch|2|Opening an office in Dubai was a {strategic} decision, not a cheap one.|
+adj|cross-functional|bereichsübergreifend|3|A {cross-functional} team of lawyers, engineers and designers built the app.|
+adj|agile|agil, beweglich|2|Small firms are often more {agile} than large corporations.|
+adj|accountable|rechenschaftspflichtig, verantwortlich|3|The project leader is {accountable} to the board for the budget.|accountable to sb for sth
+adj|visionary|visionär|3|Her {visionary} idea of a paperless office seemed crazy at the time.|
+adj|hands-on|praxisnah, selbst anpackend|2|He is a {hands-on} manager who still visits customers himself.|
+adj|top-down|von oben nach unten|2|Staff disliked the {top-down} style and wanted to be asked for their opinion.|
+adj|lean|schlank|3|With its {lean} structure, the firm decides within days, not months.|
+adj|sustainable|nachhaltig|2|Rapid growth is only {sustainable} if quality does not suffer.|
+adj|market-leading|marktführend|2|Their {market-leading} software is used by every second hospital in Europe.|
+adj|long-standing|langjährig|3|We value our {long-standing} partnership with this family business.|
+adj|underperforming|leistungsschwach, hinter den Erwartungen|3|The group closed three {underperforming} shops in the north.|
+adj|resilient|widerstandsfähig|3|The company proved {resilient} and survived two crises without debts.|
+phr|to set priorities|Prioritäten setzen|1|You cannot do everything at once, so you must {set priorities}.|
+phr|to take ownership of|Verantwortung übernehmen für|3|I expect you to {take ownership of} the problem and find a solution.|
+phr|to get buy-in|Zustimmung gewinnen, Rückhalt gewinnen|3|It is vital to {get buy-in} from staff before introducing new rules.|
+phr|to think outside the box|unkonventionell denken|2|Our old methods no longer work, so we must {think outside the box}.|
+phr|to raise the bar|die Messlatte höher legen|2|The new model will {raise the bar} for the entire car industry.|
+phr|to break new ground|Neuland betreten|3|The bank {broke new ground} with the first account for teenagers.|
+phr|in the long run|langfristig, auf lange Sicht|1|Good training is expensive, but it pays off {in the long run}.|
+phr|ahead of schedule|früher als geplant|2|The tunnel was finished three months {ahead of schedule}.|
+phr|to be on track|auf Kurs sein|2|Do not worry, the project {is on track} and within budget.|
+phr|to fall short of|zurückbleiben hinter, verfehlen|3|Sales {fell short of} our expectations in the second half of the year.|
+phr|to pave the way for|den Weg ebnen für|3|The agreement will {pave the way for} closer cooperation between the two firms.|
+phr|to bridge the gap|die Lücke schliessen, die Kluft überbrücken|2|She can {bridge the gap} between technical experts and customers.|
+phr|to have a say in|ein Mitspracherecht haben bei|2|Employees want to {have a say in} how their office is designed.|
+phr|to step up to the plate|Verantwortung übernehmen, sich der Aufgabe stellen|3|When the boss fell ill, his deputy {stepped up to the plate}.|aus dem Baseball
+phr|to wear many hats|viele Rollen gleichzeitig haben|2|In a start-up you {wear many hats}, from salesman to cleaner.|

@@ -13,11 +13,11 @@ A(L.same("He's gone.", 'he has gone')); A(L.same("I don't know", 'I do not know!
 A.equal(L.typed('blame', 'blamed', 'to blame'), 'form'); A.equal(L.typed('recieve', 'receive', 'to receive'), 'no'); A.equal(L.typed('Blamed ', 'blamed', 'to blame'), 'ok'); A.equal(L.typed('blamd', 'blamed', 'to blame'), 'near');
 for (const [i, e, r] of [['apologise', 'to apologise', 'ok'], ['To apologize', 'to apologise', 'ok'], ['neighbor', 'neighbour', 'ok'], ['surprize', 'surprise', 'near'], ['encorage', 'to encourage', 'near'], ['elderly', 'the elderly', 'ok'], ['change my mind', 'to change your mind', 'ok'], ['remind someone of', 'to remind sb of', 'ok'], ['cliche', 'cliché', 'ok'], ['blame', 'blamed', 'near'], ['house', 'dog', 'no'], ['', 'dog', 'no'], ['to', 'to win', 'no']]) A.equal(L.card(i, e), r, i + ' / ' + e);
 A(L.valid(L.fresh())); A(!L.valid({ v: 1 })); A(!L.valid({ ...L.fresh(), w: { a: '<b>' } }));
-const all = D('words.json').map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })), W = all.filter(w => w.t), B = all.filter(w => !w.t), G = D('grammar.json');
+const all = D('words.json').map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })), W = all.filter(w => w.t && w.t < 13), Z = all.filter(w => w.t > 12), B = all.filter(w => !w.t), G = D('grammar.json');
 A.equal(W.length, 3000); for (let i = 1; i < 13; i++) A.equal(W.filter(w => w.t === i).length, 250, 'Thema ' + i); A.equal(new Set(all.map(w => w.id)).size, all.length); A.equal(G.length, 96); A.equal(G.reduce((a, g) => a + g.q.length, 0), 576);
 for (const w of all) A.equal(L.card(w.en, w.en), 'ok', w.en);
-for (const w of W) { A.equal(L.others(w, W, 3, true).length, 3, w.en); A.equal(L.others(w, W, 3).length, 3, w.en); } for (const w of B) A.equal(L.others(w, B, 3).length, 3, w.en);
+for (const w of W) { A.equal(L.others(w, W, 3, true).length, 3, w.en); A.equal(L.others(w, W, 3).length, 3, w.en); } for (const w of Z) for (const p of [Z, [...W, ...Z]]) { A.equal(L.others(w, p, 3, true).length, 3, w.en); A.equal(L.others(w, p, 3).length, 3, w.en); } for (let i = 13; i < 17; i++) A(Z.filter(w => w.t === i).length > 70, 'Thema ' + i); for (const w of B) A.equal(L.others(w, B, 3).length, 3, w.en);
 const snd = D('audio.json'), fs2 = require('fs'), pth = require('path');
 for (const p in snd) { const f = pth.join(__dirname, '..', snd[p].f), z = fs2.statSync(f).size, v = Object.values(snd[p].n); A.equal(v.reduce((a, x) => a + x[1], 0), z, f); for (const [o, l] of v) A(l > 1500 && o + l <= z); }
 for (const w of all) for (const k of ['w', 's']) A(snd[k + w.t].n[w.id], `Tonaufnahme fehlt: ${k} ${w.en} (tools/audio.py)`);
-console.log('Alle Prüfungen bestanden:', W.length, 'Wörter,', G.length, 'Regeln');
+console.log('Alle Prüfungen bestanden:', W.length, 'Wörter,', Z.length, 'Business-Wörter,', G.length, 'Regeln');

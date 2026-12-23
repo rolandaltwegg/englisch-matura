@@ -8,8 +8,13 @@ auf die Englischprüfung der Schweizerischen Maturitätsprüfung, erweitertes Ni
 2. **Teilen**, dann **Zum Home-Bildschirm**.
 3. Die App immer über das neue Symbol starten. Der Lernstand liegt nur auf diesem Gerät; unter «Plan» lässt sich eine Sicherung erstellen.
 
-## Mehrere Personen
-Jede Person hat auf dem Gerät ihren eigenen Lernstand, eigene Stapel und einen eigenen Tagesplan. Die Vornamen stehen nur auf dem Gerät, nicht in diesem Repository. Geräte gleichen sich nicht ab.
+## Personen und Anmeldung
+Jede Person meldet sich mit Name und Passwort an und hat auf dem Gerät ihren eigenen Lernstand, eigene Stapel und einen eigenen Tagesplan. Nach 30 Minuten Pause ist eine neue Anmeldung nötig. Die Namen stehen nur auf dem Gerät, nicht in diesem Repository. Geräte gleichen sich nicht ab.
+
+Das Passwort ordnet Lernstände zu, es schützt keine Daten: Alles liegt unverschlüsselt im Speicher des Browsers, und «Passwort vergessen?» setzt ohne weitere Prüfung ein neues. Gespeichert ist vom Passwort nur ein Prüfwert (PBKDF2), in der Sicherungsdatei steht es nicht.
+
+## Business und Banking
+Unter Plan lässt sich je Person ein Zusatzwortschatz mit 397 Einträgen in vier Themen zuschalten (`content/x13.txt` bis `x16.txt`). Er zählt nicht zu den 3000 Matura-Wörtern und ist zu Beginn ausgeschaltet.
 
 ## So lernt die App
 - «Abgefragt» = mindestens einmal beantwortet. «Sitzt» = an drei verschiedenen Tagen richtig.
@@ -25,10 +30,10 @@ mit KI-Unterstützung erstellt und keine amtliche Vorgabe.
 Quellen in `content/`, Format in `tools/SPEC-*.md`. Danach:
 
 ```bash
-python3 tools/check_words.py content/w*.txt && python3 tools/check_grammar.py content/g*.json && python3 tools/build.py && node tools/test.js
+python3 tools/check_words.py content/w*.txt content/x*.txt && python3 tools/check_grammar.py content/g*.json && python3 tools/build.py && node tools/test.js
 ```
 
-`node tools/person-test.js <Ordner>` prüft die Trennung der Personen. `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
+`node tools/person-test.js <Ordner>` prüft Anmeldung, Trennung der Personen und den Zusatzwortschatz. `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
 
 ## Aufnahmen
 Alle Wörter und Beispielsätze sind als Tondateien dabei (`audio/`, britische Computerstimme [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0).

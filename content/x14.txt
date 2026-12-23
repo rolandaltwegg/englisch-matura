@@ -1,0 +1,102 @@
+n|agenda|Traktandenliste, Tagesordnung|1|The first item on the {agenda} is the budget for next year.|«Agenda» (Kalender) = diary
+n|minutes|Protokoll|2|Who is taking the {minutes} at today's meeting?|immer Mehrzahl: the minutes were sent
+n|chairperson|Sitzungsleiter, Vorsitz|2|The {chairperson} asked everyone to keep their comments short.|
+n|attendee|Teilnehmer|2|Every {attendee} received a badge and a programme at the door.|
+n|conference call|Telefonkonferenz|1|We have a {conference call} with our partners in New York at four.|
+n|venue|Veranstaltungsort, Tagungsort|2|The hotel by the lake is a perfect {venue} for our conference.|
+n|keynote speech|Hauptreferat|2|A famous economist will give the {keynote speech} on Friday morning.|
+n|slide|Folie|1|As you can see on this {slide}, sales rose sharply in May.|
+n|handout|Handout, Tischvorlage|2|You will find all the figures on the {handout} in front of you.|
+n|key message|Kernbotschaft|2|What is the {key message} you want the audience to remember?|
+n|takeaway|wichtigste Erkenntnis|3|The main {takeaway} from the workshop was that customers hate long forms.|auch: Essen zum Mitnehmen
+n|executive summary|Zusammenfassung für die Leitung|3|Busy directors often read only the {executive summary} of a report.|
+n|business case|Wirtschaftlichkeitsrechnung, Entscheidungsgrundlage|3|Without a solid {business case}, the board will not release any money.|
+n|proposal|Vorschlag, Antrag|1|The committee rejected our {proposal} because it was too expensive.|
+n|counter-offer|Gegenangebot|2|We asked for ninety thousand, and they made a {counter-offer} of seventy.|
+n|bargaining power|Verhandlungsmacht|3|A small supplier has little {bargaining power} against a supermarket chain.|
+n|concession|Zugeständnis|3|As a {concession}, the seller agreed to pay for the delivery.|
+n|deal-breaker|K.-o.-Kriterium, Ausschlussgrund|3|The high rent was a {deal-breaker}, so we looked for another office.|
+n|win-win situation|Situation mit Vorteilen für beide Seiten|2|Working from home can be a {win-win situation} for staff and employers.|
+n|deadlock|Stillstand, Pattsituation|3|After ten hours of talks, the negotiations ended in {deadlock}.|
+n|mediator|Vermittler|2|A neutral {mediator} helped the two partners to settle their dispute.|
+n|terms and conditions|Geschäftsbedingungen|2|Hardly anyone reads the {terms and conditions} before clicking on «I agree».|
+n|clause|Klausel|3|A {clause} in the contract forbids him to work for a rival.|
+n|letter of intent|Absichtserklärung|3|Both firms signed a {letter of intent} before the final contract was written.|
+n|non-disclosure agreement|Geheimhaltungsvereinbarung|3|Before seeing the secret plans, visitors must sign a {non-disclosure agreement}.|Abkürzung: NDA
+n|notice period|Kündigungsfrist|2|My {notice period} is three months, so I can start in June.|
+n|quote|Offerte, Kostenvoranschlag|2|We asked three painters for a {quote} and chose the cheapest.|offer = Angebot allgemein
+n|purchase order|Bestellung, Bestellauftrag|2|The supplier only delivers when it has received a written {purchase order}.|
+n|reminder|Mahnung, Erinnerung|1|The customer had not paid, so we sent him a {reminder}.|
+n|follow-up|Nachfassen, Folgegespräch|2|As a {follow-up} to our meeting, I am sending you the brochure.|
+n|update|aktueller Stand, Lagebericht|1|Could you give us a quick {update} on the building work?|
+n|input|Beitrag, Anregungen|2|Thank you for your valuable {input} during the workshop.|
+n|consensus|Konsens, Einigkeit|3|After a long debate, the group reached a {consensus} on the new logo.|
+n|objection|Einwand|2|Does anyone have an {objection} to starting earlier tomorrow?|objection to sth
+n|elevator pitch|Kurzpräsentation (30 Sekunden)|3|In her {elevator pitch}, she explained the idea in under a minute.|
+n|networking|Kontaktpflege, Netzwerken|1|The coffee break is the best time for {networking} with other guests.|
+n|rapport|gutes Verhältnis, Draht zueinander|3|A good adviser quickly builds {rapport} with new clients.|Aussprache: das t ist stumm
+n|small print|Kleingedrucktes|2|Always read the {small print} before you sign an insurance contract.|
+n|ballpark figure|grobe Schätzung, Richtgrösse|3|I do not need the exact price, just a {ballpark figure}.|
+n|time frame|Zeitrahmen|2|Six weeks is a very short {time frame} for such a big move.|
+n|press release|Medienmitteilung|2|The firm announced the merger in a {press release} this morning.|
+n|spokesperson|Mediensprecher, Sprecher|2|A {spokesperson} for the airline refused to comment on the strike.|
+n|crisis communication|Krisenkommunikation|2|Honest {crisis communication} saved the firm's reputation after the accident.|
+n|buzzword|Modewort, Schlagwort|2|«Synergy» is a {buzzword} that nobody in our team can explain.|
+v|to chair|leiten (Sitzung), den Vorsitz haben|2|Who is going to {chair} the meeting while the boss is away?|
+v|to adjourn|vertagen, unterbrechen|3|It is late, so I suggest we {adjourn} the meeting until Monday.|
+v|to brief|informieren, instruieren|2|The lawyer {briefed} the board on the new data protection rules.|brief sb on sth
+v|to clarify|klären, verdeutlichen|2|Could you {clarify} what you mean by «as soon as possible»?|
+v|to elaborate on|näher ausführen|3|Could you {elaborate on} your second point? I did not quite follow it.|
+v|to point out|hinweisen auf|1|I would like to {point out} that prices have not risen for ten years.|
+v|to propose|vorschlagen|1|I {propose} that we take a short break and continue at three.|
+v|to approve|genehmigen, bewilligen|2|The board {approved} the plans for the new head office.|
+v|to finalise|abschliessen, bereinigen|2|We hope to {finalise} the contract by the end of the week.|
+v|to bargain|feilschen, verhandeln|2|She {bargained} with the seller until he lowered the price.|
+v|to compromise on|Abstriche machen bei|2|We can talk about the price, but we will never {compromise on} safety.|
+v|to settle for|sich zufriedengeben mit|3|He wanted a ten per cent discount but had to {settle for} five.|
+v|to back down|nachgeben, einen Rückzieher machen|3|Neither side wanted to {back down}, so the talks failed.|
+v|to rule out|ausschliessen|2|The chairman did not {rule out} further job cuts.|
+v|to put forward|vorbringen, vorschlagen|2|She {put forward} three ideas for the office party.|
+v|to get back to sb|sich wieder melden bei|1|I do not have the answer now, but I will {get back to} you tomorrow.|
+v|to follow up on|nachfassen bei, weiterverfolgen|2|I am writing to {follow up on} our phone call last Tuesday.|
+v|to touch on|kurz ansprechen, streifen|3|The speaker only {touched on} the costs and quickly changed the subject.|
+v|to wrap up|abschliessen, zum Schluss kommen|2|Let us {wrap up} now, because the next group needs the room.|
+v|to sum up the discussion|die Diskussion zusammenfassen|2|Before we vote, let me {sum up the discussion} in two sentences.|
+v|to convey|vermitteln, übermitteln|3|Your body language should {convey} confidence, not fear.|
+v|to interrupt|unterbrechen|1|Sorry to {interrupt}, but there is an urgent call for you.|
+v|to reschedule|verschieben, neu ansetzen|2|I have a fever, so can we {reschedule} tomorrow's appointment?|
+v|to forward|weiterleiten|1|Could you {forward} me the email from the lawyer, please?|
+v|to attach|anhängen, beifügen|1|I have {attached} the invoice to this email.|
+v|to terminate|kündigen, beenden|3|Either party may {terminate} the contract with three months' notice.|
+v|to breach|verletzen, brechen (Vertrag)|3|The supplier {breached} the contract by delivering two months late.|
+adj|concise|knapp, prägnant|2|Keep your report {concise}: two pages are enough.|
+adj|binding|verbindlich|2|An offer by email can be legally {binding} in many countries.|
+adj|confidential|vertraulich|2|This information is {confidential}, so please do not forward it.|
+adj|persuasive|überzeugend|2|Her arguments were so {persuasive} that even the critics voted yes.|
+adj|articulate|redegewandt, wortgewandt|3|The young lawyer was {articulate} and never searched for words.|
+adj|blunt|unverblümt, schonungslos|3|To be {blunt}, your presentation was far too long.|
+adj|diplomatic|diplomatisch|2|He gave a {diplomatic} answer that offended neither side.|
+adj|tentative|vorläufig, provisorisch|3|We have set a {tentative} date in May, but it may still change.|
+adj|mutually beneficial|für beide Seiten vorteilhaft|3|We are looking for a {mutually beneficial} partnership, not a quick sale.|
+adv|in-house|firmenintern|2|We no longer use an agency; all our adverts are designed {in-house}.|
+phr|with regard to|bezüglich, in Bezug auf|2|I am writing {with regard to} your order of the third of March.|
+phr|on behalf of|im Namen von|2|I would like to thank you {on behalf of} the entire team.|
+phr|at your earliest convenience|so bald wie möglich, bei nächster Gelegenheit|3|Please return the signed form {at your earliest convenience}.|sehr förmlich
+phr|please find attached|im Anhang finden Sie|1|{Please find attached} the minutes of last week's meeting.|
+phr|to look into|nachgehen, prüfen|2|Thank you for your complaint; we will {look into} it at once.|
+phr|to reach an agreement|eine Einigung erzielen|2|The unions and the employers finally {reached an agreement} on pay.|
+phr|to strike a deal|einen Handel abschliessen, sich einigen|3|The two rivals {struck a deal} to share the cost of the new factory.|
+phr|to meet halfway|auf halbem Weg entgegenkommen|2|If you pay for transport, we can {meet halfway} on the price.|
+phr|to be on the same page|sich einig sein, gleicher Meinung sein|2|Let us check that we {are on the same page} before we sign.|
+phr|to get to the point|zur Sache kommen|1|We only have five minutes, so please {get to the point}.|
+phr|to get the ball rolling|den Anfang machen, etwas ins Rollen bringen|2|To {get the ball rolling}, I would like everyone to introduce themselves.|
+phr|to keep sb in the loop|auf dem Laufenden halten|3|Please {keep me in the loop} and copy me in on every email.|
+phr|to play hardball|mit harten Bandagen kämpfen|3|The buyers decided to {play hardball} and threatened to walk away.|
+phr|to read between the lines|zwischen den Zeilen lesen|2|If you {read between the lines}, his polite letter is a refusal.|
+phr|to table a motion|einen Antrag einbringen|3|Two shareholders {tabled a motion} against the high bonuses.|in den USA bedeutet «to table» vertagen
+phr|any other business|Varia, Verschiedenes|2|Under «{any other business}», she mentioned the broken coffee machine.|Abkürzung: AOB
+phr|to confirm in writing|schriftlich bestätigen|2|A phone call is not enough, so please {confirm in writing} that you accept.|
+phr|to agree to disagree|sich darauf einigen, uneinig zu sein|3|We will never share the same view, so let us {agree to disagree}.|
+phr|back to square one|zurück auf Feld eins|2|The investor has left, so we are {back to square one}.|
+phr|to bring to the table|einbringen, beitragen|3|What skills and contacts can you {bring to the table}?|
+phr|to speak off the cuff|aus dem Stegreif sprechen|3|He had lost his notes and had to {speak off the cuff}.|

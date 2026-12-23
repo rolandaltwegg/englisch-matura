@@ -3,7 +3,7 @@
    Web Audio kann jederzeit sofort stoppen und neu starten; darum verschluckt schnelles Tippen nichts. */
 const Sound = (() => {
   const STORE = 'ton-englisch', packs = new Map(), clips = new Map();
-  let idx = null, ctx = null, cur = null, no = 0, onUI = () => {};
+  let want = () => true, idx = null, ctx = null, cur = null, no = 0, onUI = () => {};
   const where = ref => { if (!idx) return null; const [k, id] = ref.split(':'); for (const p in idx) if (p[0] === k && idx[p].n[id]) return [idx[p], idx[p].n[id]]; return null; };
   const open = async () => { try { return await caches.open(STORE); } catch (e) { return null; } };
   function pack(p) {                       // Paket aus dem Gerätespeicher, sonst aus dem Netz
@@ -59,12 +59,12 @@ const Sound = (() => {
       return end(false);
     } catch (e) { return end(false); }
   }
-  const files = () => idx ? Object.values(idx).map(p => p.f) : [];
+  const files = () => idx ? Object.keys(idx).filter(want).map(k => idx[k].f) : [];
   async function progress() { const c = await open(), f = files(); if (!c) return [0, f.length]; const k = (await c.keys()).map(r => new URL(r.url).pathname); return [f.filter(x => k.some(y => y.endsWith('/' + x))).length, f.length]; }
   async function store(tell) {             // alle Pakete für den Offline-Betrieb laden, veraltete löschen
-    const c = await open(); if (!c || !idx) return; const f = files();
-    for (const r of await c.keys()) if (!f.some(x => new URL(r.url).pathname.endsWith('/' + x))) await c.delete(r);
-    for (const p of Object.values(idx).sort((a, b) => (a.f.includes('/s') - b.f.includes('/s')))) { if (!await c.match(p.f)) { try { await c.add(p.f); } catch (e) { return; } } if (tell) tell(); }
+    const c = await open(); if (!c || !idx) return; const all = Object.values(idx).map(p => p.f);
+    for (const r of await c.keys()) if (!all.some(x => new URL(r.url).pathname.endsWith('/' + x))) await c.delete(r);
+    for (const f of files().sort((a, b) => a.includes('/s') - b.includes('/s'))) { if (!await c.match(f)) { try { await c.add(f); } catch (e) { return; } } if (tell) tell(); }
   }
-  return { set index(x) { idx = x; }, set ui(f) { onUI = f; }, has: r => !!where(r), prime: r => { if (where(r)) clip(r).catch(() => {}); }, play, stop, store, progress, get state() { return ctx ? ctx.state : 'aus'; } };
+  return { set index(x) { idx = x; }, set ui(f) { onUI = f; }, set want(f) { want = f; }, has: r => !!where(r), prime: r => { if (where(r)) clip(r).catch(() => {}); }, play, stop, store, progress, get state() { return ctx ? ctx.state : 'aus'; } };
 })();

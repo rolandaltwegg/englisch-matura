@@ -1,0 +1,116 @@
+n|annual report|Geschäftsbericht, Jahresbericht|1|The {annual report} shows that the bank earned more than last year.|
+n|balance sheet|Bilanz|2|The {balance sheet} shows what a company owns and what it owes.|«Balance» allein = Gleichgewicht oder Kontostand
+n|income statement|Erfolgsrechnung|3|The {income statement} lists all earnings and costs for the year.|GB auch: profit and loss account
+n|cash flow|Geldfluss, Cashflow|2|The shop has many customers but poor {cash flow}, because they pay late.|
+n|financial statement|Jahresabschluss, Finanzbericht|2|An independent expert checks every {financial statement} before it is published.|
+n|financial year|Geschäftsjahr|2|Our {financial year} ends in June, not in December.|US: fiscal year
+n|quarter|Quartal|1|Profits rose in the first {quarter}, from January to March.|
+n|forecast|Prognose|2|According to the latest {forecast}, the economy will grow by two per cent.|
+n|key figure|Kennzahl|2|The number of new customers is a {key figure} for every young company.|
+n|net profit|Reingewinn, Nettogewinn|2|After tax, the group made a {net profit} of ten million francs.|
+n|gross margin|Bruttomarge|3|The {gross margin} on coffee is high, because beans cost very little.|
+n|operating costs|Betriebskosten|2|Heating and rent make up half of our {operating costs}.|
+n|overheads|Gemeinkosten, Fixkosten|3|Working from home cuts {overheads} such as rent and electricity.|
+n|expenditure|Ausgaben, Aufwand|3|Total {expenditure} on training has doubled in three years.|
+n|expenses|Spesen|2|You can claim your train ticket and hotel as {expenses}.|
+n|break-even point|Gewinnschwelle|3|The new restaurant will reach its {break-even point} after two years.|
+n|cost-income ratio|Aufwand-Ertrags-Verhältnis|3|The bank's {cost-income ratio} improved after it had closed ten branches.|Abkürzung: CIR
+n|return on equity|Eigenkapitalrendite|3|Investors compare banks by their {return on equity}.|Abkürzung: ROE
+n|net interest income|Zinserfolg, Nettozinsertrag|3|Higher rates increased the bank's {net interest income} from loans.|
+n|commission income|Kommissionserfolg|3|When clients trade more shares, the bank's {commission income} rises.|
+n|assets under management|verwaltete Vermögen|3|The private bank has forty billion francs in {assets under management}.|Abkürzung: AuM
+n|net new money|Neugeld|3|Clients trusted the bank again, and {net new money} reached a record level.|
+n|liability|Verbindlichkeit, Haftung|3|A bank loan is a {liability}, not an asset.|
+n|capital|Kapital|1|They did not have enough {capital} to open a second shop.|auch: Hauptstadt
+n|equity ratio|Eigenkapitalquote|3|With an {equity ratio} of eighty per cent, the firm hardly has any debts.|
+n|capital buffer|Kapitalpuffer|3|After the crisis, banks had to build up a larger {capital buffer}.|
+n|capital requirements|Eigenmittelanforderungen|3|Stricter {capital requirements} force banks to hold more of their own money.|
+n|liquidity|Liquidität, Zahlungsfähigkeit|3|The firm was profitable but went under because it lacked {liquidity}.|
+n|depreciation|Abschreibung|3|The value of our vans falls every year through {depreciation}.|auch: Abwertung einer Währung
+n|goodwill|Goodwill, Firmenwert|3|The buyer paid more than the assets were worth and booked the rest as {goodwill}.|auch: Wohlwollen
+n|provision|Rückstellung|3|The bank made a {provision} of fifty million for possible legal costs.|«Provision» (Verkäufer) = commission
+n|write-off|Totalabschreibung|3|The failed project led to a {write-off} of three million francs.|
+n|audit|Buchprüfung, Revision|2|The yearly {audit} found several mistakes in the accounts.|
+n|auditor|Revisor, Wirtschaftsprüfer|2|The {auditor} noticed that some receipts were missing.|
+n|accountant|Buchhalter|1|Our {accountant} does the books and fills in the tax forms.|
+n|accounting|Buchhaltung, Rechnungswesen|2|She studied {accounting} and now checks the figures of large firms.|
+n|bookkeeping|Buchführung|2|The plumber hates {bookkeeping}, so his wife records every bill.|das Wort mit drei Doppelbuchstaben
+n|controller|Controller, Finanzverantwortlicher|2|The {controller} warned that the project was already over budget.|
+n|inflation|Teuerung, Inflation|1|Because of high {inflation}, bread costs twice as much as last year.|
+n|gross domestic product|Bruttoinlandprodukt|3|Tourism makes up a large part of the island's {gross domestic product}.|Abkürzung: GDP
+n|downturn|Abschwung, Konjunkturrückgang|3|In an economic {downturn}, people buy fewer new cars.|
+n|upturn|Aufschwung|3|After two hard years, there are first signs of an {upturn}.|
+n|slump|Einbruch, starker Rückgang|3|The bad summer caused a {slump} in ice cream sales.|
+n|surplus|Überschuss|3|The canton closed the year with a {surplus} of six million francs.|
+n|deficit|Defizit, Fehlbetrag|2|The club spends more than it earns and has a huge {deficit}.|
+n|key interest rate|Leitzins|3|The central bank lowered its {key interest rate} to help the economy.|
+n|monetary policy|Geldpolitik|3|The central bank controls inflation through its {monetary policy}.|
+n|regulation|Regulierung, Vorschrift|2|Bank managers often complain about too much {regulation}.|
+n|regulator|Aufsichtsbehörde, Regulierer|3|The {regulator} fined the bank for hiding its losses.|
+n|supervisory authority|Aufsichtsbehörde|3|FINMA is the {supervisory authority} for Swiss banks and insurers.|
+n|compliance|Einhaltung der Vorschriften, Compliance|3|The {compliance} department checks that nobody breaks the rules.|
+n|due diligence|Sorgfaltsprüfung|3|During the {due diligence}, the buyers discovered hidden debts.|
+n|money laundering|Geldwäscherei|2|The owner used the casino for {money laundering}.|
+n|tax evasion|Steuerhinterziehung|3|He hid his money abroad and was convicted of {tax evasion}.|tax avoidance = (legale) Steuervermeidung
+n|insider trading|Insiderhandel|3|She sold her shares before the bad news and was accused of {insider trading}.|
+n|embezzlement|Veruntreuung|3|The cashier went to prison for the {embezzlement} of club funds.|
+n|conflict of interest|Interessenkonflikt|2|Advising both the buyer and the seller is a clear {conflict of interest}.|
+n|whistle-blower|Hinweisgeber, Whistleblower|3|A {whistle-blower} told the press about the secret payments.|
+n|data protection|Datenschutz|2|Under {data protection} law, you may ask what a firm knows about you.|
+n|banking secrecy|Bankgeheimnis|2|Swiss {banking secrecy} was weakened by pressure from other countries.|
+n|risk appetite|Risikobereitschaft|3|The board has a low {risk appetite} and avoids foreign markets.|
+n|risk management|Risikomanagement|2|Poor {risk management} was one cause of the bank's collapse.|
+n|credit risk|Kreditrisiko|3|The {credit risk} is the danger that a customer cannot pay back a loan.|
+n|market risk|Marktrisiko|3|Falling share prices are a typical example of {market risk}.|
+n|operational risk|operationelles Risiko|3|A computer failure is a typical example of {operational risk}.|
+n|exposure|Risikoposition, Engagement|3|The insurer reduced its {exposure} to risky foreign loans.|exposure to sth
+n|worst-case scenario|schlimmster Fall|2|In the {worst-case scenario}, we lose the whole investment.|
+n|contingency plan|Notfallplan|3|If the power fails, our {contingency plan} allows us to work from Olten.|
+n|safeguard|Schutzvorkehrung, Sicherung|3|A second signature is a simple {safeguard} against fraud.|
+n|loophole|Schlupfloch, Gesetzeslücke|3|The company used a legal {loophole} to pay almost no tax.|
+n|levy|Abgabe|3|There is a {levy} on fuel to pay for new roads.|
+n|value added tax|Mehrwertsteuer|2|The price of the meal includes {value added tax}.|Abkürzung: VAT
+n|withholding tax|Verrechnungssteuer, Quellensteuer|3|In Switzerland, a {withholding tax} is taken directly from dividends.|
+n|bailout|staatliche Rettung, Rettungspaket|3|Taxpayers were angry about the {bailout} of the big bank.|
+n|subsidy|Subvention|2|Swiss mountain farmers receive a {subsidy} from the state.|
+v|to break even|die Gewinnschwelle erreichen|3|We need to sell five hundred tickets just to {break even}.|
+v|to forecast|prognostizieren, voraussagen|2|Experts {forecast} slower growth for the coming year.|
+v|to soar|in die Höhe schnellen|3|Oil prices {soared} when the war began.|
+v|to plummet|abstürzen, stark fallen|3|The shares {plummeted} after the boss had been arrested.|
+v|to fluctuate|schwanken|3|Hotel prices {fluctuate} with the seasons.|
+v|to level off|sich einpendeln, abflachen|3|After a rapid rise, sales began to {level off} in autumn.|
+v|to double|sich verdoppeln|1|Our costs have {doubled} from five to ten million.|
+v|to halve|halbieren|2|The new machine will {halve} the time we need for each order.|
+v|to decline|zurückgehen, abnehmen|2|The number of bank branches has {declined} for years.|auch: höflich ablehnen
+v|to account for|ausmachen (Anteil)|3|Online orders now {account for} half of all our sales.|
+v|to exceed|übersteigen, übertreffen|2|The final costs must not {exceed} the budget.|
+v|to allocate|zuteilen, zuweisen|3|The bank {allocated} more money to digital projects this year.|
+v|to audit|prüfen, revidieren|2|A firm from Basel {audits} our accounts every spring.|
+v|to write off|abschreiben|3|The bank had to {write off} loans worth two billion.|
+v|to comply with|einhalten, erfüllen|2|All banks must {comply with} the new safety rules.|
+v|to regulate|regulieren|2|Many people want the state to {regulate} online gambling more strictly.|
+v|to disclose|offenlegen|3|Listed companies must {disclose} how much their directors earn.|
+v|to mitigate|mindern, abschwächen|3|We work with two suppliers to {mitigate} the risk of delays.|
+v|to incur|erleiden, auf sich ziehen (Kosten)|3|The firm {incurred} heavy losses in its first year.|
+v|to bail out|retten (finanziell)|3|The government had to {bail out} the bank with public money.|
+adj|financial|finanziell|1|The theatre is in {financial} trouble and may have to close.|
+adj|annual|jährlich|1|The {annual} meeting always takes place in April.|
+adj|quarterly|vierteljährlich|2|The company publishes {quarterly} results in April, July, October and January.|
+adj|gross|brutto|2|Her {gross} salary is six thousand francs before tax.|Gegenteil: net
+adj|net|netto|2|What is your {net} income after all the deductions?|
+adj|cost-effective|kostengünstig, wirtschaftlich|2|Repairing the old machine is more {cost-effective} than buying a new one.|
+adj|robust|robust, solide|3|Demand remained {robust} in spite of the higher prices.|
+adj|prudent|umsichtig, vorsichtig|3|A {prudent} banker never lends money without checking the figures.|
+adj|compliant|regelkonform, vorschriftsgemäss|3|Our old software is no longer {compliant} with the new law.|
+adj|unprofitable|unrentabel|2|The night train was {unprofitable} and was finally cancelled.|
+adj|too big to fail|systemrelevant|3|The state rescued the bank because it was {too big to fail}.|wörtlich: zu gross zum Scheitern
+adv|year on year|im Vorjahresvergleich|3|Sales grew by eight per cent {year on year}.|
+adv|roughly|ungefähr|1|The repair will cost {roughly} two thousand francs, maybe a bit less.|
+phr|to cut corners|am falschen Ort sparen, pfuschen|3|The builders {cut corners}, and now the roof leaks.|
+phr|to cook the books|die Bücher frisieren|3|The director went to prison because he had {cooked the books}.|
+phr|the bottom line|das Endergebnis, unter dem Strich|2|Free coffee costs little and hardly affects {the bottom line}.|
+phr|to turn a profit|Gewinn erzielen|2|It took the start-up six years to {turn a profit}.|
+phr|to be exposed to|ausgesetzt sein|2|Exporters {are exposed to} sudden changes in the exchange rate.|
+phr|to keep a close eye on|genau im Auge behalten|2|The bank {keeps a close eye on} customers who pay late.|
+phr|to come under scrutiny|unter die Lupe genommen werden|3|His expensive business trips {came under scrutiny} last month.|
+phr|in line with expectations|im Rahmen der Erwartungen|3|The results were {in line with expectations}, so the share price hardly moved.|

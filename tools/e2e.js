@@ -46,6 +46,12 @@ const srv = http.createServer((q, r) => { let f = path.join(root, decodeURICompo
   const seq = await p.evaluate(() => deck().slice(0, 3).map(w => w.id)); must(await p.evaluate(s => !s.some(i => S.kd[i]), seq), 'Fortsetzung');
   await p.click('[data-c=m][data-v=bad]'); await p.click('[data-a=cards]'); must(await p.evaluate(() => X.steps.length) === 3, 'Stapel falsch'); await p.click('#dk'); await p.click('#nx'); await p.fill('.kk .type', 'something else'); await p.keyboard.press('Enter'); await p.click('#ovr'); await shot('cardovr'); await p.click('#nx'); await kart(true); await p.click('#nx'); await p.click('#nx'); k = await ks(); must(k.r === 9 && k.x === 1, 'falsch ' + JSON.stringify(k));
   await p.click('[data-pile=x]'); await shot('pile'); await p.click('#main [data-tab=cards]'); await p.click('[data-c=m][data-v=seq]'); await p.click('[data-c=n][data-v="0"]'); await p.click('[data-a=cards]'); while (await kart(true)) await p.click('#nx'); await p.click('#nx'); k = await ks(); must(k.d === k.all && k.r + k.x === k.all, 'Durchgang ' + JSON.stringify(k)); must(/Neuer Durchgang/.test(await p.innerText('#main')), 'Neuer Durchgang');
+  for (const [z, n] of [['d', 1], ['w', 7], ['m', 30]]) {
+    await p.click(`[data-c=z][data-v=${z}]`); const [got, want] = await p.evaluate(([z, n]) => [cardPool().map(w => w.id), [...W, ...BASE].filter(w => { const e = S.w[w.id]; if (!e) return false; const d = today() - e[0]; return z === 'd' ? d === 1 : d < n; }).map(w => w.id)], [z, n]);
+    must(got.length === want.length && got.length > 0, 'Zeitraum ' + z + ' ' + got.length); await shot('zeit-' + z); await p.click('[data-a=cards]'); await kart(true); await p.click('[data-a=quit]');
+    must(await p.evaluate(z => Object.keys(S.kp[z]).length === 1 && deck().length === cardPool().length - 1, z), 'Durchgang ' + z); console.log('Zeitraum', z, got.length);
+  }
+  await p.click('[data-c=z][data-v=all]'); must((await ks()).d === k.all, 'Gesamtdurchgang unverändert');
   await p.click('[data-c=m][data-v=rnd]'); await p.click('[data-c=n][data-v="10"]'); await p.click('[data-a=cards]'); await kart(true); await p.click('[data-a=quit]'); console.log('Karten OK', JSON.stringify(await ks()));
   await p.click('[data-tab=samp]'); await shot('samp'); await p.click('[data-a=sample]'); console.log('Stichprobe', await run(n => n % 4 !== 1)); await shot('sampdone'); await p.click('#nx');
   await p.click('[data-tab=plan]'); await p.selectOption('#ex', '2027-08-12'); await shot('plan');

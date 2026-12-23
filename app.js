@@ -17,7 +17,7 @@ let S = L.fresh(), W = [], BASE = [], G = [], byId = {}, rule = {}, tab = 'home'
 function load() {
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (L.valid(o)) S = merge(o); else if (o) localStorage.setItem(KEY + '-defekt', JSON.stringify(o)); } catch (e) { /* neuer Start */ }
 }
-const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late }, k: { ...o.k }, kd: { ...o.kd } }; };
+const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late }, k: { ...o.k }, kd: { ...o.kd }, kp: { ...o.kp } }; };
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
 
 /* ---------- Ton: fertige Aufnahmen, siehe audio.js ---------- */
@@ -69,15 +69,16 @@ const V = {
     <h2>Themen</h2><p>Neue Wörter kommen zurzeit aus «${THEMES[S.theme - 1]}».</p><div class="th">${themeBtns()}</div>`;
   },
   cards() {
-    const c = V.c, all = cardPool(-1), a = cardPool(), n = p => all.filter(w => pile(w) === p).length, dk = deck(), left = a.filter(w => !S.kd[w.id]).length;
+    const c = V.c, all = cardPool(-1, 'all'), a = cardPool(), n = p => all.filter(w => pile(w) === p).length, dk = deck(), left = a.filter(w => !pass(c.z)[w.id]).length;
     if (!all.length) return '<h1>Karten</h1><p>Hier entsteht für jedes abgefragte Wort eine Karte. Starte dafür mit der ersten Lerneinheit.</p><button class="go" data-a="learn">Lernen</button>';
     const pill = (k, x) => map(x, ([v, t]) => `<button class="pill" data-c="${k}" data-v="${v}" aria-pressed="${String(c[k]) === String(v)}">${t}</button>`);
     return `<h1>Karten</h1><p>Die Karte zeigt das deutsche Wort, du schreibst das englische.</p>
     <div class="piles">${map([['x', 'Falsch', n('x')], ['o', 'Noch offen', n('o')], ['r', 'Richtig', n('r')]], ([k, t, m]) => `<button class="pile ${k}" data-pile="${k}" ${m ? '' : 'disabled'} aria-label="Stapel ${t}: ${pl(m, 'Karte', 'Karten')}"><b>${m}</b><span>${t}</span></button>`)}</div>
     <div class="box"><fieldset><legend>Welche Karten?</legend><div class="row">${pill('m', [['seq', 'Der Reihe nach'], ['rnd', 'Zufällig'], ['bad', 'Nur Stapel «Falsch»']])}</div></fieldset>
+    <fieldset><legend>Wann gelernt?</legend><div class="row">${pill('z', ZEIT.map(([v, t]) => [v, v === 'all' ? t : `${t} (${cardPool(c.th, v).length})`]))}</div></fieldset>
     <fieldset><legend>Thema</legend><select id="cth" aria-label="Thema">${map([['-1', 'Alle Themen'], ...THEMES.map((t, i) => [i + 1, t]), ['0', 'Basiswörter']], ([v, t]) => { const m = cardPool(+v).length; return m || +v === c.th ? `<option value="${v}" ${+v === c.th ? 'selected' : ''}>${t} (${m})</option>` : ''; })}</select></fieldset>
     <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50], [0, 'Alle']])}</div></fieldset>
-    <div class="row"><button class="go" data-a="cards" ${dk.length ? '' : 'disabled'}>Karten starten</button><span class="sm">${!a.length ? 'Zu diesem Thema gibt es noch keine Karten.' : c.m === 'bad' ? (dk.length ? `${pl(dk.length, 'Karte', 'Karten')} auf dem Stapel «Falsch»` : 'Auf dem Stapel «Falsch» liegt nichts.') : c.m === 'rnd' ? `${pl(a.length, 'Karte', 'Karten')} zur Auswahl` : left && left < a.length ? `Weiter im Durchgang: noch ${left} von ${pl(a.length, 'Karte', 'Karten')}` : `Neuer Durchgang mit ${pl(a.length, 'Karte', 'Karten')}`}</span></div></div>`;
+    <div class="row"><button class="go" data-a="cards" ${dk.length ? '' : 'disabled'}>Karten starten</button><span class="sm">${!a.length ? 'Für diese Auswahl gibt es keine Karten.' : c.m === 'bad' ? (dk.length ? `${pl(dk.length, 'Karte', 'Karten')} auf dem Stapel «Falsch»` : 'Auf dem Stapel «Falsch» liegt nichts.') : c.m === 'rnd' ? `${pl(a.length, 'Karte', 'Karten')} zur Auswahl` : left && left < a.length ? `Weiter im Durchgang: noch ${left} von ${pl(a.length, 'Karte', 'Karten')}` : `Neuer Durchgang mit ${pl(a.length, 'Karte', 'Karten')}`}</span></div></div>`;
   },
   gram() {
     let h = '<h1>Grammatik</h1><p>Jede Regel lässt sich jederzeit nachlesen und üben.</p>';
@@ -104,7 +105,7 @@ const V = {
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand löschen</button></div>`;
   },
-  o: { what: 'both', from: 'all', n: 10, th: 0 }, c: { m: 'seq', n: 20, th: -1 }
+  o: { what: 'both', from: 'all', n: 10, th: 0 }, c: { m: 'seq', n: 20, th: -1, z: 'all' }
 };
 const dot = e => !e ? '' : L.safe(e) ? 's' : L.weak(e) ? 'x' : 'a', state = e => !e ? 'neu' : L.safe(e) ? 'sitzt' : L.weak(e) ? 'Schwachstelle' : 'abgefragt';
 function forecast() {
@@ -121,21 +122,24 @@ function sampPool() {
   if (o.from === 'old') a = a.sort((x, y) => x[2][3] - y[2][3]).slice(0, Math.max(o.n * 2, Math.ceil(a.length / 3)));
   return a;
 }
-/* Karten: S.k = Stapel je Wort (1 richtig, 0 falsch), S.kd = im laufenden Durchgang schon gezeigt */
+/* Karten: S.k = Stapel je Wort (1 richtig, 0 falsch), S.kd = im laufenden Durchgang schon gezeigt, S.kp = dasselbe je Zeitraum */
+const ZEIT = [['all', 'Alle'], ['d', 'Gestern'], ['w', 'Letzte 7 Tage'], ['m', 'Letzte 30 Tage']];
+const inTime = (w, z) => { const d = today() - S.w[w.id][0]; return z === 'd' ? d === 1 : z === 'w' ? d < 7 : z === 'm' ? d < 30 : true; };   // Tag, an dem das Wort neu dazukam
+const pass = z => z === 'all' ? S.kd : S.kp[z] = S.kp[z] || {};
 const pile = w => S.k[w.id] === 1 ? 'r' : S.k[w.id] === 0 ? 'x' : 'o';
-const cardPool = (th = V.c.th) => [...W, ...BASE].filter(w => S.w[w.id] && (th < 0 || w.t === th));
+const cardPool = (th = V.c.th, z = V.c.z) => [...W, ...BASE].filter(w => S.w[w.id] && (th < 0 || w.t === th) && inTime(w, z));
 function deck() {
   const a = cardPool(), m = V.c.m; if (m === 'bad') return a.filter(w => pile(w) === 'x'); if (m === 'rnd') return a;
-  const r = a.filter(w => !S.kd[w.id]); return r.length ? r : a;
+  const r = a.filter(w => !pass(V.c.z)[w.id]); return r.length ? r : a;
 }
 function cards(list) {
-  const c = V.c; let a = list || deck(); if (!a.length) return;
-  if (!list && c.m === 'seq' && a.every(w => S.kd[w.id])) for (const w of a) delete S.kd[w.id];   // neuer Durchgang
+  const c = V.c, dn = pass(c.z); let a = list || deck(); if (!a.length) return;
+  if (!list && c.m === 'seq' && a.every(w => dn[w.id])) for (const w of a) delete dn[w.id];   // neuer Durchgang
   if (!list && c.m !== 'seq') a = L.shuffle(a); if (!list && c.n) a = a.slice(0, c.n);
-  start(a.map(w => ({ k: 'card', w, score: true, seq: !list && c.m === 'seq' })), { title: 'Karten', cards: true });
+  start(a.map(w => ({ k: 'card', w, score: true, seq: !list && c.m === 'seq' && c.z })), { title: 'Karten', cards: true });
 }
 const PILE = { x: 'Falsch', o: 'Noch offen', r: 'Richtig' };
-function openPile(p) { const a = cardPool(-1).filter(w => pile(w) === p); $('#main').innerHTML = `<button class="link" data-tab="cards">Zurück</button><h1>Stapel «${PILE[p]}»</h1><p>${pl(a.length, 'Karte', 'Karten')}</p><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0; }
+function openPile(p) { const a = cardPool(-1, 'all').filter(w => pile(w) === p); $('#main').innerHTML = `<button class="link" data-tab="cards">Zurück</button><h1>Stapel «${PILE[p]}»</h1><p>${pl(a.length, 'Karte', 'Karten')}</p><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0; }
 const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(W_(w)) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
 const nav = () => { $('#nav').innerHTML = map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
 function show(t = tab, keep) { tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); sndUI(); }
@@ -195,7 +199,7 @@ function result(s, ok, html, over) {        // Antwort werten und Rückmeldung z
   const settle = v => {
     if (s.place) { const p = X.place[s.place]; p[1]++; if (v) p[0]++; return; }
     if (s.w && s.score) { L.grade(S, 'w', s.w.id, v, today(), s.known); X.res.push(['w', s.w.id, v]); }
-    if (s.k === 'card') { S.k[s.w.id] = v ? 1 : 0; if (s.seq) S.kd[s.w.id] = 1; }
+    if (s.k === 'card') { S.k[s.w.id] = v ? 1 : 0; if (s.seq) pass(s.seq)[s.w.id] = 1; }
     if (s.grp) { s.grp.left--; if (!v) s.grp.bad++; if (!s.grp.left) { const good = s.grp.bad <= s.grp.allow; L.grade(S, 'g', s.g.id, good, today()); X.res.push(['g', s.g.id, good]); } }
     if (!v && s.w && !X.sample && !X.cards) X.steps.push({ k: s.k === 'type' ? 'gap' : s.k, w: s.w });
     save();
@@ -246,7 +250,7 @@ const STEP = {
     f.onsubmit = v => { v.preventDefault(); if (!i.disabled) check(); }; foot('Prüfen', () => check(), '<button class="pill" id="dk">Weiss ich nicht</button>'); $('#dk').onclick = () => end(false); i.focus();
   },
   card(s, e) {
-    const w = s.w, all = cardPool(-1).filter(x => x !== w); X.count = { x: 0, r: 0 }; for (const x of all) X.count[pile(x)]++;
+    const w = s.w, all = cardPool(-1, 'all').filter(x => x !== w); X.count = { x: 0, r: 0 }; for (const x of all) X.count[pile(x)]++;
     e.innerHTML = `<div class="card kk"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en">${esc(w.de)}</div><form><input class="type" type="text" lang="en" aria-label="Englisches Wort" placeholder="Englisch" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form><p id="hint" role="status" class="sm" style="margin:0"></p></div><div class="mini" id="mini">${map(['x', 'r'], p => `<span class="${p}"><b>${X.count[p]}</b> ${PILE[p]}</span>`)}</div>`;
     const i = $('input', e), hint = $('#hint');
     const end = (ok, near) => { i.disabled = true; hint.textContent = ''; const me = i.value.trim(); result(s, ok, (!ok && me ? `<p>${near ? 'Fast. ' : ''}Geschrieben: <span class="wr" lang="en">${esc(me)}</span></p>` : '') + about(w), !!me && !near); toPile(s, ok); auto(W_(w)); };

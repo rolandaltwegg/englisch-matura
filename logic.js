@@ -4,7 +4,7 @@ const L = (() => {
   const SAFE = 3;                          // «sitzt» = an 3 verschiedenen Tagen richtig
   const dayOf = d => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
   const dateOf = n => { const d = new Date(n * 864e5); return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); };
-  const fresh = () => ({ v: 1, set: { w: 12, r: 1, d: 6, exam: '2028-02-14', sound: true }, w: {}, g: {}, days: {}, theme: 1, late: { w: [], g: [] }, base: false, placed: 0, samples: [], blitz: 0, qi: {}, k: {}, kd: {} });
+  const fresh = () => ({ v: 1, set: { w: 12, r: 1, d: 6, exam: '2028-02-14', sound: true }, w: {}, g: {}, days: {}, theme: 1, late: { w: [], g: [] }, base: false, placed: 0, samples: [], blitz: 0, qi: {}, k: {}, kd: {}, kp: {} });
   // Eintrag: [erster Tag, Stufe, fällig, zuletzt, Fehler]
   function grade(S, kind, id, ok, today, known) {
     let e = S[kind][id]; const isNew = !e;

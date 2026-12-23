@@ -20,45 +20,14 @@ function load() {
 const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late } }; };
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
 
-/* ---------- Ton ----------
-   Eigenheiten von iPadOS: speak() direkt nach cancel() wird verschluckt, manche gelistete Stimmen bleiben stumm,
-   die Stimmenliste kommt verspätet, und nach einem App-Wechsel kann die Ausgabe hängen bleiben.
-   Darum: kurze Pause nach cancel(), Kontrolle, ob wirklich gesprochen wird, sonst neuer Versuch mit anderer Stimme. */
-const TTS = 'speechSynthesis' in window ? speechSynthesis : null, mute = new Set();
-let voice = null, talk = null, talkNo = 0;
-function findVoice() {
-  if (!TTS) return null;
-  const rank = v => (mute.has(v.voiceURI) ? 50 : 0) + (/^en[-_]GB/i.test(v.lang) ? 0 : 10) + (/siri/i.test(v.name) ? 5 : /daniel|kate|serena|martha|arthur|google/i.test(v.name) ? 0 : 2) + (v.localService === false ? 3 : 0);
-  return voice = TTS.getVoices().filter(v => /^en/i.test(v.lang)).sort((a, b) => rank(a) - rank(b))[0] || null;
-}
-findVoice(); if (TTS && TTS.addEventListener) TTS.addEventListener('voiceschanged', findVoice);
-for (const ms of [300, 1000, 3000]) setTimeout(findVoice, ms);
-const talkUI = (text, on) => $$('[data-say]').forEach(b => b.classList.toggle('on', on && b.dataset.say === text));
-function hush() { talkNo++; clearTimeout(talk && talk.timer); talk = null; talkUI('', false); if (TTS) TTS.cancel(); }
-function say(text, done) {
-  if (!TTS) return done && done(false);
-  const busy = TTS.speaking || TTS.pending || talk; if (busy) hush();
-  const no = ++talkNo, words = text.replace(/\bsb\b/g, 'somebody').replace(/\bsth\b/g, 'something'); talkUI(text, true);
-  const end = ok => { if (no !== talkNo) return; clearTimeout(talk && talk.timer); talk = null; talkUI('', false); if (done) done(ok); };
-  const attempt = n => {
-    if (no !== talkNo) return;
-    findVoice(); if (TTS.paused) TTS.resume();
-    const u = new SpeechSynthesisUtterance(words), v = n < 3 ? voice : null; let began = false, waited = 0;
-    if (v) u.voice = v; u.lang = v ? v.lang.replace('_', '-') : 'en-GB'; u.rate = .92;
-    const again = () => { if (no !== talkNo) return; clearTimeout(talk.timer); if (n === 1 && v) mute.add(v.voiceURI); TTS.cancel(); if (n >= 3) return end(false); talk.timer = setTimeout(() => attempt(n + 1), 200); };
-    u.onstart = () => { began = true; if (v) mute.delete(v.voiceURI); };
-    u.onend = () => { if (talk && talk.u === u) began ? end(true) : again(); };
-    u.onerror = e => { if (talk && talk.u === u && !/cancel|interrupt/.test(e.error)) again(); };
-    const watch = () => { if (no !== talkNo || began) return; waited += 600; if (TTS.speaking && waited < 1800) talk.timer = setTimeout(watch, 600); else again(); };
-    talk = { u, timer: setTimeout(watch, 600) };   // Verweis behalten, sonst räumt Safari die Ausgabe weg
-    TTS.speak(u);
-  };
-  if (busy) { talk = { timer: setTimeout(() => attempt(0), 150) }; } else attempt(0);   // beim ersten Mal ohne Pause, damit der Fingertipp als Erlaubnis gilt
-}
-const auto = t => S.set.sound && say(t);
+/* ---------- Ton: fertige Aufnahmen, siehe audio.js ---------- */
+const W_ = w => 'w:' + w.id, S_ = w => 's:' + w.id;
+Sound.ui = (ref, on) => $$('[data-say]').forEach(b => b.classList.toggle('on', on && b.dataset.say === ref));
+async function sndUI() { const p = $('#snd'); if (!p) return; const [a, b] = await Sound.progress(); p.textContent = a < b ? `Aufnahmen für offline: ${a} von ${b} Paketen geladen.` : 'Alle Aufnahmen sind auf diesem iPad gespeichert und gehen auch offline.'; }
+const auto = ref => { if (S.set.sound) Sound.play(ref); };
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>';
-const ear = t => TTS ? `<button class="ic" data-say="${esc(t)}" aria-label="Anhören">${ICO}</button>` : '';
-document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.stopPropagation(); say(b.dataset.say, ok => { if (!ok) toast('Kein Ton möglich. Tippe nochmals auf den Lautsprecher oder prüfe unter «Plan» die Aussprache.'); }); } });
+const ear = t => Sound.has(t) ? `<button class="ic" data-say="${esc(t)}" aria-label="Anhören">${ICO}</button>` : '';
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.stopPropagation(); Sound.play(b.dataset.say).then(ok => { if (ok === false) toast(navigator.onLine ? 'Der Ton ist nicht gestartet. Tippe nochmals auf den Lautsprecher.' : 'Diese Aufnahme ist noch nicht geladen. Dafür braucht es einmal Internet.'); }); } });
 
 function toast(t) { let d = $('#toast'); if (!d) { d = document.createElement('div'); d.id = 'toast'; d.setAttribute('role', 'status'); document.body.append(d); } d.textContent = t; d.hidden = false; clearTimeout(d.timer); d.timer = setTimeout(() => { d.hidden = true; }, 6000); }
 
@@ -95,7 +64,7 @@ const V = {
   words() {
     const n = seenW().length;
     return `<h1>Wörter</h1><p>${n < 8 ? 'Sobald 8 Wörter abgefragt sind, stehen hier alle Spiele bereit.' : 'Freies Üben mit Wörtern, die schon abgefragt wurden.'}</p>
-    <div class="games">${map([['gap', 'Lücke im Satz', 'Welches Wort passt?', 'text-cursor-input', '#6d3be0'], ['pairs', 'Paare finden', 'Englisch und Deutsch verbinden', 'copy-check', '#0b7f88'], ['type', 'Eintippen', 'Wort selbst schreiben', 'keyboard', '#d6246e'], ['hear', 'Hören', voice ? 'Gehörtes Wort erkennen' : 'Keine englische Stimme gefunden', 'ear', '#2563c9'], ['blitz', 'Blitzrunde', S.blitz ? `60 Sekunden, Rekord ${S.blitz}` : '60 Sekunden auf Zeit', 'zap', '#c2500a']], g => `<button data-game="${g[0]}" ${n < 8 || (g[0] === 'hear' && !voice) ? 'disabled' : ''}>${tile(g[3], g[4])}<span><b>${g[1]}</b><small>${g[2]}</small></span></button>`)}</div>
+    <div class="games">${map([['gap', 'Lücke im Satz', 'Welches Wort passt?', 'text-cursor-input', '#6d3be0'], ['pairs', 'Paare finden', 'Englisch und Deutsch verbinden', 'copy-check', '#0b7f88'], ['type', 'Eintippen', 'Wort selbst schreiben', 'keyboard', '#d6246e'], ['hear', 'Hören', 'Gehörtes Wort erkennen', 'ear', '#2563c9'], ['blitz', 'Blitzrunde', S.blitz ? `60 Sekunden, Rekord ${S.blitz}` : '60 Sekunden auf Zeit', 'zap', '#c2500a']], g => `<button data-game="${g[0]}" ${n < 8 ? 'disabled' : ''}>${tile(g[3], g[4])}<span><b>${g[1]}</b><small>${g[2]}</small></span></button>`)}</div>
     <h2>Wort suchen</h2><input type="search" id="find" placeholder="Englisch oder Deutsch" aria-label="Wort suchen" autocomplete="off"><ul class="list" id="found"></ul>
     <h2>Themen</h2><p>Neue Wörter kommen zurzeit aus «${THEMES[S.theme - 1]}».</p><div class="th">${themeBtns()}</div>`;
   },
@@ -119,7 +88,7 @@ const V = {
     return `<h1>Tagesplan</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
     <div><label for="ex">Prüfungstermin</label><select id="ex" style="margin:8px 0 12px">${map(EXAMS, e => `<option value="${e[0]}" ${e[0] === s.exam ? 'selected' : ''}>${e[1]}</option>`)}<option value="own" ${own ? 'selected' : ''}>Anderes Datum</option></select>
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
-    <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button> <button class="pill" data-a="tone">Ton testen</button><p id="tone" class="sm" role="status" style="margin-top:10px"></p>
+    <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button> <button class="pill" data-a="tone">Ton testen</button><p id="tone" class="sm" role="status" style="margin-top:10px"></p><p id="snd" class="sm"></p>
     <h2>Sicherung</h2><p>Der Lernstand liegt nur auf diesem Gerät. Eine Sicherung pro Monat genügt.</p>
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand löschen</button></div>`;
@@ -141,9 +110,9 @@ function sampPool() {
   if (o.from === 'old') a = a.sort((x, y) => x[2][3] - y[2][3]).slice(0, Math.max(o.n * 2, Math.ceil(a.length / 3)));
   return a;
 }
-const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(w.en) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
+const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(W_(w)) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
 const nav = () => { $('#nav').innerHTML = map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
-function show(t = tab, keep) { tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); }
+function show(t = tab, keep) { tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); sndUI(); }
 function openTheme(t) {
   const a = W.filter(w => w.t === t), n = a.filter(w => !S.w[w.id]).length;
   $('#main').innerHTML = `<button class="link" data-tab="${tab}">Zurück</button><h1 class="row">${tile(...LOOK[t - 1])}${THEMES[t - 1]}</h1><div class="row" style="margin-bottom:18px">${n ? `<button class="go" data-learn-theme="${t}">Neue Wörter aus diesem Thema lernen</button>` : '<strong>Alle Wörter abgefragt.</strong>'}</div><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0;
@@ -155,7 +124,7 @@ function openRule(id) { const g = rule[id]; $('#main').innerHTML = `<button clas
 let X = null;
 const nextQ = g => { const i = S.qi[g.id] || 0; S.qi[g.id] = (i + 1) % g.q.length; return i; };
 function ruleSteps(g, n, first) { const grp = { id: g.id, left: n, bad: 0, allow: first ? 1 : 0 }; return Array.from({ length: n }, () => ({ k: 'gq', g, qi: nextQ(g), grp })); }
-const wordStep = w => { const e = S.w[w.id], s = e ? e[1] : 0; return { k: s < 1 ? 'gap' : s === 1 ? (voice && Math.random() < .4 ? 'hear' : 'mean') : Math.random() < .75 ? 'type' : 'gap', w, score: true }; };
+const wordStep = w => { const e = S.w[w.id], s = e ? e[1] : 0; return { k: s < 1 ? 'gap' : s === 1 ? (Sound.has(W_(w)) && Math.random() < .4 ? 'hear' : 'mean') : Math.random() < .75 ? 'type' : 'gap', w, score: true }; };
 function newBlock(words) {
   const out = [];
   for (let i = 0; i < words.length; i += 4) { let c = words.slice(i, i + 4); out.push(...c.map(w => ({ k: 'intro', w }))); if (c.length > 2) out.push({ k: 'pairs', ws: c }); out.push(...L.shuffle(c).map(w => ({ k: 'gap', w, score: true }))); }
@@ -187,12 +156,14 @@ function placement() {
 }
 function start(steps, opt) { X = { steps, i: 0, res: [], retry: new Set(), ...opt }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); step(); }
 function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
-function quit() { clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; hush(); save(); show(tab); }
+function quit() { clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); }
 const foot = (label, fn, left = '') => { $('#foot').innerHTML = `${left ? `<span class="l">${left}</span>` : ''}<button class="go" id="nx">${label}</button>`; $('#nx').onclick = fn; };
 const next = () => { X.i++; step(); };
 function step() {
   const s = X.steps[X.i]; $('#pg').style.width = X.i / X.steps.length * 100 + '%'; $('#pc').textContent = s ? `${X.i + 1}/${X.steps.length}` : '';
-  if (!s) return finish(); $('#foot').innerHTML = ''; $('#step').scrollTop = 0; STEP[s.k](s, $('#step'));
+  if (!s) return finish(); $('#foot').innerHTML = ''; $('#step').scrollTop = 0;
+  for (const q of X.steps.slice(X.i, X.i + 3)) if (q.w && !q.place) { Sound.prime(W_(q.w)); Sound.prime(S_(q.w)); }   // vorladen
+  STEP[s.k](s, $('#step'));
 }
 function result(s, ok, html, over) {        // Antwort werten und Rückmeldung zeigen
   const settle = v => {
@@ -220,28 +191,28 @@ const dunno = cb => { $('#foot').innerHTML = '<button class="pill" id="dk">Weiss
 const cap = (t, on) => on ? t[0].toUpperCase() + t.slice(1) : t;
 const STEP = {
   intro(s, e) {
-    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">${w.t ? 'Neues Wort' : 'Basiswort'}</p><div class="card"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en" lang="en">${esc(w.en)}</div>${ear(w.en)}<p class="de">${esc(w.de)}</p><p class="ex" lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}</div>`; auto(w.en);
+    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">${w.t ? 'Neues Wort' : 'Basiswort'}</p><div class="card"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en" lang="en">${esc(w.en)}</div>${ear(W_(w))}<p class="de">${esc(w.de)}</p><p class="ex" lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}</div>`; auto(W_(w));
     foot('Weiter', next, '<button class="pill" id="kn">Kenne ich schon</button>');
     $('#kn').onclick = () => { X.steps = X.steps.filter((x, i) => i <= X.i || x.w !== w).map(x => x.k === 'pairs' && x.ws.includes(w) && X.steps.indexOf(x) > X.i ? { ...x, ws: x.ws.filter(y => y !== w) } : x).filter((x, i) => i <= X.i || x.k !== 'pairs' || x.ws.length > 1); X.steps.splice(X.i + 1, 0, { k: 'type', w, score: true, known: true }); next(); };
   },
   gap(s, e) {
     const w = s.w, T = L.target(w), c = /^\{/.test(w.ex) && T[0] !== T[0].toLowerCase(); e.innerHTML = `<p class="sm" style="margin:0">Lücke im Satz</p><p class="q" lang="en">${ex(w, true)}</p><p style="margin:0">Gesucht: <strong>${esc(w.de)}</strong></p>`;
-    options(L.shuffle([T, ...L.others(w, [...W, ...BASE], 3, true).map(x => cap(L.target(x), c))]), T, ok => { result(s, ok, about(w)); auto(plain(w)); }, 'en');
+    options(L.shuffle([T, ...L.others(w, [...W, ...BASE], 3, true).map(x => cap(L.target(x), c))]), T, ok => { result(s, ok, about(w)); auto(S_(w)); }, 'en');
   },
   mean(s, e) {
-    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">Was bedeutet das?</p><div class="row"><p class="q" lang="en">${esc(w.en)}</p>${s.place ? '' : ear(w.en)}</div>`;
+    const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">Was bedeutet das?</p><div class="row"><p class="q" lang="en">${esc(w.en)}</p>${s.place ? '' : ear(W_(w))}</div>`;
     const r = ok => s.place ? (result(s, ok, `<p><strong lang="en">${esc(w.en)}</strong> = ${esc(w.de)}</p>`)) : result(s, ok, about(w));
-    options(L.shuffle([w.de, ...L.others(w, s.place === 'b' ? BASE : W, 3).map(x => x.de)]), w.de, r); if (s.place) dunno(() => r(false)); else auto(w.en);
+    options(L.shuffle([w.de, ...L.others(w, s.place === 'b' ? BASE : W, 3).map(x => x.de)]), w.de, r); if (s.place) dunno(() => r(false)); else auto(W_(w));
   },
   hear(s, e) {
-    const w = s.w; if (!voice) return STEP.mean(s, e); e.innerHTML = `<p class="sm" style="margin:0">Hören und erkennen</p><div class="row"><button class="go" data-say="${esc(w.en)}">Nochmals anhören</button></div>`; say(w.en);
+    const w = s.w; if (!Sound.has(W_(w))) return STEP.mean(s, e); e.innerHTML = `<p class="sm" style="margin:0">Hören und erkennen</p><div class="row"><button class="go" data-say="${W_(w)}">Nochmals anhören</button></div>`; Sound.play(W_(w));
     options(L.shuffle([w.de, ...L.others(w, W, 3).map(x => x.de)]), w.de, ok => result(s, ok, about(w)));
   },
   type(s, e) {
     if (/\b(sb|sth|someone|somebody|something|one['’]s|someone['’]s|your|oneself)\b/.test(s.w.en)) return STEP.gap(s, e);   // Satz enthält ein nicht erratbares Pronomen
     const w = s.w, T = L.target(w); let tries = 0;
     e.innerHTML = `<p class="sm" style="margin:0">Eintippen</p><p class="q" lang="en">${ex(w, true)}</p><p style="margin:0">Gesucht: <strong>${esc(w.de)}</strong>, beginnt mit «${esc(T[0])}»${T.includes(' ') ? `, ${T.split(' ').length} Wörter` : ''}</p><form><input class="type" type="text" lang="en" aria-label="Antwort" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form><p id="hint" role="status" style="margin:0"></p>`;
-    const f = $('form', e), i = $('input', e), end = ok => { i.disabled = true; result(s, ok, about(w)); auto(plain(w)); };
+    const f = $('form', e), i = $('input', e), end = ok => { i.disabled = true; result(s, ok, about(w)); auto(S_(w)); };
     const check = () => { const r = L.typed(i.value, T, w.en); if (r === 'ok') return end(true); const syn = r === 'no' && [...W, ...BASE].some(x => x !== w && L.clash(x, w) && [x.en.replace(/^to /, ''), L.target(x)].some(y => L.same(y, i.value))); if (syn) { $('#hint').textContent = 'Bedeutet Ähnliches. Gesucht ist aber ein anderes Wort.'; i.select(); return; } if ((r === 'form' || r === 'near') && !tries++) { $('#hint').textContent = r === 'form' ? 'Richtiges Wort. Welche Form braucht der Satz?' : 'Fast. Bitte die Schreibweise prüfen.'; return i.focus(); } if (i.value.trim()) end(false); };
     f.onsubmit = v => { v.preventDefault(); if (!i.disabled) check(); }; foot('Prüfen', () => check(), '<button class="pill" id="dk">Weiss ich nicht</button>'); $('#dk').onclick = () => end(false); i.focus();
   },
@@ -252,7 +223,7 @@ const STEP = {
     if (ws.length < 2) return next();
     b.onclick = v => {
       const x = v.target.closest('button'); if (!x || x.disabled) return; $$('.f', b).forEach(y => y.classList.remove('f'));
-      if (!sel || sel.dataset.k === x.dataset.k) { if (sel) sel.classList.remove('sel'); sel = x; x.classList.add('sel'); if (x.dataset.k === 'en') auto(byId[x.dataset.i].en); return; }
+      if (!sel || sel.dataset.k === x.dataset.k) { if (sel) sel.classList.remove('sel'); sel = x; x.classList.add('sel'); if (x.dataset.k === 'en') auto(W_(byId[x.dataset.i])); return; }
       sel.classList.remove('sel');
       if (sel.dataset.i === x.dataset.i) { for (const y of [sel, x]) { y.disabled = true; y.classList.add('gone'); } hits.add(x.dataset.i); if (hits.size === ws.length) foot('Weiter', next), $('#nx').focus(); } else { sel.classList.add('f'); x.classList.add('f'); }
       sel = null;
@@ -310,9 +281,9 @@ function confirmBtn(b, text, fn) { if (b.dataset.sure) return fn(); const o = b.
 const ACT = {
   learn: () => learn(), more: () => learn(0, 5), place: placement, sample, quit,
   sound() { S.set.sound = !S.set.sound; save(); show(tab, true); },
-  tone() {
-    const m = $('#tone'); m.textContent = 'Spricht …';
-    say('Can you hear me? This is your English voice.', ok => { if (m.isConnected) m.textContent = ok ? `Die Sprachausgabe läuft${voice ? ` (Stimme: ${voice.name})` : ''}. Nichts gehört? Dann im Kontrollzentrum den Stummmodus ausschalten, lauter stellen und prüfen, ob Kopfhörer verbunden sind.` : 'Die Sprachausgabe startet nicht. Die App ganz schliessen und neu öffnen. Hilft das nicht: Einstellungen, Bedienungshilfen, Gesprochene Inhalte, Stimmen, Englisch, und dort «Daniel» laden.'; });
+  async tone() {
+    const m = $('#tone'); m.textContent = 'Spricht …'; const ok = await Sound.play('w:test'); if (!m.isConnected || ok === null) return;
+    m.textContent = ok ? 'Die Aufnahme wurde abgespielt. Nichts gehört? Dann lauter stellen, den Stummmodus ausschalten und prüfen, ob Kopfhörer verbunden sind.' : navigator.onLine ? 'Der Ton ist nicht gestartet. Tippe nochmals. Hilft das nicht, die App ganz schliessen und neu öffnen.' : 'Die Aufnahmen sind noch nicht geladen. Dafür braucht es einmal Internet.';
   },
   async export() {
     const name = `englisch-sicherung-${new Date().toLocaleDateString('sv')}.json`, file = new File([JSON.stringify(S)], name, { type: 'application/json' });
@@ -340,15 +311,16 @@ document.addEventListener('change', async e => {
   if (t.id === 'file' && t.files[0]) { try { const o = JSON.parse(await t.files[0].text()); if (!L.valid(o)) throw 0; const n = Object.keys(o.w).length; S = merge(o); save(); show('plan', true); $('#msg').textContent = `Sicherung eingelesen: ${pl(n, 'Wort', 'Wörter')}.`; } catch (x) { $('#msg').textContent = 'Diese Datei ist keine gültige Sicherung. Der Lernstand wurde nicht verändert.'; } t.value = ''; }
 });
 if (window.visualViewport) visualViewport.addEventListener('resize', () => { $('#sess').style.bottom = Math.max(0, innerHeight - visualViewport.height) + 'px'; });   // Bildschirmtastatur
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { save(); hush(); } else if (!X && lastDay !== today()) { lastDay = today(); show(tab); } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { save(); Sound.stop(); } else if (!X && lastDay !== today()) { lastDay = today(); show(tab); } });
 
 (async () => {
   try {
-    const [w, g] = await Promise.all(['data/words.json', 'data/grammar.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
+    const [w, g, snd] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
     const o = w.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })); W = o.filter(x => x.t); BASE = o.filter(x => !x.t); G = g;
     for (const x of o) byId[x.id] = x; for (const x of g) rule[x.id] = x;
-    load(); show('home');
+    Sound.index = snd; load(); show('home');
   } catch (e) { $('#main').innerHTML = '<p class="load">Die Lerninhalte konnten nicht geladen werden. Bitte beim ersten Start mit dem Internet verbinden und neu öffnen.</p>'; console.error(e); return; }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+  const st = () => setTimeout(() => Sound.store(sndUI), 1500); st(); addEventListener('online', st);   // Aufnahmen für offline laden
 })();

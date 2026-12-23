@@ -1,0 +1,28 @@
+// Prüft das Vorlesen im Browser, besonders schnelles Tippen, offline und einen toten Tonausgang. Aufruf: node tools/sound-test.js [Ordner der App]
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), A = require('assert'), root = path.resolve(process.argv[2] || path.join(__dirname, '..'));
+let slow = 0, down = false; const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json' };
+const srv = http.createServer((q, r) => { if (down) return q.socket.destroy(); const u = q.url.split('?')[0], f = path.join(root, u === '/' ? 'index.html' : u); fs.readFile(f, (e, d) => setTimeout(() => { r.writeHead(e ? 404 : 200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); r.end(d); }, u.startsWith('/audio/') ? slow : 0)); });
+const spy = o => {                          // mithören: was startet, was läuft zu Ende, kommt wirklich Signal
+  window.log = []; window.ctxs = []; const R = window.AudioContext;
+  window.AudioContext = class extends R { constructor() { super(); window.ctxs.push(this); this.nr = window.ctxs.length; }
+    get currentTime() { return o.dead && this.nr <= o.dead ? 0 : super.currentTime; } };
+  const st = AudioBufferSourceNode.prototype.start; AudioBufferSourceNode.prototype.start = function () { const d = this.buffer.getChannelData(0); let m = 0; for (const x of d) m = Math.max(m, Math.abs(x)); const e = { dur: this.buffer.duration, peak: m, t: performance.now(), full: false }; window.log.push(e); this.addEventListener('ended', () => { e.full = performance.now() - e.t > e.dur * 1000 - 60; }); st.apply(this, arguments); };
+};
+(async () => {
+  await new Promise(r => srv.listen(0, r)); const b = await chromium.launch({ args: ['--autoplay-policy=user-gesture-required'] }), url = `http://localhost:${srv.address().port}/`;
+  const idx = JSON.parse(fs.readFileSync(path.join(root, 'data/audio.json'))), ids = Object.keys(idx.w0.n).filter(i => i !== 'test').slice(0, 12).map(i => 'w:' + i);
+  const run = async (name, o, fn) => { const c = await b.newContext({ serviceWorkers: o.sw ? 'allow' : 'block' }), p = await c.newPage(); p.on('pageerror', e => { console.error(name, e); process.exit(1); }); await p.addInitScript(spy, o); await p.goto(url); await p.waitForSelector('.ov');
+    await p.evaluate(ids => { const d = document.createElement('div'); d.id = 'tb'; d.style = 'position:fixed;inset:0;z-index:99;background:#fff'; d.innerHTML = ids.map(i => `<button data-say="${i}" style="width:90px;height:60px">${i}</button>`).join(''); document.body.append(d); }, ids);
+    await fn(p, c); console.log('OK', name); await c.close(); };
+  const tap = (p, i) => p.locator('#tb button').nth(i).click({ noWaitAfter: true }), log = p => p.evaluate(() => log), on = p => p.evaluate(() => document.querySelectorAll('.on').length), idle = p => p.waitForFunction(() => !document.querySelector('.on'), null, { timeout: 8000 });
+  await run('erster Tipp spielt ganz', {}, async p => { await tap(p, 0); await idle(p); const l = await log(p); A.equal(l.length, 1); A(l[0].full && l[0].peak > .05); });
+  await run('zwölf Wörter so schnell wie möglich: das letzte ganz', {}, async p => { for (let i = 0; i < 12; i++) await tap(p, i); await idle(p); const l = await log(p); A(l.at(-1).full); A(l.filter(x => x.full).length >= 1); await tap(p, 3); await idle(p); A((await log(p)).at(-1).full); });
+  await run('Tippen im Takt von 30 ms, fünf Runden: immer Ton', {}, async p => { await tap(p, 0); await idle(p); for (let k = 0; k < 5; k++) { const n = (await log(p)).length; await p.evaluate(async () => { for (const b of document.querySelectorAll('#tb button')) { b.click(); await new Promise(r => setTimeout(r, 30)); } }); await idle(p); const l = await log(p); A(l.length - n >= 10, 'gestartet: ' + (l.length - n)); A(l.at(-1).full); } });
+  await run('dasselbe Wort zehnmal: einmal ganz statt zehnmal abgehackt', {}, async p => { await tap(p, 0); await idle(p); await p.evaluate(async () => { const b = document.querySelector('#tb button'); for (let i = 0; i < 10; i++) { b.click(); await new Promise(r => setTimeout(r, 25)); } }); await idle(p); const l = await log(p); A.equal(l.length, 2); A(l[1].full); });
+  slow = 900; await run('langsames Netz: letztes Wort kommt', {}, async p => { for (let i = 0; i < 6; i++) await tap(p, i); await p.waitForTimeout(1200); await idle(p); const l = await log(p); A.equal(l.length, 1); A(l[0].full); }); slow = 0;
+  await run('toter Tonausgang wird ersetzt', { dead: 1 }, async p => { await tap(p, 0); await idle(p); A.equal(await p.evaluate(() => ctxs.length), 2); A((await log(p)).at(-1).full); });
+  await run('ganz ohne Ton: Hinweis', { dead: 99 }, async p => { await tap(p, 0); await p.waitForSelector('#toast'); });
+  await run('angehaltener Ton läuft weiter', {}, async p => { await tap(p, 0); await idle(p); await p.evaluate(() => ctxs[0].suspend()); await tap(p, 1); await idle(p); A((await log(p)).at(-1).full); });
+  await run('Aufnahmen offline', { sw: true }, async (p, c) => { for (let i = 0; ; i++) { const ok = await p.evaluate(async () => { const [a, b] = await Sound.progress(); return b > 5 && a === b && !!navigator.serviceWorker.controller; }); if (ok) break; A(i < 80, 'Pakete nicht geladen'); await p.waitForTimeout(500); } await p.waitForTimeout(500); down = true; await p.reload(); await p.waitForSelector('.ov'); await p.mouse.click(5, 5); A.equal(await p.evaluate(r => Sound.play(r), ids[4]), true); down = false; });
+  await b.close(); process.exit(0);
+})().catch(e => { console.error(e); process.exit(1); });

@@ -27,4 +27,9 @@ python3 tools/check_words.py content/w*.txt && python3 tools/check_grammar.py co
 
 `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
 
+## Aufnahmen
+Alle Wörter und Beispielsätze sind als Tondateien dabei (`audio/`, britische Computerstimme [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0).
+Die App lädt sie beim ersten Start in den Gerätespeicher. Nach Änderungen an Wörtern oder Sätzen zuerst `tools/audio.py gen`, dann `tools/audio.py pack` und nochmals `tools/build.py` ausführen
+(Anleitung im Kopf der Datei). `node tools/sound-test.js` prüft das Abspielen.
+
 Schrift: Figtree (SIL Open Font License), Symbole: Lucide (ISC-Lizenz), siehe `fonts/LICENSE.txt`.

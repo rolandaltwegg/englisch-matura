@@ -2,7 +2,7 @@
 const THEMES = ['Menschen und Beziehungen', 'Gefühle und Charakter', 'Alltag, Wohnen, Gesundheit', 'Schule, Arbeit, Zukunft', 'Gesellschaft und Politik', 'Medien und Technik', 'Umwelt und Reisen', 'Kultur, Geschichte, Identität', 'Literatur: Figuren, Stil, Motive', 'Meinung und Argumentation', 'Phrasal verbs und Wendungen', 'Kollokationen, Wortfamilien, false friends'];
 const LOOK = [['users', '#d6246e'], ['heart', '#d92d3a'], ['soup', '#c2500a'], ['briefcase', '#9a6700'], ['landmark', '#2563c9'], ['smartphone', '#6d3be0'], ['leaf', '#1c8048'], ['globe', '#0b7f88'], ['feather', '#8f2bc9'], ['message-circle', '#1f6fb5'], ['zap', '#b8450f'], ['puzzle', '#4a4fd0']];
 const tile = (n, c) => `<span class="tile" style="--c:${c}">${icon(n)}</span>`;
-const TABS = [['home', 'Übersicht', 'house'], ['words', 'Wörter', 'book-open'], ['gram', 'Grammatik', 'pencil-ruler'], ['samp', 'Stichprobe', 'shuffle'], ['plan', 'Plan', 'calendar-days']];
+const TABS = [['home', 'Übersicht', 'house'], ['words', 'Wörter', 'book-open'], ['cards', 'Karten', 'layers'], ['gram', 'Grammatik', 'pencil-ruler'], ['samp', 'Stichprobe', 'shuffle'], ['plan', 'Plan', 'calendar-days']];
 const EXAMS = [['2027-08-12', 'Sommer 2027, ab 12. August'], ['2028-02-14', 'Winter 2028, ab 14. Februar']];
 const KEY = 'englisch-matura', REVIEW_MAX = 60;
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -17,7 +17,7 @@ let S = L.fresh(), W = [], BASE = [], G = [], byId = {}, rule = {}, tab = 'home'
 function load() {
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (L.valid(o)) S = merge(o); else if (o) localStorage.setItem(KEY + '-defekt', JSON.stringify(o)); } catch (e) { /* neuer Start */ }
 }
-const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late } }; };
+const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late }, k: { ...o.k }, kd: { ...o.kd } }; };
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
 
 /* ---------- Ton: fertige Aufnahmen, siehe audio.js ---------- */
@@ -68,6 +68,17 @@ const V = {
     <h2>Wort suchen</h2><input type="search" id="find" placeholder="Englisch oder Deutsch" aria-label="Wort suchen" autocomplete="off"><ul class="list" id="found"></ul>
     <h2>Themen</h2><p>Neue Wörter kommen zurzeit aus «${THEMES[S.theme - 1]}».</p><div class="th">${themeBtns()}</div>`;
   },
+  cards() {
+    const c = V.c, all = cardPool(-1), a = cardPool(), n = p => all.filter(w => pile(w) === p).length, dk = deck(), left = a.filter(w => !S.kd[w.id]).length;
+    if (!all.length) return '<h1>Karten</h1><p>Hier entsteht für jedes abgefragte Wort eine Karte. Starte dafür mit der ersten Lerneinheit.</p><button class="go" data-a="learn">Lernen</button>';
+    const pill = (k, x) => map(x, ([v, t]) => `<button class="pill" data-c="${k}" data-v="${v}" aria-pressed="${String(c[k]) === String(v)}">${t}</button>`);
+    return `<h1>Karten</h1><p>Die Karte zeigt das deutsche Wort, du schreibst das englische.</p>
+    <div class="piles">${map([['x', 'Falsch', n('x')], ['o', 'Noch offen', n('o')], ['r', 'Richtig', n('r')]], ([k, t, m]) => `<button class="pile ${k}" data-pile="${k}" ${m ? '' : 'disabled'} aria-label="Stapel ${t}: ${pl(m, 'Karte', 'Karten')}"><b>${m}</b><span>${t}</span></button>`)}</div>
+    <div class="box"><fieldset><legend>Welche Karten?</legend><div class="row">${pill('m', [['seq', 'Der Reihe nach'], ['rnd', 'Zufällig'], ['bad', 'Nur Stapel «Falsch»']])}</div></fieldset>
+    <fieldset><legend>Thema</legend><select id="cth" aria-label="Thema">${map([['-1', 'Alle Themen'], ...THEMES.map((t, i) => [i + 1, t]), ['0', 'Basiswörter']], ([v, t]) => { const m = cardPool(+v).length; return m || +v === c.th ? `<option value="${v}" ${+v === c.th ? 'selected' : ''}>${t} (${m})</option>` : ''; })}</select></fieldset>
+    <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50], [0, 'Alle']])}</div></fieldset>
+    <div class="row"><button class="go" data-a="cards" ${dk.length ? '' : 'disabled'}>Karten starten</button><span class="sm">${!a.length ? 'Zu diesem Thema gibt es noch keine Karten.' : c.m === 'bad' ? (dk.length ? `${pl(dk.length, 'Karte', 'Karten')} auf dem Stapel «Falsch»` : 'Auf dem Stapel «Falsch» liegt nichts.') : c.m === 'rnd' ? `${pl(a.length, 'Karte', 'Karten')} zur Auswahl` : left && left < a.length ? `Weiter im Durchgang: noch ${left} von ${pl(a.length, 'Karte', 'Karten')}` : `Neuer Durchgang mit ${pl(a.length, 'Karte', 'Karten')}`}</span></div></div>`;
+  },
   gram() {
     let h = '<h1>Grammatik</h1><p>Jede Regel lässt sich jederzeit nachlesen und üben.</p>';
     for (const a of [...new Set(G.map(g => g.area))]) { const r = G.filter(g => g.area === a); h += `<h2>${esc(a)} <small>${r.filter(g => S.g[g.id]).length}/${r.length}</small></h2><ul class="list">${map(r, g => `<li><button data-rule="${g.id}"><span class="dot ${dot(S.g[g.id])}"></span><span class="g">${esc(g.title)}</span><small>${state(S.g[g.id])}</small></button></li>`)}</ul>`; }
@@ -93,7 +104,7 @@ const V = {
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand löschen</button></div>`;
   },
-  o: { what: 'both', from: 'all', n: 10, th: 0 }
+  o: { what: 'both', from: 'all', n: 10, th: 0 }, c: { m: 'seq', n: 20, th: -1 }
 };
 const dot = e => !e ? '' : L.safe(e) ? 's' : L.weak(e) ? 'x' : 'a', state = e => !e ? 'neu' : L.safe(e) ? 'sitzt' : L.weak(e) ? 'Schwachstelle' : 'abgefragt';
 function forecast() {
@@ -110,6 +121,21 @@ function sampPool() {
   if (o.from === 'old') a = a.sort((x, y) => x[2][3] - y[2][3]).slice(0, Math.max(o.n * 2, Math.ceil(a.length / 3)));
   return a;
 }
+/* Karten: S.k = Stapel je Wort (1 richtig, 0 falsch), S.kd = im laufenden Durchgang schon gezeigt */
+const pile = w => S.k[w.id] === 1 ? 'r' : S.k[w.id] === 0 ? 'x' : 'o';
+const cardPool = (th = V.c.th) => [...W, ...BASE].filter(w => S.w[w.id] && (th < 0 || w.t === th));
+function deck() {
+  const a = cardPool(), m = V.c.m; if (m === 'bad') return a.filter(w => pile(w) === 'x'); if (m === 'rnd') return a;
+  const r = a.filter(w => !S.kd[w.id]); return r.length ? r : a;
+}
+function cards(list) {
+  const c = V.c; let a = list || deck(); if (!a.length) return;
+  if (!list && c.m === 'seq' && a.every(w => S.kd[w.id])) for (const w of a) delete S.kd[w.id];   // neuer Durchgang
+  if (!list && c.m !== 'seq') a = L.shuffle(a); if (!list && c.n) a = a.slice(0, c.n);
+  start(a.map(w => ({ k: 'card', w, score: true, seq: !list && c.m === 'seq' })), { title: 'Karten', cards: true });
+}
+const PILE = { x: 'Falsch', o: 'Noch offen', r: 'Richtig' };
+function openPile(p) { const a = cardPool(-1).filter(w => pile(w) === p); $('#main').innerHTML = `<button class="link" data-tab="cards">Zurück</button><h1>Stapel «${PILE[p]}»</h1><p>${pl(a.length, 'Karte', 'Karten')}</p><ul class="list">${map(a, wrow)}</ul>`; $('#main').scrollTop = 0; }
 const wrow = w => `<li class="w"><span class="dot ${dot(S.w[w.id])}" title="${state(S.w[w.id])}"></span><strong lang="en">${esc(w.en)}</strong><span>${esc(w.de)}</span>${ear(W_(w)) || '<span></span>'}<p lang="en">${ex(w)}</p></li>`;
 const nav = () => { $('#nav').innerHTML = map(TABS, ([k, t, i]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><span>${icon(i)}</span>${t}</button>`); };
 function show(t = tab, keep) { tab = t; const m = $('#main'), y = m.scrollTop; m.innerHTML = V[t](); m.scrollTop = keep ? y : 0; nav(); sndUI(); }
@@ -156,12 +182,12 @@ function placement() {
 }
 function start(steps, opt) { X = { steps, i: 0, res: [], retry: new Set(), ...opt }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); step(); }
 function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
-function quit() { clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); }
+function quit() { if (X && X.pend) X.pend(); clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); }
 const foot = (label, fn, left = '') => { $('#foot').innerHTML = `${left ? `<span class="l">${left}</span>` : ''}<button class="go" id="nx">${label}</button>`; $('#nx').onclick = fn; };
 const next = () => { X.i++; step(); };
 function step() {
   const s = X.steps[X.i]; $('#pg').style.width = X.i / X.steps.length * 100 + '%'; $('#pc').textContent = s ? `${X.i + 1}/${X.steps.length}` : '';
-  if (!s) return finish(); $('#foot').innerHTML = ''; $('#step').scrollTop = 0;
+  X.pend = null; if (!s) return finish(); $('#foot').innerHTML = ''; $('#step').scrollTop = 0;
   for (const q of X.steps.slice(X.i, X.i + 3)) if (q.w && !q.place) { Sound.prime(W_(q.w)); Sound.prime(S_(q.w)); }   // vorladen
   STEP[s.k](s, $('#step'));
 }
@@ -169,19 +195,22 @@ function result(s, ok, html, over) {        // Antwort werten und Rückmeldung z
   const settle = v => {
     if (s.place) { const p = X.place[s.place]; p[1]++; if (v) p[0]++; return; }
     if (s.w && s.score) { L.grade(S, 'w', s.w.id, v, today(), s.known); X.res.push(['w', s.w.id, v]); }
+    if (s.k === 'card') { S.k[s.w.id] = v ? 1 : 0; if (s.seq) S.kd[s.w.id] = 1; }
     if (s.grp) { s.grp.left--; if (!v) s.grp.bad++; if (!s.grp.left) { const good = s.grp.bad <= s.grp.allow; L.grade(S, 'g', s.g.id, good, today()); X.res.push(['g', s.g.id, good]); } }
-    if (!v && s.w && !X.sample) X.steps.push({ k: s.k === 'type' ? 'gap' : s.k, w: s.w });
+    if (!v && s.w && !X.sample && !X.cards) X.steps.push({ k: s.k === 'type' ? 'gap' : s.k, w: s.w });
     save();
   };
   const d = document.createElement('div'); d.className = 'fb ' + (ok ? 'y' : 'n'); d.setAttribute('role', 'status');
   d.innerHTML = `<h3>${ok ? L.shuffle(['Richtig!', 'Genau!', 'Stimmt!'])[0] : 'Noch nicht.'}</h3>${html}`; $('#step').append(d);
-  let v = ok, done = false; const go = () => { if (done) return; done = true; settle(v); next(); };
+  let v = ok, done = false; const put = () => { if (!done) { done = true; settle(v); } }, go = () => { if (!done) { put(); next(); } }; X.pend = put;   // auch bei «Beenden» werten
   foot('Weiter', go, `${s.g ? '<button class="pill" id="hlp">Regel und Beispiele</button> ' : ''}${!ok && over ? '<button class="pill" id="ovr">Meine Lösung stimmt auch</button>' : ''}`);
   if (s.g) $('#hlp').onclick = () => help(s.g);
-  if ($('#ovr')) $('#ovr').onclick = () => { v = true; d.className = 'fb y'; $('#ovr').remove(); };
+  if ($('#ovr')) $('#ovr').onclick = () => { v = true; d.className = 'fb y'; $('h3', d).textContent = 'Zählt als richtig.'; $('#ovr').remove(); if (s.k === 'card') toPile(s, true); };
   $('#nx').focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest' });
 }
 function help(g) { const o = $('#help'); if (o) return o.remove(); const d = document.createElement('div'); d.id = 'help'; d.className = 'note'; d.style.cssText = 'display:grid;gap:12px;margin:0;background:var(--card);border:2px solid var(--line)'; d.innerHTML = ruleHTML(g); $('#step').append(d); d.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+// Zeigt, auf welchen Stapel die Karte fällt
+function toPile(s, ok) { const n = p => X.count[p] + (p === (ok ? 'r' : 'x') ? 1 : 0); $('#mini').innerHTML = map(['x', 'r'], p => `<span class="${p}${p === (ok ? 'r' : 'x') ? ' hit' : ''}"><b>${n(p)}</b> ${PILE[p]}</span>`); }
 const about = w => `<p><strong lang="en">${esc(w.en)}</strong> = ${esc(w.de)}</p><p lang="en">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}`;
 function options(list, right, cb, lang) {   // list = Texte, right = richtiger Text
   const b = document.createElement('div'); b.className = 'opts'; if (lang) b.lang = lang; b.innerHTML = map(list, x => `<button>${esc(x)}</button>`); $('#step').append(b);
@@ -215,6 +244,20 @@ const STEP = {
     const f = $('form', e), i = $('input', e), end = ok => { i.disabled = true; result(s, ok, about(w)); auto(S_(w)); };
     const check = () => { const r = L.typed(i.value, T, w.en); if (r === 'ok') return end(true); const syn = r === 'no' && [...W, ...BASE].some(x => x !== w && L.clash(x, w) && [x.en.replace(/^to /, ''), L.target(x)].some(y => L.same(y, i.value))); if (syn) { $('#hint').textContent = 'Bedeutet Ähnliches. Gesucht ist aber ein anderes Wort.'; i.select(); return; } if ((r === 'form' || r === 'near') && !tries++) { $('#hint').textContent = r === 'form' ? 'Richtiges Wort. Welche Form braucht der Satz?' : 'Fast. Bitte die Schreibweise prüfen.'; return i.focus(); } if (i.value.trim()) end(false); };
     f.onsubmit = v => { v.preventDefault(); if (!i.disabled) check(); }; foot('Prüfen', () => check(), '<button class="pill" id="dk">Weiss ich nicht</button>'); $('#dk').onclick = () => end(false); i.focus();
+  },
+  card(s, e) {
+    const w = s.w, all = cardPool(-1).filter(x => x !== w); X.count = { x: 0, r: 0 }; for (const x of all) X.count[pile(x)]++;
+    e.innerHTML = `<div class="card kk"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en">${esc(w.de)}</div><form><input class="type" type="text" lang="en" aria-label="Englisches Wort" placeholder="Englisch" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form><p id="hint" role="status" class="sm" style="margin:0"></p></div><div class="mini" id="mini">${map(['x', 'r'], p => `<span class="${p}"><b>${X.count[p]}</b> ${PILE[p]}</span>`)}</div>`;
+    const i = $('input', e), hint = $('#hint');
+    const end = (ok, near) => { i.disabled = true; hint.textContent = ''; const me = i.value.trim(); result(s, ok, (!ok && me ? `<p>${near ? 'Fast. ' : ''}Geschrieben: <span class="wr" lang="en">${esc(me)}</span></p>` : '') + about(w), !!me && !near); toPile(s, ok); auto(W_(w)); };
+    const check = () => {
+      if (i.disabled || !i.value.trim()) return i.focus(); const r = L.card(i.value, w.en); if (r === 'ok') return end(true);
+      if ([...W, ...BASE].some(x => x !== w && L.clash(x, w) && L.card(i.value, x.en) === 'ok')) { hint.textContent = `«${i.value.trim()}» bedeutet Ähnliches. Gesucht ist ein anderes Wort.`; return i.select(); }
+      end(false, r === 'near');
+    };
+    $('form', e).onsubmit = v => { v.preventDefault(); check(); };
+    foot('Prüfen', check, '<button class="pill" id="dk">Weiss ich nicht</button> <button class="pill" id="tip">Tipp</button>'); $('#dk').onclick = () => { i.value = ''; end(false); };
+    $('#tip').onclick = () => { hint.innerHTML = `<span lang="en">${ex(w, true)}</span>`; i.focus(); }; i.focus();
   },
   pairs(s, e) {
     const ws = distinct(s.ws, 6); e.innerHTML = '<p class="sm" style="margin:0">Paare finden</p><p class="q">Was gehört zusammen?</p><div class="opts"></div>';
@@ -265,9 +308,9 @@ function finish() {
   } else {
     if (X.sample) { S.samples.push([today(), ok, r.length]); S.samples = S.samples.slice(-50); }
     const t = todo(), all = !t.w && !t.r;
-    h = `<h1>${X.sample ? 'Stichprobe ausgewertet' : all ? 'Tagesziel erreicht' : 'Geschafft'}</h1>${r.length ? `<p class="big">${ok} von ${r.length} richtig</p>` : ''}${X.rest ? '<p>Es warten noch weitere Wiederholungen.</p>' : ''}${bad.length ? `<h2>Das kommt morgen wieder</h2><ul class="list">${map([...new Map(bad.map(b => [b[0] + b[1], b])).values()], b => b[0] === 'w' ? wrow(byId[b[1]]) : `<li style="padding:12px 0"><strong>${esc(rule[b[1]].title)}</strong></li>`)}</ul>` : ''}`;
+    h = `<h1>${X.cards ? 'Runde beendet' : X.sample ? 'Stichprobe ausgewertet' : all ? 'Tagesziel erreicht' : 'Geschafft'}</h1>${r.length ? `<p class="big">${ok} von ${r.length} richtig</p>` : ''}${X.rest ? '<p>Es warten noch weitere Wiederholungen.</p>' : ''}${bad.length ? `<h2>${X.cards ? 'Auf dem Stapel «Falsch»' : 'Das kommt morgen wieder'}</h2><ul class="list">${map([...new Map(bad.map(b => [b[0] + b[1], b])).values()], b => b[0] === 'w' ? wrow(byId[b[1]]) : `<li style="padding:12px 0"><strong>${esc(rule[b[1]].title)}</strong></li>`)}</ul>` : ''}`;
   }
-  $('#pg').style.width = '100%'; save(); e.innerHTML = h; e.scrollTop = 0; foot('Fertig', quit); $('#nx').focus();
+  $('#pg').style.width = '100%'; save(); e.innerHTML = h; e.scrollTop = 0; foot('Fertig', quit, X.cards && bad.length ? '<button class="pill" id="again">Falsche nochmals</button>' : ''); if ($('#again')) $('#again').onclick = () => cards(bad.map(b => byId[b[1]])); $('#nx').focus();
 }
 function blitz() {
   X = { res: [], n: 0 }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); const pool = seenW(), end = Date.now() + 60000; let cur;
@@ -279,7 +322,7 @@ function blitz() {
 /* ---------- Bedienung ---------- */
 function confirmBtn(b, text, fn) { if (b.dataset.sure) return fn(); const o = b.textContent; b.dataset.sure = 1; b.textContent = text; b.classList.add('err'); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = o; b.classList.remove('err'); } }, 4000); }
 const ACT = {
-  learn: () => learn(), more: () => learn(0, 5), place: placement, sample, quit,
+  learn: () => learn(), more: () => learn(0, 5), place: placement, sample, cards: () => cards(), quit,
   sound() { S.set.sound = !S.set.sound; save(); show(tab, true); },
   async tone() {
     const m = $('#tone'); m.textContent = 'Spricht …'; const ok = await Sound.play('w:test'); if (!m.isConnected || ok === null) return;
@@ -296,6 +339,8 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.a) ACT[d.a](b); else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
   else if (d.practise) start(ruleSteps(rule[d.practise], 6, true), { title: 'Üben' });
+  else if (d.pile) openPile(d.pile);
+  else if (d.c) { V.c[d.c] = d.c === 'n' ? +d.v : d.v; show(tab, true); }
   else if (d.o) { V.o[d.o] = d.o === 'n' ? +d.v : d.v; show(tab, true); }
 });
 document.addEventListener('input', e => {
@@ -306,6 +351,7 @@ document.addEventListener('input', e => {
 document.addEventListener('change', async e => {
   const t = e.target;
   if (t.id === 'sth') { V.o.th = +t.value; show(tab, true); }
+  if (t.id === 'cth') { V.c.th = +t.value; show(tab, true); }
   if (t.id === 'ex') { if (t.value === 'own') { $('#exd').hidden = false; $('#exd').focus(); return; } S.set.exam = t.value; $('#exd').hidden = true; $('#exd').value = t.value; save(); $('#fc').innerHTML = forecast(); }
   if (t.id === 'exd' && t.value) { S.set.exam = t.value; save(); $('#fc').innerHTML = forecast(); }
   if (t.id === 'file' && t.files[0]) { try { const o = JSON.parse(await t.files[0].text()); if (!L.valid(o)) throw 0; const n = Object.keys(o.w).length; S = merge(o); save(); show('plan', true); $('#msg').textContent = `Sicherung eingelesen: ${pl(n, 'Wort', 'Wörter')}.`; } catch (x) { $('#msg').textContent = 'Diese Datei ist keine gültige Sicherung. Der Lernstand wurde nicht verändert.'; } t.value = ''; }

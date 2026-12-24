@@ -1,0 +1,302 @@
+v|renoncer à|verzichten auf, aufgeben|2|Blessé au genou, il a dû {renoncer à} son voyage.|
+v|réfléchir à|nachdenken über|1|Laisse-moi une nuit pour {réfléchir à} ta proposition.|penser à = denken an
+v|participer à|teilnehmen an|1|Plus de mille coureurs vont {participer à} ce marathon.|
+v|assister à|beiwohnen, dabei sein bei|2|Tout le village est venu {assister à} la cérémonie.|assister qn = jemandem beistehen
+v|s'intéresser à|sich interessieren für|1|À quatre ans déjà, elle a commencé à {s'intéresser à} la musique.|nicht: pour
+v|s'habituer à|sich gewöhnen an|1|Venu du Sénégal, il a du mal à {s'habituer à} la neige.|
+v|s'attendre à|rechnen mit, erwarten|2|Vu les nuages noirs, on peut {s'attendre à} un gros orage.|attendre = warten auf
+v|s'adapter à|sich anpassen an|2|Le caméléon peut {s'adapter à} la couleur de son environnement.|
+v|parvenir à|gelingen, schaffen|3|Les pompiers espèrent {parvenir à} éteindre le feu avant la nuit.|gehobener als réussir à
+v|réussir à|gelingen, schaffen|1|Comment fais-tu pour {réussir à} te lever à cinq heures ?|réussir à faire qc
+v|arriver à|schaffen, es fertigbringen|1|Ce pot est trop bien fermé, je ne vais jamais {arriver à} l'ouvrir.|
+v|se mettre à|beginnen, anfangen zu|2|Quand il a vu le clown, le bébé a failli {se mettre à} pleurer.|
+v|hésiter à|zögern zu|1|En cas de problème, il ne faut pas {hésiter à} m'appeler.|
+v|apprendre à|lernen zu, beibringen|1|Il est temps d'{apprendre à} nager avant nos vacances à la mer.|
+v|chercher à|versuchen, bestrebt sein|2|Un bon chef doit {chercher à} comprendre ses employés.|chercher qc = etwas suchen
+v|tarder à|auf sich warten lassen, lange brauchen, zögern mit|3|Les nuages s'accumulent, la pluie ne devrait pas {tarder à} tomber.|
+v|échapper à|entkommen|2|Le lièvre court en zigzag pour {échapper à} ses poursuivants.|
+v|résister à|widerstehen|2|Devant un gâteau au chocolat, qui peut {résister à} la tentation ?|
+v|répondre à|antworten auf, beantworten|1|Prenez cinq minutes pour {répondre à} ce questionnaire.|
+v|plaire à|gefallen|1|Ce livre plein de dragons devrait {plaire à} ton petit frère.|cela me plaît
+v|déplaire à|missfallen|2|Ses remarques insolentes ont fini par {déplaire à} la directrice.|
+v|nuire à|schaden|2|Fumer pendant la grossesse peut {nuire à} la santé du bébé.|
+v|convenir à|passen, zusagen|2|Nous cherchons une date qui puisse {convenir à} tout le monde.|
+v|appartenir à|gehören|1|Ce château a cessé d'{appartenir à} la famille royale en 1848.|
+v|survivre à|überleben|2|Seuls deux passagers ont pu {survivre à} l'accident d'avion.|
+v|succéder à|nachfolgen, folgen auf|2|C'est sa fille qui va {succéder à} la reine sur le trône.|
+v|s'adresser à|sich wenden an|2|Pour tout renseignement, il faut {s'adresser à} la réception.|
+v|se consacrer à|sich widmen|2|Elle a quitté son emploi pour {se consacrer à} la peinture.|
+v|s'engager à|sich verpflichten zu|3|En signant, le locataire doit {s'engager à} payer le loyer chaque mois.|
+v|se préparer à|sich vorbereiten auf|1|Les skieurs s'entraînent dur pour {se préparer à} la compétition.|
+v|s'exposer à|sich aussetzen|2|En roulant sans permis, on risque de {s'exposer à} une lourde amende.|
+v|se fier à|vertrauen auf, sich verlassen auf|3|Sans GPS, le marin doit {se fier à} sa boussole.|il ne faut pas se fier aux apparences
+v|se heurter à|stossen auf, prallen gegen|3|Le projet de barrage risque de {se heurter à} l'opposition des habitants.|
+v|s'attaquer à|angehen, angreifen|3|Après la cuisine, il est temps de {s'attaquer à} la salle de bains.|attaquer qn = jemanden angreifen
+v|jouer à|spielen (Spiel, Sport)|1|Les retraités se retrouvent sur la place pour {jouer à} la pétanque.|Instrument: jouer de
+v|consentir à|einwilligen in|3|Le patient doit {consentir à} l'opération par écrit.|
+v|recourir à|greifen zu, zurückgreifen auf|3|Pour disperser la foule, la police a dû {recourir à} la force.|
+v|veiller à|achten auf, dafür sorgen|2|En partant, le gardien doit {veiller à} bien fermer toutes les fenêtres.|
+v|songer à|denken an, erwägen|2|À soixante ans, il commence à {songer à} la retraite.|
+v|se résoudre à|sich durchringen zu|3|Personne n'arrive à {se résoudre à} vendre la maison de grand-mère.|
+v|s'obstiner à|hartnäckig beharren auf|3|Pourquoi {s'obstiner à} appeler, puisque son téléphone est éteint ?|
+v|s'accrocher à|sich festhalten an|2|Le bus freine si fort qu'il faut {s'accrocher à} la barre.|
+v|s'inscrire à|sich anmelden für, sich einschreiben an|1|Après le bac, elle veut {s'inscrire à} l'université de Lausanne.|
+v|s'abonner à|abonnieren|1|Pour regarder les matchs, il a fallu {s'abonner à} une chaîne payante.|
+v|se rendre à|sich begeben zu, sich begeben nach|2|Il prend le train chaque matin pour {se rendre à} son bureau.|gehobener als aller à
+v|toucher à|anrühren, anfassen|2|Interdiction de {toucher à} mes affaires pendant mon absence !|toucher qc = etwas berühren
+v|se joindre à|sich anschliessen|2|Un inconnu avec une guitare a voulu {se joindre à} notre groupe.|
+v|encourager à|ermutigen zu|2|Cette publicité cherche à {encourager à} la prudence sur les routes.|encourager qn à faire qc
+v|essayer de|versuchen zu|1|Le bébé dort, alors on doit {essayer de} ne pas faire de bruit.|essayer qc = etwas anprobieren
+v|oublier de|vergessen zu|1|Je mets un mot sur la porte pour ne pas {oublier de} fermer le gaz.|
+v|refuser de|sich weigern zu|1|Un soldat n'a pas le droit de {refuser de} suivre un ordre.|
+v|accepter de|bereit sein zu, einwilligen|1|Aucun taxi ne voulait {accepter de} nous emmener si loin.|
+v|décider de|beschliessen zu|1|C'est à dix-huit ans qu'elle a pu {décider de} quitter la maison.|se décider à = sich entschliessen
+v|finir de|fertig machen, aufhören zu|1|Laisse-moi {finir de} manger, et je t'aide.|finir par = schliesslich etwas tun
+v|finir par|schliesslich etwas tun|2|À force de crier, tu vas {finir par} réveiller les voisins.|
+v|arrêter de|aufhören zu|1|Son médecin lui a ordonné d'{arrêter de} fumer.|
+v|cesser de|aufhören zu|2|Nous ne devons jamais {cesser de} lutter pour la liberté.|gehobener als arrêter de
+v|craindre de|fürchten zu|2|Dans une bonne classe, aucun élève ne doit {craindre de} poser une question.|
+v|risquer de|Gefahr laufen zu, riskieren zu|2|Pars tout de suite si tu ne veux pas {risquer de} manquer ton train.|
+v|promettre de|versprechen zu|1|Si je te prête ma moto, tu dois {promettre de} rouler lentement.|
+v|permettre de|ermöglichen, erlauben zu|1|Ce nouveau pont va {permettre de} traverser la vallée en deux minutes.|permettre à qn de faire qc
+v|empêcher de|hindern an|2|Un café trop fort le soir peut {empêcher de} dormir.|empêcher qn de faire qc
+v|regretter de|bereuen zu|2|Achète ce billet, sinon tu vas {regretter de} l'avoir laissé passer.|
+v|mériter de|verdienen zu|2|Ce roman oublié depuis longtemps semble {mériter de} retrouver des lecteurs.|
+v|envisager de|in Betracht ziehen zu|3|Avec leur petit salaire, ils ne peuvent pas {envisager de} construire une maison.|
+v|s'efforcer de|sich bemühen zu|3|Même épuisée, l'infirmière doit {s'efforcer de} sourire à ses patients.|
+v|se dépêcher de|sich beeilen zu|1|Il ne reste que cinq places : il faut {se dépêcher de} réserver.|
+v|se contenter de|sich begnügen mit|2|Le frigo était vide, ils ont dû {se contenter de} pain sec.|
+v|se plaindre de|sich beklagen über|2|Les voisins sont montés pour {se plaindre de} la musique trop forte.|nicht: sur
+v|se servir de|benutzen, sich bedienen|2|Mon grand-père ne sait pas {se servir de} son ordinateur.|servir à = dienen zu
+v|se débarrasser de|loswerden|2|Elle a vidé le grenier pour {se débarrasser de} ses vieux meubles.|zwei r, zwei s
+v|s'apercevoir de|bemerken|2|Le voleur est parti avant qu'on puisse {s'apercevoir de} son passage.|Partizip: aperçu
+v|se douter de|ahnen|2|Comment aurait-elle pu {se douter de} la surprise qu'on lui préparait ?|nicht: douter de (bezweifeln)
+v|s'inquiéter de|sich Sorgen machen um|2|Ses parents ont commencé à {s'inquiéter de} son silence.|
+v|se réjouir de|sich freuen über|2|Il n'est pas gentil de {se réjouir de} l'échec des autres.|
+v|se vanter de|prahlen mit, angeben mit|2|Mon cousin ne peut pas s'empêcher de {se vanter de} sa nouvelle voiture.|
+v|se lasser de|überdrüssig werden|3|Il est impossible de {se lasser de} cette vue sur les Alpes.|
+v|s'approcher de|sich nähern|1|Il est dangereux de {s'approcher de} la cage du tigre.|
+v|s'éloigner de|sich entfernen von|2|Les enfants n'ont pas le droit de {s'éloigner de} la plage.|
+v|s'emparer de|sich bemächtigen, ergreifen|3|En une nuit, les rebelles ont réussi à {s'emparer de} la capitale.|
+v|se priver de|verzichten auf, sich versagen|2|Pour payer les études de son fils, il a dû {se priver de} vacances.|
+v|se charger de|übernehmen, sich kümmern um|2|Je fais la salade ; Paul a promis de {se charger de} la viande.|
+v|s'inspirer de|sich inspirieren lassen von|2|Pour ce roman, l'auteure a voulu {s'inspirer de} sa propre enfance.|
+v|jouer de|spielen (Instrument)|1|Mon voisin a appris à {jouer de} la trompette, hélas !|Spiel, Sport: jouer à
+v|profiter de|nutzen, geniessen|1|Il fait enfin beau, sortons pour {profiter de} ce soleil !|
+v|bénéficier de|profitieren von, erhalten|2|Les étudiants peuvent {bénéficier de} tarifs réduits au théâtre.|
+v|disposer de|verfügen über|2|Pour louer ce studio, il faut {disposer de} revenus réguliers.|
+v|manquer de|zu wenig haben, mangeln an|2|Sans légumes ni fruits, on peut vite {manquer de} vitamines.|manquer à qn = jemandem fehlen
+v|souffrir de|leiden an|1|De plus en plus de jeunes disent {souffrir de} solitude.|
+v|se remettre de|sich erholen von|2|Il lui a fallu un mois pour {se remettre de} sa pneumonie.|
+v|témoigner de|zeugen von|3|Ces ruines semblent {témoigner de} la grandeur de l'Empire romain.|
+v|changer de|wechseln|1|Trempés par la pluie, nous avons dû {changer de} vêtements.|ohne Artikel: changer de train
+v|se tromper de|verwechseln, sich irren in|2|Les deux quais se ressemblent, il est facile de {se tromper de} train.|ohne Artikel
+v|s'abstenir de|sich enthalten, verzichten auf|3|Avant une prise de sang, il faut {s'abstenir de} manger.|
+v|s'assurer de|sich vergewissern|2|Avant le décollage, l'hôtesse doit {s'assurer de} la fermeture des portes.|
+v|se nourrir de|sich ernähren von|2|Perdus en forêt, ils ont dû {se nourrir de} baies et de racines.|
+v|triompher de|besiegen, überwinden|3|Grâce à un nouveau traitement, elle a pu {triompher de} la maladie.|
+v|insister sur|betonen, Nachdruck legen auf|2|Le moniteur de ski a tenu à {insister sur} les règles de sécurité.|
+v|se concentrer sur|sich konzentrieren auf|1|Avec tout ce bruit, impossible de {se concentrer sur} mon livre.|
+v|donner sur|hinausgehen auf|3|À ce prix, la chambre devrait {donner sur} la mer, pas sur le parking.|la fenêtre donne sur la cour
+v|tomber sur|zufällig stossen auf, antreffen|2|En rangeant le grenier, je viens de {tomber sur} de vieilles lettres d'amour.|
+v|se renseigner sur|sich erkundigen über|2|Avant de partir, mieux vaut {se renseigner sur} les vaccins obligatoires.|
+v|miser sur|setzen auf|3|Pour attirer les touristes, la région a décidé de {miser sur} le vélo.|
+v|empiéter sur|übergreifen auf, beeinträchtigen|3|Le travail ne devrait pas {empiéter sur} la vie de famille.|
+v|croire en|glauben an|2|Pour réussir, un sportif doit avant tout {croire en} lui-même.|croire à: an die Existenz von etwas glauben
+v|se transformer en|sich verwandeln in|2|À minuit, le carrosse de Cendrillon va {se transformer en} citrouille.|
+v|se déguiser en|sich verkleiden als|2|Pour le carnaval, mon frère veut {se déguiser en} pirate.|ohne Artikel
+v|traduire en|übersetzen in|1|Il a mis deux ans à {traduire en} français ce roman japonais.|
+v|se familiariser avec|sich vertraut machen mit|3|Le nouvel employé a une semaine pour {se familiariser avec} le logiciel.|
+v|lutter contre|kämpfen gegen, bekämpfen|2|Ces associations veulent {lutter contre} la faim dans le monde.|
+v|se battre pour|kämpfen für|2|Au XIXe siècle, les ouvriers ont dû {se battre pour} leurs droits.|
+v|protéger contre|schützen vor|2|Cette crème est censée {protéger contre} les piqûres de moustiques.|auch: protéger de
+v|opter pour|sich entscheiden für|3|Entre la mer et la montagne, ils ont fini par {opter pour} la montagne.|
+v|se passionner pour|sich begeistern für|2|À dix ans, il a commencé à {se passionner pour} les volcans.|
+v|consister à|darin bestehen zu|3|Son travail semble {consister à} répondre au téléphone toute la journée.|consister en + Nomen = bestehen aus
+v|se débrouiller|zurechtkommen, sich zu helfen wissen|2|Seul à l'étranger, il a vite appris à {se débrouiller}.|umgangssprachlich
+v|s'en aller|weggehen|1|Il est tard, les derniers invités commencent à {s'en aller}.|je m'en vais
+v|s'en sortir|zurechtkommen, davonkommen|2|Avec trois enfants et un seul salaire, elle a du mal à {s'en sortir}.|
+v|s'y connaître|sich auskennen|3|Demande à Karim pour le moteur, il semble {s'y connaître} en mécanique.|s'y connaître en qc
+v|s'y prendre|es anstellen, vorgehen|2|Pour ouvrir une huître, il faut savoir comment {s'y prendre}.|
+phr|avoir hâte de|es kaum erwarten können zu|2|Après six mois en mer, le marin doit {avoir hâte de} revoir sa famille.|
+phr|se rendre compte de|sich bewusst werden, merken|2|Trop occupé par son travail, il a mis du temps à {se rendre compte de} son erreur.|«rendu» bleibt unverändert: elle s'est rendu compte
+phr|avoir besoin de|brauchen|1|Ce bébé pleure de fatigue, il doit {avoir besoin de} sommeil.|
+phr|avoir envie de|Lust haben auf|1|Par cette chaleur, il est normal d'{avoir envie de} glace.|
+phr|avoir peur de|Angst haben vor|1|Il est normal d'{avoir peur de} mourir.|avoir peur que + Subjonctif
+phr|avoir honte de|sich schämen für|2|Tu n'as pas à {avoir honte de} tes origines.|h ohne Bindung: la honte
+phr|avoir l'air|aussehen, scheinen|1|À quinze ans, elle se maquille pour {avoir l'air} plus âgée.|
+phr|avoir l'habitude de|gewohnt sein, pflegen zu|1|Les infirmières doivent {avoir l'habitude de} travailler la nuit.|
+phr|avoir l'intention de|vorhaben zu, beabsichtigen|2|Elle dit {avoir l'intention de} vendre sa voiture au printemps.|
+phr|avoir l'impression de|den Eindruck haben zu|1|Dans ce simulateur, on peut {avoir l'impression de} voler.|
+phr|avoir du mal à|Mühe haben zu|2|Il parle si vite que les touristes doivent {avoir du mal à} le comprendre.|
+phr|avoir mal à|Schmerzen haben in|1|Assis toute la journée, beaucoup d'employés finissent par {avoir mal à} la nuque.|
+phr|avoir lieu|stattfinden|1|À cause de la neige, le match ne pourra pas {avoir lieu}.|
+phr|avoir raison|recht haben|1|Inutile de discuter avec elle, elle veut toujours {avoir raison}.|Gegenteil: avoir tort
+phr|avoir tort|unrecht haben|2|Le client peut {avoir tort}, mais il ne faut pas le lui dire.|
+phr|avoir de la chance|Glück haben|1|Au loto, il faut vraiment {avoir de la chance}.|falscher Freund: la chance = Glück
+phr|avoir beau|noch so sehr etwas tun|3|Ils {ont beau} crier, avec ce bruit personne ne les entend.|avoir beau faire qc: vergeblich
+phr|avoir les moyens de|es sich leisten können zu|2|Rares sont les jeunes couples qui disent {avoir les moyens de} s'offrir une maison.|
+phr|avoir tendance à|dazu neigen zu|2|Les gens pressés peuvent {avoir tendance à} manger trop vite.|
+phr|avoir le trac|Lampenfieber haben|2|Même un grand acteur peut {avoir le trac} avant d'entrer en scène.|
+phr|avoir le mal du pays|Heimweh haben|2|Loin de sa Bretagne, la jeune fille au pair commence à {avoir le mal du pays}.|
+phr|avoir le vertige|schwindlig sein, Höhenangst haben|2|Au bord de la falaise, elle a commencé à {avoir le vertige}.|
+phr|avoir la flemme de|zu faul sein zu|2|Le dimanche, on peut {avoir la flemme de} cuisiner et commander une pizza.|umgangssprachlich
+phr|avoir un chat dans la gorge|einen Frosch im Hals haben|3|La chanteuse tousse, elle doit {avoir un chat dans la gorge}.|wörtlich: eine Katze im Hals
+phr|avoir un poil dans la main|stinkfaul sein|3|Il n'aide jamais personne : il doit {avoir un poil dans la main}.|wörtlich: ein Haar in der Hand
+phr|avoir du pain sur la planche|viel zu tun haben|3|Avec deux cents copies à corriger, le professeur doit {avoir du pain sur la planche}.|
+phr|avoir d'autres chats à fouetter|Wichtigeres zu tun haben|3|En pleine crise, le président doit {avoir d'autres chats à fouetter}.|
+phr|avoir le fou rire|einen Lachanfall haben|2|En pleine messe, les deux cousines ont commencé à {avoir le fou rire}.|
+phr|avoir le cafard|niedergeschlagen sein|3|En novembre, sous la pluie, beaucoup de gens disent {avoir le cafard}.|wörtlich: die Küchenschabe haben
+phr|avoir accès à|Zugang haben zu|2|Chaque enfant devrait {avoir accès à} l'eau potable.|
+phr|en avoir marre de|die Nase voll haben von|2|Après trois semaines de pluie, on peut {en avoir marre de} l'automne.|umgangssprachlich
+phr|en avoir assez de|genug haben von|2|La serveuse a démissionné ; elle disait {en avoir assez de} ce patron désagréable.|
+phr|en venir aux mains|handgreiflich werden|3|Les deux conducteurs, furieux, ont failli {en venir aux mains}.|
+phr|faire la queue|Schlange stehen|1|Devant le musée du Louvre, il faut souvent {faire la queue} pendant une heure.|
+phr|faire attention à|achtgeben auf|1|En descendant du train, il faut {faire attention à} la marche.|
+phr|faire semblant de|so tun, als ob|2|Quand sa mère entre, il préfère {faire semblant de} dormir.|
+phr|faire exprès|absichtlich tun|2|Pardon pour le verre cassé, je ne l'ai pas {fait exprès} !|
+phr|faire peur à|erschrecken, Angst machen|1|Il s'est caché derrière la porte pour {faire peur à} sa sœur.|
+phr|faire plaisir à|eine Freude machen|1|J'ai acheté des tulipes pour {faire plaisir à} ma mère.|
+phr|faire de son mieux|sein Bestes geben|2|Il ne gagnera peut-être pas, mais il a promis de {faire de son mieux}.|je fais de mon mieux
+phr|faire la grasse matinée|ausschlafen|2|Le dimanche, elle adore {faire la grasse matinée} jusqu'à onze heures.|
+phr|faire la tête|schmollen|2|Tu ne vas pas {faire la tête} toute la soirée pour une partie perdue !|umgangssprachlich
+phr|faire le pont|ein verlängertes Wochenende machen|2|L'Ascension tombe un jeudi, beaucoup de Français vont donc {faire le pont}.|
+phr|faire face à|sich stellen, bewältigen|2|L'hôpital doit {faire face à} un manque de personnel.|
+phr|faire appel à|beiziehen, sich wenden an|2|Pour cette fuite d'eau, il faudra {faire appel à} un plombier.|
+phr|faire preuve de|zeigen, beweisen|2|Avec des enfants aussi agités, on doit {faire preuve de} patience.|
+phr|faire l'affaire|den Zweck erfüllen, genügen|2|Je n'ai pas de marteau, mais cette pierre devrait {faire l'affaire}.|
+phr|faire d'une pierre deux coups|zwei Fliegen mit einer Klappe schlagen|3|En allant au travail à vélo, tu peux {faire d'une pierre deux coups} : du sport et des économies.|
+phr|faire le tour de|umrunden, herumgehen um|1|Il nous a fallu trois heures pour {faire le tour de} l'île à pied.|
+phr|faire un tabac|ein Riesenerfolg sein|3|Avec cette chanson, le groupe risque de {faire un tabac} cet été.|umgangssprachlich
+phr|faire la fine bouche|wählerisch sein, die Nase rümpfen|3|Quand on a vraiment faim, on ne peut pas {faire la fine bouche}.|
+phr|faire la sourde oreille|sich taub stellen|3|Les habitants se plaignent du bruit, mais la mairie continue de {faire la sourde oreille}.|
+phr|faire les cent pas|auf und ab gehen|3|À la maternité, le futur père n'arrêtait pas de {faire les cent pas} dans le couloir.|
+phr|faire demi-tour|umkehren, wenden|1|La route était coupée, nous avons dû {faire demi-tour}.|
+phr|se faire des soucis|sich Sorgen machen|1|S'il ne rentre pas avant minuit, sa mère va {se faire des soucis}.|
+phr|se faire avoir|sich reinlegen lassen|2|En payant ce faux tableau dix mille euros, il a dû {se faire avoir}.|umgangssprachlich
+phr|se faire une montagne de|sich etwas schlimmer vorstellen, als es ist|3|Ce n'est qu'un petit test ; à quoi bon {se faire une montagne de} trois exercices ?|
+phr|prendre conscience de|sich bewusst werden|2|Ce documentaire aide à {prendre conscience de} la pollution des océans.|
+phr|prendre soin de|sich kümmern um, Sorge tragen zu|2|Pendant leurs vacances, une voisine a promis de {prendre soin de} leurs plantes.|
+phr|prendre son temps|sich Zeit lassen|1|Rien ne presse, on peut {prendre son temps}.|
+phr|prendre au sérieux|ernst nehmen|2|La menace est anonyme, mais il faut la {prendre au sérieux}.|
+phr|prendre part à|teilnehmen an|2|Des milliers d'étudiants ont voulu {prendre part à} la manifestation.|
+phr|prendre la fuite|die Flucht ergreifen|2|En entendant la sirène, les cambrioleurs ont préféré {prendre la fuite}.|
+phr|prendre l'air|frische Luft schnappen|1|On étouffe ici, sortons {prendre l'air} cinq minutes.|
+phr|prendre du poids|zunehmen|2|Depuis qu'il ne fait plus de sport, il a peur de {prendre du poids}.|Gegenteil: perdre du poids
+phr|prendre rendez-vous|einen Termin abmachen|1|Tu as mal aux dents ? Tu devrais {prendre rendez-vous} chez le dentiste.|
+phr|prendre congé de|sich verabschieden von|2|Il est minuit, il est temps de {prendre congé de} nos hôtes.|
+phr|prendre en charge|übernehmen|2|L'assurance refuse de {prendre en charge} les frais de l'opération.|
+phr|prendre le taureau par les cornes|den Stier bei den Hörnern packen|3|Assez hésité : il faut {prendre le taureau par les cornes} et lui parler aujourd'hui.|
+phr|prendre ses jambes à son cou|die Beine in die Hand nehmen|3|Quand le chien a aboyé, le voleur a dû {prendre ses jambes à son cou}.|wörtlich: die Beine an den Hals nehmen
+phr|mettre à jour|aktualisieren|2|Le site est vieux de dix ans, il est urgent de le {mettre à jour}.|
+phr|mettre en valeur|zur Geltung bringen|2|Choisis une couleur qui puisse {mettre en valeur} tes yeux verts.|
+phr|mettre de côté|beiseitelegen, sparen|2|Avec son salaire, il arrive à {mettre de côté} deux cents francs par mois.|
+phr|mettre les pieds dans le plat|ins Fettnäpfchen treten|3|En parlant de son ex devant sa nouvelle copine, tu as réussi à {mettre les pieds dans le plat}.|
+phr|mettre la main à la pâte|mit anpacken|3|Le jour du déménagement, tous les amis ont dû {mettre la main à la pâte}.|wörtlich: die Hand an den Teig legen
+phr|mettre fin à|beenden, ein Ende setzen|2|L'accord signé hier devrait {mettre fin à} la guerre.|
+phr|mettre en garde|warnen|2|Son médecin avait voulu le {mettre en garde} contre l'abus d'alcool.|mettre qn en garde contre qc
+phr|mettre son grain de sel|seinen Senf dazugeben|3|Même quand on ne lui demande rien, il faut qu'elle vienne {mettre son grain de sel}.|wörtlich: sein Salzkorn dazugeben
+phr|mettre de l'eau dans son vin|zurückstecken, seine Ansprüche senken|3|Pour sauver la coalition, chaque parti va devoir {mettre de l'eau dans son vin}.|
+phr|mettre à l'épreuve|auf die Probe stellen|2|Ses questions difficiles servaient à {mettre à l'épreuve} les candidats.|
+phr|mettre du temps à|lange brauchen, um|2|Une blessure pareille va {mettre du temps à} guérir.|
+phr|se mettre d'accord|sich einigen|2|Pizza ou couscous ? Ils n'arrivent jamais à {se mettre d'accord}.|
+phr|se mettre au travail|sich an die Arbeit machen|1|Après une longue pause, il a enfin décidé de {se mettre au travail}.|
+phr|tomber en panne|eine Panne haben, kaputtgehen|1|Notre voiture ne pouvait pas {tomber en panne} à un pire moment.|mit être: elle est tombée en panne
+phr|tomber malade|krank werden|1|Si tu sors les cheveux mouillés par ce froid, tu vas {tomber malade}.|
+phr|tomber dans les pommes|umkippen, in Ohnmacht fallen|3|À la vue du sang, il a failli {tomber dans les pommes}.|umgangssprachlich
+phr|tomber à l'eau|ins Wasser fallen, scheitern|2|Sans argent, notre projet de voyage risque de {tomber à l'eau}.|
+phr|perdre son temps|seine Zeit verschwenden|1|Il a tort de {perdre son temps} devant des jeux vidéo stupides.|
+phr|perdre la tête|den Kopf verlieren, den Verstand verlieren|2|En cas d'incendie, il ne faut surtout pas {perdre la tête}.|
+phr|perdre le fil|den Faden verlieren|2|À chaque interruption, l'orateur avait peur de {perdre le fil}.|
+phr|perdre son sang-froid|die Beherrschung verlieren|3|Malgré les insultes, l'arbitre a réussi à ne pas {perdre son sang-froid}.|
+phr|tenir parole|Wort halten|2|Il avait promis de nous aider, et il a su {tenir parole}.|
+phr|tenir le coup|durchhalten|2|Encore deux kilomètres ! Tu crois que tu vas {tenir le coup} ?|
+phr|tenir au courant|auf dem Laufenden halten|2|Appelle-moi de l'hôpital pour me {tenir au courant}.|
+phr|être en train de|gerade dabei sein zu|1|Chut ! Le bébé semble {être en train de} s'endormir.|
+phr|être sur le point de|im Begriff sein zu|2|Dépêchons-nous, le train doit {être sur le point de} partir.|
+phr|être au courant de|Bescheid wissen über|2|Le directeur affirme ne pas {être au courant de} ce problème.|
+phr|être à l'aise|sich wohlfühlen|2|Au milieu de tous ces inconnus en costume, il a du mal à {être à l'aise}.|
+phr|être capable de|fähig sein zu|1|À cinq ans, un enfant devrait {être capable de} s'habiller tout seul.|
+phr|être dans la lune|mit den Gedanken woanders sein|2|Elle n'a pas entendu ma question, elle doit {être dans la lune}.|
+phr|être aux anges|überglücklich sein|2|Avec ce petit chien sous le sapin, les enfants vont {être aux anges}.|
+phr|être au bout du rouleau|am Ende seiner Kräfte sein|3|Après trois nuits sans sommeil, l'infirmière disait {être au bout du rouleau}.|
+phr|être dans de beaux draps|in der Patsche sitzen|3|Si la police nous trouve ici, nous allons {être dans de beaux draps}.|ironisch: beau
+phr|être sur la même longueur d'onde|auf derselben Wellenlänge sein|3|Ces deux musiciens se comprennent sans parler ; ils doivent {être sur la même longueur d'onde}.|
+phr|être de bonne humeur|gut gelaunt sein|1|Il chante sous la douche, il doit {être de bonne humeur}.|
+phr|passer une nuit blanche|eine schlaflose Nacht verbringen|2|À cause du bébé qui pleurait, nous avons dû {passer une nuit blanche}.|
+phr|passer inaperçu|unbemerkt bleiben|3|Avec ses cheveux verts, il ne risque pas de {passer inaperçu}.|weiblich: inaperçue
+phr|passer l'éponge|Schwamm drüber sagen, verzeihen|3|C'était une erreur de jeunesse, on peut bien {passer l'éponge}.|
+phr|casser les pieds à|auf die Nerven gehen|3|Arrête de {casser les pieds à} ton père, tu vois bien qu'il travaille !|umgangssprachlich
+phr|couper les cheveux en quatre|Haarspalterei betreiben|3|Un centime d'écart ? On ne va pas {couper les cheveux en quatre} !|
+phr|coûter les yeux de la tête|ein Vermögen kosten|3|Une montre en or comme celle-là doit {coûter les yeux de la tête}.|
+phr|donner un coup de main à|zur Hand gehen, helfen|2|Le samedi, il passe {donner un coup de main à} sa tante au marché.|
+phr|donner envie de|Lust machen auf|2|Ces photos de plages désertes peuvent {donner envie de} partir tout de suite.|
+phr|donner sa langue au chat|aufgeben (beim Raten)|2|Cette devinette est trop difficile, il préfère {donner sa langue au chat}.|wörtlich: der Katze seine Zunge geben
+phr|jeter un coup d'œil à|einen Blick werfen auf|2|Pourrais-tu {jeter un coup d'œil à} ma lettre avant que je l'envoie ?|
+phr|jeter l'éponge|das Handtuch werfen, aufgeben|3|Après cinq échecs, le candidat a décidé de {jeter l'éponge}.|
+phr|jeter l'argent par les fenêtres|das Geld zum Fenster hinauswerfen|2|Acheter un troisième téléphone, c'est {jeter l'argent par les fenêtres}.|
+phr|raconter des salades|Märchen auftischen, Lügen erzählen|2|Dis-moi la vérité au lieu de {raconter des salades} !|umgangssprachlich
+phr|vendre la mèche|das Geheimnis ausplaudern|3|La fête est une surprise, alors personne ne doit {vendre la mèche}.|
+phr|vouloir dire|bedeuten|1|Je ne connais pas ce mot, qu'est-ce que ça peut {vouloir dire} ?|
+phr|vider son sac|sein Herz ausschütten, auspacken|3|Après des mois de silence, elle a enfin pu {vider son sac} devant son amie.|
+phr|tourner la page|einen Schlussstrich ziehen|2|Son divorce date de cinq ans, il est temps de {tourner la page}.|
+phr|tourner autour du pot|um den heissen Brei herumreden|3|Dis clairement ce que tu veux au lieu de {tourner autour du pot}.|
+phr|tirer parti de|Nutzen ziehen aus|3|Une bonne capitaine sait {tirer parti de} la fatigue de l'équipe adverse.|
+phr|tenter sa chance|sein Glück versuchen|2|À vingt ans, elle est partie à Paris pour {tenter sa chance} au théâtre.|
+phr|tourner en rond|sich im Kreis drehen|2|Sans carte ni boussole, on risque de {tourner en rond} dans cette forêt.|
+phr|sauter aux yeux|ins Auge springen|2|Une faute aussi grosse aurait dû te {sauter aux yeux}.|
+phr|sécher les cours|die Schule schwänzen|2|Au lieu de {sécher les cours}, tu ferais mieux de préparer ton bac.|umgangssprachlich
+phr|rester bouche bée|sprachlos sein, mit offenem Mund dastehen|3|Devant ce tour de magie incroyable, on ne peut que {rester bouche bée}.|
+phr|peser ses mots|seine Worte abwägen|2|Devant les journalistes, un ministre doit {peser ses mots}.|
+phr|manger sur le pouce|schnell etwas im Stehen essen|3|Entre deux réunions, elle a juste le temps de {manger sur le pouce}.|
+phr|mourir d'envie de|darauf brennen zu|3|Elle semblait {mourir d'envie de} nous raconter son secret.|
+phr|mourir de faim|vor Hunger sterben|1|Le repas est-il prêt ? Les enfants disent {mourir de faim}.|
+phr|marcher sur des œufs|wie auf Eiern gehen, sehr vorsichtig sein|3|Avec un chef aussi susceptible, on a l'impression de {marcher sur des œufs}.|
+phr|laisser tomber|aufgeben, fallen lassen|2|Cette énigme est impossible, je préfère {laisser tomber}.|
+phr|laisser tranquille|in Ruhe lassen|1|Ton frère révise son examen, tu dois le {laisser tranquille}.|
+phr|jouer un rôle|eine Rolle spielen|1|Le hasard a pu {jouer un rôle} important dans cette découverte.|
+phr|garder son calme|ruhig bleiben|2|Pendant l'orage en mer, le capitaine a su {garder son calme}.|
+phr|se creuser la tête|sich den Kopf zerbrechen|2|Il a dû {se creuser la tête} pour trouver un cadeau original.|
+phr|se donner du mal|sich Mühe geben|2|Le cuisinier a dû {se donner du mal} : tout est délicieux et joliment décoré.|
+phr|se lever du pied gauche|mit dem linken Fuss aufstehen|2|Il râle depuis ce matin, il a dû {se lever du pied gauche}.|
+phr|s'en mordre les doigts|es bitter bereuen|3|S'il refuse une offre pareille, il va {s'en mordre les doigts}.|
+phr|se serrer les coudes|zusammenhalten|3|Dans les moments difficiles, une famille doit {se serrer les coudes}.|
+phr|se serrer la ceinture|den Gürtel enger schnallen|2|Depuis la perte de son emploi, la famille a dû {se serrer la ceinture}.|
+phr|se jeter à l'eau|den Sprung ins kalte Wasser wagen|3|Après avoir longtemps hésité à créer son entreprise, elle a fini par {se jeter à l'eau}.|
+phr|ça m'est égal|das ist mir egal|1|Thé ou café ? Choisis pour moi, {ça m'est égal}.|
+phr|valoir la peine|sich lohnen|2|La montée est rude, mais la vue doit {valoir la peine}.|ça vaut la peine de + Infinitiv
+phr|être bien dans sa peau|sich in seiner Haut wohlfühlen|2|Il a fallu des années à cette adolescente complexée pour {être bien dans sa peau}.|
+phr|n'importe quoi|Unsinn, irgendetwas|2|Ne l'écoute pas, il raconte {n'importe quoi} quand il a bu.|
+phr|tant mieux|umso besser|1|Tu es guéri ? {Tant mieux}, tu pourras venir à ma fête !|Gegenteil: tant pis
+phr|tant pis|da kann man nichts machen, schade|2|Il n'y a plus de places ? {Tant pis}, nous irons au cinéma demain.|
+phr|par cœur|auswendig|1|Elle connaît {par cœur} tous les numéros de ses amis.|
+phr|par hasard|zufällig|1|Je l'ai rencontré {par hasard} dans une gare à Rome.|
+phr|à contrecœur|widerwillig, ungern|2|L'enfant a prêté son jouet préféré {à contrecœur}.|
+phr|de bon cœur|von Herzen, herzlich gern|2|Elle rit {de bon cœur} à toutes ses plaisanteries.|
+phr|à tue-tête|aus vollem Hals|3|Les supporters chantaient {à tue-tête} dans les rues.|
+phr|à la belle étoile|unter freiem Himmel|2|L'été, nous dormions {à la belle étoile} au bord de la rivière.|
+phr|à vol d'oiseau|Luftlinie|3|Le village est à deux kilomètres {à vol d'oiseau}, mais à dix par la route.|
+phr|au pied de la lettre|wortwörtlich|3|C'était une plaisanterie, il ne faut pas la prendre {au pied de la lettre}.|
+phr|en chair et en os|leibhaftig|3|J'ai croisé ce matin mon actrice préférée {en chair et en os} !|
+phr|de fil en aiguille|nach und nach, eins gab das andere|3|On parlait du temps et, {de fil en aiguille}, il m'a raconté toute sa vie.|
+phr|sur un coup de tête|aus einer Laune heraus|3|Il a démissionné {sur un coup de tête} et le regrette déjà.|
+phr|du jour au lendemain|von einem Tag auf den andern|2|Une vidéo l'a rendue célèbre {du jour au lendemain}.|
+phr|au fur et à mesure|laufend, nach und nach|3|Lave la vaisselle {au fur et à mesure}, au lieu de l'empiler.|
+phr|en un clin d'œil|im Nu, im Handumdrehen|2|Affamés, les enfants ont vidé leur assiette {en un clin d'œil}.|
+phr|tôt ou tard|früher oder später|2|Ne mens pas, la vérité se saura {tôt ou tard}.|
+phr|de temps en temps|von Zeit zu Zeit, ab und zu|1|Il ne fume presque plus, seulement un cigare {de temps en temps}.|
+phr|sain et sauf|unversehrt, wohlbehalten|2|Après deux jours en forêt, le garçon a été retrouvé {sain et sauf}.|weiblich: saine et sauve
+phr|en cachette|heimlich|2|Mon petit frère mange du chocolat {en cachette} sous sa couverture.|
+phr|à l'improviste|unangemeldet, überraschend|3|Des amis sont arrivés {à l'improviste} et le frigo était vide.|
+phr|de justesse|knapp, um Haaresbreite|2|Il a couru et attrapé le dernier métro {de justesse}.|
+phr|sans arrêt|ununterbrochen|1|Le téléphone a sonné {sans arrêt} toute la matinée.|
+phr|en avoir le cœur net|Gewissheit haben|3|Il croit que son fils ment ; pour {en avoir le cœur net}, il appelle l'école.|
+phr|ne pas être dans son assiette|sich nicht wohlfühlen, nicht auf dem Damm sein|3|Pâle et silencieux, Marc semble {ne pas être dans son assiette}.|
+v|féliciter de|beglückwünschen zu|2|Je tiens à vous {féliciter de} votre brillant résultat.|
+v|accuser de|beschuldigen|2|On ne peut pas l'{accuser de} vol sans aucune preuve.|
+v|dissuader de|abbringen von, abraten|3|Rien n'a pu la {dissuader de} partir seule.|
+v|se spécialiser en|sich spezialisieren auf|2|Après son diplôme, il veut {se spécialiser en} droit international.|
+v|s'attarder sur|sich lange aufhalten mit|3|Le guide a préféré ne pas {s'attarder sur} ce détail.|
+phr|avoir le coup de foudre|sich auf den ersten Blick verlieben|2|On peut {avoir le coup de foudre} à tout âge.|
+phr|être à bout de souffle|ausser Atem sein|3|Après dix étages à pied, il devait {être à bout de souffle}.|
+phr|à tour de rôle|abwechselnd, der Reihe nach|2|Les enfants font la vaisselle {à tour de rôle}.|

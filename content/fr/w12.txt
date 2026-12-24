@@ -1,0 +1,304 @@
+phr|faire une demande|einen Antrag stellen|1|Pour obtenir une bourse, il faut {faire une demande} avant le 31 mars.|
+phr|prendre une décision|eine Entscheidung treffen|1|Réfléchis encore une nuit avant de {prendre une décision} aussi grave.|mit prendre, nicht mit faire
+phr|tenir compte de|berücksichtigen|2|Le jury a promis de {tenir compte de} l'âge des candidats.|
+phr|mettre en valeur|zur Geltung bringen, hervorheben|2|Cette robe bleue va {mettre en valeur} la couleur de tes yeux.|
+phr|avoir lieu|stattfinden|1|En cas de pluie, le concert va {avoir lieu} dans la salle de gym.|
+phr|poser une question|eine Frage stellen|1|Levez la main si vous voulez {poser une question}.|poser une question, nicht «demander une question»
+phr|prendre la parole|das Wort ergreifen|2|Très timide, elle n'ose jamais {prendre la parole} devant toute la classe.|
+phr|faire attention à|achten auf, aufpassen auf|1|En traversant la rue, il faut {faire attention à} la circulation.|
+phr|faire un effort|sich anstrengen|1|Tes notes baissent, tu devrais {faire un effort} en maths.|
+phr|prendre du retard|in Verzug geraten|2|À cause de la grève, les travaux risquent de {prendre du retard}.|
+phr|prendre soin de|sorgen für, pflegen|2|Elle a arrêté de travailler pour {prendre soin de} sa mère malade.|
+phr|mettre en pratique|in die Praxis umsetzen|2|Le stage permet de {mettre en pratique} ce qu'on a appris à l'école.|
+phr|mettre fin à|beenden, ein Ende setzen|2|Les deux pays ont signé un traité pour {mettre fin à} la guerre.|
+phr|remettre en question|hinterfragen, infrage stellen|2|Il est si sûr de lui qu'il refuse de {remettre en question} ses méthodes.|
+phr|mettre au point|entwickeln, ausarbeiten|3|Il a fallu dix ans aux chercheurs pour {mettre au point} ce vaccin.|
+phr|mettre en œuvre|umsetzen, verwirklichen|3|Le ministre a annoncé une réforme, mais il tarde à la {mettre en œuvre}.|
+phr|mettre à jour|aktualisieren|2|N'oublie pas de {mettre à jour} ton logiciel antivirus.|
+phr|mettre l'accent sur|den Schwerpunkt legen auf|3|Cette école préfère {mettre l'accent sur} les langues étrangères.|
+phr|mettre à disposition|zur Verfügung stellen|3|La commune a décidé de {mettre à disposition} une salle pour les jeunes.|
+phr|prendre conscience de|sich bewusst werden|2|Il a fallu un infarctus pour lui faire {prendre conscience de} sa fragilité.|
+phr|prendre en charge|übernehmen, sich kümmern um|3|L'assurance accepte de {prendre en charge} tous les frais d'hôpital.|
+phr|prendre la fuite|die Flucht ergreifen|2|En entendant la sirène, le voleur a essayé de {prendre la fuite}.|
+phr|prendre des mesures|Massnahmen ergreifen|2|Face à la sécheresse, la ville doit {prendre des mesures} pour économiser l'eau.|
+phr|prendre froid|sich erkälten|1|Mets ton écharpe, sinon tu vas {prendre froid}.|
+phr|prendre du poids|zunehmen|1|Depuis qu'il ne fait plus de sport, il a peur de {prendre du poids}.|Gegenteil: perdre du poids
+phr|prendre l'habitude de|sich angewöhnen|2|Tu devrais {prendre l'habitude de} noter les devoirs dans ton agenda.|
+phr|prendre au sérieux|ernst nehmen|2|Il plaisante si souvent que personne ne semble le {prendre au sérieux}.|
+phr|prendre sa retraite|in Pension gehen|2|À soixante-cinq ans, notre professeur va enfin {prendre sa retraite}.|
+phr|prendre un verre|etwas trinken gehen|1|On pourrait {prendre un verre} au café après le cinéma.|
+phr|prendre part à|teilnehmen an|2|Plus de mille coureurs vont {prendre part à} cette course de montagne.|
+phr|avoir tort|unrecht haben|1|Il ne veut jamais admettre qu'il peut {avoir tort}.|Gegenteil: avoir raison
+phr|avoir honte de|sich schämen für|2|Tu ne devrais pas {avoir honte de} ton accent, il est charmant.|
+phr|avoir recours à|zurückgreifen auf|3|La police a dû {avoir recours à} la force pour évacuer la place.|
+phr|avoir du mal à|Mühe haben mit|2|Avec ce bruit, je vais {avoir du mal à} m'endormir.|
+phr|avoir hâte de|es kaum erwarten können|2|Les valises sont déjà prêtes : les enfants semblent {avoir hâte de} partir.|
+phr|avoir l'intention de|beabsichtigen, vorhaben|2|Elle dit {avoir l'intention de} quitter son poste au printemps.|
+phr|avoir affaire à|zu tun haben mit|3|Vu la qualité du faux billet, on doit {avoir affaire à} un professionnel.|Schreibung: affaire, nicht «à faire»
+phr|faire semblant de|so tun, als ob|2|Quand sa mère entre dans la chambre, il aime {faire semblant de} dormir.|
+phr|faire preuve de|beweisen, an den Tag legen|3|Avec des élèves aussi agités, il faut {faire preuve de} patience.|ohne Artikel: preuve de courage
+phr|faire face à|bewältigen, sich stellen|3|L'hôpital manque de personnel pour {faire face à} l'épidémie.|
+phr|faire appel à|hinzuziehen, sich wenden an|3|Pour réparer le toit, nous avons dû {faire appel à} une entreprise spécialisée.|
+phr|faire des économies|sparen|2|Pour s'acheter une moto, il essaie de {faire des économies} chaque mois.|
+phr|commettre une erreur|einen Fehler begehen|2|Relis ton calcul, tu as pu {commettre une erreur}.|
+phr|faire l'objet de|Gegenstand sein von|3|Ce projet d'autoroute va {faire l'objet de} nombreuses critiques.|
+phr|faire part de|mitteilen|3|Elle nous a réunis pour nous {faire part de} sa démission.|un faire-part = Anzeige (Hochzeit, Tod)
+phr|faire exprès|absichtlich tun|2|Il me coupe la parole sans arrêt, il doit le {faire exprès}.|
+phr|tenir au courant|auf dem Laufenden halten|2|Appelle-moi ce soir pour me {tenir au courant} des résultats.|
+phr|tenir tête à|die Stirn bieten|3|Elle est la seule à oser {tenir tête à} ce directeur autoritaire.|
+phr|rendre service à|einen Gefallen tun|2|Il est toujours prêt à {rendre service à} ses voisins.|
+phr|se rendre compte de|bemerken, sich bewusst werden|2|Il était trop pressé pour {se rendre compte de} son erreur.|Partizip bleibt: elle s'est rendu compte
+phr|rendre hommage à|die Ehre erweisen, würdigen|3|Une foule immense est venue {rendre hommage à} la chanteuse disparue.|
+phr|jouer un rôle|eine Rolle spielen|1|L'alimentation semble {jouer un rôle} important dans cette maladie.|
+phr|passer un examen|eine Prüfung ablegen|1|Demain, je dois {passer un examen} de chimie et j'ai peur d'échouer.|englisch to pass (bestehen) = réussir
+phr|réussir un examen|eine Prüfung bestehen|1|Pour {réussir un examen}, il faut commencer à réviser assez tôt.|
+phr|rater le train|den Zug verpassen|1|Dépêchons-nous, sinon nous allons {rater le train} de huit heures.|
+phr|poser sa candidature|sich bewerben|2|Elle a décidé de {poser sa candidature} pour un poste d'ingénieure.|
+phr|donner un coup de main à|zur Hand gehen, helfen|2|Samedi, je vais {donner un coup de main à} mon frère, qui déménage.|
+phr|donner lieu à|führen zu, Anlass geben zu|3|Cette loi risque de {donner lieu à} de violentes discussions.|
+phr|porter plainte|Anzeige erstatten|2|Après le cambriolage, ils sont allés {porter plainte} au commissariat.|
+phr|porter atteinte à|verletzen, beeinträchtigen|3|Ces photos volées peuvent {porter atteinte à} sa vie privée.|
+phr|résoudre un problème|ein Problem lösen|2|Crier plus fort que les autres n'aide pas à {résoudre un problème}.|
+phr|suivre un cours|einen Kurs besuchen|1|Le mardi soir, elle va {suivre un cours} de poterie.|nicht «visiter un cours»
+phr|tirer profit de|Nutzen ziehen aus|3|Un bon entraîneur sait {tirer profit de} chaque défaite.|
+phr|courir un risque|ein Risiko eingehen|2|En roulant sans casque, tu acceptes de {courir un risque} énorme.|
+phr|entrer en vigueur|in Kraft treten|3|La nouvelle loi va {entrer en vigueur} le 1er janvier.|
+phr|mener à bien|erfolgreich zu Ende führen|3|Il lui manque l'argent nécessaire pour {mener à bien} son projet.|
+phr|perdre du temps|Zeit verlieren|1|Prends l'autoroute, je ne veux pas {perdre du temps} dans les villages.|
+phr|en plein air|im Freien|2|En été, ce théâtre joue {en plein air}, sous les étoiles.|
+n|une forte pluie|starker Regen|2|Une {forte pluie} a inondé la cave pendant la nuit.|forte, nicht «dure»
+n|un gros mot|Schimpfwort, Kraftausdruck|2|Chez nous, chaque {gros mot} coûte un franc à celui qui le dit.|
+n|un grand magasin|Warenhaus|1|Dans ce {grand magasin}, on trouve des jouets, des vêtements et des parfums.|
+n|un petit boulot|Gelegenheitsjob|2|Pour payer ses études, il cherche un {petit boulot} le week-end.|umgangssprachlich
+n|un moyen de transport|Verkehrsmittel|2|Le vélo est le {moyen de transport} le plus écologique.|
+n|un faux pas|Fehltritt, Ausrutscher|3|Inviter son ex-mari au mariage serait un {faux pas} impardonnable.|
+n|une bonne affaire|Schnäppchen, gutes Geschäft|2|Un manteau neuf à vingt francs, c'est une {bonne affaire} !|
+n|une mauvaise herbe|Unkraut|2|Mon grand-père arrache chaque {mauvaise herbe} de son potager.|
+n|un large choix|grosse Auswahl|2|Ce marchand propose un {large choix} de fromages suisses.|
+n|le temps libre|Freizeit|1|Elle consacre tout son {temps libre} à la peinture.|
+n|une faute de frappe|Tippfehler|3|J'ai écrit « pian » au lieu de « pain », c'est une simple {faute de frappe}.|
+n|une langue maternelle|Muttersprache|2|Elle parle très bien allemand, mais sa {langue maternelle} est l'italien.|
+n|une prise de conscience|Umdenken, Bewusstwerdung|3|Ce film sur les océans a provoqué une {prise de conscience} chez les jeunes.|
+n|une mise en scène|Inszenierung|3|Les acteurs jouent bien, mais la {mise en scène} de la pièce est trop moderne.|
+n|un point commun|Gemeinsamkeit|2|Nous avons un {point commun} : la passion du jazz.|
+n|un cercle vicieux|Teufelskreis|3|Il boit parce qu'il est triste et devient triste parce qu'il boit : c'est un {cercle vicieux}.|
+n|une idée reçue|Klischee, verbreiteter Irrglaube|3|« Les Suisses sont toujours ponctuels » : voilà une {idée reçue} tenace.|
+n|une nuit blanche|schlaflose Nacht|2|Après une {nuit blanche} à réviser, elle s'est endormie pendant l'examen.|
+adj|fier de|stolz auf|1|Elle est {fière de} sa fille, qui vient d'obtenir son diplôme.|weiblich: fière
+adj|capable de|fähig zu, imstande zu|1|Ce chien est {capable de} retrouver un skieur sous la neige.|
+adj|responsable de|verantwortlich für|1|Le gardien est {responsable de} la sécurité du bâtiment.|mit de (deutsch: für)
+adj|content de|zufrieden mit, froh über|1|Il est très {content de} son nouveau vélo.|
+adj|satisfait de|zufrieden mit|2|La plupart des clients sont {satisfaits de} la qualité du service.|
+adj|prêt à|bereit zu|1|Les valises sont fermées, nous sommes {prêts à} partir.|près de = nahe bei
+adj|plein de|voll von|1|L'enfant est revenu de la plage avec un seau {plein de} coquillages.|
+adj|couvert de|bedeckt mit|2|Ce matin, tout le jardin était {couvert de} neige.|
+adj|opposé à|dagegen, gegen|2|Les habitants sont {opposés à} la construction d'une usine près du lac.|
+adj|convaincu de|überzeugt von|2|L'avocate est {convaincue de} l'innocence de son client.|
+adj|déçu par|enttäuscht von|2|Les fans ont été {déçus par} la fin de la série.|
+adj|doué pour|begabt für|2|Elle a toujours été {douée pour} les langues : elle en parle six.|auch: doué en (maths)
+adj|nul en|sehr schlecht in|1|Je suis {nul en} dessin : mes chevaux ressemblent à des chiens.|umgangssprachlich; weiblich: nulle
+adj|allergique à|allergisch gegen|2|Elle éternue sans arrêt, car elle est {allergique à} votre chat.|
+adj|dépourvu de|ohne, frei von|3|C'est un texte {dépourvu de} sens, personne n'y a rien compris.|
+adj|conforme à|übereinstimmend mit, gemäss|3|Ce jouet dangereux n'est pas {conforme à} la norme européenne.|
+adj|propre à|eigen, typisch für|3|Ce fromage au goût fort est une spécialité {propre à} notre vallée.|
+adj|indispensable à|unentbehrlich für|2|L'eau est {indispensable à} la vie.|
+adj|favorable à|befürwortend, für|2|Soixante pour cent des citoyens sont {favorables à} cette réforme.|
+adj|indifférent à|gleichgültig gegenüber|3|On ne peut pas rester {indifférent à} la souffrance des animaux.|
+adj|nuisible à|schädlich für|3|Personne n'ignore que le tabac est {nuisible à} la santé.|
+adj|accro à|süchtig nach|2|Mon frère est {accro à} son téléphone, il le regarde même sous la douche.|umgangssprachlich
+adj|semblable à|ähnlich|2|Ton manteau est {semblable à} celui que j'ai perdu.|
+adj|disposé à|gewillt zu, bereit zu|3|Le propriétaire n'est pas {disposé à} baisser le loyer.|
+adj|coupable de|schuldig (an)|2|Le tribunal l'a déclaré {coupable de} vol.|
+n|un chef|Vorgesetzter, Chef|1|Mon {chef} m'a accordé deux jours de congé.|englisch chef (Koch) = un chef cuisinier
+n|une démonstration|Vorführung, Beweisführung|2|Le vendeur nous a fait une {démonstration} de l'aspirateur.|Demonstration (Protest) = une manifestation
+v|blâmer|tadeln, missbilligen|3|Personne ne peut te {blâmer} d'avoir défendu ton frère.|«blamieren» = ridiculiser
+v|se ridiculiser|sich blamieren, sich lächerlich machen|3|Il chante si mal qu'il va {se ridiculiser} devant tout le monde.|nicht: se blâmer (= sich Vorwürfe machen)
+adj|sensible|empfindlich, sensibel|2|J'ai les dents {sensibles} et j'évite les boissons glacées.|englisch sensible = raisonnable
+adj|raisonnable|vernünftig|2|Sois {raisonnable} : ne prends pas la route après avoir bu.|nicht: sensible (= empfindlich)
+adv|actuellement|zurzeit, gegenwärtig|2|Elle vit {actuellement} à Genève, mais elle va bientôt déménager.|englisch actually = en fait
+phr|en fait|in Wirklichkeit, eigentlich|2|On le croit riche, mais {en fait}, il est couvert de dettes.|nicht: actuellement (= zurzeit)
+adj|actuel|gegenwärtig, aktuell|2|Le président {actuel} termine son mandat en mai.|weiblich: actuelle; englisch actual = réel
+adv|éventuellement|allenfalls, vielleicht|2|On pourrait {éventuellement} reporter la réunion si vous êtes malade.|englisch eventually = finalement
+adv|finalement|schliesslich, am Ende|2|Après deux heures d'hésitation, il a {finalement} acheté le vélo le moins cher.|nicht: éventuellement (= allenfalls)
+n|une librairie|Buchhandlung|1|J'ai acheté ce roman à la {librairie} du coin.|englisch library = une bibliothèque
+n|une bibliothèque|Bibliothek, Bücherregal|1|J'ai emprunté trois livres à la {bibliothèque} de l'école.|nicht: une librairie (= Buchhandlung)
+n|une location|Miete, Vermietung|2|En été, la {location} d'une voiture coûte cher.|englisch location = un lieu, un emplacement
+n|un emplacement|Standort, Platz|3|À deux pas de la gare, c'est un {emplacement} idéal pour un restaurant.|nicht: une location (= Miete)
+v|assister à|beiwohnen, dabei sein bei|2|Des milliers de spectateurs vont {assister à} la finale.|assistieren, englisch to assist = aider
+n|un délai|Frist|2|Vous avez un {délai} de dix jours pour payer la facture.|englisch delay = un retard
+n|un retard|Verspätung|1|Le train est annoncé avec un {retard} de vingt minutes.|nicht: un délai (= Frist)
+n|une batterie|Schlagzeug, Akku|2|Quand mon frère joue de la {batterie}, tout l'immeuble tremble.|kleine Batterie = une pile
+n|une pile|Batterie, Stapel|1|La télécommande ne marche plus, il faut changer la {pile}.|nicht: une batterie (= Akku, Schlagzeug)
+n|une veste|Jacke, Veston|1|Il fait frais ce soir, prends ta {veste}.|Weste = un gilet
+n|un gilet|Weste, Strickjacke|2|Entre sa chemise et sa veste, il portait un {gilet} à boutons dorés.|nicht: une veste (= Jacke)
+adj|régulier|regelmässig|2|Une activité physique {régulière} est bonne pour le cœur.|weiblich: régulière; regulärer Preis = prix normal
+n|un conducteur|Fahrer, Lenker|2|Le {conducteur} du bus a freiné brusquement.|Kondukteur = un contrôleur; Dirigent = un chef d'orchestre
+n|un contrôleur|Kontrolleur, Kondukteur|2|Le {contrôleur} passe dans le train pour vérifier les billets.|nicht: un conducteur (= Fahrer)
+n|la figure|Gesicht|2|Au réveil, il se lave la {figure} à l'eau froide.|Körperfigur = la ligne; Romanfigur = un personnage
+n|une balance|Waage|2|Selon ma {balance}, j'ai pris deux kilos pendant les fêtes.|Balance = un équilibre
+n|un équilibre|Gleichgewicht, Balance|2|Il a perdu l'{équilibre} et il est tombé de son vélo.|nicht: une balance (= Waage)
+v|blesser|verletzen|2|Un éclat de verre l'a {blessé} à la main.|englisch to bless = bénir
+n|une caution|Kaution, Bürgschaft|3|Pour louer ce studio, il faut verser une {caution} de deux mille francs.|englisch caution = la prudence
+n|la prudence|Vorsicht|2|La route est verglacée, roulez avec {prudence}.|nicht: une caution (= Kaution)
+n|une cave|Keller|1|Mon père garde ses bouteilles de vin à la {cave}.|englisch cave = une grotte
+n|une grotte|Höhle|2|Des hommes préhistoriques ont peint des animaux dans cette {grotte}.|nicht: une cave (= Keller)
+n|la chance|Glück|1|Tu as trouvé la dernière place de parking, quelle {chance} !|Chance (Gelegenheit) = une occasion
+n|une occasion|Gelegenheit|2|Ce voyage est une {occasion} unique de voir des baleines.|d'occasion = gebraucht
+n|un coin|Ecke|1|Le chat dort en boule dans un {coin} du salon.|englisch coin = une pièce de monnaie
+n|une pièce de monnaie|Münze|1|Il me faut une {pièce de monnaie} pour le chariot du supermarché.|
+v|commander|bestellen|1|Au restaurant, nous avons {commandé} deux pizzas et une salade.|auch: befehlen, kommandieren
+n|un concours|Wettbewerb|2|Elle a gagné le premier prix d'un {concours} de piano.|Konkurs = une faillite
+n|une faillite|Konkurs|3|Faute de clients, l'entreprise a fait {faillite}.|nicht: un concours (= Wettbewerb)
+n|une conférence|Vortrag, Konferenz|2|L'alpiniste a donné une {conférence} sur son ascension de l'Everest.|Sitzung = une réunion
+adj|confus|verworren, unklar|3|Ses explications étaient si {confuses} que personne n'a compris.|verwirrt (Person) = désorienté
+n|un costume|Anzug, Kostüm|1|Pour l'entretien, il a mis un {costume} sombre et une cravate.|Damenkostüm = un tailleur
+v|décevoir|enttäuschen|2|Ce film m'a beaucoup {déçu}, je m'attendais à mieux.|englisch to deceive = tromper
+v|demander|bitten um, fragen|1|Il a {demandé} l'addition au serveur.|englisch to demand = exiger
+v|exiger|verlangen, fordern|2|Les grévistes {exigent} une augmentation immédiate des salaires.|stärker als demander (= bitten um)
+n|un engagement|Verpflichtung, Engagement|3|En signant, vous prenez l'{engagement} de rembourser la somme en un an.|englisch engagement (Verlobung) = des fiançailles
+n|une entrée|Vorspeise, Eingang|1|Comme {entrée}, je prendrai la salade, puis le poisson.|amerikanisch entree = le plat principal
+adv|évidemment|natürlich, selbstverständlich|2|J'avais oublié mon parapluie et, {évidemment}, il s'est mis à pleuvoir.|Aussprache: -emment wie «-amment»
+adj|formidable|grossartig, toll|2|Quel spectacle {formidable} ! Le public a applaudi pendant dix minutes.|englisch formidable = redoutable
+adj|redoutable|gefürchtet, furchterregend|3|Méfie-toi de cette joueuse, c'est une adversaire {redoutable}.|nicht: formidable (= toll)
+n|un gymnase|Turnhalle|2|Quand il pleut, nous jouons au basket dans le {gymnase}.|Gymnasium = un lycée (Westschweiz auch: un gymnase)
+adj|gentil|nett, lieb|1|C'est {gentil} de m'avoir attendu sous la pluie.|weiblich: gentille; englisch gentle = doux
+n|une injure|Beschimpfung|3|L'automobiliste furieux lui a crié une {injure} par la fenêtre.|englisch injury = une blessure
+v|ignorer|nicht wissen, ignorieren|2|J'{ignore} où il habite, il ne me l'a jamais dit.|häufigste Bedeutung: ne pas savoir
+n|un journal|Zeitung, Tagebuch|1|Mon grand-père lit le {journal} en buvant son café.|englisch journey = un voyage
+adj|large|breit|1|Le fleuve est si {large} qu'on voit à peine l'autre rive.|englisch large = grand
+n|la lecture|Lesen, Lektüre|2|La {lecture} de ce gros roman m'a pris trois semaines.|englisch lecture = un cours, une conférence
+n|un médecin|Arzt|1|Le {médecin} m'a prescrit un sirop contre la toux.|Medizin = un médicament; das Fach = la médecine
+n|un médicament|Medikament|1|Prenez ce {médicament} trois fois par jour après les repas.|nicht: un médecin (= Arzt)
+n|la mémoire|Gedächtnis|2|Il a une excellente {mémoire} et retient tous les numéros.|un mémoire = schriftliche Arbeit
+n|la misère|Elend, Armut|2|Sans travail ni logement, ces familles vivaient dans la {misère}.|stärker als deutsch «Misere»
+n|la monnaie|Kleingeld, Währung|1|Je n'ai qu'un billet de cent francs, vous avez de la {monnaie} ?|englisch money = l'argent
+n|une nouvelle|Neuigkeit, Kurzgeschichte|1|J'ai une bonne {nouvelle} pour toi : tu es engagé !|englisch novel = un roman
+n|une partie|Teil, Partie|1|Le voleur n'a rendu qu'une {partie} de l'argent.|englisch party = une fête; Partei = un parti
+n|un parti|Partei|2|Ce {parti} de gauche a perdu les élections.|une partie = Teil
+n|une prune|Pflaume, Zwetschge|2|Elle a croqué dans une {prune} bien mûre, violette et sucrée.|englisch prune = un pruneau
+n|le raisin|Trauben|1|En septembre, on récolte le {raisin} pour faire du vin.|Rosinen = des raisins secs
+n|une phrase|Satz|1|N'oublie pas la majuscule au début de la {phrase}.|leere Phrasen = des formules creuses
+n|un photographe|Fotograf|1|Le {photographe} nous a demandé de sourire.|englisch photograph = une photo
+n|un physicien|Physiker|2|Einstein est sans doute le {physicien} le plus célèbre du monde.|englisch physician = un médecin
+n|un préservatif|Kondom|2|En cours de biologie, on a expliqué comment utiliser un {préservatif}.|englisch preservative = un conservateur
+n|un conservateur|Konservierungsmittel, Konservativer|3|Ce jus de pomme bio ne contient aucun {conservateur}.|nicht: un préservatif (= Kondom)
+v|prétendre|behaupten|2|Il {prétend} avoir vu un loup, mais personne ne le croit.|englisch to pretend = faire semblant
+adj|propre|sauber, eigen|1|Mets une chemise {propre}, celle-ci a une tache.|vor dem Nomen: eigen; englisch proper = convenable
+n|un procès|Prozess, Gerichtsverfahren|3|L'accusé est resté muet pendant tout son {procès}.|Prozess (Vorgang) = un processus
+v|rester|bleiben|1|Il pleut, je préfère {rester} à la maison.|mit être; englisch to rest = se reposer
+v|se reposer|sich ausruhen|1|Après douze heures de travail, il a besoin de {se reposer}.|nicht: rester (= bleiben)
+v|résumer|zusammenfassen|2|Pouvez-vous {résumer} ce chapitre en trois phrases ?|englisch to resume = reprendre
+adj|sale|schmutzig|1|Tes mains sont {sales}, va les laver.|englisch sale = une vente, des soldes
+n|des soldes|Ausverkauf, Schlussverkauf|2|En janvier, elle profite des {soldes} pour acheter des bottes à moitié prix.|Mehrzahl, männlich: les soldes
+adj|sympathique|sympathisch, nett|1|Nos voisins sont très {sympathiques}, ils nous ont apporté un gâteau.|englisch sympathetic = compatissant
+adj|compatissant|mitfühlend|3|Une infirmière {compatissante} lui tenait la main pour le consoler.|nicht: sympathique (= nett)
+n|un store|Storen, Rollo|3|Baisse le {store}, le soleil m'éblouit.|englisch store = un magasin
+n|un tissu|Stoff, Gewebe|2|Elle a choisi un {tissu} léger pour coudre sa robe.|englisch tissue = un mouchoir en papier
+adj|versatile|wankelmütig, unbeständig|3|Le public est {versatile} : il adore un chanteur et le siffle le lendemain.|englisch versatile = polyvalent
+adj|polyvalent|vielseitig|3|Très {polyvalente}, cette employée sait aussi bien cuisiner que tenir la caisse.|nicht: versatile (= wankelmütig)
+n|le hasard|Zufall|2|Je l'ai croisée par {hasard} dans une rue de Tokyo.|englisch hazard = un danger
+n|une habitude|Gewohnheit|1|Il a la mauvaise {habitude} de parler la bouche pleine.|un habit = Kleidungsstück
+n|une issue|Ausgang, Ausweg|3|En cas d'incendie, dirigez-vous vers l'{issue} de secours.|englisch issue = un problème, une question
+v|attendre|warten auf|1|J'{attends} le bus depuis vingt minutes.|ohne Präposition; englisch to attend = assister à
+v|crier|schreien|1|Inutile de {crier}, je ne suis pas sourd !|englisch to cry = pleurer
+n|un avertissement|Verwarnung, Warnung|2|Après trois retards, l'élève a reçu un {avertissement}.|englisch advertisement = une publicité
+n|des baskets|Turnschuhe|1|Pour courir, mets tes {baskets} plutôt que tes sandales.|weiblich: de bonnes baskets; le basket = Basketball
+n|un dirigeant|Machthaber, Führungskraft|3|Les {dirigeants} des deux pays se sont serré la main devant les caméras.|Dirigent = un chef d'orchestre
+n|une garde-robe|Kleiderbestand, Kleiderschrank|3|Pour son nouveau poste, elle a renouvelé toute sa {garde-robe}.|Garderobe im Theater = le vestiaire
+n|un vestiaire|Garderobe, Umkleideraum|2|À l'opéra, on laisse son manteau au {vestiaire}.|nicht: une garde-robe
+n|une ordonnance|ärztliches Rezept, Verordnung|2|Sans {ordonnance}, la pharmacienne refuse de vendre cet antibiotique.|Kochrezept = une recette
+n|une recette|Kochrezept|1|Donne-moi la {recette} de ta tarte aux pommes.|Rezept vom Arzt = une ordonnance
+adj|ordinaire|gewöhnlich, alltäglich|2|C'était un lundi tout à fait {ordinaire}, sans rien de spécial.|«ordinär» = vulgaire
+adj|brave|anständig, gut|3|C'est un {brave} homme, toujours prêt à aider les autres.|nach dem Nomen: tapfer; «brav» = sage
+adj|sage|brav, weise|2|Si tu es {sage} chez le dentiste, tu auras une glace.|nicht: brave (= anständig, tapfer)
+adj|curieux|neugierig|1|Très {curieuse}, la voisine regarde toujours qui entre dans l'immeuble.|weiblich: curieuse; «kurios» = bizarre
+n|un tableau|Gemälde, Wandtafel|1|Ce {tableau} de Monet vaut des millions.|aller au tableau = an die Wandtafel gehen
+n|la croissance|Wachstum|2|La {croissance} économique a nettement ralenti cette année.|von croître; la croyance = Glaube
+n|une croyance|Glaube, Überzeugung|3|Selon une vieille {croyance}, un chat noir porte malheur.|von croire; la croissance = Wachstum
+v|apporter|mitbringen, bringen (Sachen)|1|Pour le pique-nique, je vais {apporter} une salade.|Sachen: apporter; Personen: amener
+v|emporter|mitnehmen (Sachen)|2|Il risque de pleuvoir en Écosse, je vais {emporter} mon imperméable.|Personen: emmener
+v|amener|mitbringen, hinbringen (Personen)|2|Tu peux {amener} ta copine à ma fête, il y aura assez à manger.|Sachen: apporter
+v|emmener|mitnehmen (Personen)|2|Samedi, je vais {emmener} mes neveux au zoo.|Sachen: emporter
+v|emprunter|ausleihen (von jemandem)|1|Je peux {emprunter} ton parapluie ? Je te le rends demain.|emprunter qc à qn
+v|prêter|leihen (jemandem)|1|Peux-tu me {prêter} dix francs ? J'ai oublié mon porte-monnaie.|prêter = geben; emprunter = nehmen
+n|un an|Jahr|1|Elle aura dix-huit {ans} en juin et pourra enfin voter.|mit Zahlen: an; Dauer, Verlauf: année
+n|une année|Jahr (als Dauer)|1|L'{année} scolaire commence en août et finit en juillet.|une nouvelle année, toute l'année
+n|une journée|Tag (als Dauer)|1|J'ai passé toute la {journée} au bord de la mer.|le jour = Datum, Zeiteinheit; englisch journey = un voyage
+n|une soirée|Abend (als Dauer), Abendgesellschaft|1|Nous avons passé une {soirée} agréable à jouer aux cartes.|le soir = Tageszeit, Zeitpunkt
+n|la conscience|Gewissen, Bewusstsein|2|J'ai la {conscience} tranquille : je n'ai rien fait de mal.|Adjektiv: conscient
+adj|conscient|bewusst|2|{Consciente} des risques, elle grimpe toujours avec un casque.|Nomen: la conscience; conscient de qc
+adj|consciencieux|gewissenhaft|3|Employé {consciencieux}, il vérifie trois fois chaque facture.|weiblich: consciencieuse; conscient = bewusst
+adj|inconscient|bewusstlos, unbewusst|3|On l'a retrouvé {inconscient} au pied de l'escalier.|
+adj|lisible|leserlich, lesbar|2|Ton écriture est à peine {lisible}, on dirait celle d'un médecin.|von lire, mit -ible
+adj|fiable|zuverlässig|3|Cette vieille voiture est très {fiable}, elle n'est jamais tombée en panne.|mit -able; Nomen: la fiabilité
+adj|comestible|essbar|3|Ne cueille pas ce champignon, il n'est pas {comestible}.|mit -ible
+adj|incroyable|unglaublich|1|C'est {incroyable} : il a survécu à une chute de trente mètres.|von croire
+adj|invisible|unsichtbar|2|Les microbes sont {invisibles} à l'œil nu.|von voir, mit -ible
+adj|inoubliable|unvergesslich|2|Notre nuit sous les étoiles du Sahara reste un souvenir {inoubliable}.|von oublier, mit -able
+adj|jetable|Wegwerf-, Einweg-|2|Les gobelets {jetables} finissent à la poubelle après cinq minutes.|von jeter
+adj|potable|trinkbar|2|L'eau de cette fontaine n'est pas {potable}, achetez une bouteille.|
+adj|inévitable|unvermeidlich|2|Il roulait trop vite dans le brouillard, l'accident était {inévitable}.|von éviter
+adj|accessible|zugänglich, erreichbar|2|Cette cabane de montagne n'est {accessible} qu'à pied.|Nomen: l'accès
+adj|négligeable|unbedeutend, vernachlässigbar|3|Dix mille francs, ce n'est pas une somme {négligeable}.|von négliger
+n|une augmentation|Erhöhung, Zunahme|2|L'{augmentation} des loyers oblige beaucoup de familles à quitter la ville.|Verb: augmenter
+n|une diminution|Rückgang, Abnahme|2|Depuis l'installation du radar, on constate une {diminution} des accidents.|Verb: diminuer
+n|une perte|Verlust|2|La {perte} de son passeport l'a obligé à prolonger son séjour.|Verb: perdre
+n|un choix|Wahl, Auswahl|1|Tu as le {choix} entre la mer et la montagne.|Verb: choisir
+n|la réussite|Erfolg, Gelingen|2|Sa {réussite} à l'examen est le fruit d'un travail acharné.|Verb: réussir
+n|un échec|Misserfolg, Scheitern|2|Après son {échec} au permis de conduire, il a repris des leçons.|Verb: échouer; les échecs = Schach
+n|un départ|Abfahrt, Abreise|1|Le {départ} du bateau est prévu à huit heures précises.|Verb: partir
+n|une découverte|Entdeckung|2|La {découverte} de la pénicilline a sauvé des millions de vies.|Verb: découvrir
+n|un changement|Veränderung, Wechsel|2|Le {changement} d'heure me fatigue chaque printemps.|Verb: changer
+n|une amélioration|Verbesserung|2|Le malade a moins de fièvre, on note une nette {amélioration}.|Verb: améliorer
+n|un renforcement|Verstärkung|3|Après ces vols, les commerçants réclament un {renforcement} de la surveillance.|Verb: renforcer
+n|un remboursement|Rückerstattung|3|Le concert est annulé, vous avez droit au {remboursement} du billet.|Verb: rembourser
+n|un refus|Weigerung, Ablehnung|2|Son {refus} de répondre a agacé le juge.|Verb: refuser; englisch refuse (Abfall) = les déchets
+n|une tentative|Versuch|3|Après deux {tentatives} ratées, l'alpiniste a enfin atteint le sommet.|Verb: tenter
+n|une disparition|Verschwinden|2|La police enquête sur la {disparition} d'un adolescent.|Verb: disparaître
+n|la faiblesse|Schwäche|2|Trop manger de chocolat, c'est ma seule {faiblesse}.|von faible
+n|la largeur|Breite|2|Mesure la {largeur} de la porte avant de commander l'armoire.|von large
+n|la profondeur|Tiefe|2|Le plongeur est descendu à quarante mètres de {profondeur}.|von profond
+n|la lenteur|Langsamkeit|3|La {lenteur} de l'administration exaspère les gens qui attendent un permis.|von lent
+v|rougir|erröten, rot werden|2|Quand on lui fait un compliment, il {rougit} jusqu'aux oreilles.|von rouge; ebenso: blanchir, jaunir
+v|maigrir|abnehmen, dünner werden|2|Elle a {maigri} de dix kilos pendant sa maladie.|von maigre; Gegenteil: grossir
+v|élargir|verbreitern, erweitern|3|On va {élargir} cette route trop étroite pour les camions.|von large
+v|raccourcir|kürzen, kürzer machen|3|Ce pantalon est trop long, il faut le {raccourcir}.|von court
+v|enrichir|bereichern|3|Les voyages {enrichissent} l'esprit autant que les livres.|von riche
+v|simplifier|vereinfachen|2|Cette application {simplifie} beaucoup la vie des voyageurs.|von simple
+v|connaître|kennen|1|Je {connais} un bon restaurant près d'ici.|connaître + Nomen; savoir que = wissen, dass
+v|entendre|hören|1|Avec cette musique, je n'{entends} pas ce que tu dis.|entendre = hören; écouter = zuhören
+v|rentrer|nach Hause gehen, zurückkehren|1|Il est minuit, je dois {rentrer} chez moi.|retourner = wieder hingehen
+v|revenir|zurückkommen|1|Attends-moi ici, je {reviens} dans cinq minutes.|devenir = werden
+n|un désert|Wüste|1|Des chameaux traversent le {désert} sous un soleil brûlant.|un dessert = Nachtisch
+n|un poison|Gift|2|La reine avait versé du {poison} dans le verre du roi.|un poisson = Fisch
+n|une cour|Hof, Pausenplatz|2|À la récréation, les élèves jouent au ballon dans la {cour}.|le cours = Unterricht; la course = Rennen
+n|une course|Rennen, Lauf|2|Le cheval noir a gagné la {course} de justesse.|un cours = Kurs; faire les courses = einkaufen
+n|une tâche|Aufgabe|2|Sortir les poubelles, voilà une {tâche} que je déteste.|une tache (ohne Akzent) = Fleck
+n|une tache|Fleck|2|Il y a une {tache} de café sur ta cravate.|une tâche = Aufgabe
+adj|mûr|reif|2|Ces bananes sont encore vertes, elles ne sont pas {mûres}.|un mur (ohne Akzent) = Mauer
+n|un péché|Sünde|3|Pour ce prêtre, le mensonge est un {péché}.|une pêche = Pfirsich; un pêcheur = Fischer
+n|une livre|Pfund|2|Achète une {livre} de cerises au marché.|un livre = Buch
+n|une tour|Turm|1|Du haut de la {tour}, on voit toute la ville.|un tour = Runde, Rundgang
+n|un poste|Stelle, Posten|2|Cette entreprise lui offre un {poste} bien payé à Lausanne.|la poste = Post
+n|un mode d'emploi|Gebrauchsanweisung|2|Lis le {mode d'emploi} avant de brancher la machine.|le mode = Art, Weise; la mode = Mode
+n|une voile|Segel|3|Dès que le vent s'est levé, le marin a hissé la {voile}.|un voile = Schleier
+adj|imminent|unmittelbar bevorstehend|3|Le ciel est noir et le vent se lève : l'orage est {imminent}.|éminent = hervorragend
+n|une décennie|Jahrzehnt|3|Les années soixante ont été une {décennie} de révoltes.|une décade = eigentlich zehn Tage
+n|une éruption|Ausbruch|3|L'{éruption} du volcan a forcé les habitants à fuir.|une irruption = plötzliches Eindringen
+n|une allusion|Anspielung|3|Il a fait une {allusion} à mon âge, et je l'ai mal pris.|une illusion = Täuschung
+v|évoquer|zur Sprache bringen, erwähnen|3|Pendant le repas, elle a {évoqué} ses souvenirs d'enfance.|invoquer = sich berufen auf
+v|invoquer|vorbringen, sich berufen auf|3|Pour ne pas venir à la réunion, il a {invoqué} une migraine.|évoquer = erwähnen
+v|aménager|einrichten, umbauen|3|Ils ont {aménagé} le grenier en salle de jeux.|emménager = einziehen
+v|emménager|einziehen|2|Nous allons {emménager} samedi dans notre nouvel appartement.|déménager = umziehen, ausziehen
+adj|attentionné|zuvorkommend, aufmerksam|3|Mari {attentionné}, il lui apporte le petit déjeuner au lit.|attentif = aufmerksam (konzentriert)
+adj|économe|sparsam|3|Très {économe}, ma tante éteint la lumière dès qu'elle quitte une pièce.|économique = wirtschaftlich, günstig
+adj|inhabité|unbewohnt|3|Sur cette île {inhabitée}, on ne rencontre que des oiseaux.|englisch inhabited = habité
+n|une contenance|Fassungsvermögen, Haltung|3|Ce réservoir a une {contenance} de cinquante litres.|nicht der Inhalt: le contenu
+n|le contenu|Inhalt|2|Le {contenu} de cette lettre reste secret.|
+n|une allée|Weg im Garten, Gang|2|Les visiteurs se promènent dans les {allées} du parc.|nicht die Allee mit Bäumen als Strasse: une avenue
+adj|consistant|gehaltvoll, sättigend|3|Avant la randonnée, nous prenons un petit déjeuner {consistant}.|nicht englisch «consistent»: cohérent
+n|un car|Reisebus, Überlandbus|1|Le {car} s'arrête devant l'école à huit heures.|nicht englisch «car»: une voiture
+n|une pension|Rente, Pension, Unterhalt|2|Depuis sa retraite, elle vit d'une petite {pension}.|
+n|une surface|Oberfläche, Fläche|2|La {surface} du lac était parfaitement lisse.|
+v|achever|vollenden, beenden|3|L'architecte espère {achever} les travaux avant l'hiver.|nicht englisch «achieve»: atteindre
+n|un bachelier|Maturand mit Abschluss, Abiturient|2|Les nouveaux {bacheliers} fêtent leur réussite.|nicht der Junggeselle: un célibataire

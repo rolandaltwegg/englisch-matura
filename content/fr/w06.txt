@@ -1,0 +1,286 @@
+n|les médias (m)|Medien|1|Tous les {médias} ont parlé de l'accident, de la radio à la presse.|Einzahl: un média
+n|un journal|Zeitung, Tagebuch|1|Mon grand-père achète son {journal} au kiosque et commence par la page des sports.|Mehrzahl: des journaux
+n|un quotidien|Tageszeitung, Alltag|2|Ce {quotidien} paraît tous les matins, sauf le dimanche.|le quotidien = auch: der Alltag
+n|un hebdomadaire|Wochenzeitung, Wochenzeitschrift|3|Je suis abonné à un {hebdomadaire} qui sort chaque jeudi.|mensuel = Monatszeitschrift
+n|une revue|Zeitschrift, Fachzeitschrift|2|Son article a été publié dans une {revue} scientifique américaine.|
+n|la presse|Presse|1|La liberté de la {presse} est essentielle dans une démocratie.|
+n|la presse à sensation|Boulevardpresse|3|La {presse à sensation} adore les scandales et les photos volées.|
+n|un article|Artikel|1|Elle a écrit un {article} sur les prisons pour le journal local.|
+n|un éditorial|Leitartikel|3|Dans son {éditorial}, la rédactrice en chef critique le gouvernement.|Mehrzahl: des éditoriaux
+n|un titre|Titel, Schlagzeile|1|Je n'ai lu que le {titre}, pas l'article entier.|
+n|les gros titres (m)|Schlagzeilen|2|Le scandale a fait les {gros titres} pendant toute une semaine.|faire les gros titres = Schlagzeilen machen
+n|la une|Titelseite, Frontseite|2|La photo du champion est à la {une} de tous les journaux.|ohne Elision: la une, à la une
+n|une rubrique|Rubrik, Zeitungsteil|3|Il lit d'abord la {rubrique} sportive, puis la page culturelle.|
+n|un fait divers|Meldung aus der Rubrik Vermischtes|3|Un {fait divers} sanglant occupe la dernière page du journal.|Mehrzahl: des faits divers
+n|une nouvelle|Nachricht, Neuigkeit|1|J'ai appris la {nouvelle} de sa mort à la radio.|auch: Novelle
+n|l'actualité (f)|aktuelles Geschehen|2|Pour suivre l'{actualité}, elle écoute la radio au petit déjeuner.|les actualités = die Nachrichten
+n|une information|Information, Nachricht|1|Avant de publier cette {information}, il faut vérifier la source.|les informations, les infos = die Nachrichten
+n|une fausse nouvelle|Falschmeldung|2|Une {fausse nouvelle} annonçait la mort d'un chanteur bien vivant.|auch: une infox
+n|la désinformation|Desinformation|3|Des comptes anonymes répandent de la {désinformation} avant les élections.|
+n|la propagande|Propaganda|3|Pendant la guerre, le cinéma servait à la {propagande} du régime.|
+n|la censure|Zensur|3|À cause de la {censure}, le journal est paru avec des pages blanches.|
+n|un journaliste|Journalist|1|Le {journaliste} a posé une question gênante au ministre.|weiblich: une journaliste
+n|un rédacteur|Redaktor, Verfasser|3|Le {rédacteur} doit rendre son texte avant l'impression, à minuit.|weiblich: une rédactrice
+n|un reportage|Reportage|1|J'ai vu un {reportage} passionnant sur les pêcheurs du Sénégal.|
+n|un envoyé spécial|Sonderberichterstatter|3|Notre {envoyé spécial} à Kiev nous parle en direct des combats.|weiblich: une envoyée spéciale
+n|un correspondant|Korrespondent, Brieffreund|2|Le {correspondant} du journal à Tokyo envoie un article par semaine.|weiblich: une correspondante
+n|un entretien|Interview, Gespräch|2|L'écrivaine a accordé un long {entretien} à notre magazine.|un entretien d'embauche = Bewerbungsgespräch
+n|un sondage|Umfrage|2|Selon un {sondage}, 60 % des jeunes ne lisent plus de journaux.|
+n|un informateur|Informant|2|Un bon journaliste ne révèle jamais le nom de son {informateur}.|weiblich: une informatrice
+n|un lecteur|Leser|1|Un {lecteur} mécontent a écrit une lettre à la rédaction.|weiblich: une lectrice
+n|un auditeur|Hörer, Zuhörer|2|Un {auditeur} de Genève téléphone à la radio pour poser sa question.|weiblich: une auditrice
+n|un téléspectateur|Fernsehzuschauer|2|Des millions de {téléspectateurs} ont suivi la finale depuis leur canapé.|weiblich: une téléspectatrice
+n|un abonnement|Abonnement|2|Mon {abonnement} au journal coûte vingt francs par mois.|
+n|un tirage|Auflage|3|Le {tirage} du journal est tombé à dix mille exemplaires.|auch: Ziehung (Lotto)
+n|une édition|Ausgabe, Auflage|2|L'{édition} du samedi contient un supplément sur les voyages.|
+n|une chaîne|Fernsehsender, Kette|1|Change de {chaîne}, ce film est vraiment nul !|
+n|une émission|Sendung|1|Cette {émission} de cuisine passe tous les soirs à la télé.|
+n|un feuilleton|Fernsehserie, Fortsetzungsroman|3|Ma tante ne rate jamais un épisode de son {feuilleton} préféré.|nicht das deutsche Feuilleton (= les pages culturelles)
+n|une série|Serie|1|On a regardé toute la {série} en un week-end.|
+n|un épisode|Folge, Episode|1|Le dernier {épisode} se termine au moment où l'assassin ouvre la porte.|männlich, trotz Deutsch «die Episode»
+n|un documentaire|Dokumentarfilm|2|Ce {documentaire} montre la vie réelle des mineurs de cuivre au Chili.|
+n|le journal télévisé|Tagesschau|2|Mes parents regardent le {journal télévisé} à 19 h 30 précises.|kurz: le JT
+n|un présentateur|Moderator, Nachrichtensprecher|2|Le {présentateur} a salué le public et annoncé le premier invité.|weiblich: une présentatrice
+n|un animateur|Moderator, Showmaster|2|L'{animateur} du jeu télévisé fait rire tout le studio.|weiblich: une animatrice
+n|une télécommande|Fernbedienung|1|Où est la {télécommande} ? Je voudrais baisser le son.|
+n|un écran|Bildschirm, Leinwand|1|L'{écran} de mon portable s'est cassé en tombant.|
+n|une publicité|Werbung, Werbespot|1|Le film a été coupé trois fois par de la {publicité}.|kurz: la pub
+n|un annonceur|Inserent, Werbekunde|3|Sans {annonceurs} pour payer les pages publicitaires, le magazine disparaîtrait.|
+n|une annonce|Anzeige, Inserat|1|J'ai trouvé mon appartement grâce à une petite {annonce}.|
+n|une affiche|Plakat|1|Une immense {affiche} de parfum couvre la façade du cinéma.|
+n|un slogan|Slogan, Werbespruch|2|Un bon {slogan} est court et facile à retenir.|
+n|une marque|Marke|1|Les ados veulent souvent des baskets de {marque}.|
+n|une cible|Zielgruppe, Ziel|3|Les enfants sont une {cible} facile pour les publicitaires.|
+n|un réseau social|soziales Netzwerk|1|Sur ce {réseau social}, on ne peut publier que des photos.|Mehrzahl: des réseaux sociaux
+n|un internaute|Internetnutzer|2|Un {internaute} a filmé la scène et l'a mise en ligne.|weiblich: une internaute
+n|un utilisateur|Benutzer|2|Chaque {utilisateur} doit choisir un nom et un mot de passe.|weiblich: une utilisatrice
+n|un influenceur|Influencer|2|Un {influenceur} suivi par un million de fans vante cette crème.|weiblich: une influenceuse
+n|un abonné|Follower, Abonnent|2|Elle a gagné mille {abonnés} grâce à une seule vidéo.|weiblich: une abonnée
+n|une publication|Beitrag, Veröffentlichung|2|Sa dernière {publication} sur Instagram a reçu des centaines de commentaires.|
+n|un commentaire|Kommentar|1|Quelqu'un a laissé un {commentaire} méchant sous ma photo.|
+n|un partage|Teilen, Weiterleiten|2|Un simple {partage} suffit pour diffuser une rumeur dans le monde entier.|
+n|un pseudonyme|Pseudonym, Deckname|2|Il écrit sur le forum sous un {pseudonyme} pour cacher son identité.|kurz: un pseudo
+n|l'anonymat (m)|Anonymität|3|Protégés par l'{anonymat}, certains insultent les autres sans aucune honte.|
+n|le cyberharcèlement|Cybermobbing|3|Victime de {cyberharcèlement}, elle recevait des insultes jour et nuit sur son téléphone.|
+n|un canular|Streich, Falschmeldung|3|L'attaque des extraterrestres n'était qu'un {canular} du 1er avril.|
+n|une dépendance|Sucht, Abhängigkeit|2|Sa {dépendance} aux jeux vidéo l'empêche de dormir.|dépendance à
+n|une appli|App|1|Cette {appli} te montre l'heure du prochain bus.|kurz für une application
+n|un ordinateur|Computer|1|Mon {ordinateur} est si vieux qu'il met cinq minutes à s'allumer.|
+n|un ordinateur portable|Laptop|1|Dans le train, elle travaille sur son {ordinateur portable}.|un portable = meist Handy
+n|un clavier|Tastatur|2|Il tape sur son {clavier} avec deux doigts seulement.|
+n|une touche|Taste|2|Appuyez sur la {touche} rouge pour arrêter l'enregistrement.|
+n|une souris|Maus|1|Pour ouvrir le dossier, clique deux fois avec la {souris}.|
+n|une imprimante|Drucker|2|Il n'y a plus d'encre dans l'{imprimante}, je ne peux pas sortir mon texte.|
+n|un logiciel|Software, Programm|2|Ce {logiciel} corrige les fautes d'orthographe automatiquement.|
+n|un fichier|Datei|2|Le {fichier} est trop lourd pour être envoyé par mail.|
+n|un dossier|Ordner, Dossier|2|Range toutes tes photos dans un seul {dossier} sur l'ordinateur.|
+n|une sauvegarde|Sicherungskopie, Backup|3|Sans {sauvegarde}, elle a perdu toutes ses photos quand l'ordinateur est tombé en panne.|
+n|un mot de passe|Passwort|1|N'utilise pas ta date de naissance comme {mot de passe}.|
+n|un moteur de recherche|Suchmaschine|2|Tape ces deux mots dans un {moteur de recherche} et tu trouveras le site.|
+n|un site|Website, Standort|1|Les horaires sont indiqués sur le {site} du musée.|
+n|la toile|Netz, Web|3|La vidéo du chat a fait le tour de la {toile} en une nuit.|auch: Leinwand, Gemälde
+n|une page d'accueil|Startseite|2|Cliquez sur le logo pour revenir à la {page d'accueil} du site.|
+n|un lien hypertexte|Hyperlink|3|En cliquant sur ce {lien hypertexte}, on arrive directement sur la page.|kurz: un lien
+n|un navigateur|Browser, Seefahrer|3|Efface l'historique de ton {navigateur} pour cacher les sites visités.|
+n|un courriel|E-Mail|2|Vous recevrez un {courriel} de confirmation dans votre boîte électronique.|im Alltag oft: un mail, un e-mail
+n|une pièce jointe|Anhang|2|Vous trouverez mon CV en {pièce jointe} à ce message.|
+n|une boîte de réception|Posteingang|3|Au retour des vacances, 300 messages attendaient dans ma {boîte de réception}.|
+n|un pirate informatique|Hacker|2|Un {pirate informatique} a volé les données de milliers de clients.|
+n|un virus|Virus|1|N'ouvre pas ce fichier, il contient peut-être un {virus}.|
+n|l'hameçonnage (m)|Phishing|3|Ce faux message de la banque est une tentative d'{hameçonnage}.|von un hameçon = Angelhaken
+n|une arnaque|Betrug, Abzocke|3|Un iPhone à dix francs ? C'est sûrement une {arnaque} !|umgangssprachlich
+n|les données (f)|Daten|2|Cette entreprise revend les {données} personnelles de ses clients.|Einzahl: une donnée
+n|la protection des données|Datenschutz|2|La loi sur la {protection des données} interdit de publier ces adresses.|
+n|un téléphone portable|Handy, Mobiltelefon|1|Éteignez votre {téléphone portable} avant le début du film.|kurz: un portable; in der Schweiz auch: un natel
+n|un chargeur|Ladegerät|2|Ma batterie est vide et j'ai oublié mon {chargeur} à la maison.|
+n|une prise|Steckdose, Stecker|2|Il cherche une {prise} dans la salle d'attente pour recharger son portable.|
+n|une pile|Batterie, Stapel|2|La lampe de poche ne marche plus, il faut changer la {pile}.|une batterie = Akku, Autobatterie
+n|une panne|Panne, Störung|1|Une {panne} d'électricité a plongé tout le quartier dans le noir.|être en panne = defekt sein
+n|un appareil|Gerät, Apparat|1|Lisez le mode d'emploi avant de brancher l'{appareil}.|mit pp: appareil
+n|un appareil photo|Fotoapparat|1|Pour ses dix ans, il a reçu son premier {appareil photo}.|une caméra = Filmkamera
+n|un écouteur|Kopfhörer, Ohrstöpsel|2|J'ai perdu un {écouteur} et je n'entends plus que d'une oreille.|meist Mehrzahl: des écouteurs
+n|un enregistrement|Aufnahme|2|Sur cet {enregistrement} de 1950, on entend la voix de mon arrière-grand-père.|
+n|un outil|Werkzeug|2|Pour planter un clou, le marteau est l'{outil} idéal.|l wird nicht gesprochen
+n|une machine|Maschine|1|Cette {machine} emballe trois cents biscuits par minute.|
+n|un moteur|Motor|1|Le {moteur} de la vieille voiture fait un drôle de bruit.|
+n|un robot|Roboter|1|Un petit {robot} passe l'aspirateur pendant que nous travaillons.|
+n|l'intelligence artificielle (f)|künstliche Intelligenz|1|Grâce à l'{intelligence artificielle}, ce programme reconnaît les visages.|kurz: l'IA
+n|un algorithme|Algorithmus|3|C'est un {algorithme} qui choisit les vidéos qu'on te propose.|
+n|un agent conversationnel|Chatbot|3|Sur le site de la banque, un {agent conversationnel} répond aux clients jour et nuit.|
+n|la reconnaissance faciale|Gesichtserkennung|3|Mon téléphone se déverrouille par {reconnaissance faciale}, sans aucun code.|
+n|l'apprentissage automatique (m)|maschinelles Lernen|3|Grâce à l'{apprentissage automatique}, l'ordinateur s'améliore à chaque partie d'échecs.|
+n|la réalité virtuelle|virtuelle Realität|2|Avec ce casque de {réalité virtuelle}, on croit marcher sur la Lune.|
+n|la numérisation|Digitalisierung|3|La {numérisation} des archives permet de les consulter depuis chez soi.|
+n|l'informatique (f)|Informatik|1|Elle étudie l'{informatique} et programme déjà ses propres jeux.|
+n|un informaticien|Informatiker|2|Le réseau est en panne, appelez vite l'{informaticien} de l'entreprise !|weiblich: une informaticienne
+n|un ingénieur|Ingenieur|2|L'{ingénieur} a calculé le poids que le pont peut supporter.|weiblich auch: une ingénieure
+n|une puce|Chip, Floh|3|La {puce} de ma carte bancaire est abîmée, le lecteur ne la reconnaît pas.|
+n|une imprimante 3D|3D-Drucker|2|Une {imprimante 3D} a fabriqué cette prothèse de main en plastique.|
+n|un satellite|Satellit|2|Un {satellite} tourne autour de la Terre et photographie les nuages.|
+n|une fusée|Rakete|2|La {fusée} a décollé vers la Lune dans un nuage de fumée.|
+n|un vaisseau spatial|Raumschiff|3|Les astronautes ont passé six mois dans leur {vaisseau spatial}.|Mehrzahl: des vaisseaux spatiaux
+n|l'espace (m)|Weltraum, Raum|1|Le premier homme dans l'{espace} s'appelait Youri Gagarine.|
+n|une planète|Planet|1|Mars est la {planète} rouge de notre système solaire.|weiblich (deutsch: der Planet)
+n|la science|Wissenschaft|1|Grâce à la {science}, nous vivons plus longtemps qu'autrefois.|
+n|un scientifique|Wissenschaftler|1|Une équipe de {scientifiques} étudie les glaces du pôle Nord.|weiblich: une scientifique
+n|un chercheur|Forscher|2|Le {chercheur} a passé vingt ans dans son laboratoire à étudier ce virus.|weiblich: une chercheuse
+n|un savant|Gelehrter, Wissenschaftler|2|Einstein est sans doute le {savant} le plus célèbre du XXe siècle.|
+n|la recherche|Forschung, Suche|2|L'État investit des millions dans la {recherche} contre le cancer.|
+n|un laboratoire|Labor|2|Les échantillons de sang sont analysés au {laboratoire} de l'hôpital.|kurz: un labo
+n|une expérience|Experiment, Erfahrung|2|En chimie, nous avons fait une {expérience} avec de l'acide.|auch: Erfahrung
+n|une découverte|Entdeckung|2|La {découverte} de la pénicilline par Fleming est due au hasard.|
+n|une invention|Erfindung|1|L'{invention} de l'imprimerie a permis de diffuser les livres.|
+n|un inventeur|Erfinder|1|Bell est connu comme l'{inventeur} du téléphone.|weiblich: une inventrice
+n|un brevet|Patent, Diplom|3|Elle a déposé un {brevet} pour que personne ne copie son idée.|nicht: Brief
+n|le progrès|Fortschritt|1|Le {progrès} technique a supprimé beaucoup de métiers pénibles.|faire des progrès = Fortschritte machen
+n|une avancée|Fortschritt, Vorstoss|3|Ce nouveau vaccin est une {avancée} majeure de la médecine.|
+n|une innovation|Neuerung, Innovation|2|La voiture sans volant est la grande {innovation} du Salon de l'auto.|
+n|une hypothèse|Hypothese, Vermutung|2|Les résultats de l'expérience confirment l'{hypothèse} de départ.|
+n|une théorie|Theorie|2|La {théorie} de l'évolution de Darwin a choqué son époque.|
+n|un résultat|Ergebnis, Resultat|1|Les chercheurs publieront le {résultat} de leurs tests en mai.|
+n|une analyse|Analyse, Untersuchung|2|L'{analyse} de l'eau a montré la présence de bactéries.|
+n|la génétique|Genetik|2|Spécialiste de {génétique}, il étudie les maladies héréditaires.|
+n|le clonage|Klonen|3|Le {clonage} de la brebis Dolly a fait le tour du monde.|
+n|un organisme génétiquement modifié|gentechnisch veränderter Organismus|3|Ce maïs est un {organisme génétiquement modifié} qui résiste aux insectes.|kurz: un OGM
+n|un vaccin|Impfstoff, Impfung|2|Grâce à ce {vaccin}, la variole a disparu de la planète.|
+n|l'éthique (f)|Ethik|2|Cloner un être humain pose un grave problème d'{éthique}.|
+n|un microscope|Mikroskop|2|Ces bactéries ne sont visibles qu'au {microscope}.|
+n|un vol habité|bemannter Flug|3|Aucun {vol habité} n'a encore atteint la planète Mars.|
+n|un drone|Drohne|2|Un {drone} a filmé le concert vu du ciel.|männlich (deutsch: die Drohne)
+n|une tendance|Trend, Tendenz|2|La {tendance} actuelle est aux vidéos très courtes, de moins d'une minute.|
+n|le droit d'auteur|Urheberrecht|3|Copier cette chanson sans autorisation viole le {droit d'auteur}.|
+n|le droit à l'image|Recht am eigenen Bild|3|Publier ma photo sans mon accord est contraire à mon {droit à l'image}.|
+n|l'opinion publique (f)|öffentliche Meinung|2|Ces images de guerre ont choqué l'{opinion publique} du monde entier.|
+n|une célébrité|Berühmtheit, Ruhm|2|Cette {célébrité} ne peut plus sortir sans être photographiée.|
+n|une vedette|Star|3|La {vedette} du film a signé des autographes pendant une heure.|auch für Männer weiblich
+n|une révélation|Enthüllung, Offenbarung|3|Après cette {révélation} dans la presse, le ministre a démissionné.|
+n|un communiqué|Pressemitteilung, Mitteilung|3|Dans un bref {communiqué}, le club annonce le départ de son entraîneur.|
+n|une conférence de presse|Pressekonferenz|2|Lors de la {conférence de presse}, la présidente a répondu à toutes les questions.|
+n|un sous-titre|Untertitel|2|Je regarde les films en anglais avec des {sous-titres} en français.|
+n|une bande-annonce|Trailer, Filmvorschau|3|La {bande-annonce} de deux minutes montre déjà les meilleures scènes du film.|
+v|informer|informieren|1|Le journal {informe} ses lecteurs de tout ce qui se passe dans la région.|informer qn de qc
+v|s'informer|sich informieren|1|Beaucoup de jeunes préfèrent {s'informer} sur Internet plutôt que dans les journaux.|
+v|annoncer|melden, ankündigen|1|Le présentateur a {annoncé} en direct la mort du président.|
+v|publier|veröffentlichen|1|Le magazine a {publié} des photos de la princesse en vacances.|
+v|diffuser|ausstrahlen, verbreiten|2|Le match sera {diffusé} en direct sur la première chaîne.|
+v|paraître|erscheinen, scheinen|2|Ce magazine {paraît} une fois par mois.|
+v|répandre|verbreiten|2|Des sites douteux {répandent} de fausses informations sur les vaccins.|
+v|censurer|zensieren|3|Le régime a {censuré} l'article qui critiquait l'armée.|
+v|dévoiler|enthüllen|3|L'actrice refuse de {dévoiler} le nom de son nouveau compagnon.|
+v|enquêter sur|recherchieren über, ermitteln|2|Deux journalistes ont commencé à {enquêter sur} les comptes secrets du ministre.|
+v|interviewer|interviewen|1|Elle a {interviewé} le champion juste après sa victoire.|
+v|rédiger|verfassen, schreiben|2|Il doit {rédiger} un article de trois mille signes avant ce soir.|
+v|commenter|kommentieren|2|Deux anciens joueurs {commentent} le match à la radio.|
+v|manipuler|manipulieren|2|Des photos truquées servent à {manipuler} l'opinion des électeurs.|
+v|vérifier|überprüfen|2|Avant de partager une information, {vérifiez} d'où elle vient.|
+v|s'abonner à|abonnieren|2|Pour lire tous les articles, il faut {s'abonner à} la version numérique.|
+v|résilier|kündigen (Vertrag, Abo)|3|Le journal ne m'intéresse plus, je vais {résilier} mon abonnement.|
+v|zapper|zappen|2|Il ne regarde jamais une émission jusqu'au bout, il {zappe} sans arrêt.|umgangssprachlich
+v|allumer|einschalten, anzünden|1|Il fait sombre, {allume} la lampe, s'il te plaît.|
+v|éteindre|ausschalten, löschen|1|N'oublie pas d'{éteindre} l'ordinateur avant de partir.|Partizip: éteint
+v|brancher|anschliessen, einstecken|2|La télé ne marche pas ? Tu as oublié de la {brancher} !|débrancher = ausstecken
+v|recharger|aufladen|2|Je dois {recharger} mon portable, il ne reste que 3 % de batterie.|
+v|appuyer sur|drücken auf|1|Pour arrêter la machine, il suffit d'{appuyer sur} le bouton rouge.|
+v|cliquer sur|klicken auf|1|Pour voir la photo en grand, il faut {cliquer sur} l'image.|
+v|taper|tippen, schlagen|2|Ma secrétaire {tape} une lettre en deux minutes sans regarder le clavier.|
+v|télécharger|herunterladen|2|J'ai {téléchargé} l'application en quelques secondes.|
+v|mettre en ligne|online stellen, hochladen|2|Elle vient de {mettre en ligne} une vidéo de ses vacances.|
+v|mettre à jour|aktualisieren|2|Il faut {mettre à jour} ce logiciel, la version date de 2015.|une mise à jour = ein Update
+v|enregistrer|speichern, aufnehmen|2|{Enregistre} ton document avant d'éteindre, sinon tu vas tout perdre !|
+v|sauvegarder|sichern, speichern|2|Il {sauvegarde} ses fichiers chaque soir sur un disque externe.|
+v|effacer|löschen|2|J'ai {effacé} par erreur toutes les photos de mon téléphone.|
+v|supprimer|löschen, abschaffen|2|Dégoûtée par les insultes, elle a {supprimé} son compte.|
+v|copier-coller|kopieren und einfügen|2|Ne te contente pas de {copier-coller} un texte trouvé sur Internet.|fast nur im Infinitiv; le copier-coller = Copy-paste
+v|imprimer|drucken, ausdrucken|1|Peux-tu {imprimer} ce billet ? Je le préfère sur papier.|
+v|naviguer|surfen, zur See fahren|2|Il passe ses nuits à {naviguer} d'un site à l'autre.|
+v|se connecter à|sich verbinden mit, sich einloggen|1|Impossible de {se connecter à} Internet, le wifi est en panne.|se déconnecter = sich ausloggen
+v|s'inscrire sur|sich registrieren bei|2|Avant treize ans, on n'a pas le droit de {s'inscrire sur} ce réseau.|
+v|pirater|hacken, raubkopieren|3|Quelqu'un a {piraté} mon compte et changé mon mot de passe.|
+v|chiffrer|verschlüsseln|3|Cette messagerie {chiffre} les messages : seul le destinataire peut les lire.|
+v|protéger|schützen|1|Un bon mot de passe {protège} vos données contre les voleurs.|
+v|surveiller|überwachen, beaufsichtigen|2|Dans ce pays, l'État {surveille} les messages de ses citoyens.|
+v|suivre|folgen|1|Des millions de fans {suivent} cette chanteuse sur les réseaux sociaux.|
+v|échanger|austauschen|1|Les deux élèves ont {échangé} leurs numéros de téléphone.|
+v|bloquer|sperren, blockieren|2|Il m'envoyait vingt messages par jour, alors je l'ai {bloqué}.|
+v|signaler|melden|2|Si un contenu te semble raciste, {signale}-le au site.|
+v|harceler|belästigen, mobben|3|Des inconnus la {harcèlent} en lui envoyant cent messages par jour.|
+v|filmer|filmen|1|Au lieu d'aider le blessé, les passants l'ont {filmé} avec leur téléphone.|
+v|projeter|vorführen, planen|3|Ce soir, on {projette} un vieux film muet sur la place du village.|il projette, nous projetons
+v|promouvoir|bewerben, fördern|3|L'acteur voyage dans dix pays pour {promouvoir} son nouveau film.|Partizip: promu
+v|vanter|anpreisen, rühmen|3|L'affiche {vante} les qualités d'une lessive « miracle ».|se vanter de = prahlen mit
+v|inventer|erfinden|1|Gutenberg a {inventé} l'imprimerie à caractères mobiles.|
+v|mettre au point|entwickeln, ausarbeiten|3|Les chercheurs ont réussi à {mettre au point} un vaccin en un an.|
+v|concevoir|entwerfen, konzipieren|3|Cet ingénieur a {conçu} une voiture qui se conduit toute seule.|Partizip: conçu
+v|faire des recherches|forschen, recherchieren|2|Elle a passé trois ans en Afrique à {faire des recherches} sur le paludisme.|
+v|expérimenter|erproben, experimentieren|3|Le laboratoire {expérimente} un nouveau médicament sur des volontaires.|nicht: erfahren
+v|observer|beobachten|2|Avec son télescope, il {observe} les étoiles jusqu'à l'aube.|
+v|mesurer|messen|1|Cet appareil {mesure} la température de l'eau au degré près.|
+v|prouver|beweisen|2|Galilée voulait {prouver} que la Terre tourne autour du Soleil.|
+v|démontrer|nachweisen, aufzeigen|3|Plusieurs études ont {démontré} que le tabac cause le cancer.|démonter = zerlegen
+v|perfectionner|vervollkommnen, weiterentwickeln|3|Watt n'a pas inventé la machine à vapeur, il l'a {perfectionnée}.|
+v|révolutionner|revolutionieren|2|Internet a {révolutionné} notre façon de communiquer.|
+v|fonctionner|funktionieren|1|Ma montre ne {fonctionne} plus depuis qu'elle est tombée dans l'eau.|
+v|tomber en panne|ausfallen, eine Panne haben|2|L'ascenseur vient de {tomber en panne} entre deux étages.|mit être: il est tombé en panne
+v|réparer|reparieren|1|Il est moins cher de racheter un téléphone que de le faire {réparer}.|
+v|programmer|programmieren|2|À douze ans, il a {programmé} son premier jeu vidéo.|
+v|traiter|verarbeiten, behandeln|3|Cet ordinateur peut {traiter} des milliards de données par seconde.|
+v|générer|erzeugen, generieren|3|En deux secondes, l'IA {génère} une image à partir d'une simple phrase.|
+v|se servir de|benutzen, sich bedienen|2|Ma grand-mère a appris à {se servir de} sa tablette à 85 ans.|
+adj|médiatique|Medien-, medienwirksam|3|Le procès de l'acteur est devenu un énorme événement {médiatique}.|
+adj|télévisé|im Fernsehen übertragen|2|Le débat {télévisé} entre les deux candidats a duré trois heures.|
+adj|publicitaire|Werbe-|2|Une campagne {publicitaire} de ce parfum coûte des millions.|
+adj|numérique|digital|2|Il a échangé son vieil appareil photo contre un modèle {numérique}.|
+adj|tactile|berührungsempfindlich, Tast-|3|Avec des gants, on ne peut pas utiliser un écran {tactile}.|
+adj|connecté|vernetzt, verbunden|2|Sa montre {connectée} compte ses pas et lit ses messages.|
+adj|interactif|interaktiv|2|Au musée, un écran {interactif} répond aux questions des enfants.|weiblich: interactive
+adj|informatique|Computer-, Informatik-|2|Une panne {informatique} a bloqué tous les ordinateurs de l'hôpital.|
+adj|virtuel|virtuell|2|Il a mille amis {virtuels}, mais personne avec qui aller au cinéma.|weiblich: virtuelle
+adj|sans fil|kabellos|2|Avec ce casque {sans fil}, je peux danser en écoutant ma musique.|unveränderlich
+adj|gratuit|kostenlos|1|Ce journal est {gratuit} : on le prend à la gare sans payer.|
+adj|payant|kostenpflichtig|2|Les trois premiers articles sont gratuits, les suivants sont {payants}.|
+adj|hebdomadaire|wöchentlich|3|Dans sa chronique {hebdomadaire}, elle commente les événements de la semaine.|quotidien = täglich, mensuel = monatlich
+adj|objectif|objektiv, sachlich|2|Un journaliste {objectif} donne la parole aux deux camps.|weiblich: objective
+adj|partial|voreingenommen, parteiisch|3|Ce journal est {partial} : il ne critique jamais son parti préféré.|partiel = teilweise
+adj|crédible|glaubwürdig|2|Ce témoin n'est pas {crédible}, il change de version chaque jour.|
+adj|douteux|zweifelhaft, fragwürdig|3|Méfie-toi de cette information : elle vient d'un site {douteux}.|weiblich: douteuse
+adj|trompeur|irreführend|3|La publicité était {trompeuse} : la crème ne fait pas maigrir du tout.|weiblich: trompeuse
+adj|truqué|manipuliert, gefälscht|3|Regarde l'ombre : cette photo est {truquée}, c'est un montage.|
+adj|viral|viral|2|La vidéo de son chat est devenue {virale} : dix millions de vues en deux jours.|Mehrzahl: viraux
+adj|accro|süchtig|2|Il est tellement {accro} à son téléphone qu'il le regarde sous la douche.|umgangssprachlich; accro à
+adj|scientifique|wissenschaftlich|1|Une étude {scientifique} montre que dormir aide à apprendre.|
+adj|technique|technisch|1|À la suite d'un problème {technique}, l'émission a été interrompue.|
+adj|artificiel|künstlich|2|Cette glace à la fraise contient surtout des arômes {artificiels}.|weiblich: artificielle
+adj|automatique|automatisch|1|Attention, les portes {automatiques} se ferment toutes seules !|
+adj|spatial|Weltraum-, räumlich|3|Une sonde {spatiale} a photographié les anneaux de Saturne.|Mehrzahl: spatiaux
+adj|révolu|vergangen, vorbei|3|Le temps des cabines téléphoniques est {révolu}, chacun a son portable.|
+adj|dépassé|veraltet, überholt|2|Cet ordinateur de 1998 est complètement {dépassé}.|
+adj|performant|leistungsfähig|3|Pour monter des films, il faut un ordinateur très {performant}.|
+adj|fiable|zuverlässig|2|Cette voiture est {fiable} : en dix ans, pas une seule panne.|
+adj|pratique|praktisch|1|Une appli qui traduit les menus, c'est {pratique} en voyage !|
+adj|compliqué|kompliziert|1|Ce mode d'emploi est si {compliqué} que même mon père n'y comprend rien.|
+adv|en direct|live, direkt|2|Le concert est retransmis {en direct} de Vienne dans le monde entier.|
+adv|en ligne|online|1|Elle achète tous ses vêtements {en ligne}, jamais dans un magasin.|
+adv|en différé|zeitversetzt|3|Le match a eu lieu cette nuit, la télé le montrera {en différé}.|
+adv|quotidiennement|täglich|2|La page est mise à jour {quotidiennement}, même le dimanche.|
+phr|passer à la télé|im Fernsehen kommen|1|Ce soir, un vieux James Bond va {passer à la télé}.|
+phr|avoir accès à|Zugang haben zu|2|Dans ce village isolé, personne ne semble {avoir accès à} Internet.|
+phr|être au courant de|Bescheid wissen über|2|Tu devrais {être au courant de} la nouvelle, tous les journaux en parlent.|
+phr|tenir au courant|auf dem Laufenden halten|2|Envoie-moi des messages pour me {tenir au courant}.|
+phr|faire la une|auf der Titelseite stehen, Schlagzeilen machen|2|Un tel scandale va {faire la une} de tous les journaux demain.|
+phr|faire de la publicité|Werbung machen|1|Cette actrice est payée pour {faire de la publicité} pour du café.|
+phr|selon les médias|laut Medien|2|{Selon les médias}, le chanteur serait gravement malade.|Conditionnel drückt hier eine unbestätigte Meldung aus
+n|une caméra|Filmkamera, Kamera|1|Souriez, la {caméra} tourne et vous passez à la télé !|Fotoapparat = un appareil photo
+n|un micro|Mikrofon|2|Parlez plus près du {micro}, on ne vous entend pas au fond de la salle.|kurz für un microphone
+n|une antenne|Antenne|2|La tempête a cassé l'{antenne} sur le toit et la télé ne capte plus rien.|être à l'antenne = auf Sendung sein
+n|le bouche-à-oreille|Mundpropaganda|3|Sans aucune publicité, le film a trouvé son public grâce au {bouche-à-oreille}.|le bouche-à-bouche = Mund-zu-Mund-Beatmung
+n|un prospectus|Werbeprospekt, Flugblatt|2|Ma boîte aux lettres est pleine de {prospectus} de supermarchés.|
+n|un télescope|Teleskop|2|Avec ce {télescope}, on voit les cratères de la Lune.|
+n|une étoile|Stern|1|Le Soleil est l'{étoile} la plus proche de la Terre.|weiblich (deutsch: der Stern)
+n|une cellule|Zelle|2|Chaque {cellule} de notre corps contient de l'ADN.|
+n|un interrupteur|Schalter|3|Dans le noir, il cherchait l'{interrupteur} pour allumer la lampe.|
+n|un câble|Kabel|1|Ce {câble} est trop court pour relier l'ordinateur à l'écran.|
+n|la fibre optique|Glasfaser|3|Depuis l'installation de la {fibre optique}, Internet est dix fois plus rapide.|
+v|débrancher|ausstecken, vom Strom nehmen|2|Il faut {débrancher} le grille-pain avant de le nettoyer.|Gegenteil: brancher
+v|découper|ausschneiden, zerlegen|2|Elle {découpe} dans le journal tous les articles sur son fils champion.|
+v|capter|empfangen (Signal), einfangen|3|En pleine montagne, mon téléphone ne {capte} aucun réseau.|
+v|cloner|klonen|3|En 1996, des scientifiques écossais ont {cloné} une brebis.|

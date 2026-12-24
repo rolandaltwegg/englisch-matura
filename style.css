@@ -83,3 +83,4 @@ fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:700;padding:0;mar
 #toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;background:#0e1318;color:#fff;border-radius:14px;padding:14px 20px;width:max-content;max-width:min(560px,90vw)}
 .lang{margin-bottom:18px}.lang .pill{min-width:130px}
 .keys{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.keys button{min-width:44px;height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-size:19px;font-weight:600}
+.vt{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}.vt h3{margin:0 0 6px}.vt p{margin:0;line-height:1.7}.vf{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.vf label{font-size:24px;font-weight:700}.vf .type{flex:1;min-width:200px}.vb{margin-bottom:20px}

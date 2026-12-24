@@ -1,7 +1,7 @@
-# Englisch für die Matura
+# Englisch und Französisch für die Matura
 
-Lern-App fürs iPad (Web-App, offline nutzbar): 3000 Wörter und 96 Grammatikregeln mit 576 Aufgaben zur Vorbereitung
-auf die Englischprüfung der Schweizerischen Maturitätsprüfung, erweitertes Niveau.
+Lern-App fürs iPad (Web-App, offline nutzbar): je Sprache 3000 Wörter und 96 Grammatikregeln mit 576 Aufgaben zur Vorbereitung
+auf die Sprachprüfungen der Schweizerischen Maturitätsprüfung, erweitertes Niveau.
 
 ## Auf dem iPad installieren
 1. Adresse der App in **Safari** öffnen (mit Internet).
@@ -17,9 +17,10 @@ Der gemeinsame Speicher ist ein Supabase-Projekt (Zürich), eingerichtet mit `db
 Unter Plan lässt sich je Person ein Zusatzwortschatz mit 397 Einträgen in vier Themen zuschalten (`content/x13.txt` bis `x16.txt`). Er zählt nicht zu den 3000 Matura-Wörtern und ist zu Beginn ausgeschaltet.
 
 ## Französisch
-Auf der Übersicht wählt man Englisch oder Französisch. Die App merkt sich die Wahl je Person und Gerät. Der französische Lernstand liegt im selben Konto unter `fr`, mit eigenen Wörtern, Karten, Statistik und Tagesplan. Vorhanden ist bisher Thema 1; Grammatik und Basiswörter kommen aus `content/fr/g*.json` und `content/fr/base.txt`, sobald es sie gibt. Format: `tools/SPEC-fr.md`.
+Auf der Übersicht wählt man Englisch oder Französisch. Die App merkt sich die Wahl je Person und Gerät. Der französische Lernstand liegt im selben Konto unter `fr`, mit eigenen Wörtern, Karten, Statistik und Tagesplan. Umfang wie Englisch: 3000 Wörter (`content/fr/w*.txt`), 70 Basiswörter (`base.txt`), 96 Regeln (`g*.json`, Katalog `tools/rules-fr.txt`). Format: `tools/SPEC-fr.md` und `tools/SPEC-fr-grammatik.md`, Prüfung `tools/check_words_fr.py` und `tools/check_grammar.py`.
+Der Verbtrainer im Bereich Grammatik fragt Verbformen in sieben Zeiten ab (`content/fr/verbes.txt`, Formen aus `tools/verbes.py`, abgeglichen mit der Bibliothek verbecc). Fällige Formen kommen in die tägliche Einheit; der Stand liegt unter `vb`.
 Beim Schreiben zählen Artikel und Akzente. Fehlt der Artikel, ein Akzent oder ein Teil der Wendung, gibt es einen Hinweis und einen zweiten Versuch. Ein falsches Geschlecht ist ein Fehler.
-Aufnahmen: `tools/audio_fr.py` (gen, fix, check, pack), Stimme Piper `fr_FR-siwis-medium`, trainiert mit dem Datensatz SIWIS der Universität Edinburgh (CC BY 4.0) und Hi-Fi TTS (CC BY 4.0). Prüfung: `node tools/fr-test.js <Ordner>`, wie `person-test.js`.
+Aufnahmen: `tools/audio_fr.py` (gen, fix, alt, check, pack), Stimme Piper `fr_FR-siwis-medium`, trainiert mit dem Datensatz SIWIS der Universität Edinburgh (CC BY 4.0) und Hi-Fi TTS (CC BY 4.0). Prüfung: `node tools/fr-test.js <Ordner>`, wie `person-test.js`.
 
 ## So lernt die App
 - «Abgefragt» = mindestens einmal beantwortet. «Sitzt» = an drei verschiedenen Tagen richtig.

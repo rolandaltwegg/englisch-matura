@@ -1,0 +1,287 @@
+n|un gouvernement|Regierung|1|Le {gouvernement} a promis de baisser les impôts avant les élections.|
+n|un État|Staat|1|Les professeurs des écoles publiques sont payés par l'{État}.|in dieser Bedeutung gross geschrieben
+n|un citoyen|Bürger, Staatsbürger|1|Chaque {citoyen} de plus de dix-huit ans a le droit de voter.|weiblich: une citoyenne
+n|la citoyenneté|Staatsbürgerschaft, Bürgerrecht|3|Après dix ans à Paris, elle a demandé la {citoyenneté} française.|
+n|la nationalité|Staatsangehörigkeit|1|Né d'un père belge et d'une mère suisse, il a la double {nationalité}.|
+n|une élection|Wahl|1|Le parti de gauche a gagné l'{élection} avec une large avance.|les élections; Auswahl = le choix
+n|un électeur|Wähler|2|Un {électeur} sur deux n'est pas allé voter dimanche.|weiblich: une électrice
+n|une voix|Stimme (bei Wahlen)|2|La loi a été acceptée à une {voix} près.|Mehrzahl gleich: des voix
+n|un bulletin de vote|Stimmzettel|2|Elle a glissé son {bulletin de vote} dans l'urne.|
+n|une urne|Urne|2|Les scrutateurs ont ouvert l'{urne} pour compter les bulletins.|aller aux urnes = wählen gehen
+n|un scrutin|Abstimmung, Wahlgang|3|Le {scrutin} est ouvert jusqu'à midi, ensuite on compte les voix.|
+n|une votation|Volksabstimmung (Schweiz)|2|Lors de la {votation} de dimanche, les Suisses ont refusé l'initiative.|nur in der Schweiz; in Frankreich: un référendum
+n|un référendum|Referendum, Volksabstimmung|2|En 2005, les Français ont dit non à la Constitution européenne par {référendum}.|
+n|un candidat|Kandidat|1|Trois {candidats} veulent devenir maire de la ville.|weiblich: une candidate
+n|une campagne électorale|Wahlkampf|2|Pendant la {campagne électorale}, son visage était sur toutes les affiches.|
+n|un parti|Partei|1|Ce {parti} écologiste compte vingt députés au Parlement.|une partie = ein Teil
+n|la gauche|Linke, linke Seite|1|En politique, la {gauche} réclame plus d'impôts pour les riches.|
+n|la droite|Rechte, rechte Seite|1|La {droite} conservatrice s'oppose à cette réforme sociale.|le droit = das Recht
+n|l'extrême droite (f)|extreme Rechte|3|Aux élections, l'{extrême droite} a attiré des voix avec un discours contre les immigrés.|
+n|un député|Abgeordneter, Nationalrat|2|Le {député} a pris la parole à l'Assemblée nationale.|weiblich: une députée
+n|un sénateur|Senator|3|Aux États-Unis, chaque {sénateur} est élu pour six ans.|weiblich: une sénatrice
+n|un ministre|Minister|1|Le {ministre} de l'Éducation veut réformer le bac.|weiblich: une ministre
+n|un conseiller fédéral|Bundesrat (Person)|3|Le nouveau {conseiller fédéral} a été élu par le Parlement à Berne.|weiblich: une conseillère fédérale
+n|un maire|Bürgermeister|1|Le {maire} a inauguré la nouvelle salle de sport du village.|la mère = die Mutter
+n|une mairie|Gemeindehaus, Rathaus|1|Pour obtenir une carte d'identité, il faut s'adresser à la {mairie}.|
+n|un homme politique|Politiker|1|Cet {homme politique} serre des mains au marché avant chaque élection.|une femme politique; la politique = die Politik
+n|une loi|Gesetz|1|La {loi} interdit de vendre de l'alcool aux enfants.|
+n|un projet de loi|Gesetzesentwurf|3|Les députés ont discuté toute la nuit du {projet de loi} sur les retraites.|
+n|une constitution|Verfassung|2|La liberté de religion est garantie par la {Constitution}.|die eines Landes: gross geschrieben
+n|une réforme|Reform|2|La {réforme} des retraites a provoqué des manifestations dans tout le pays.|
+n|un pouvoir|Macht, Befugnis|1|Le dictateur est resté au {pouvoir} pendant trente ans.|
+n|la séparation des pouvoirs|Gewaltentrennung|3|Selon la {séparation des pouvoirs}, un ministre ne peut pas être juge.|
+n|une démocratie|Demokratie|1|Dans une {démocratie}, le peuple peut changer de gouvernement en votant.|t wie «s» gesprochen: -cratie
+n|une dictature|Diktatur|2|Sous la {dictature}, les journalistes critiques finissaient en prison.|
+n|un royaume|Königreich|2|La Belgique est un {royaume} depuis 1830.|le Royaume-Uni = das Vereinigte Königreich
+n|une république|Republik|1|La Révolution a remplacé le roi par une {république}.|
+n|un peuple|Volk|1|Le {peuple} s'est révolté contre le roi.|
+n|une majorité absolue|absolute Mehrheit|3|Avec 51 % des voix, elle a obtenu la {majorité absolue} dès le premier tour.|
+n|une minorité|Minderheit|2|La loi protège les droits de chaque {minorité} linguistique du pays.|Gegenteil: une majorité
+n|un impôt|Steuer|2|Plus on gagne d'argent, plus on paie d'{impôts}.|payer des impôts
+n|un contribuable|Steuerzahler|3|Ce stade inutile a coûté des millions au {contribuable}.|
+n|la corruption|Korruption, Bestechung|2|Accusé de {corruption}, le ministre aurait reçu des valises de billets.|
+n|un pot-de-vin|Bestechungsgeld, Schmiergeld|3|Le policier a accepté un {pot-de-vin} pour fermer les yeux sur le trafic.|Mehrzahl: des pots-de-vin
+n|un scandale|Skandal|1|Après ce {scandale} financier, la ministre a dû démissionner.|
+n|un discours|Rede|2|Le président a prononcé un {discours} devant dix mille personnes.|prononcer un discours
+n|un débat|Debatte|1|Le {débat} télévisé entre les deux candidats a duré deux heures.|
+n|un droit|Recht, Anrecht|1|En Suisse, les femmes ont obtenu le {droit} de vote en 1971 seulement.|
+n|les droits de l'homme|Menschenrechte|2|Torturer un prisonnier est une violation des {droits de l'homme}.|heute auch: les droits humains
+n|un devoir|Pflicht|2|Pour ma grand-mère, voter n'est pas seulement un droit, c'est un {devoir}.|les devoirs = Hausaufgaben
+n|la liberté d'expression|Meinungsäusserungsfreiheit|2|La {liberté d'expression} permet de critiquer le gouvernement sans crainte.|
+n|la justice|Justiz, Gerechtigkeit|1|Le voleur a été arrêté et remis à la {justice}.|
+n|une injustice|Ungerechtigkeit|2|Punir toute la classe pour la faute d'un seul élève, quelle {injustice} !|
+n|un tribunal|Gericht|2|L'accusé est entré dans la salle du {tribunal} entre deux policiers.|Mehrzahl: des tribunaux
+n|un juge|Richter|1|Le {juge} l'a condamné à trois ans de prison.|weiblich: une juge
+n|un procès|Prozess, Gerichtsverfahren|2|Le {procès} du meurtrier présumé s'ouvre lundi devant les juges.|Vorgang = un processus
+n|un avocat|Anwalt|1|Son {avocat} a réussi à prouver son innocence.|weiblich: une avocate; auch: Avocado
+n|un procureur|Staatsanwalt|3|Le {procureur} a demandé dix ans de prison contre l'accusé.|weiblich: une procureure
+n|un accusé|Angeklagter|2|L'{accusé} a déclaré aux juges qu'il n'était pas coupable.|weiblich: une accusée
+n|un témoin|Zeuge|2|Un {témoin} affirme avoir vu le voleur s'enfuir à moto.|auch für Frauen: un témoin
+n|un témoignage|Zeugenaussage|3|Grâce au {témoignage} d'une voisine, la police a retrouvé le coupable.|
+n|une preuve|Beweis|2|Faute de {preuves}, le suspect a été libéré le lendemain.|
+n|une enquête|Untersuchung, Ermittlung|2|La police a ouvert une {enquête} sur l'incendie de l'école.|auch: Umfrage
+n|un suspect|Verdächtiger|2|La police interroge un {suspect} qui était près de la banque au moment du vol.|weiblich: une suspecte
+n|un coupable|Schuldiger, Täter|2|L'enquête continue : on ne connaît toujours pas le {coupable}.|auch Adjektiv: coupable de qc
+n|une victime|Opfer|1|La {victime} de l'agression a pu décrire son agresseur.|immer weiblich, auch für Männer
+n|un crime|Verbrechen|1|Tuer quelqu'un est le {crime} le plus grave.|
+n|un délit|Straftat, Vergehen|3|Conduire en état d'ivresse est un {délit} qui peut mener en prison.|
+n|la criminalité|Kriminalität|2|Le maire a fait installer des caméras pour lutter contre la {criminalité}.|
+n|un vol|Diebstahl|1|Elle a signalé le {vol} de son sac au commissariat.|auch: Flug
+n|un voleur|Dieb|1|Le {voleur} est entré par la fenêtre et a emporté les bijoux.|weiblich: une voleuse
+n|un cambriolage|Einbruch|3|Après le {cambriolage}, ils ont trouvé la porte forcée et les tiroirs vides.|
+n|un meurtre|Mord, Tötung|2|L'inspecteur cherche l'arme du {meurtre} dans la rivière.|geplanter Mord: un assassinat
+n|un meurtrier|Mörder|2|Le {meurtrier} a caché le corps dans la forêt.|weiblich: une meurtrière
+n|une agression|Überfall, Angriff|2|Un passant a été blessé au couteau lors d'une {agression} dans le métro.|
+n|une escroquerie|Betrug|3|Ces faux billets de concert vendus en ligne, c'était une {escroquerie} !|
+n|un enlèvement|Entführung|3|Après l'{enlèvement} de l'enfant, les parents ont reçu une demande d'argent.|
+n|le trafic de drogue|Drogenhandel|2|Ce réseau vivait du {trafic de drogue} et cachait la cocaïne dans des bananes.|
+n|une arme|Waffe|1|Le bandit a posé son {arme} et a levé les mains.|
+n|une peine de prison|Gefängnisstrafe|2|Pour ce vol, il risque une {peine de prison} de deux ans.|
+n|la peine de mort|Todesstrafe|2|La France a aboli la {peine de mort} en 1981.|
+n|une amende|Busse, Geldstrafe|2|Il a payé une {amende} de quarante francs pour stationnement interdit.|l'amande = die Mandel
+n|un prisonnier|Gefangener, Häftling|1|Un {prisonnier} s'est évadé en creusant un tunnel sous sa cellule.|weiblich: une prisonnière
+n|la détention|Haft, Freiheitsentzug|3|Le suspect restera en {détention} jusqu'à l'ouverture de son procès.|
+n|un commissariat|Polizeiposten|2|Va au {commissariat} pour déclarer la perte de ton passeport.|
+n|une société|Gesellschaft|1|Dans notre {société}, l'argent joue un trop grand rôle.|auch: Firma
+n|la population|Bevölkerung|1|La {population} du pays vieillit : un habitant sur cinq a plus de soixante-cinq ans.|
+n|un habitant|Einwohner, Bewohner|1|Ce village de montagne n'a plus que trente {habitants}.|weiblich: une habitante
+n|un étranger|Ausländer, Fremder|1|En Suisse, un {étranger} doit attendre dix ans avant de demander le passeport à croix blanche.|weiblich: une étrangère; à l'étranger = im Ausland
+n|un immigré|Einwanderer, Zugewanderter|2|Fils d'{immigrés} portugais, il a grandi dans la banlieue de Paris.|weiblich: une immigrée
+n|l'immigration (f)|Einwanderung|2|Le parti veut limiter l'{immigration} en fermant les frontières.|Gegenteil: l'émigration
+n|un migrant|Migrant|2|Un bateau a sauvé une centaine de {migrants} en Méditerranée.|weiblich: une migrante
+n|un réfugié|Flüchtling|2|La commune loge une famille de {réfugiés} qui a fui la guerre.|weiblich: une réfugiée
+n|un sans-papiers|Person ohne Aufenthaltsbewilligung|3|Comme {sans-papiers}, il vit dans la peur d'être contrôlé et renvoyé.|unveränderlich
+n|l'asile (m)|Asyl|2|Menacé de mort dans son pays, l'opposant a demandé l'{asile} en Suisse.|demander l'asile politique
+n|un permis de séjour|Aufenthaltsbewilligung|3|Sans {permis de séjour}, elle ne peut pas rester en France plus de trois mois.|
+n|une frontière|Grenze|1|À la {frontière}, un douanier a contrôlé nos passeports.|
+n|l'intégration (f)|Integration|2|Apprendre la langue du pays facilite l'{intégration} des nouveaux arrivants.|
+n|une banlieue|Vorort, Vorstadt|2|Il habite en {banlieue} et met une heure pour aller au centre de Paris.|in Frankreich oft mit sozialen Problemen verbunden
+n|une inégalité|Ungleichheit|2|À travail égal, les femmes gagnent moins : cette {inégalité} choque.|
+n|la parité|Geschlechterparität, Gleichvertretung|3|Avec autant de femmes que d'hommes, ce conseil respecte la {parité}.|
+n|la discrimination|Diskriminierung|2|Refuser un logement à cause d'un nom étranger, c'est de la {discrimination}.|
+n|le racisme|Rassismus|1|Insulté à cause de sa couleur de peau, le joueur dénonce le {racisme} dans les stades.|
+n|un préjugé|Vorurteil|2|« Les Suisses sont tous riches » est un {préjugé} très répandu.|avoir des préjugés contre
+n|la tolérance|Toleranz|2|La {tolérance}, c'est accepter que les autres pensent autrement.|
+n|la pauvreté|Armut|2|Des millions d'enfants vivent dans la {pauvreté} et ne mangent pas à leur faim.|
+n|la richesse|Reichtum|2|La {richesse} de quelques milliardaires dépasse celle de pays entiers.|
+n|la misère|Elend|2|Dans « Les Misérables », Hugo décrit la {misère} des plus pauvres.|
+n|un sans-abri|Obdachloser|2|En hiver, un {sans-abri} dort chaque nuit devant la gare.|unveränderlich; auch: un SDF
+n|un mendiant|Bettler|3|Un {mendiant} tendait la main aux passants devant l'église.|weiblich: une mendiante
+n|une couche sociale|Gesellschaftsschicht|3|Le football passionne les gens de toutes les {couches sociales}, riches ou pauvres.|
+n|la bourgeoisie|Bürgertum|3|Issu de la {bourgeoisie}, il a grandi avec des domestiques et des leçons de piano.|
+n|un privilège|Vorrecht, Privileg|2|Avant 1789, ne pas payer d'impôts était un {privilège} de la noblesse.|ohne d: privilège
+n|un bénévole|Freiwilliger|2|Chaque samedi, un {bénévole} distribue des repas aux sans-abri sans être payé.|weiblich: une bénévole
+n|une association|Verein|2|Cette {association} aide les personnes âgées à faire leurs courses.|
+n|la sécurité sociale|Sozialversicherung|3|En France, la {sécurité sociale} rembourse une grande partie des frais médicaux.|kurz: la Sécu
+n|la laïcité|Trennung von Staat und Kirche|3|Au nom de la {laïcité}, les signes religieux sont interdits dans les écoles publiques françaises.|Adjektiv: laïque
+n|une guerre|Krieg|1|Pendant la {guerre}, la ville a été détruite par les bombes.|
+n|la paix|Frieden|1|Après cinq ans de combats, les deux pays ont enfin signé la {paix}.|
+n|une guerre civile|Bürgerkrieg|2|Dans cette {guerre civile}, des voisins se sont battus les uns contre les autres.|
+n|un traité|Vertrag, Abkommen|3|Le {traité} de Versailles a été signé en 1919.|zwischen Staaten; Arbeitsvertrag = contrat
+n|un cessez-le-feu|Waffenstillstand, Feuerpause|3|Grâce au {cessez-le-feu}, les bombardements se sont arrêtés pendant une semaine.|unveränderlich
+n|une armée|Armee|1|En Suisse, les jeunes hommes doivent servir dans l'{armée}.|
+n|un soldat|Soldat|1|Le {soldat} a écrit une dernière lettre à sa mère avant la bataille.|
+n|le service militaire|Militärdienst|1|À dix-neuf ans, il a passé quatre mois à la caserne pour son {service militaire}.|
+n|une bataille|Schlacht|2|Napoléon a perdu la {bataille} de Waterloo en 1815.|
+n|une défaite|Niederlage|2|Après la {défaite} de 1940, la France a été occupée par l'Allemagne.|Gegenteil: une victoire
+n|une victoire|Sieg|1|La {victoire} des Alliés en 1945 a mis fin à la guerre en Europe.|
+n|un allié|Verbündeter|2|Attaqué par son voisin, le pays a demandé l'aide de son principal {allié}.|weiblich: une alliée
+n|un civil|Zivilist|2|Les bombes ont aussi tué des {civils} qui dormaient chez eux.|
+n|une bombe|Bombe|1|On a évacué le quartier pour désamorcer une {bombe} de la Seconde Guerre mondiale.|
+n|un attentat|Anschlag, Attentat|2|L'{attentat} à la bombe a fait douze morts dans le métro.|
+n|le terrorisme|Terrorismus|2|Contre le {terrorisme}, on a renforcé les contrôles dans les aéroports.|
+n|un otage|Geisel|3|Les pirates ont libéré le dernier {otage} contre une rançon.|immer männlich; une prise d'otages
+n|un génocide|Völkermord|3|Le {génocide} de 1994 a fait plus de huit cent mille morts au Rwanda.|
+n|un camp de concentration|Konzentrationslager|2|Simone Veil a survécu au {camp de concentration} d'Auschwitz et a raconté ce qu'elle y avait vécu.|
+n|la Résistance|Widerstand (gegen die Nazis)|2|En 1942, elle a rejoint la {Résistance} et caché des armes chez elle.|klein geschrieben: Widerstand allgemein
+n|une manifestation|Demonstration, Kundgebung|2|Des milliers d'élèves ont défilé à la {manifestation} pour le climat.|kurz: une manif
+n|un manifestant|Demonstrant|2|Un {manifestant} portait une pancarte contre la guerre.|weiblich: une manifestante
+n|une grève|Streik|2|À cause de la {grève}, aucun train ne circule aujourd'hui.|faire grève, être en grève
+n|un syndicat|Gewerkschaft|2|Le {syndicat} réclame de meilleurs salaires pour les ouvriers.|
+n|une émeute|Krawall, Aufruhr|3|La manifestation a tourné à l'{émeute} : des voitures ont été brûlées.|
+n|une révolution|Revolution|1|La {Révolution} française a commencé en 1789.|die von 1789: gross geschrieben
+n|une revendication|Forderung|3|La principale {revendication} des grévistes est une hausse des salaires.|Verb: revendiquer
+n|un militant|Aktivist, engagiertes Mitglied|3|Un {militant} écologiste s'est attaché à un arbre pour empêcher sa coupe.|weiblich: une militante
+n|un engagement|Einsatz, Engagement|2|Son {engagement} pour les réfugiés lui prend tous ses week-ends.|auch: Verpflichtung
+n|une initiative populaire|Volksinitiative|3|Pour lancer une {initiative populaire} fédérale, il faut réunir cent mille signatures.|
+n|un canton|Kanton|1|Le Valais est un {canton} bilingue où l'on parle français et allemand.|
+n|une commune|Gemeinde|2|Notre {commune} de deux mille habitants a construit une nouvelle école.|
+n|une ambassade|Botschaft (eines Landes)|2|J'ai perdu mon passeport à Tokyo et je suis allé à l'{ambassade} de Suisse.|
+n|l'Union européenne (f)|Europäische Union|1|La Norvège ne fait pas partie de l'{Union européenne}.|kurz: l'UE
+n|la surveillance|Überwachung|2|Le centre-ville est sous {surveillance} : il y a des caméras partout.|
+n|la sécurité|Sicherheit|1|Pour la {sécurité} des spectateurs, on fouille les sacs à l'entrée du stade.|
+v|voter|abstimmen, wählen|1|Je vais {voter} contre cette loi dimanche prochain.|voter pour, voter contre
+v|élire|wählen (in ein Amt)|2|Les Français vont {élire} un nouveau président au printemps.|Partizip: élu
+v|gouverner|regieren|2|Louis XIV a {gouverné} la France pendant plus de cinquante ans.|
+v|régner|herrschen|3|La reine Elizabeth II a {régné} pendant soixante-dix ans.|
+v|adopter une loi|ein Gesetz verabschieden|3|Le Parlement s'apprête à {adopter une loi} contre le gaspillage alimentaire.|
+v|abolir|abschaffen|3|La France a {aboli} l'esclavage dans ses colonies en 1848.|
+v|réformer|reformieren|2|La ministre veut {réformer} l'école malgré l'opposition des enseignants.|
+v|interdire|verbieten|1|On a {interdit} de fumer dans les restaurants.|interdire à qn de faire qc
+v|autoriser|erlauben, genehmigen|2|La ville n'a pas {autorisé} la manifestation devant l'ambassade.|autoriser qn à faire qc
+v|garantir|garantieren|2|La Constitution {garantit} la liberté de la presse.|
+v|représenter|vertreten, darstellen|2|Un député doit {représenter} tous les habitants de sa région.|
+v|négocier|verhandeln|2|Les deux pays {négocient} depuis des mois pour mettre fin au conflit.|
+v|s'opposer à|sich widersetzen, sich wehren gegen|2|Les habitants veulent {s'opposer à} la construction de l'autoroute.|
+v|lutter contre|kämpfen gegen, bekämpfen|2|L'association veut {lutter contre} la pauvreté en distribuant des repas.|
+v|se battre pour|kämpfen für|2|Les ouvrières ont dû {se battre pour} leurs droits.|
+v|s'engager|sich engagieren, sich einsetzen|2|De plus en plus de jeunes veulent {s'engager} pour le climat.|s'engager à faire qc = sich verpflichten
+v|manifester|demonstrieren|2|Des milliers de personnes ont {manifesté} dans la rue contre la guerre.|
+v|protester|protestieren|1|Les paysans {protestent} contre la baisse du prix du lait.|
+v|revendiquer|fordern, beanspruchen|3|Les infirmières {revendiquent} de meilleures conditions de travail.|auch: sich zu etwas bekennen (Anschlag)
+v|se révolter|sich auflehnen, revoltieren|2|Affamé et écrasé d'impôts, le peuple a fini par {se révolter}.|
+v|renverser|stürzen, umstossen|3|L'armée a {renversé} le président et pris le contrôle de la capitale.|
+v|démanteler|zerschlagen (Netzwerk), abbauen|3|La police a {démantelé} un réseau de trafiquants actif dans trois pays.|
+v|réprimer|unterdrücken, niederschlagen|3|Le régime a {réprimé} la révolte dans le sang.|
+v|opprimer|unterdrücken|3|Le tyran {opprimait} son peuple depuis vingt ans.|
+v|arrêter|verhaften, festnehmen|1|La police a {arrêté} deux hommes qui sortaient de la banque avec le butin.|arrêter de faire qc = aufhören
+v|commettre|begehen|2|Il a {commis} ce crime par vengeance.|commettre une erreur, un délit
+v|voler|stehlen|1|On m'a {volé} mon portefeuille dans le métro.|voler qc à qn; auch: fliegen
+v|cambrioler|einbrechen in, ausrauben|3|Leur villa a été {cambriolée} pendant qu'ils étaient en vacances.|nur Gebäude; Personen: voler qn
+v|agresser|überfallen, angreifen|2|Deux inconnus l'ont {agressé} dans une ruelle sombre pour prendre son téléphone.|
+v|tuer|töten|1|L'explosion a {tué} trois soldats et en a blessé dix.|
+v|assassiner|ermorden|2|Le président Kennedy a été {assassiné} à Dallas en 1963.|
+v|enlever|entführen, entfernen|2|Des bandits ont {enlevé} le fils du banquier et exigent un million.|
+v|menacer|bedrohen, drohen|2|L'homme a {menacé} la caissière avec un couteau.|menacer qn de faire qc
+v|escroquer|betrügen, prellen|3|Un faux policier a {escroqué} une retraitée de vingt mille francs.|
+v|s'enfuir|fliehen, flüchten|2|Le voleur a réussi à {s'enfuir} par le toit.|
+v|s'évader|ausbrechen (aus dem Gefängnis)|3|Trois détenus ont tenté de {s'évader} avec une échelle de corde.|
+v|juger|richten, beurteilen|2|Les trois magistrats qui ont {jugé} l'accusé ne croyaient pas à son histoire.|
+v|condamner|verurteilen|2|Les juges l'ont {condamnée} à deux ans de prison pour fraude.|das m ist stumm; condamner à une peine
+v|acquitter|freisprechen|3|Faute de preuves, le tribunal a {acquitté} l'accusé, qui est rentré chez lui.|
+v|libérer|freilassen, befreien|1|Après dix ans de cellule, on a {libéré} le prisonnier.|
+v|témoigner|aussagen, bezeugen|2|Elle a peur de {témoigner} au procès contre le chef de la bande.|témoigner de qc = von etwas zeugen
+v|prouver|beweisen|1|Cette photo {prouve} qu'il n'était pas à Paris le jour du crime.|
+v|soupçonner|verdächtigen|3|La police {soupçonne} le jardinier d'avoir empoisonné sa patronne.|soupçonner qn de qc
+v|porter plainte|Anzeige erstatten|2|Après l'agression, la jeune femme est allée au commissariat pour {porter plainte}.|porter plainte contre qn
+v|enquêter sur|ermitteln in|3|Deux inspecteurs sont chargés d'{enquêter sur} la mort du banquier.|
+v|immigrer|einwandern|2|Ses grands-parents, nés en Italie, ont {immigré} en Suisse dans les années soixante.|Gegenteil: émigrer
+v|émigrer|auswandern|2|Au XIXe siècle, beaucoup d'Irlandais ont quitté leur île et {émigré} en Amérique.|
+v|fuir|fliehen, flüchten vor|2|Des familles entières {fuient} les combats avec quelques valises.|fuir qc ohne Präposition
+v|se réfugier|Zuflucht suchen, sich flüchten|3|Pendant la guerre, des Juifs ont tenté de {se réfugier} en Suisse.|
+v|expulser|ausweisen, ausschaffen|3|Sans papiers valables, il risque d'être {expulsé} vers son pays.|
+v|s'intégrer|sich integrieren|2|Elle s'est inscrite au club de foot du village pour {s'intégrer} plus vite.|
+v|discriminer|diskriminieren|2|Cette règle {discrimine} les femmes, car elle ne s'applique pas aux hommes.|
+v|exclure|ausschliessen|2|Le parti a {exclu} un membre qui avait tenu des propos racistes.|
+v|persécuter|verfolgen (aus politischen Gründen)|3|Le régime {persécute} les opposants et les croyants.|verfolgen (hinterherlaufen) = poursuivre
+v|attaquer|angreifen|1|À l'aube, l'ennemi a {attaqué} le village avec des chars.|
+v|envahir|einmarschieren in, überfallen|3|En 1939, l'armée allemande a {envahi} la Pologne.|
+v|occuper|besetzen, beschäftigen|2|Les étudiants en grève {occupent} l'université depuis lundi.|s'occuper de = sich kümmern um
+v|vaincre|besiegen|3|Ensemble, les Alliés ont {vaincu} l'Allemagne nazie.|Partizip: vaincu
+v|se rendre|sich ergeben|3|Encerclés, les soldats ont levé un drapeau blanc avant de {se rendre}.|auch: sich begeben (se rendre à Paris)
+v|défendre|verteidigen, verbieten|1|Des volontaires {défendent} la ville contre l'armée ennemie.|
+v|détruire|zerstören|1|Les bombardements ont {détruit} la moitié de la capitale.|
+v|torturer|foltern|3|Dans cette prison secrète, on a {torturé} des opposants pour les faire parler.|
+v|combattre|bekämpfen, kämpfen gegen|2|Cachés dans les montagnes, les résistants {combattaient} l'occupant allemand.|combattre qn (ohne Präposition)
+v|résister à|Widerstand leisten gegen, widerstehen|2|Quelques villageois ont osé {résister à} l'occupant.|
+v|distribuer|verteilen|2|Des militants {distribuent} des tracts à la sortie du métro.|
+v|recueillir|aufnehmen, sammeln|3|Pendant la guerre, des paysans ont {recueilli} des enfants juifs et les ont cachés.|
+v|rejeter|ablehnen, zurückweisen|2|Les électeurs ont {rejeté} le projet à 60 %.|
+v|approuver|gutheissen, billigen|2|Une large majorité a {approuvé} la nouvelle loi sur le climat.|
+v|promulguer|in Kraft setzen, verkünden|3|En France, c'est le président qui {promulgue} les lois votées par le Parlement.|
+v|surveiller|überwachen, beaufsichtigen|2|Des caméras {surveillent} l'entrée de l'ambassade jour et nuit.|
+v|respecter la loi|das Gesetz einhalten|1|Même le président doit {respecter la loi} comme tout le monde.|
+v|dénoncer|anprangern, anzeigen, denunzieren|3|Dans « J'accuse », Zola {dénonce} l'injustice faite au capitaine Dreyfus.|
+adj|politique|politisch|1|La crise {politique} a commencé quand trois ministres sont partis.|
+adj|démocratique|demokratisch|1|Des élections libres sont la base d'un pays {démocratique}.|
+adj|social|sozial, gesellschaftlich|1|Les différences {sociales} entre riches et pauvres augmentent.|Mehrzahl männlich: sociaux
+adj|public|öffentlich|1|L'école {publique} est gratuite pour tous les enfants.|weiblich: publique
+adj|fédéral|Bundes-, eidgenössisch|2|Le Palais {fédéral} à Berne abrite le Parlement suisse.|Mehrzahl männlich: fédéraux
+adj|cantonal|kantonal|2|Chaque canton a sa propre police {cantonale}.|Mehrzahl männlich: cantonaux
+adj|conservateur|konservativ|2|Son parti, très {conservateur}, refuse le mariage homosexuel.|weiblich: conservatrice
+adj|corrompu|korrupt, bestechlich|3|Le juge {corrompu} acceptait de l'argent pour libérer des criminels.|
+adj|puissant|mächtig|2|C'est l'homme le plus {puissant} du pays : même les ministres lui obéissent.|weiblich: puissante
+adj|innocent|unschuldig|1|Il a passé huit ans en prison alors qu'il était {innocent}.|
+adj|coupable|schuldig|2|Le tribunal l'a déclaré {coupable} de vol.|coupable de qc
+adj|illégal|illegal, gesetzwidrig|1|Il est {illégal} de conduire sans permis.|Mehrzahl männlich: illégaux
+adj|légal|legal, gesetzlich|1|L'âge {légal} pour acheter de l'alcool fort est de dix-huit ans.|Mehrzahl männlich: légaux
+adj|violent|gewalttätig, heftig|1|Le mari était {violent} et frappait sa femme.|
+adj|dangereux|gefährlich|1|Le soir, ce quartier est {dangereux} : évite d'y aller seul.|weiblich: dangereuse
+adj|armé|bewaffnet|2|Deux hommes {armés} de fusils gardent l'entrée du palais.|
+adj|égal|gleich, egal|1|Tous les citoyens sont {égaux} devant la loi.|Mehrzahl: égaux, égales
+adj|injuste|ungerecht|1|Il est {injuste} de payer une femme moins qu'un homme pour le même travail.|Gegenteil: juste
+adj|raciste|rassistisch|2|Une blague {raciste} sur les Noirs n'a rien de drôle.|
+adj|défavorisé|benachteiligt|3|Cette bourse aide les enfants des milieux {défavorisés} à faire des études.|
+adj|démuni|mittellos, bedürftig|3|L'hiver, les plus {démunis} reçoivent une soupe chaude à la gare.|
+adj|aisé|wohlhabend|3|Issu d'une famille {aisée}, il n'a jamais manqué de rien.|auch: leicht
+adj|multiculturel|multikulturell|2|Dans ce quartier {multiculturel}, on entend parler vingt langues.|weiblich: multiculturelle
+adj|clandestin|heimlich, illegal|3|Le journal {clandestin} de la Résistance était imprimé la nuit dans une cave.|weiblich: clandestine
+adj|pacifique|friedlich|2|La manifestation est restée {pacifique} : aucune vitre n'a été cassée.|friedliebender Mensch auch: pacifiste
+adj|militaire|militärisch, Militär-|1|Un avion {militaire} a survolé la zone des combats.|
+adj|engagé|engagiert|2|Zola était un écrivain {engagé} qui défendait les plus faibles.|
+adj|laïque|weltlich, konfessionell neutral|3|L'école publique française est {laïque} : on n'y enseigne aucune religion.|männlich auch: laïc (als Nomen)
+adj|civique|staatsbürgerlich|3|Aller voter est, pour beaucoup, un devoir {civique}.|
+adj|étranger|ausländisch, fremd|1|Les travailleurs {étrangers} ont construit une grande partie de nos tunnels.|weiblich: étrangère
+phr|avoir le droit de|das Recht haben zu, dürfen|1|Les femmes ont dû lutter longtemps pour {avoir le droit de} voter.|
+phr|en liberté|auf freiem Fuss, in Freiheit|2|Le tueur est toujours {en liberté}, et tout le quartier a peur.|
+phr|être en grève|streiken|2|Les conducteurs de bus disent {être en grève} jusqu'à lundi : plus rien ne roule.|
+phr|descendre dans la rue|auf die Strasse gehen (demonstrieren)|2|Les étudiants ont décidé de {descendre dans la rue} pour défendre leurs bourses.|
+phr|prendre le pouvoir|die Macht ergreifen|2|Le général a profité du chaos pour {prendre le pouvoir}.|
+phr|arriver au pouvoir|an die Macht kommen|2|Son parti a promis monts et merveilles pour {arriver au pouvoir}.|
+phr|un coup d'État|Staatsstreich, Putsch|3|Dans la nuit, des militaires ont fait {un coup d'État} et arrêté le président.|
+phr|se présenter aux élections|bei den Wahlen antreten|2|La maire, trop âgée, ne veut plus {se présenter aux élections}.|
+phr|au nom de|im Namen von|2|L'avocate a pris la parole {au nom de} toutes les victimes.|
+phr|en prison|im Gefängnis|1|Le voleur a passé deux ans {en prison}.|ohne Artikel
+phr|être condamné à|verurteilt werden zu|3|Pour ce meurtre, il risque d'{être condamné à} trente ans de réclusion.|
+phr|en flagrant délit|auf frischer Tat|3|Le cambrioleur a été surpris {en flagrant délit}, un bijou à la main.|
+phr|se faire justice|Selbstjustiz üben|3|Même quand la police est lente, on ne doit pas {se faire justice} soi-même.|
+phr|plaider coupable|sich schuldig bekennen|3|Face à tant de preuves, son avocat lui a conseillé de {plaider coupable}.|
+phr|purger une peine|eine Strafe verbüssen|3|Il est retourné en cellule pour {purger une peine} de cinq ans.|
+phr|hors la loi|ausserhalb des Gesetzes|3|En refusant de payer ses impôts, il s'est mis {hors la loi}.|der Gesetzlose: un hors-la-loi
+phr|déclarer la guerre à|den Krieg erklären|2|En 1914, l'Autriche-Hongrie décide de {déclarer la guerre à} la Serbie.|
+phr|faire la guerre|Krieg führen|1|Mon arrière-grand-père a dû {faire la guerre} à dix-neuf ans, dans les tranchées.|
+phr|en temps de paix|in Friedenszeiten|2|Même {en temps de paix}, le pays garde une grande armée.|
+phr|vivre dans la misère|im Elend leben|2|Sans l'aide de l'État, beaucoup de chômeurs devraient {vivre dans la misère}.|
+phr|venir en aide à|zu Hilfe kommen, unterstützen|2|La Croix-Rouge tente de {venir en aide à} toutes les victimes du conflit.|
+phr|sur un pied d'égalité|gleichberechtigt, auf Augenhöhe|3|Dans cette coopérative, hommes et femmes travaillent {sur un pied d'égalité}.|
+phr|à l'étranger|im Ausland, ins Ausland|1|Les Suisses qui vivent {à l'étranger} peuvent voter par correspondance.|
+phr|demander l'asile|Asyl beantragen|2|Arrivé à la frontière, le journaliste menacé a pu {demander l'asile}.|
+phr|en voie de développement|in Entwicklung, Entwicklungs-|3|Cette organisation construit des écoles dans des pays {en voie de développement}.|
+phr|être victime de|Opfer sein von, erleiden|2|Au travail, elle dit {être victime de} discrimination à cause de son accent.|
+phr|à l'unanimité|einstimmig|3|Tous ont levé la main : la proposition est acceptée {à l'unanimité}.|
+phr|faire respecter|durchsetzen, für Einhaltung sorgen|2|Le rôle de la police est de {faire respecter} l'ordre et la loi.|
+phr|mettre fin à|beenden|2|Les deux présidents se sont rencontrés pour {mettre fin à} la guerre.|
+phr|prendre la parole|das Wort ergreifen|2|Très émue, la députée s'est levée pour {prendre la parole}.|
+phr|être au courant de|Bescheid wissen über|2|Le ministre affirme ne pas {être au courant de} cette affaire de corruption.|
+phr|une prise de conscience|Bewusstwerdung, Umdenken|3|Le film sur les réfugiés a provoqué {une prise de conscience} dans le public.|
+phr|le bien commun|Gemeinwohl|3|Un bon élu place {le bien commun} avant sa propre carrière.|

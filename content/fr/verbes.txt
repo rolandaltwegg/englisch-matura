@@ -1,0 +1,85 @@
+# Infinitiv|Deutsch|Stufe|Hilfsverb|Partizip|Présent (6 Formen)|Futurstamm|Passé simple (il, ils)|Subjonctif, falls nicht aus «ils» und «nous» ableitbar
+être|sein|1|avoir|été|suis es est sommes êtes sont|ser|fut furent|sois sois soit soyons soyez soient
+avoir|haben|1|avoir|eu|ai as a avons avez ont|aur|eut eurent|aie aies ait ayons ayez aient
+aller|gehen, fahren|1|être|allé|vais vas va allons allez vont|ir|alla allèrent|aille ailles aille allions alliez aillent
+faire|machen, tun|1|avoir|fait|fais fais fait faisons faites font|fer|fit firent|fasse fasses fasse fassions fassiez fassent
+dire|sagen|1|avoir|dit|dis dis dit disons dites disent|dir|dit dirent
+pouvoir|können|1|avoir|pu|peux peux peut pouvons pouvez peuvent|pourr|put purent|puisse puisses puisse puissions puissiez puissent
+vouloir|wollen|1|avoir|voulu|veux veux veut voulons voulez veulent|voudr|voulut voulurent|veuille veuilles veuille voulions vouliez veuillent
+savoir|wissen, können|1|avoir|su|sais sais sait savons savez savent|saur|sut surent|sache saches sache sachions sachiez sachent
+devoir|müssen, sollen|1|avoir|dû|dois dois doit devons devez doivent|devr|dut durent
+venir|kommen|1|être|venu|viens viens vient venons venez viennent|viendr|vint vinrent
+devenir|werden|1|être|devenu|deviens deviens devient devenons devenez deviennent|deviendr|devint devinrent
+revenir|zurückkommen|1|être|revenu|reviens reviens revient revenons revenez reviennent|reviendr|revint revinrent
+tenir|halten|1|avoir|tenu|tiens tiens tient tenons tenez tiennent|tiendr|tint tinrent
+prendre|nehmen|1|avoir|pris|prends prends prend prenons prenez prennent|prendr|prit prirent
+apprendre|lernen, erfahren|1|avoir|appris|apprends apprends apprend apprenons apprenez apprennent|apprendr|apprit apprirent
+comprendre|verstehen|1|avoir|compris|comprends comprends comprend comprenons comprenez comprennent|comprendr|comprit comprirent
+mettre|setzen, stellen, legen|1|avoir|mis|mets mets met mettons mettez mettent|mettr|mit mirent
+permettre|erlauben|2|avoir|permis|permets permets permet permettons permettez permettent|permettr|permit permirent
+promettre|versprechen|2|avoir|promis|promets promets promet promettons promettez promettent|promettr|promit promirent
+voir|sehen|1|avoir|vu|vois vois voit voyons voyez voient|verr|vit virent
+croire|glauben|1|avoir|cru|crois crois croit croyons croyez croient|croir|crut crurent
+boire|trinken|1|avoir|bu|bois bois boit buvons buvez boivent|boir|but burent
+recevoir|erhalten, empfangen|2|avoir|reçu|reçois reçois reçoit recevons recevez reçoivent|recevr|reçut reçurent
+apercevoir|erblicken, bemerken|3|avoir|aperçu|aperçois aperçois aperçoit apercevons apercevez aperçoivent|apercevr|aperçut aperçurent
+décevoir|enttäuschen|3|avoir|déçu|déçois déçois déçoit décevons décevez déçoivent|décevr|déçut déçurent
+partir|weggehen, abreisen|1|être|parti|pars pars part partons partez partent|partir|partit partirent
+sortir|ausgehen, hinausgehen|1|être|sorti|sors sors sort sortons sortez sortent|sortir|sortit sortirent
+dormir|schlafen|1|avoir|dormi|dors dors dort dormons dormez dorment|dormir|dormit dormirent
+servir|dienen, servieren|2|avoir|servi|sers sers sert servons servez servent|servir|servit servirent
+sentir|fühlen, riechen|2|avoir|senti|sens sens sent sentons sentez sentent|sentir|sentit sentirent
+mentir|lügen|2|avoir|menti|mens mens ment mentons mentez mentent|mentir|mentit mentirent
+courir|laufen, rennen|2|avoir|couru|cours cours court courons courez courent|courr|courut coururent
+mourir|sterben|2|être|mort|meurs meurs meurt mourons mourez meurent|mourr|mourut moururent
+naître|geboren werden|2|être|né|nais nais naît naissons naissez naissent|naîtr|naquit naquirent
+ouvrir|öffnen|1|avoir|ouvert|ouvre ouvres ouvre ouvrons ouvrez ouvrent|ouvrir|ouvrit ouvrirent
+offrir|schenken, anbieten|1|avoir|offert|offre offres offre offrons offrez offrent|offrir|offrit offrirent
+souffrir|leiden|2|avoir|souffert|souffre souffres souffre souffrons souffrez souffrent|souffrir|souffrit souffrirent
+découvrir|entdecken|2|avoir|découvert|découvre découvres découvre découvrons découvrez découvrent|découvrir|découvrit découvrirent
+accueillir|empfangen, aufnehmen|3|avoir|accueilli|accueille accueilles accueille accueillons accueillez accueillent|accueiller|accueillit accueillirent
+lire|lesen|1|avoir|lu|lis lis lit lisons lisez lisent|lir|lut lurent
+écrire|schreiben|1|avoir|écrit|écris écris écrit écrivons écrivez écrivent|écrir|écrivit écrivirent
+décrire|beschreiben|2|avoir|décrit|décris décris décrit décrivons décrivez décrivent|décrir|décrivit décrivirent
+rire|lachen|2|avoir|ri|ris ris rit rions riez rient|rir|rit rirent
+suivre|folgen|2|avoir|suivi|suis suis suit suivons suivez suivent|suivr|suivit suivirent
+vivre|leben|1|avoir|vécu|vis vis vit vivons vivez vivent|vivr|vécut vécurent
+conduire|fahren, lenken, führen|2|avoir|conduit|conduis conduis conduit conduisons conduisez conduisent|conduir|conduisit conduisirent
+construire|bauen|2|avoir|construit|construis construis construit construisons construisez construisent|construir|construisit construisirent
+détruire|zerstören|2|avoir|détruit|détruis détruis détruit détruisons détruisez détruisent|détruir|détruisit détruisirent
+traduire|übersetzen|2|avoir|traduit|traduis traduis traduit traduisons traduisez traduisent|traduir|traduisit traduisirent
+interdire|verbieten|2|avoir|interdit|interdis interdis interdit interdisons interdisez interdisent|interdir|interdit interdirent
+suffire|genügen|3|avoir|suffi|suffis suffis suffit suffisons suffisez suffisent|suffir|suffit suffirent
+connaître|kennen|1|avoir|connu|connais connais connaît connaissons connaissez connaissent|connaîtr|connut connurent
+paraître|scheinen, erscheinen|2|avoir|paru|parais parais paraît paraissons paraissez paraissent|paraîtr|parut parurent
+disparaître|verschwinden|2|avoir|disparu|disparais disparais disparaît disparaissons disparaissez disparaissent|disparaîtr|disparut disparurent
+plaire|gefallen|2|avoir|plu|plais plais plaît plaisons plaisez plaisent|plair|plut plurent
+craindre|fürchten|3|avoir|craint|crains crains craint craignons craignez craignent|craindr|craignit craignirent
+peindre|malen|2|avoir|peint|peins peins peint peignons peignez peignent|peindr|peignit peignirent
+éteindre|löschen, ausschalten|2|avoir|éteint|éteins éteins éteint éteignons éteignez éteignent|éteindr|éteignit éteignirent
+rejoindre|treffen, sich anschliessen|3|avoir|rejoint|rejoins rejoins rejoint rejoignons rejoignez rejoignent|rejoindr|rejoignit rejoignirent
+battre|schlagen|2|avoir|battu|bats bats bat battons battez battent|battr|battit battirent
+convaincre|überzeugen|3|avoir|convaincu|convaincs convaincs convainc convainquons convainquez convainquent|convaincr|convainquit convainquirent
+résoudre|lösen|3|avoir|résolu|résous résous résout résolvons résolvez résolvent|résoudr|résolut résolurent
+rompre|brechen, Schluss machen|3|avoir|rompu|romps romps rompt rompons rompez rompent|rompr|rompit rompirent
+fuir|fliehen|3|avoir|fui|fuis fuis fuit fuyons fuyez fuient|fuir|fuit fuirent
+acquérir|erwerben|3|avoir|acquis|acquiers acquiers acquiert acquérons acquérez acquièrent|acquerr|acquit acquirent
+valoir|wert sein, gelten|3|avoir|valu|vaux vaux vaut valons valez valent|vaudr|valut valurent|vaille vailles vaille valions valiez vaillent
+falloir|müssen, nötig sein|1|avoir|fallu|- - faut - - -|faudr|fallut -|- - faille - - -
+pleuvoir|regnen|1|avoir|plu|- - pleut - - -|pleuvr|plut -|- - pleuve - - -
+attendre|warten|1|avoir|attendu|attends attends attend attendons attendez attendent|attendr|attendit attendirent
+répondre|antworten|1|avoir|répondu|réponds réponds répond répondons répondez répondent|répondr|répondit répondirent
+perdre|verlieren|1|avoir|perdu|perds perds perd perdons perdez perdent|perdr|perdit perdirent
+finir|beenden, aufhören|1|avoir|fini|finis finis finit finissons finissez finissent|finir|finit finirent
+choisir|wählen|1|avoir|choisi|choisis choisis choisit choisissons choisissez choisissent|choisir|choisit choisirent
+réussir|gelingen, bestehen|2|avoir|réussi|réussis réussis réussit réussissons réussissez réussissent|réussir|réussit réussirent
+parler|sprechen|1|avoir|parlé|parle parles parle parlons parlez parlent|parler|parla parlèrent
+rester|bleiben|1|être|resté|reste restes reste restons restez restent|rester|resta restèrent
+manger|essen|1|avoir|mangé|mange manges mange mangeons mangez mangent|manger|mangea mangèrent
+commencer|beginnen|1|avoir|commencé|commence commences commence commençons commencez commencent|commencer|commença commencèrent
+acheter|kaufen|1|avoir|acheté|achète achètes achète achetons achetez achètent|achèter|acheta achetèrent
+appeler|rufen, anrufen|1|avoir|appelé|appelle appelles appelle appelons appelez appellent|appeller|appela appelèrent
+jeter|werfen, wegwerfen|2|avoir|jeté|jette jettes jette jetons jetez jettent|jetter|jeta jetèrent
+préférer|vorziehen|1|avoir|préféré|préfère préfères préfère préférons préférez préfèrent|préférer|préféra préférèrent
+envoyer|schicken|1|avoir|envoyé|envoie envoies envoie envoyons envoyez envoient|enverr|envoya envoyèrent
+essayer|versuchen|2|avoir|essayé|essaie essaies essaie essayons essayez essaient|essaier|essaya essayèrent

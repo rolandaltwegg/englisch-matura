@@ -247,3 +247,5 @@ phr|se ressembler comme deux gouttes d'eau|sich gleichen wie ein Ei dem andern|3
 phr|faire partie de|gehören zu|1|Après dix ans, il a l'impression de {faire partie de} la famille.|
 phr|de père en fils|vom Vater auf den Sohn|2|Chez les Morel, on est boulanger {de père en fils} depuis un siècle.|
 phr|à l'âge de|im Alter von|1|Mozart a composé son premier morceau {à l'âge de} cinq ans.|
+
+adj|influençable|beeinflussbar|3|À cet âge, beaucoup de jeunes sont encore très {influençables}.|

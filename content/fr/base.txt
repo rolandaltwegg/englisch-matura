@@ -1,0 +1,70 @@
+v|oublier|vergessen|1|N'{oublie} pas tes clés en partant.|
+v|choisir|wählen, auswählen|1|Tu peux {choisir} entre la soupe et la salade.|Nomen: le choix
+v|expliquer|erklären|1|Le professeur {explique} la règle une deuxième fois.|expliquer qc à qn
+v|arriver|ankommen|1|Le train {arrive} à dix heures à la gare de Berne.|passé composé mit être
+v|dépenser|ausgeben|1|Il {dépense} tout son argent en jeux vidéo.|
+v|gagner|gewinnen, verdienen|1|Notre équipe veut {gagner} le match de samedi.|gagner de l'argent = Geld verdienen
+v|perdre|verlieren|1|Ne {perds} pas ton billet, tu en as besoin pour entrer.|
+v|décider|beschliessen, entscheiden|1|Ils ont {décidé} de partir en Italie.|décider de faire qc
+v|porter|tragen|1|Elle {porte} une robe rouge et des chaussures noires.|
+v|devenir|werden|1|Mon petit frère veut {devenir} pompier.|passé composé mit être
+v|recevoir|erhalten, bekommen|1|J'ai {reçu} une longue lettre de ma tante.|je reçois, nous recevons
+v|suivre|folgen|1|Un petit chien me {suit} depuis la gare.|suivre qn, ohne Präposition
+v|essayer|versuchen, anprobieren|1|Le bébé {essaie} de marcher, mais il tombe.|essayer de faire qc
+v|montrer|zeigen|1|Peux-tu me {montrer} tes photos de vacances ?|
+v|acheter|kaufen|1|Je vais {acheter} du pain à la boulangerie.|j'achète, nous achetons
+v|vendre|verkaufen|1|Ce magasin {vend} des vêtements pour enfants.|
+v|trouver|finden|1|Je ne {trouve} plus mes lunettes, où sont-elles ?|
+v|chercher|suchen|1|Il {cherche} son téléphone partout dans la maison.|ohne Präposition: chercher qc
+v|laisser|lassen, zurücklassen|1|Tu peux {laisser} ton sac ici, personne ne le prendra.|
+v|tomber|fallen, stürzen|1|Attention, tu vas {tomber} de l'échelle !|passé composé mit être
+v|courir|rennen, laufen|1|Nous devons {courir}, le bus part dans une minute.|j'ai couru
+v|dormir|schlafen|1|Chut, le bébé {dort} dans sa chambre.|
+v|apprendre|lernen|1|Elle {apprend} le français depuis trois ans.|apprendre à faire qc
+v|remplir|füllen, ausfüllen|1|Tu peux {remplir} la bouteille d'eau, s'il te plaît ?|
+v|fermer|schliessen, zumachen|1|{Ferme} la porte, il fait froid dehors.|
+v|allumer|anzünden, einschalten|1|Il fait noir, je vais {allumer} une bougie.|Gegenteil: éteindre
+v|comprendre|verstehen|1|Parlez lentement, je ne {comprends} pas bien.|
+v|prendre|nehmen|1|Le matin, je {prends} le bus pour aller à l'école.|
+v|mettre|stellen, legen, anziehen|1|Tu peux {mettre} les assiettes sur la table ?|
+v|aller chercher|abholen, holen|1|Je dois {aller chercher} ma sœur à l'aéroport.|
+n|un voisin|Nachbar|1|Notre {voisin} arrose nos plantes pendant les vacances.|weiblich: une voisine
+n|la santé|Gesundheit|1|Fumer est mauvais pour la {santé}.|
+n|une faute|Fehler|1|Il y a une {faute} d'orthographe dans ce mot.|
+n|un client|Kunde|1|Le {client} demande le prix de la montre au vendeur.|weiblich: une cliente
+n|la cuisine|Küche|1|Papa prépare le dîner dans la {cuisine}.|
+n|un repas|Mahlzeit, Essen|1|Le petit déjeuner est le premier {repas} de la journée.|
+n|un voyage|Reise|1|Notre {voyage} en Espagne a duré deux semaines.|
+n|un bagage|Gepäckstück, Gepäck|1|On a droit à un seul {bagage} dans l'avion.|das Gepäck = les bagages
+n|un vol|Flug, Diebstahl|1|Le {vol} de Zurich à Paris dure une heure.|
+n|une raison|Grund|1|Il est parti sans donner de {raison}.|avoir raison = recht haben
+n|un rêve|Traum|1|Cette nuit, j'ai fait un {rêve} étrange.|
+n|un bruit|Lärm, Geräusch|1|Je ne peux pas dormir avec ce {bruit} dans la rue.|
+n|la moitié|Hälfte|1|Elle a mangé la {moitié} du gâteau, il en reste quatre morceaux.|
+n|un pays|Land|1|La Suisse est un petit {pays} avec de hautes montagnes.|
+n|une clé|Schlüssel|1|Je ne peux pas ouvrir la porte sans {clé}.|auch: une clef
+n|un cadeau|Geschenk|1|Il cherche un {cadeau} pour l'anniversaire de sa mère.|Mehrzahl: des cadeaux
+n|le temps|Wetter, Zeit|1|Quel {temps} fait-il à Genève ? Est-ce qu'il pleut ?|
+n|un quartier|Stadtviertel, Quartier|1|J'habite dans un {quartier} calme, loin du centre.|
+n|un escalier|Treppe|1|L'ascenseur est en panne, prenez l'{escalier}.|
+n|une assiette|Teller|1|Il a mis trop de pâtes dans son {assiette}.|
+adj|vide|leer|1|Le frigo est {vide}, il faut faire les courses.|
+adj|dangereux|gefährlich|1|Il est {dangereux} de nager ici, le courant est fort.|weiblich: dangereuse
+adj|tranquille|ruhig|1|C'est un village {tranquille} où il ne se passe jamais rien.|Aussprache: -ille wie in ville
+adj|lourd|schwer (Gewicht)|1|Ma valise est trop {lourde}, je ne peux pas la porter.|schwierig = difficile
+adj|léger|leicht (Gewicht)|1|Mon sac est {léger}, il n'y a qu'un livre dedans.|weiblich: légère; einfach = facile
+adj|étrange|seltsam|1|J'entends un bruit {étrange} dans le moteur.|fremd = étranger
+adj|fatigué|müde|1|Je suis {fatiguée}, je vais me coucher.|
+adj|paresseux|faul|1|Mon chat est {paresseux} : il dort toute la journée.|weiblich: paresseuse
+adj|vivant|lebendig, am Leben|1|Le poisson bouge encore, il est {vivant}.|
+adj|malade|krank|1|Elle est {malade} et reste au lit avec de la fièvre.|
+adv|souvent|oft|1|Nous allons {souvent} au cinéma, au moins une fois par semaine.|
+adv|presque|fast, beinahe|1|J'ai {presque} fini, attends encore deux minutes.|
+adv|déjà|schon, bereits|1|Il n'est que six heures et il fait {déjà} nuit.|
+adv|ensemble|zusammen|1|Les deux amies vont à l'école {ensemble}.|
+adv|bientôt|bald|1|Les vacances commencent {bientôt}, encore trois jours !|
+adv|surtout|vor allem|1|J'aime les fruits, {surtout} les fraises.|
+adv|trop|zu, zu viel|1|Ce pull est {trop} petit pour moi.|très = sehr
+phr|tout à coup|plötzlich|1|Il faisait beau et, {tout à coup}, il a commencé à pleuvoir.|
+phr|à côté de|neben|1|La boulangerie est {à côté de} la poste.|
+phr|au lieu de|statt, anstatt|1|Il joue {au lieu de} faire ses devoirs.|

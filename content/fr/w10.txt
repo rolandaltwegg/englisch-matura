@@ -1,0 +1,297 @@
+n|un avis|Meinung, Ansicht|1|Tu connais bien ce quartier : donne-moi ton {avis} sur cet appartement.|changer d'avis = die Meinung ändern
+n|un point de vue|Standpunkt, Sichtweise|1|Essaie de comprendre le {point de vue} de tes parents avant de crier.|Mehrzahl: des points de vue
+n|une conviction|Überzeugung|2|Il refuse de porter une arme par {conviction} religieuse.|
+n|une prise de position|Stellungnahme|3|La {prise de position} du ministre contre le nucléaire a surpris son parti.|
+n|un argument|Argument|1|Le meilleur {argument} contre la voiture en ville, c'est la pollution.|nicht verwechseln mit englisch «argument» (Streit)
+n|un contre-argument|Gegenargument|2|Prévoyez au moins un {contre-argument} pour répondre à vos adversaires.|
+n|un débat|Debatte|1|Le {débat} télévisé entre les deux candidats a duré trois heures.|
+n|une controverse|Kontroverse|3|Ce vaccin a provoqué une vive {controverse} parmi les médecins.|
+n|une polémique|heftige öffentliche Auseinandersetzung, Polemik|3|Les propos racistes de l'acteur ont déclenché une {polémique} dans la presse.|
+n|un désaccord|Meinungsverschiedenheit, Uneinigkeit|2|Un {désaccord} sur le prix a fait échouer la vente de la maison.|
+n|un consensus|Konsens|3|En politique suisse, on cherche le {consensus} plutôt que l'affrontement.|das s am Ende wird ausgesprochen
+n|un compromis|Kompromiss|2|Lui voulait la mer, elle la montagne : ils ont trouvé un {compromis}.|
+n|un enjeu|das, was auf dem Spiel steht, zentrale Frage|3|La protection du climat est le principal {enjeu} de cette élection.|sehr nützlich im Aufsatz; Mehrzahl: des enjeux
+n|une problématique|Fragestellung, Problemstellung|3|Dans une dissertation, on annonce la {problématique} à la fin de l'introduction.|
+n|une thèse|These, Doktorarbeit|2|L'auteur défend la {thèse} selon laquelle l'argent ne fait pas le bonheur.|
+n|une synthèse|Zusammenfassung, Synthese|2|Après deux heures de discussion, la présidente a fait une brève {synthèse}.|
+n|une hypothèse|Hypothese, Annahme|2|La police n'exclut pas l'{hypothèse} d'un suicide.|
+n|une preuve|Beweis|1|Sans {preuve}, le tribunal ne peut pas condamner cet homme.|
+n|un constat|Feststellung, Befund|3|Le rapport dresse un {constat} alarmant : un enfant sur cinq vit dans la pauvreté.|
+n|une affirmation|Behauptung|2|Cette {affirmation} est fausse, aucun chiffre ne la confirme.|
+n|une remarque|Bemerkung|1|Sa {remarque} sur ma coiffure m'a vexée.|
+n|une objection|Einwand|2|Si personne n'a d'{objection}, nous passons au vote.|
+n|une critique|Kritik|1|Elle supporte mal la moindre {critique} sur son travail.|le critique = der Kritiker
+n|une concession|Zugeständnis|3|Le syndicat exige une hausse de salaire et refuse toute {concession}.|
+n|un atout|Trumpf, Vorteil|2|Parler trois langues est un {atout} considérable sur le marché du travail.|
+n|un avantage|Vorteil|1|L'{avantage} du vélo, c'est qu'on ne reste jamais dans les bouchons.|
+n|un inconvénient|Nachteil|2|Le seul {inconvénient} de ce logement est le bruit de la route.|
+n|un bienfait|wohltuende Wirkung, Segen|3|Les médecins vantent les {bienfaits} de la marche pour le cœur.|meist Mehrzahl
+n|un risque|Risiko|1|Sans casque, le {risque} de blessure grave est bien plus élevé.|
+n|une menace|Bedrohung, Drohung|2|La pêche industrielle représente une {menace} pour les dauphins.|
+n|une cause|Ursache|1|L'alcool au volant est une {cause} fréquente d'accidents mortels.|
+n|une conséquence|Folge|1|La sécheresse a eu pour {conséquence} une forte hausse des prix du blé.|
+n|un effet|Wirkung, Auswirkung|1|Le médicament a fait {effet} au bout de vingt minutes.|
+n|une répercussion|Auswirkung, Nachwirkung|3|La grève des trains a eu des {répercussions} sur toute l'économie du pays.|répercussion sur
+n|un facteur|Faktor, Briefträger|2|Le stress est un {facteur} important dans les maladies du cœur.|
+n|un motif|Beweggrund, Grund|2|Elle a démissionné sans expliquer le {motif} de son départ.|
+n|un but|Ziel, Zweck|1|Le {but} de cette campagne est d'inciter les jeunes à voter.|
+n|un objectif|Ziel, Zielsetzung|2|Le gouvernement s'est fixé pour {objectif} de réduire le chômage de moitié.|
+n|un moyen|Mittel, Möglichkeit|1|Le dialogue reste le meilleur {moyen} de résoudre un conflit.|
+n|une solution|Lösung|1|Construire encore des routes n'est pas une {solution} aux embouteillages.|solution à un problème
+n|une démarche|Vorgehen, Vorgehensweise|3|Le professeur a expliqué sa {démarche} étape par étape.|auch: Gang; faire des démarches = Behördengänge
+n|une approche|Ansatz, Herangehensweise|2|Pour enseigner les maths, elle a choisi une {approche} plus ludique.|
+n|une nuance|Nuance, feiner Unterschied|3|Il y a une {nuance} importante entre « mentir » et « se tromper ».|
+n|un paradoxe|Paradox, Widerspruch|3|Quel {paradoxe} : nous n'avons jamais été aussi connectés ni aussi seuls.|
+n|une contradiction|Widerspruch|2|Prendre l'avion pour assister à une conférence sur le climat, quelle {contradiction} !|
+n|une évidence|Selbstverständlichkeit, Offensichtlichkeit|3|Fumer nuit à la santé, c'est une {évidence}.|falscher Freund: nicht englisch «evidence»
+n|un préjugé|Vorurteil|2|Croire que les blondes sont bêtes est un {préjugé} ridicule.|
+n|un cliché|Klischee|2|Le Français avec son béret et sa baguette, c'est un vieux {cliché}.|
+n|une généralisation|Verallgemeinerung|3|« Tous les jeunes sont paresseux » est une {généralisation} abusive.|
+n|une citation|Zitat|2|Elle a commencé son exposé par une {citation} de Voltaire.|
+n|un témoignage|Zeugenaussage, Bericht|2|Le {témoignage} d'une passante a permis d'arrêter le voleur.|
+n|une tendance|Tendenz, Trend|2|Depuis dix ans, la {tendance} est à la baisse du nombre de fumeurs.|
+n|une évolution|Entwicklung|2|Ce graphique montre l'{évolution} des loyers entre 1990 et 2020.|
+n|un phénomène|Phänomen, Erscheinung|2|Le surtourisme est un {phénomène} assez récent qui touche Venise et Barcelone.|
+n|un aspect|Aspekt, Gesichtspunkt|2|Vous avez parlé du coût, mais vous oubliez l'{aspect} écologique du projet.|
+n|un critère|Kriterium|2|Le prix ne doit pas être le seul {critère} pour choisir une école.|
+n|un principe|Grundsatz, Prinzip|2|Par {principe}, il n'achète jamais de vêtements neufs.|en principe = grundsätzlich
+n|une valeur|Wert|1|Le respect est une {valeur} que nos parents nous ont transmise.|
+n|un dilemme|Dilemma|3|Sauver sa mère ou son enfant : voilà le terrible {dilemme} du héros.|
+n|un choix|Wahl, Auswahl|1|Le dernier bus était parti, je n'avais pas le {choix} : j'ai marché.|
+n|une priorité|Priorität, Vorrang|2|Pour les sauveteurs, la {priorité} était d'évacuer les enfants.|
+n|un équilibre|Gleichgewicht|2|Il est difficile de trouver un {équilibre} entre le travail et la vie privée.|
+n|une comparaison|Vergleich|2|Avec ses trois mille habitants, la ville est minuscule en {comparaison} de Paris.|
+n|une distinction|Unterscheidung, Auszeichnung|3|La loi fait une {distinction} claire entre le vol et le vol à main armée.|
+n|un point commun|Gemeinsamkeit|1|Les deux sœurs n'ont qu'un {point commun} : leur passion pour la musique.|
+n|une exception|Ausnahme|2|Le musée ferme le lundi, mais on a fait une {exception} pour notre classe.|
+n|une interprétation|Deutung, Interpretation|2|La fin du film est ouverte et chacun peut en donner sa propre {interprétation}.|
+n|la portée|Tragweite, Reichweite|3|Sur le moment, personne n'a mesuré la {portée} historique de ce discours.|
+n|la pertinence|Relevanz, Stichhaltigkeit|3|L'examinatrice a loué la {pertinence} de mes exemples, tous bien choisis.|
+n|la crédibilité|Glaubwürdigkeit|3|À force de mentir, ce politicien a perdu toute {crédibilité}.|
+n|un partisan|Befürworter, Anhänger|2|Les {partisans} du oui ont fêté leur victoire dans la rue.|partisan de qc; Gegenteil: un opposant
+n|un adversaire|Gegner|2|Même ses {adversaires} politiques reconnaissent son honnêteté.|
+n|un raisonnement|Gedankengang, Argumentation|3|Je ne suis pas ton {raisonnement} : comment arrives-tu à cette conclusion ?|
+n|une réflexion|Überlegung, Nachdenken|2|Après mûre {réflexion}, elle a refusé le poste à Londres.|
+n|une argumentation|Argumentation, Beweisführung|2|Votre {argumentation} est solide, mais il manque des exemples précis.|
+n|une notion|Begriff, Grundwissen|2|La {notion} de liberté change selon les époques et les cultures.|
+n|un doute|Zweifel|1|J'ai un {doute} : est-ce que j'ai bien fermé la porte à clé ?|
+n|une certitude|Gewissheit|2|Le témoin croit avoir reconnu l'agresseur, mais il n'a aucune {certitude}.|
+n|une croyance|Glaube, Überzeugung|2|Selon une ancienne {croyance}, les chats noirs portent malheur.|
+n|une proposition|Vorschlag|1|Votre {proposition} de partir plus tôt a été acceptée par tout le groupe.|
+n|un jugement|Urteil|2|Ne porte pas de {jugement} sur quelqu'un que tu ne connais pas.|
+n|une nécessité|Notwendigkeit|2|Dans les villages isolés, la voiture est une {nécessité}, pas un luxe.|
+n|une contrainte|Zwang, Einschränkung|3|Travailler à domicile permet d'échapper à la {contrainte} des horaires fixes.|
+n|une limite|Grenze|1|La liberté d'expression a une {limite} : on ne peut pas appeler à la haine.|
+n|un défi|Herausforderung|2|Traverser l'Atlantique à la rame est un {défi} immense.|
+n|un impact|Auswirkung|2|Notre alimentation a un fort {impact} sur l'environnement.|impact sur
+n|l'ampleur (f)|Ausmass|3|Au matin, les habitants ont découvert l'{ampleur} des dégâts.|
+n|un contexte|Zusammenhang, Kontext|2|Sortie de son {contexte}, cette phrase paraît choquante.|
+n|un fait|Tatsache|1|Tu dis que c'est une opinion, mais c'est un {fait} prouvé.|en fait = eigentlich
+n|une donnée|Angabe, Daten|2|Chaque {donnée} de ce tableau a été vérifiée par deux chercheurs.|meist Mehrzahl: des données
+n|un parti pris|Voreingenommenheit|3|Ce journaliste reste neutre et présente les faits sans {parti pris}.|
+n|un bilan|Bilanz|2|Au bout d'un an, l'équipe a dressé le {bilan} du projet.|
+n|une conclusion|Schlussfolgerung, Schluss|1|L'enquête est arrivée à la {conclusion} que le feu était accidentel.|
+v|affirmer|behaupten|2|Le suspect {affirme} qu'il dormait chez lui ce soir-là.|
+v|prétendre|behaupten, vorgeben|2|Il {prétend} avoir vu un loup, mais personne ne le croit.|falscher Freund: nicht englisch «to pretend»
+v|soutenir que|behaupten, die Ansicht vertreten|3|On ne peut pas {soutenir que} la Terre est plate.|
+v|estimer|der Ansicht sein, schätzen|2|La directrice {estime} que les devoirs sont trop longs.|
+v|considérer|betrachten, halten für|2|Beaucoup le {considèrent} comme le meilleur joueur de sa génération.|considérer qn comme
+v|croire|glauben|1|Je ne {crois} pas aux horoscopes, c'est du hasard.|croire que + Indikativ, verneint oft + Subjonctif
+v|constater|feststellen|2|En ouvrant mon sac, j'ai {constaté} que mon portefeuille avait disparu.|
+v|supposer|annehmen, vermuten|2|Toutes les lumières sont éteintes ; je {suppose} qu'ils dorment déjà.|
+v|douter|zweifeln|2|Il promet d'arrêter de fumer, mais sa femme en {doute} fortement.|douter que + Subjonctif; se douter de = ahnen
+v|justifier|rechtfertigen, begründen|2|Rien ne peut {justifier} la violence contre un enfant.|
+v|prouver|beweisen|1|Son billet de train {prouve} qu'il était à Genève ce jour-là.|
+v|démontrer|nachweisen, beweisen|3|Pasteur a {démontré} que les microbes transmettent des maladies.|
+v|convaincre|überzeugen|2|Elle a fini par {convaincre} son père de lui prêter la voiture.|convaincre qn de faire qc
+v|persuader|überreden, überzeugen|2|Le vendeur m'a {persuadé} d'acheter le modèle le plus cher.|
+v|approuver|gutheissen, billigen|2|Le parlement a {approuvé} le budget par cent voix contre quarante.|
+v|désapprouver|missbilligen|3|Ses parents {désapprouvent} son choix de quitter l'école.|
+v|contester|bestreiten, anfechten|3|L'automobiliste {conteste} l'amende, car il roulait lentement.|
+v|contredire|widersprechen|2|Elle {contredit} sa mère sur tout, même sur la météo.|direktes Objekt: contredire qn
+v|réfuter|widerlegen|3|L'avocat a {réfuté} toutes les accusations, preuves à l'appui.|
+v|nier|abstreiten, leugnen|2|L'accusé {nie} avoir frappé la victime.|
+v|admettre|zugeben, zulassen|2|J'{admets} que j'ai eu tort sur ce point.|
+v|reconnaître|eingestehen, anerkennen|2|Il faut {reconnaître} que le résultat est meilleur que prévu.|auch: wiedererkennen
+v|concéder|einräumen, zugestehen|3|« Votre projet est utile », {concède} le maire, « mais il coûte trop cher. »|
+v|rejeter|ablehnen, zurückweisen|2|Les électeurs ont {rejeté} l'initiative à 60 %.|
+v|défendre|verteidigen, verbieten|1|Quand on se moque de son frère, elle le {défend} toujours.|
+v|plaider pour|plädieren für, sich einsetzen für|3|Dans son discours, elle a tenu à {plaider pour} une école gratuite.|
+v|remettre en question|infrage stellen|3|Cette découverte pourrait {remettre en question} tout ce que nous savions sur Mars.|
+v|s'opposer à|sich widersetzen, dagegen sein|2|Les riverains comptent {s'opposer à} la construction d'un aéroport.|
+v|débattre de|debattieren über|2|Les députés vont {débattre de} cette réforme jusqu'à minuit.|
+v|discuter|diskutieren, sich unterhalten|1|On a {discuté} de politique pendant tout le repas.|discuter de qc
+v|négocier|verhandeln|2|Les syndicats {négocient} avec la direction pour obtenir de meilleurs salaires.|
+v|trancher|entscheiden, eine Entscheidung fällen|3|Le comité hésite depuis des mois ; il est temps de {trancher}.|wörtlich: durchschneiden
+v|peser|abwägen, wiegen|2|Avant de signer, elle a {pesé} longuement le pour et le contre.|
+v|comparer|vergleichen|1|Avant d'acheter un ordinateur, {compare} les prix sur internet.|comparer à / avec
+v|distinguer|unterscheiden|2|Il est daltonien et ne {distingue} pas le rouge du vert.|distinguer A de B
+v|opposer|gegenüberstellen, entgegensetzen|2|Ce roman {oppose} la vie simple du village au luxe de la ville.|
+v|évaluer|einschätzen, bewerten|2|Un expert viendra {évaluer} les dégâts causés par l'incendie.|
+v|remarquer|bemerken|1|Personne n'a {remarqué} mes nouvelles lunettes.|faire remarquer = darauf hinweisen
+v|souligner|hervorheben, unterstreichen|2|Le médecin a {souligné} l'importance d'une alimentation équilibrée.|
+v|mettre en évidence|aufzeigen, hervorheben|3|L'étude a pu {mettre en évidence} le rôle du soleil dans ces cancers.|
+v|évoquer|ansprechen, erwähnen|2|Au dîner, il n'a pas osé {évoquer} ses problèmes d'argent.|
+v|aborder|zur Sprache bringen, angehen|2|Le film {aborde} avec humour le thème délicat de la mort.|
+v|préciser|präzisieren, genauer angeben|2|L'invitation ne {précise} pas l'heure du repas.|
+v|définir|definieren, bestimmen|2|Comment {définir} le bonheur en une seule phrase ?|
+v|illustrer|veranschaulichen, illustrieren|2|L'orateur a {illustré} sa théorie par un exemple tiré du sport.|
+v|résumer|zusammenfassen|1|Peux-tu me {résumer} ce livre de six cents pages en deux minutes ?|
+v|conclure|schliessen, folgern|2|Pour {conclure}, l'orateur a remercié tout le public.|
+v|déduire|ableiten, folgern|3|De la boue sur ses chaussures, Holmes a {déduit} qu'il venait du jardin.|déduire qc de qc
+v|nuancer|differenzieren, abschwächen|3|Votre critique est trop dure ; il faudrait la {nuancer} un peu.|
+v|exagérer|übertreiben|1|Tu {exagères} : on a attendu dix minutes, pas trois heures !|nur ein g
+v|généraliser|verallgemeinern|2|Un seul élève a triché, alors évitons de {généraliser}.|
+v|causer|verursachen|1|La tempête a {causé} des dégâts énormes dans la forêt.|umgangssprachlich auch: plaudern
+v|provoquer|auslösen, hervorrufen|2|Une cigarette mal éteinte a {provoqué} l'incendie.|
+v|entraîner|nach sich ziehen, trainieren|3|La fermeture de l'usine {entraînera} la perte de trois cents emplois.|
+v|engendrer|hervorbringen, erzeugen|3|La pauvreté {engendre} souvent la violence.|
+v|susciter|hervorrufen, wecken|3|Son nouveau roman a {suscité} l'enthousiasme de la critique.|z. B. susciter l'intérêt, un débat
+v|favoriser|begünstigen, fördern|2|Un climat chaud et humide {favorise} le développement des moustiques.|
+v|freiner|bremsen|2|Le manque d'argent {freine} la recherche contre cette maladie rare.|
+v|aggraver|verschlimmern|2|En criant, tu ne fais qu'{aggraver} la situation.|zwei g, anders als exagérer
+v|améliorer|verbessern|1|Un séjour à Bordeaux lui a permis d'{améliorer} son français.|
+v|résoudre|lösen|2|Ce détective a {résolu} l'affaire en moins d'une semaine.|résoudre un problème; ils résolvent
+v|provenir de|herkommen von, stammen aus|3|Cette odeur de gaz semble {provenir de} la cuisine.|
+v|résulter de|sich ergeben aus|3|Beaucoup d'accidents doivent {résulter de} la fatigue au volant.|
+v|contribuer à|beitragen zu|2|Chacun peut {contribuer à} la protection de la nature en triant ses déchets.|
+v|aboutir à|führen zu, münden in|3|Les négociations devraient {aboutir à} un accord de paix avant Noël.|
+v|mener à|führen zu|2|Une simple dispute peut {mener à} une guerre entre deux familles.|
+v|s'expliquer par|sich erklären lassen durch|2|Son succès peut {s'expliquer par} des années de travail acharné.|
+v|reposer sur|beruhen auf|3|Une bonne équipe doit {reposer sur} la confiance entre les joueurs.|
+v|tenir compte de|berücksichtigen|2|Avant de partir en montagne, il faut {tenir compte de} la météo.|je tiens compte de
+v|remédier à|beheben, abhelfen|3|Pour {remédier à} la pénurie d'infirmières, l'hôpital a augmenté les salaires.|
+v|porter sur|handeln von, betreffen|2|L'examen oral va {porter sur} les trois romans lus en classe.|
+v|concerner|betreffen|1|Cette interdiction {concerne} uniquement les camions de plus de dix tonnes.|
+v|impliquer|bedeuten, mit sich bringen|3|Avoir un chien {implique} de sortir même quand il pleut.|
+v|exiger|verlangen, erfordern|2|Le métier de chirurgien {exige} une concentration totale.|
+v|proposer|vorschlagen, anbieten|1|Comme il pleuvait, Marie a {proposé} d'aller au cinéma.|
+v|suggérer|nahelegen, vorschlagen|2|Le médecin m'a {suggéré} de dormir davantage.|
+v|recommander|empfehlen|1|Le serveur nous a {recommandé} le poisson du jour.|
+v|privilégier|den Vorzug geben, bevorzugen|3|Pour les courts trajets, {privilégiez} la marche ou le vélo.|
+v|négliger|vernachlässigen|2|À force de travailler, il {néglige} sa santé.|
+v|surestimer|überschätzen|3|Le skieur a {surestimé} ses forces et a dû abandonner.|
+v|sous-estimer|unterschätzen|2|Ne {sous-estime} pas cette équipe : elle a battu les champions.|
+v|partager l'avis de|die Meinung teilen von|2|Sur ce sujet, on ne peut que {partager l'avis de} la ministre.|
+v|se tromper|sich irren|1|Tout le monde peut {se tromper}, même un professeur.|
+adj|convaincant|überzeugend|2|L'excuse du chien qui a mangé tes devoirs n'est pas très {convaincante}.|Verb-Form: convainquant (mit qu)
+adj|convaincu|überzeugt|2|Je suis {convaincu} que cette équipe va gagner la finale.|convaincu de qc
+adj|contestable|fragwürdig, anfechtbar|3|L'arbitre a pris une décision {contestable} qui a mis les supporters en colère.|
+adj|discutable|fraglich, umstritten|2|Porter des baskets à un enterrement, c'est d'un goût {discutable}.|
+adj|controversé|umstritten|3|Ce tableau {controversé} a choqué une partie du public.|
+adj|évident|offensichtlich, klar|1|Vu son sourire, il est {évident} qu'elle a réussi son permis.|
+adj|incontestable|unbestreitbar|3|Avec dix victoires sur dix, sa supériorité est {incontestable}.|
+adj|pertinent|treffend, relevant|3|Votre question est très {pertinente} : c'est justement le cœur du problème.|Nomen: la pertinence
+adj|essentiel|wesentlich, unentbehrlich|1|L'eau est {essentielle} à la vie.|weiblich: essentielle
+adj|indispensable|unentbehrlich|2|Pour visiter ce pays, un visa est {indispensable}.|
+adj|inutile|unnütz, zwecklos|1|Il est {inutile} de courir, le train est déjà parti.|
+adj|efficace|wirksam, effizient|2|Ce sirop est {efficace} : je ne tousse plus depuis hier.|
+adj|inefficace|wirkungslos|2|Les antibiotiques sont {inefficaces} contre la grippe.|
+adj|nuisible|schädlich|3|Rester assis dix heures par jour est {nuisible} à la santé.|nuisible à
+adj|favorable|günstig, befürwortend|2|Profitons de ce vent {favorable} pour sortir le voilier.|être favorable à qc = dafür sein
+adj|hostile|feindselig, ablehnend|3|Une foule {hostile} a sifflé le ministre à son arrivée.|hostile à qc
+adj|neutre|neutral|1|Pendant la Seconde Guerre mondiale, la Suisse est restée {neutre}.|
+adj|partial|voreingenommen, parteiisch|3|Un juge {partial} n'a pas sa place dans un tribunal.|nicht: partiel (teilweise)
+adj|impartial|unparteiisch, unvoreingenommen|3|On a choisi un arbitre étranger pour qu'il soit {impartial}.|
+adj|cohérent|schlüssig, stimmig|2|Son récit n'est pas {cohérent} : il change de version chaque jour.|
+adj|contradictoire|widersprüchlich|3|Les deux journaux donnent des informations {contradictoires} sur l'accident.|
+adj|injustifié|ungerechtfertigt|2|Cette punition est {injustifiée} : le pauvre garçon n'avait rien fait.|
+adj|raisonnable|vernünftig|1|Sois {raisonnable} et ne prends pas le volant après trois bières.|
+adj|absurde|absurd, unsinnig|2|Il est {absurde} de chauffer l'appartement avec les fenêtres ouvertes.|
+adj|vraisemblable|glaubhaft, wahrscheinlich|3|Son histoire d'extraterrestres n'est guère {vraisemblable}.|
+adj|prévisible|vorhersehbar|2|La fin du film était si {prévisible} que je me suis endormi.|
+adj|nuancé|differenziert, ausgewogen|3|Son jugement reste {nuancé} : elle voit le bon et le mauvais côté.|
+adj|complexe|komplex, vielschichtig|2|Le cerveau humain est un organe extrêmement {complexe}.|
+adj|négligeable|unbedeutend, vernachlässigbar|3|Cent francs de moins par mois, ce n'est pas {négligeable} pour une étudiante.|
+adv|forcément|zwangsläufig, unbedingt|2|Un produit cher n'est pas {forcément} de bonne qualité.|pas forcément = nicht unbedingt
+adv|évidemment|natürlich, selbstverständlich|1|Il a oublié son parapluie et, {évidemment}, il s'est mis à pleuvoir.|Aussprache: -amment
+adv|apparemment|anscheinend|2|La sonnette ne marche pas : {apparemment}, elle est en panne.|
+adv|probablement|wahrscheinlich|1|Prends un pull, il fera {probablement} froid ce soir.|
+adv|certes|zwar, gewiss|3|Cet hôtel est {certes} confortable, mais il est hors de prix.|certes ..., mais ... = zwar ..., aber ...
+adv|davantage|mehr|3|Les femmes demandent à être {davantage} représentées au gouvernement.|gehobener als plus
+adv|principalement|hauptsächlich|2|Les pandas se nourrissent {principalement} de bambou.|
+adv|largement|deutlich, weitgehend|2|Avec 80 % de non, le peuple a {largement} rejeté le projet.|
+adv|partiellement|teilweise|2|La route est {partiellement} fermée : une seule voie reste ouverte.|
+adv|particulièrement|besonders|1|J'aime tous les fruits, mais {particulièrement} les cerises.|
+adv|franchement|ehrlich gesagt, offen|2|{Franchement}, ce chapeau ne te va pas du tout.|
+adv|autrement|sonst, anders|2|Dépêche-toi, {autrement} nous allons rater l'avion.|autrement dit = anders gesagt
+adv|cependant|jedoch, dennoch|1|Le restaurant est excellent ; {cependant}, le service est un peu lent.|
+adv|néanmoins|nichtsdestotrotz, dennoch|3|Elle était malade ; elle a {néanmoins} tenu à passer son examen.|
+adv|toutefois|allerdings, jedoch|2|L'entrée est gratuite ; {toutefois}, il faut réserver sa place.|
+adv|pourtant|dennoch, doch|1|Il a échoué, et {pourtant} il avait beaucoup travaillé.|
+adv|ainsi|so, auf diese Weise|2|Elle note tout dans un carnet ; {ainsi}, elle n'oublie rien.|
+adv|donc|also, folglich|1|Le magasin est fermé, {donc} nous mangerons des pâtes sans sauce.|
+adv|notamment|insbesondere, namentlich|2|Plusieurs pays, {notamment} la France et l'Italie, ont signé l'accord.|
+adv|d'ailleurs|übrigens|2|Je n'ai pas aimé ce film ; {d'ailleurs}, je suis parti avant la fin.|
+adv|désormais|von nun an, künftig|3|Trop d'élèves arrivaient en retard ; {désormais}, la porte sera fermée à huit heures.|
+adv|malgré tout|trotz allem|2|Il l'a souvent déçue, mais elle l'aime {malgré tout}.|
+phr|à mon avis|meiner Meinung nach|1|{À mon avis}, tu devrais dire la vérité à ta mère.|
+phr|selon moi|meiner Meinung nach, für mich|1|Tout le monde adore cette série ; {selon moi}, elle est plutôt ennuyeuse.|
+phr|quant à|was ... betrifft|3|Paul a choisi la médecine ; {quant à} sa sœur, elle rêve de théâtre.|nicht verwechseln mit quand
+phr|en ce qui concerne|was ... betrifft, bezüglich|2|{En ce qui concerne} le prix, nous pouvons encore en discuter.|
+phr|d'une part|einerseits|2|{D'une part}, ce poste est bien payé ; d'autre part, il m'oblige à déménager.|
+phr|d'un côté|auf der einen Seite|1|{D'un côté}, j'ai envie de sortir ; de l'autre, je suis fatigué.|
+phr|en revanche|hingegen, dafür|2|Il est nul en maths ; {en revanche}, il parle quatre langues.|
+phr|par contre|dagegen, hingegen|1|Je n'aime pas le café ; {par contre}, je bois beaucoup de thé.|mündlicher als en revanche
+phr|au contraire|im Gegenteil|1|Non, je ne suis pas fâchée ; {au contraire}, ta franchise me plaît.|
+phr|contrairement à|im Gegensatz zu|2|{Contrairement à} son frère très bavard, Léa ne parle presque jamais.|
+phr|tandis que|während, wohingegen|2|Elle travaille sans arrêt, {tandis que} lui passe ses journées au lit.|
+phr|alors que|während, obwohl|2|Il porte un short {alors que} tout le monde grelotte.|+ Indikativ
+phr|bien que|obwohl|2|{Bien que} le soleil brille, il fait un froid terrible.|+ Subjonctif
+phr|même si|auch wenn|1|Je t'accompagnerai {même si} ce genre de musique ne me plaît pas.|+ Indikativ
+phr|malgré|trotz|1|{Malgré} la pluie, le concert en plein air a eu lieu.|nicht: malgré que
+phr|en dépit de|trotz, ungeachtet|3|{En dépit de} son grand âge, elle nage chaque matin dans le lac.|gehobener als malgré
+phr|quoi qu'il en soit|wie dem auch sei|3|J'ignore qui a raison ; {quoi qu'il en soit}, il faut trouver une solution.|
+phr|de toute façon|sowieso, auf jeden Fall|1|Garde ce livre, je ne le lirai plus {de toute façon}.|
+phr|en effet|nämlich, tatsächlich|2|Il est absent aujourd'hui ; {en effet}, il a de la fièvre.|falscher Freund: nicht «im Endeffekt»
+phr|en fait|eigentlich, in Wirklichkeit|2|On le croit riche, mais {en fait}, il n'a que des dettes.|nicht verwechseln mit en effet
+phr|c'est pourquoi|deshalb|1|Elle est allergique au lait ; {c'est pourquoi} elle ne mange pas de fromage.|
+phr|par conséquent|folglich, infolgedessen|2|Le vol a été annulé ; {par conséquent}, nous avons dormi à l'aéroport.|
+phr|à cause de|wegen|1|Le match a été annulé {à cause de} l'orage.|eher bei negativen Ursachen
+phr|grâce à|dank|1|{Grâce à} ton aide, j'ai fini mon travail à temps.|nur bei positiven Ursachen
+phr|en raison de|aufgrund, wegen|2|{En raison de} travaux, la rue est fermée jusqu'à lundi.|gehobener als à cause de
+phr|faute de|mangels, aus Mangel an|3|{Faute de} preuves, la police a dû relâcher le suspect.|
+phr|étant donné que|angesichts dessen, dass; da|3|{Étant donné que} personne n'a répondu, la réunion est annulée.|
+phr|puisque|da ja, weil ja|2|{Puisque} tu as déjà vu ce film, choisissons-en un autre.|bekannter Grund
+phr|si bien que|sodass|3|Il a neigé toute la nuit, {si bien que} l'école est restée fermée.|+ Indikativ
+phr|afin de|um zu|2|Elle économise chaque mois {afin de} s'acheter une moto.|afin que + Subjonctif
+phr|pour que|damit|1|Parle plus fort {pour que} grand-père puisse t'entendre.|+ Subjonctif
+phr|à condition que|unter der Bedingung, dass|2|Tu peux sortir {à condition que} tu sois rentrée avant minuit.|+ Subjonctif
+phr|à moins que|es sei denn, ausser wenn|3|Nous mangerons dehors, {à moins que} tu ne préfères rester au chaud.|+ Subjonctif, oft mit ne
+phr|tout d'abord|zuallererst|1|Je voudrais {tout d'abord} remercier mes parents, puis tous mes amis.|
+phr|en premier lieu|zuerst, an erster Stelle, in erster Linie|2|L'auteur parle {en premier lieu} des causes, ensuite des solutions.|
+phr|de plus|ausserdem, zudem|1|Cet appartement est trop petit ; {de plus}, il est sombre.|
+phr|en outre|überdies, ausserdem|3|Le train est rapide et confortable ; {en outre}, il pollue peu.|
+phr|non seulement|nicht nur|2|Il est {non seulement} arrivé en retard, mais il a aussi oublié le cadeau.|non seulement ..., mais aussi ...
+phr|par exemple|zum Beispiel|1|Mange plus de légumes, {par exemple} des carottes ou des épinards.|
+phr|c'est-à-dire|das heisst|1|Il part dans une quinzaine, {c'est-à-dire} dans deux semaines.|
+phr|autrement dit|mit anderen Worten|2|Il ne répond plus à mes messages ; {autrement dit}, c'est fini entre nous.|
+phr|en d'autres termes|mit anderen Worten, anders ausgedrückt|3|Les caisses sont vides ; {en d'autres termes}, l'entreprise est en faillite.|
+phr|en résumé|zusammengefasst|2|{En résumé}, ce livre raconte l'histoire d'une amitié impossible.|
+phr|en fin de compte|letzten Endes, schliesslich|2|Nous avons visité dix maisons et, {en fin de compte}, nous avons gardé la nôtre.|
+phr|en général|im Allgemeinen, meistens|1|{En général}, je me lève à sept heures, sauf le dimanche.|
+phr|dans l'ensemble|im Grossen und Ganzen|2|Il y a eu un peu de pluie, mais {dans l'ensemble} les vacances ont été réussies.|
+phr|dans une certaine mesure|in gewissem Masse|3|Tu as raison {dans une certaine mesure}, mais tu oublies un détail.|
+phr|à long terme|langfristig|2|Le tabac calme sur le moment, mais {à long terme} il détruit les poumons.|Gegenteil: à court terme
+phr|à première vue|auf den ersten Blick|2|{À première vue}, l'exercice semble facile, mais il cache un piège.|
+phr|par rapport à|im Vergleich zu|2|Les prix ont doublé {par rapport à} l'année dernière.|
+phr|d'après|laut, gemäss|1|{D'après} la météo, il va neiger demain.|
+phr|il s'agit de|es geht um, es handelt sich um|2|Dans ce roman, {il s'agit de} deux frères qui se détestent.|immer mit il: nicht «le livre s'agit de»
+phr|il va de soi que|es versteht sich von selbst, dass|3|{Il va de soi que} les frais de voyage seront remboursés.|+ Indikativ
+phr|il est vrai que|es stimmt, dass|1|{Il est vrai que} Zurich est cher, mais on y gagne bien sa vie.|
+phr|il est indéniable que|es ist unbestreitbar, dass|3|{Il est indéniable que} les glaciers fondent de plus en plus vite.|
+phr|être d'accord avec|einverstanden sein mit|1|Je ne peux pas {être d'accord avec} une idée aussi injuste.|
+phr|être contre|dagegen sein, gegen etwas sein|1|Presque tous les élèves disent {être contre} l'uniforme scolaire.|
+phr|peser le pour et le contre|das Für und Wider abwägen|2|Avant de changer de métier, il a pris le temps de {peser le pour et le contre}.|
+phr|couper la parole à|ins Wort fallen|2|Dans un débat, il est impoli de {couper la parole à} son adversaire.|
+phr|prendre la parole|das Wort ergreifen|2|Très timide, elle n'ose jamais {prendre la parole} en public.|
+phr|prendre parti pour|Partei ergreifen für|3|Dans leur divorce, je refuse de {prendre parti pour} l'un ou l'autre.|
+phr|changer d'avis|die Meinung ändern|1|Il voulait partir, mais la pluie l'a fait {changer d'avis}.|
+phr|donner son avis|seine Meinung sagen|1|À la fin du cours, chacun a pu {donner son avis} sur le poème.|
+phr|tirer une conclusion|einen Schluss ziehen|2|Il est trop tôt pour {tirer une conclusion} de ces quelques chiffres.|
+phr|rien à voir avec|nichts zu tun mit|2|Son départ n'a {rien à voir avec} notre dispute, il avait un train à prendre.|n'avoir rien à voir avec
+phr|sans aucun doute|zweifellos|2|C'est {sans aucun doute} le plus beau jour de ma vie.|sans doute allein = wahrscheinlich
+v|insinuer|andeuten, unterstellen|3|Vous semblez {insinuer} que je n'ai pas dit la vérité.|
+n|une réticence|Vorbehalt, Zurückhaltung|3|Malgré quelques {réticences}, le conseil a accepté le projet.|
+adv|inversement|umgekehrt|2|Les adultes peuvent apprendre des jeunes, et {inversement}.|
+phr|en somme|kurzum, alles in allem|3|{En somme}, les avantages l'emportent sur les inconvénients.|

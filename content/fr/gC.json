@@ -1,0 +1,2126 @@
+[
+ {
+  "id": 51,
+  "level": 2,
+  "rule": "Mit si + imparfait stellt man sich etwas vor, das jetzt nicht zutrifft oder kaum eintreten wird. Im Hauptsatz steht das conditionnel présent. Im si-Satz steht nie das conditionnel, auch wenn das Deutsche in beiden Teilen «hätte», «wäre» oder «würde» braucht. Das imparfait drückt hier keine Vergangenheit aus. Vor il und ils wird si zu s'.",
+  "form": "si + imparfait, conditionnel présent",
+  "ex": [
+   {
+    "en": "Si j'avais un jardin, je planterais des tomates.",
+    "de": "Wenn ich einen Garten hätte, würde ich Tomaten pflanzen."
+   },
+   {
+    "en": "S'il parlait plus lentement, on le comprendrait mieux.",
+    "de": "Wenn er langsamer sprechen würde, würde man ihn besser verstehen."
+   },
+   {
+    "en": "Que ferais-tu si tu étais ministre ?",
+    "de": "Was würdest du tun, wenn du Ministerin wärst?"
+   }
+  ],
+  "err": {
+   "wrong": "Si j'aurais de l'argent, je voyagerais.",
+   "right": "Si j'avais de l'argent, je voyagerais.",
+   "why": "Im Deutschen steht in beiden Teilen der Konjunktiv II. Im Französischen gehört das conditionnel nur in den Hauptsatz."
+  },
+  "tip": "Les «si» n'aiment pas les «-rais»: nach si nie eine Form auf -rais.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Si j'___ plus de temps, je lirais tout Balzac.",
+    "h": "avoir",
+    "o": [
+     "avais",
+     "aurais",
+     "ai",
+     "aurai"
+    ],
+    "x": "Im irrealen si-Satz der Gegenwart steht das imparfait."
+   },
+   {
+    "t": "gap",
+    "s": "Si les gens mangeaient moins de viande, la planète ___ mieux.",
+    "h": "aller",
+    "o": [
+     "irait",
+     "ira",
+     "va",
+     "aille"
+    ],
+    "x": "Nach si + imparfait steht im Hauptsatz das conditionnel présent: irait."
+   },
+   {
+    "t": "gap",
+    "s": "Nous viendrions plus souvent si vous ___ moins loin.",
+    "h": "habiter",
+    "o": [
+     "habitiez",
+     "habiteriez",
+     "habitez",
+     "habiterez"
+    ],
+    "x": "Der Hauptsatz steht im conditionnel présent, also braucht der si-Satz das imparfait."
+   },
+   {
+    "t": "error",
+    "s": "Si je serais riche, je ferais le tour du monde à la voile.",
+    "w": "serais",
+    "c": "étais",
+    "x": "Nach si steht das imparfait, nicht das conditionnel."
+   },
+   {
+    "t": "order",
+    "p": [
+     "s'il",
+     "faisait",
+     "moins froid",
+     "nous",
+     "mangerions",
+     "dehors"
+    ],
+    "alt": [
+     "nous mangerions dehors s'il faisait moins froid"
+    ],
+    "x": "Si + imparfait, im Hauptsatz conditionnel présent."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je n'ai pas de voiture, donc je prends le train.",
+    "i": "Sage, was sonst wäre. Beginne mit «Si j'avais une voiture» und verneine den Hauptsatz mit «ne … pas».",
+    "a": [
+     "Si j'avais une voiture, je ne prendrais pas le train."
+    ],
+    "x": "Irreale Gegenwart: si + imparfait, dann conditionnel présent."
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "level": 3,
+  "rule": "Mit si + plus-que-parfait stellt man sich vor, dass etwas in der Vergangenheit anders gewesen wäre. Es lässt sich nicht mehr ändern. Im Hauptsatz steht das conditionnel passé (aurais oder serais + participe passé). Wirkt die Folge bis heute, steht im Hauptsatz das conditionnel présent: Si j'avais étudié la médecine, je serais médecin aujourd'hui.",
+  "form": "si + plus-que-parfait, conditionnel passé",
+  "ex": [
+   {
+    "en": "Si nous avions réservé, nous aurions eu une table.",
+    "de": "Wenn wir reserviert hätten, hätten wir einen Tisch bekommen."
+   },
+   {
+    "en": "Si elle était restée à Paris, elle ne l'aurait jamais rencontré.",
+    "de": "Wenn sie in Paris geblieben wäre, hätte sie ihn nie kennengelernt."
+   },
+   {
+    "en": "Si tu avais dormi, tu serais moins fatigué maintenant.",
+    "de": "Wenn du geschlafen hättest, wärst du jetzt weniger müde."
+   }
+  ],
+  "err": {
+   "wrong": "Si j'aurais su, je serais venu.",
+   "right": "Si j'avais su, je serais venu.",
+   "why": "«Wenn ich gewusst hätte» verleitet zu aurais su. Nach si steht aber das plus-que-parfait: avais su."
+  },
+  "tip": "Si j'avais su, je ne serais pas venu: avais oder étais nach si, aurais oder serais im Hauptsatz.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "« Si tu m'___ hier soir, je serais venue te chercher », dit Julie.",
+    "h": "appeler",
+    "o": [
+     "avais appelée",
+     "aurais appelée",
+     "as appelée",
+     "appelleras"
+    ],
+    "x": "Irreale Vergangenheit: Nach si steht das plus-que-parfait."
+   },
+   {
+    "t": "gap",
+    "s": "Si les secours étaient arrivés plus tôt, l'alpiniste ___.",
+    "h": "survivre",
+    "o": [
+     "aurait survécu",
+     "avait survécu",
+     "a survécu",
+     "survivra"
+    ],
+    "x": "Nach si + plus-que-parfait steht im Hauptsatz das conditionnel passé."
+   },
+   {
+    "t": "gap",
+    "s": "Elle n'aurait pas raté son train si elle ___ à l'heure.",
+    "h": "partir",
+    "o": [
+     "était partie",
+     "serait partie",
+     "est partie",
+     "sera partie"
+    ],
+    "x": "Im si-Satz steht das plus-que-parfait; partir bildet es mit être."
+   },
+   {
+    "t": "error",
+    "s": "Si j'aurais su la vérité, je n'aurais rien dit.",
+    "w": "j'aurais",
+    "c": "j'avais",
+    "x": "Nach si steht das plus-que-parfait (j'avais su), nicht das conditionnel passé."
+   },
+   {
+    "t": "order",
+    "p": [
+     "nous",
+     "aurions dormi",
+     "si",
+     "les voisins",
+     "avaient fait",
+     "moins de bruit"
+    ],
+    "alt": [
+     "si les voisins avaient fait moins de bruit nous aurions dormi"
+    ],
+    "x": "Conditionnel passé im Hauptsatz, plus-que-parfait nach si."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il a plu, donc nous ne sommes pas sortis.",
+    "i": "Sage, was sonst gewesen wäre. Beginne mit «S'il n'avait pas plu».",
+    "a": [
+     "S'il n'avait pas plu, nous serions sortis.",
+     "S'il n'avait pas plu, nous serions sorties."
+    ],
+    "x": "Im Hauptsatz steht das conditionnel passé, bei sortir mit être."
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "level": 2,
+  "rule": "Das deutsche «wenn» hat zwei Entsprechungen. Si nennt eine Bedingung: Es ist offen, ob sie eintritt. Quand nennt einen Zeitpunkt oder eine Wiederholung: Es geschieht sicher. Auch «als» (einmal in der Vergangenheit) heisst quand. Zudem bedeutet si in der indirekten Frage «ob»; dort sind futur und conditionnel erlaubt: Je me demande s'il viendra.",
+  "form": "si = falls / ob; quand = sobald, immer wenn, als",
+  "ex": [
+   {
+    "en": "Si tu gagnes, on fera la fête.",
+    "de": "Wenn (falls) du gewinnst, feiern wir."
+   },
+   {
+    "en": "Quand tu auras dix-huit ans, tu pourras voter.",
+    "de": "Wenn du achtzehn bist, darfst du abstimmen."
+   },
+   {
+    "en": "Je ne sais pas si elle acceptera.",
+    "de": "Ich weiss nicht, ob sie zusagen wird."
+   }
+  ],
+  "err": {
+   "wrong": "Si j'étais enfant, j'habitais à Berne.",
+   "right": "Quand j'étais enfant, j'habitais à Berne.",
+   "why": "Gemeint ist «als», ein Zeitraum, der wirklich stattgefunden hat. Si würde eine Bedingung ausdrücken."
+  },
+  "tip": "Passt «falls» oder «ob», heisst es si; passt «als», «sobald» oder «immer wenn», heisst es quand.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je ne sais pas encore ___ Paul viendra ou non.",
+    "o": [
+     "si",
+     "quand",
+     "que",
+     "lorsque"
+    ],
+    "x": "«Ob … oder nicht» heisst si … ou non."
+   },
+   {
+    "t": "gap",
+    "s": "___ j'étais petite, je croyais au Père Noël.",
+    "o": [
+     "Quand",
+     "Si",
+     "Que",
+     "Est-ce que"
+    ],
+    "x": "«Als ich klein war» ist ein Zeitraum in der Vergangenheit, also quand."
+   },
+   {
+    "t": "gap",
+    "s": "Demande-lui s'il ___ à la fête samedi prochain.",
+    "h": "venir",
+    "o": [
+     "viendra",
+     "vienne",
+     "venir",
+     "venu"
+    ],
+    "x": "Nach si im Sinn von «ob» ist das futur erlaubt; ein subjonctif steht hier nicht."
+   },
+   {
+    "t": "error",
+    "s": "Le médecin m'a demandé quand j'étais végétarienne ou non.",
+    "w": "quand",
+    "c": "si",
+    "x": "«Ob … oder nicht» heisst in der indirekten Frage si."
+   },
+   {
+    "t": "order",
+    "p": [
+     "personne",
+     "ne sait",
+     "si",
+     "ce tableau",
+     "est",
+     "authentique"
+    ],
+    "x": "Indirekte Frage: si («ob») + Subjekt + Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "« Est-ce que tu as faim ? »",
+    "i": "Forme in eine indirekte Frage um. Beginne mit «Il me demande».",
+    "a": [
+     "Il me demande si j'ai faim."
+    ],
+    "x": "Aus est-ce que wird in der indirekten Frage si, und tu wird zu je."
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "level": 3,
+  "rule": "Bedingungen lassen sich auch ohne si ausdrücken. Au cas où («für den Fall, dass») verlangt das conditionnel. À condition que («unter der Bedingung, dass») verlangt den subjonctif; bei gleichem Subjekt steht à condition de + Infinitiv. Sinon («sonst») verbindet zwei Hauptsätze. Sans + Nomen («ohne») ersetzt einen verneinten si-Satz, im Hauptsatz steht dann oft das conditionnel.",
+  "form": "au cas où + conditionnel; à condition que + subjonctif; sinon + Hauptsatz; sans + Nomen",
+  "ex": [
+   {
+    "en": "Je te laisse mon numéro au cas où tu aurais un problème.",
+    "de": "Ich gebe dir meine Nummer für den Fall, dass du ein Problem hast."
+   },
+   {
+    "en": "Tu peux sortir à condition que tu sois là à minuit.",
+    "de": "Du darfst ausgehen unter der Bedingung, dass du um Mitternacht da bist."
+   },
+   {
+    "en": "Mets ton manteau, sinon tu auras froid.",
+    "de": "Zieh den Mantel an, sonst hast du kalt."
+   },
+   {
+    "en": "Sans toi, je me serais perdue.",
+    "de": "Ohne dich hätte ich mich verirrt."
+   }
+  ],
+  "err": {
+   "wrong": "Prends de l'argent au cas où le restaurant est cher.",
+   "right": "Prends de l'argent au cas où le restaurant serait cher.",
+   "why": "Im Deutschen steht nach «für den Fall, dass» der Indikativ. Au cas où verlangt das conditionnel."
+  },
+  "tip": "Au cas où ist nur eine Annahme, darum conditionnel; à condition que stellt eine Forderung, darum subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Prends un parapluie au cas où il ___.",
+    "h": "pleuvoir",
+    "o": [
+     "pleuvrait",
+     "pleuve",
+     "pleuvra",
+     "pleut"
+    ],
+    "x": "Nach au cas où steht das conditionnel."
+   },
+   {
+    "t": "gap",
+    "s": "Je te prête mon vélo à condition que tu me le ___ ce soir.",
+    "h": "rendre",
+    "o": [
+     "rendes",
+     "rends",
+     "rendrais",
+     "rendre"
+    ],
+    "x": "À condition que verlangt den subjonctif: que tu rendes."
+   },
+   {
+    "t": "gap",
+    "s": "Dépêche-toi, ___ tu vas rater le bus !",
+    "o": [
+     "sinon",
+     "au cas où",
+     "à condition que",
+     "sans"
+    ],
+    "x": "«Sonst» heisst sinon; danach folgt ein normaler Hauptsatz."
+   },
+   {
+    "t": "error",
+    "s": "Elle viendra à condition que tu es poli avec elle.",
+    "w": "es",
+    "c": "sois",
+    "x": "Nach à condition que steht der subjonctif: que tu sois."
+   },
+   {
+    "t": "order",
+    "p": [
+     "sans",
+     "ton aide",
+     "je",
+     "n'aurais jamais",
+     "réussi"
+    ],
+    "alt": [
+     "je n'aurais jamais réussi sans ton aide"
+    ],
+    "x": "Sans + Nomen ersetzt «si tu ne m'avais pas aidé»."
+   },
+   {
+    "t": "rewrite",
+    "s": "S'il n'y avait pas d'eau, il n'y aurait pas de vie.",
+    "i": "Ersetze den si-Satz durch «sans» + Nomen. Beginne mit «Sans».",
+    "a": [
+     "Sans eau, il n'y aurait pas de vie.",
+     "Sans l'eau, il n'y aurait pas de vie."
+    ],
+    "x": "Sans + Nomen ersetzt den verneinten si-Satz; das conditionnel bleibt."
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "level": 1,
+  "rule": "Für je, tu, il und ils nimmt man den Stamm der 3. Person Mehrzahl im présent (ils finissent, ils prennent) und hängt -e, -es, -e, -ent an. Für nous und vous nimmt man den Stamm von nous und die Endungen -ions, -iez; diese Formen sehen aus wie das imparfait. Bei Verben auf -er sind je, tu, il und ils gleich wie im présent. Vor der Form steht fast immer que.",
+  "form": "ils-Stamm + -e, -es, -e, -ent; nous-Stamm + -ions, -iez",
+  "ex": [
+   {
+    "en": "Il faut que je finisse ce livre.",
+    "de": "Ich muss dieses Buch fertig lesen."
+   },
+   {
+    "en": "Il faut que tu prennes le bus.",
+    "de": "Du musst den Bus nehmen."
+   },
+   {
+    "en": "Il faut que nous prenions une décision.",
+    "de": "Wir müssen eine Entscheidung treffen."
+   }
+  ],
+  "err": {
+   "wrong": "Il faut que je prends le train.",
+   "right": "Il faut que je prenne le train.",
+   "why": "Im Deutschen steht nach «dass» der Indikativ. Nach il faut que braucht es die Form aus ils prennent: que je prenne."
+  },
+  "tip": "Zuerst ils … ent bilden, dann -ent durch die neue Endung ersetzen: ils viennent, que je vienne.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Il faut que je ___ cette lettre avant midi.",
+    "h": "finir",
+    "o": [
+     "finisse",
+     "finis",
+     "finirai",
+     "finissais"
+    ],
+    "x": "Stamm aus ils finissent + -e: que je finisse."
+   },
+   {
+    "t": "gap",
+    "s": "Il faut que vous ___ ce médicament deux fois par jour.",
+    "h": "prendre",
+    "o": [
+     "preniez",
+     "prenez",
+     "prendriez",
+     "prennent"
+    ],
+    "x": "Vous nimmt den nous-Stamm pren- + -iez, wie im imparfait."
+   },
+   {
+    "t": "gap",
+    "s": "Je veux que les élèves ___ le texte jusqu'à la fin.",
+    "h": "lire",
+    "o": [
+     "lisent",
+     "lise",
+     "liront",
+     "lisaient"
+    ],
+    "x": "Les élèves ist 3. Person Mehrzahl: qu'ils lisent."
+   },
+   {
+    "t": "error",
+    "s": "Il faut que tu viens à la réunion de demain.",
+    "w": "viens",
+    "c": "viennes",
+    "x": "Stamm aus ils viennent + -es: que tu viennes."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il faut",
+     "que",
+     "nous",
+     "buvions",
+     "plus",
+     "d'eau"
+    ],
+    "x": "Nous nimmt den nous-Stamm buv- + -ions."
+   },
+   {
+    "t": "rewrite",
+    "s": "Tu dois apprendre ce poème.",
+    "i": "Beginne mit «Il faut que tu».",
+    "a": [
+     "Il faut que tu apprennes ce poème."
+    ],
+    "x": "Stamm aus ils apprennent + -es: que tu apprennes."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "level": 2,
+  "rule": "Einige häufige Verben haben einen eigenen Stamm. Être: sois, sois, soit, soyons, soyez, soient. Avoir: aie, aies, ait, ayons, ayez, aient. Faire: fasse, savoir: sache, pouvoir: puisse; diese drei behalten den Stamm in allen Personen (fassions, sachiez, puissions). Aller und vouloir wechseln: que j'aille, que nous allions; que je veuille, que nous voulions. Il faut wird zu qu'il faille, il pleut zu qu'il pleuve.",
+  "form": "soit, ait, fasse, sache, puisse, aille (nous allions), veuille (nous voulions)",
+  "ex": [
+   {
+    "en": "Il faut que tu sois là à huit heures.",
+    "de": "Du musst um acht Uhr da sein."
+   },
+   {
+    "en": "Je voudrais qu'il fasse beau demain.",
+    "de": "Ich möchte, dass morgen schönes Wetter ist."
+   },
+   {
+    "en": "Il est possible que nous allions en Bretagne.",
+    "de": "Es ist möglich, dass wir in die Bretagne fahren."
+   }
+  ],
+  "err": {
+   "wrong": "Il faut que tu fais attention.",
+   "right": "Il faut que tu fasses attention.",
+   "why": "Faire hat einen eigenen Stamm: fass-. Der Indikativ fais steht nach il faut que nicht."
+  },
+  "tip": "Soit und ait enden in der 3. Person auf -t, alle anderen auf -e: fasse, puisse, aille.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Il faut que tu ___ patient avec lui.",
+    "h": "être",
+    "o": [
+     "sois",
+     "soit",
+     "es",
+     "seras"
+    ],
+    "x": "Être im subjonctif: que tu sois; soit gehört zu il."
+   },
+   {
+    "t": "gap",
+    "s": "Il est possible qu'elle ___ raison.",
+    "h": "avoir",
+    "o": [
+     "ait",
+     "aie",
+     "a",
+     "aura"
+    ],
+    "x": "Avoir im subjonctif: qu'elle ait; aie gehört zu je."
+   },
+   {
+    "t": "gap",
+    "s": "Parle plus fort pour que tout le monde ___ t'entendre.",
+    "h": "pouvoir",
+    "o": [
+     "puisse",
+     "peut",
+     "pourra",
+     "puissent"
+    ],
+    "x": "Pouvoir hat den Stamm puiss-; tout le monde ist Einzahl."
+   },
+   {
+    "t": "error",
+    "s": "Je voudrais que tu vas chez le dentiste cette semaine.",
+    "w": "vas",
+    "c": "ailles",
+    "x": "Aller im subjonctif: que tu ailles."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il est important",
+     "que",
+     "nous",
+     "sachions",
+     "la vérité"
+    ],
+    "x": "Savoir hat den Stamm sach-: que nous sachions."
+   },
+   {
+    "t": "rewrite",
+    "s": "Vous devez faire un effort.",
+    "i": "Beginne mit «Il faut que vous».",
+    "a": [
+     "Il faut que vous fassiez un effort."
+    ],
+    "x": "Faire im subjonctif: que vous fassiez."
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "level": 1,
+  "rule": "Nach Ausdrücken der Notwendigkeit und des Willens steht que + subjonctif: il faut que, il est nécessaire que, vouloir que, souhaiter que, préférer que, demander que. «Ich will, dass du …» heisst je veux que tu + subjonctif. «Er muss …» lässt sich mit il faut qu'il + subjonctif ausdrücken. Der subjonctif steht auch dann, wenn die Handlung in der Zukunft liegt; eine Form für das futur gibt es nicht.",
+  "form": "il faut que / vouloir que + Subjekt + subjonctif",
+  "ex": [
+   {
+    "en": "Il faut que je parte.",
+    "de": "Ich muss gehen."
+   },
+   {
+    "en": "Ma mère veut que je rentre avant minuit.",
+    "de": "Meine Mutter will, dass ich vor Mitternacht heimkomme."
+   },
+   {
+    "en": "Je préfère que tu me dises la vérité.",
+    "de": "Es ist mir lieber, wenn du mir die Wahrheit sagst."
+   }
+  ],
+  "err": {
+   "wrong": "Je veux que tu viendras demain.",
+   "right": "Je veux que tu viennes demain.",
+   "why": "Auch wenn die Handlung morgen stattfindet: Nach vouloir que steht der subjonctif, nie das futur."
+  },
+  "tip": "Muss oder will jemand etwas von jemandem, folgt que + subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Mes parents veulent que je ___ des études de droit.",
+    "h": "faire",
+    "o": [
+     "fasse",
+     "fais",
+     "ferai",
+     "faire"
+    ],
+    "x": "Vouloir que verlangt den subjonctif: que je fasse."
+   },
+   {
+    "t": "gap",
+    "s": "Il faut que nous ___ demain à six heures.",
+    "h": "partir",
+    "o": [
+     "partions",
+     "partons",
+     "partirons",
+     "partirions"
+    ],
+    "x": "Il faut que verlangt den subjonctif, auch für Zukünftiges."
+   },
+   {
+    "t": "gap",
+    "s": "Ma mère veut ___ plus tôt le dimanche soir.",
+    "o": [
+     "que je rentre",
+     "que je rentrerai",
+     "moi rentrer",
+     "que moi rentre"
+    ],
+    "x": "«Sie will, dass ich …» heisst vouloir que + Subjekt + subjonctif."
+   },
+   {
+    "t": "error",
+    "s": "Le prof veut que nous lisons un roman de Camus.",
+    "w": "lisons",
+    "c": "lisions",
+    "x": "Nach vouloir que steht der subjonctif: que nous lisions."
+   },
+   {
+    "t": "order",
+    "p": [
+     "mon père",
+     "ne veut pas",
+     "que",
+     "je",
+     "conduise",
+     "sa voiture"
+    ],
+    "x": "Vouloir que + Subjekt + subjonctif."
+   },
+   {
+    "t": "rewrite",
+    "s": "Partez tout de suite !",
+    "i": "Beginne mit «Je veux que vous».",
+    "a": [
+     "Je veux que vous partiez tout de suite."
+    ],
+    "x": "Nach vouloir que steht der subjonctif: que vous partiez."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "level": 2,
+  "rule": "Nach Ausdrücken des Gefühls und der Wertung steht que + subjonctif, auch wenn die Sache eine Tatsache ist. Dazu gehören être content / triste / surpris / fier que, avoir peur que, regretter que, c'est dommage que, il est normal que, je trouve bizarre que. Es zählt, dass man auf etwas reagiert, nicht ob es stimmt. Sind beide Subjekte gleich, nimmt man de + Infinitiv: Je suis contente de venir.",
+  "form": "Gefühl oder Wertung + que + subjonctif",
+  "ex": [
+   {
+    "en": "Je suis contente que tu sois là.",
+    "de": "Ich bin froh, dass du da bist."
+   },
+   {
+    "en": "C'est dommage qu'il pleuve.",
+    "de": "Schade, dass es regnet."
+   },
+   {
+    "en": "Il est normal que les enfants aient peur du noir.",
+    "de": "Es ist normal, dass Kinder Angst vor der Dunkelheit haben."
+   }
+  ],
+  "err": {
+   "wrong": "Je suis triste que tu pars.",
+   "right": "Je suis triste que tu partes.",
+   "why": "Dass du gehst, ist zwar eine Tatsache. Nach einem Gefühl steht aber trotzdem der subjonctif."
+  },
+  "tip": "Herz oder Urteil im Hauptsatz, subjonctif im Nebensatz.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je suis contente que tu ___ enfin guéri.",
+    "h": "être",
+    "o": [
+     "sois",
+     "es",
+     "seras",
+     "soit"
+    ],
+    "x": "Nach être content que steht der subjonctif: que tu sois."
+   },
+   {
+    "t": "gap",
+    "s": "C'est dommage que vous ne ___ pas rester plus longtemps.",
+    "h": "pouvoir",
+    "o": [
+     "puissiez",
+     "pouvez",
+     "pourrez",
+     "pouviez"
+    ],
+    "x": "C'est dommage que ist eine Wertung und verlangt den subjonctif."
+   },
+   {
+    "t": "gap",
+    "s": "Ses parents ont peur qu'elle ___ vivre à l'étranger.",
+    "h": "partir",
+    "o": [
+     "parte",
+     "part",
+     "partira",
+     "partirait"
+    ],
+    "x": "Avoir peur que verlangt den subjonctif, auch wenn es um die Zukunft geht."
+   },
+   {
+    "t": "error",
+    "s": "Je suis étonnée que tu ne connais pas cette chanson.",
+    "w": "connais",
+    "c": "connaisses",
+    "x": "Staunen ist ein Gefühl: que tu ne connaisses pas."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "dommage",
+     "que",
+     "ton frère",
+     "soit",
+     "malade"
+    ],
+    "x": "Wertung + que + Subjekt + subjonctif."
+   },
+   {
+    "t": "rewrite",
+    "s": "Tu viens au concert. J'en suis ravie.",
+    "i": "Verbinde die Sätze. Beginne mit «Je suis ravie que tu».",
+    "a": [
+     "Je suis ravie que tu viennes au concert."
+    ],
+    "x": "Freude + que verlangt den subjonctif: que tu viennes."
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "level": 2,
+  "rule": "Nach penser que, croire que, trouver que und être sûr que steht der indicatif, denn man hält etwas für wahr. Wird der Hauptsatz verneint, steht in der Regel der subjonctif, weil die Sache nun zweifelhaft ist: Je ne pense pas qu'il ait raison. Auch nach der Frage mit Inversion ist der subjonctif üblich: Penses-tu que ce soit vrai ? Ist nur der Nebensatz verneint, bleibt der indicatif: Je pense qu'il n'est pas là.",
+  "form": "penser que + indicatif; ne pas penser que + subjonctif",
+  "ex": [
+   {
+    "en": "Je pense que c'est une bonne idée.",
+    "de": "Ich denke, dass das eine gute Idee ist."
+   },
+   {
+    "en": "Je ne pense pas que ce soit une bonne idée.",
+    "de": "Ich denke nicht, dass das eine gute Idee ist."
+   },
+   {
+    "en": "Je suis sûre qu'il viendra.",
+    "de": "Ich bin sicher, dass er kommt."
+   }
+  ],
+  "err": {
+   "wrong": "Je pense qu'il soit malade.",
+   "right": "Je pense qu'il est malade.",
+   "why": "Penser que klingt nach Unsicherheit. Im Französischen gilt es bejaht aber als Feststellung und verlangt den indicatif."
+  },
+  "tip": "Ohne ne … pas im Hauptsatz: indicatif; mit ne … pas: subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je pense que tu ___ raison.",
+    "h": "avoir",
+    "o": [
+     "as",
+     "aies",
+     "ait",
+     "avoir"
+    ],
+    "x": "Penser que ist bejaht, also steht der indicatif: tu as."
+   },
+   {
+    "t": "gap",
+    "s": "Je ne pense pas que ce film ___ adapté aux enfants.",
+    "h": "être",
+    "o": [
+     "soit",
+     "est",
+     "sois",
+     "être"
+    ],
+    "x": "Der Hauptsatz ist verneint, darum steht nach der Regel der subjonctif: soit."
+   },
+   {
+    "t": "gap",
+    "s": "Elle croit que son fils ___ tout, mais elle se trompe.",
+    "h": "savoir",
+    "o": [
+     "sait",
+     "sache",
+     "sachent",
+     "savoir"
+    ],
+    "x": "Croire que ist bejaht und verlangt den indicatif, auch wenn sie sich irrt."
+   },
+   {
+    "t": "error",
+    "s": "Je ne crois pas que Marc vient à la fête ce soir.",
+    "w": "vient",
+    "c": "vienne",
+    "x": "Nach ne pas croire que steht der subjonctif: qu'il vienne."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je",
+     "ne pense pas",
+     "que",
+     "cette réponse",
+     "soit",
+     "correcte"
+    ],
+    "x": "Verneinter Hauptsatz + que + subjonctif."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je crois que c'est possible.",
+    "i": "Verneine den Hauptsatz mit «ne … pas» und passe den Nebensatz an.",
+    "a": [
+     "Je ne crois pas que ce soit possible."
+    ],
+    "x": "Aus c'est wird nach ne pas croire que der subjonctif ce soit."
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "level": 2,
+  "rule": "Nach bestimmten Konjunktionen steht immer der subjonctif: bien que und quoique (obwohl), pour que und afin que (damit), avant que (bevor), jusqu'à ce que (bis), sans que (ohne dass), pourvu que (sofern). Dagegen stehen parce que, pendant que, dès que und après que mit dem indicatif. Nach avant que kann in gehobener Sprache ein ne stehen, das nicht verneint: avant qu'il ne parte.",
+  "form": "bien que / pour que / avant que / sans que + subjonctif",
+  "ex": [
+   {
+    "en": "Bien qu'il fasse froid, elle nage dans le lac.",
+    "de": "Obwohl es kalt ist, schwimmt sie im See."
+   },
+   {
+    "en": "Je te le répète pour que tu comprennes.",
+    "de": "Ich wiederhole es dir, damit du es verstehst."
+   },
+   {
+    "en": "Partons avant qu'il pleuve.",
+    "de": "Gehen wir, bevor es regnet."
+   }
+  ],
+  "err": {
+   "wrong": "Bien que je suis fatigué, je sors.",
+   "right": "Bien que je sois fatigué, je sors.",
+   "why": "Im Deutschen steht nach «obwohl» der Indikativ. Bien que verlangt immer den subjonctif, auch bei Tatsachen."
+  },
+  "tip": "Bien que, pour que, avant que, sans que: vier Mal que, vier Mal subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Bien qu'il ___ riche, il vit très simplement.",
+    "h": "être",
+    "o": [
+     "soit",
+     "est",
+     "sera",
+     "être"
+    ],
+    "x": "Bien que verlangt den subjonctif, auch bei einer Tatsache."
+   },
+   {
+    "t": "gap",
+    "s": "Je t'explique la règle pour que tu ___ répondre toi-même.",
+    "h": "pouvoir",
+    "o": [
+     "puisses",
+     "peux",
+     "pourras",
+     "puisse"
+    ],
+    "x": "Pour que verlangt den subjonctif: que tu puisses."
+   },
+   {
+    "t": "gap",
+    "s": "Rentrons vite ___ l'orage soit là !",
+    "o": [
+     "avant que",
+     "parce que",
+     "dès que",
+     "pendant que"
+    ],
+    "x": "Der subjonctif soit passt nur zu avant que; die anderen verlangen den indicatif."
+   },
+   {
+    "t": "error",
+    "s": "Elle continue son travail bien qu'elle a de la fièvre.",
+    "w": "a",
+    "c": "ait",
+    "x": "Nach bien que steht der subjonctif: qu'elle ait."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "est sortie",
+     "sans que",
+     "nous",
+     "la",
+     "voyions"
+    ],
+    "alt": [
+     "sans que nous la voyions elle est sortie"
+    ],
+    "x": "Sans que verlangt den subjonctif: voyions."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il est malade, mais il travaille.",
+    "i": "Verbinde mit «bien que». Beginne mit «Bien qu'il».",
+    "a": [
+     "Bien qu'il soit malade, il travaille."
+    ],
+    "x": "Bien que + subjonctif; mais fällt weg."
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "level": 3,
+  "rule": "Einige Ausdrücke wirken wie Auslöser des subjonctif, stehen aber mit dem indicatif: espérer que (oft mit futur), après que, il est probable que, il est certain que, il me semble que. Dagegen verlangen souhaiter que, avant que, il est possible que, il est peu probable que und douter que den subjonctif. Die Grenze: Gilt etwas als eher sicher oder schon geschehen, steht der indicatif; bleibt es nur möglich oder gewünscht, steht der subjonctif.",
+  "form": "espérer que, après que, il est probable que + indicatif; souhaiter que, avant que, il est possible que + subjonctif",
+  "ex": [
+   {
+    "en": "J'espère que tu vas bien.",
+    "de": "Ich hoffe, dass es dir gut geht."
+   },
+   {
+    "en": "Il est probable qu'il neigera, mais il est possible qu'il pleuve.",
+    "de": "Wahrscheinlich schneit es, aber es ist möglich, dass es regnet."
+   },
+   {
+    "en": "Je t'appellerai après que le film sera fini.",
+    "de": "Ich rufe dich an, nachdem der Film zu Ende ist."
+   }
+  ],
+  "err": {
+   "wrong": "J'espère que tu sois heureuse là-bas.",
+   "right": "J'espère que tu seras heureuse là-bas.",
+   "why": "Weil vouloir que und souhaiter que den subjonctif verlangen, setzt man ihn auch nach espérer que. Dieses steht aber mit dem indicatif."
+  },
+  "tip": "Hoffen und Wahrscheinliches: indicatif; Wünschen und Mögliches: subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "J'espère que vous ___ bon voyage demain.",
+    "h": "faire",
+    "o": [
+     "ferez",
+     "fassiez",
+     "faisiez",
+     "fassent"
+    ],
+    "x": "Espérer que steht mit dem indicatif, für die Zukunft mit dem futur."
+   },
+   {
+    "t": "gap",
+    "s": "Il est probable que le train ___ du retard ce soir.",
+    "h": "avoir",
+    "o": [
+     "aura",
+     "ait",
+     "aie",
+     "avoir"
+    ],
+    "x": "Il est probable que gilt als fast sicher und steht mit dem indicatif."
+   },
+   {
+    "t": "gap",
+    "s": "Il est possible que le musée ___ fermé demain.",
+    "h": "être",
+    "o": [
+     "soit",
+     "est",
+     "sera",
+     "sois"
+    ],
+    "x": "Il est possible que verlangt den subjonctif."
+   },
+   {
+    "t": "error",
+    "s": "Nous partirons après que tu aies mangé.",
+    "w": "aies",
+    "c": "auras",
+    "x": "Après que steht mit dem indicatif, hier mit dem futur antérieur: tu auras mangé. In der Umgangssprache hört man oft den subjonctif, in der Prüfung gilt der indicatif."
+   },
+   {
+    "t": "order",
+    "p": [
+     "j'espère",
+     "que",
+     "tu",
+     "te",
+     "sens",
+     "mieux"
+    ],
+    "x": "Espérer que steht mit dem indicatif: tu te sens."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je souhaite que tu réussisses.",
+    "i": "Ersetze «Je souhaite» durch «J'espère» und verwende das futur simple.",
+    "a": [
+     "J'espère que tu réussiras."
+    ],
+    "x": "Souhaiter que verlangt den subjonctif, espérer que den indicatif."
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "level": 3,
+  "rule": "Que + subjonctif steht nur, wenn Hauptsatz und Nebensatz verschiedene Subjekte haben. Ist es dieselbe Person, steht der Infinitiv: Je veux partir, aber je veux que tu partes. Nach Gefühlen braucht es de + Infinitiv: Je suis contente de venir. Aus pour que wird pour, aus avant que wird avant de, aus sans que wird sans, je mit Infinitiv. Bei bien que geht das nicht: Bien que je sois malade, je travaille.",
+  "form": "gleiches Subjekt: Infinitiv (vouloir partir, content de partir, pour partir)",
+  "ex": [
+   {
+    "en": "Je voudrais apprendre le russe.",
+    "de": "Ich möchte Russisch lernen."
+   },
+   {
+    "en": "Elle a peur de tomber.",
+    "de": "Sie hat Angst, dass sie hinfällt."
+   },
+   {
+    "en": "Il économise pour acheter une moto.",
+    "de": "Er spart, damit er ein Motorrad kaufen kann."
+   }
+  ],
+  "err": {
+   "wrong": "Je suis triste que je parte.",
+   "right": "Je suis triste de partir.",
+   "why": "Im Deutschen ist «Ich bin traurig, dass ich gehe» möglich. Im Französischen steht bei gleichem Subjekt der Infinitiv."
+  },
+  "tip": "Eine Person, ein Infinitiv; zwei Personen, que + subjonctif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je suis très heureuse ___ parmi vous ce soir.",
+    "o": [
+     "d'être",
+     "que je sois",
+     "être",
+     "que je suis"
+    ],
+    "x": "Beide Male ist das Subjekt je, also être heureux de + Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Plus tard, je voudrais ___ médecin.",
+    "o": [
+     "devenir",
+     "que je devienne",
+     "de devenir",
+     "à devenir"
+    ],
+    "x": "Gleiches Subjekt: Nach vouloir steht der Infinitiv ohne Präposition."
+   },
+   {
+    "t": "gap",
+    "s": "Il travaille le soir ___ payer ses études.",
+    "o": [
+     "pour",
+     "pour que",
+     "afin que",
+     "sans que"
+    ],
+    "x": "Vor einem Infinitiv steht pour; pour que und afin que brauchen einen Nebensatz."
+   },
+   {
+    "t": "error",
+    "s": "Nous avons peur que nous rations le dernier bus.",
+    "w": "que nous rations",
+    "c": "de rater",
+    "x": "Gleiches Subjekt: avoir peur de + Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je",
+     "me suis levée",
+     "tôt",
+     "pour",
+     "ne pas",
+     "rater",
+     "le bus"
+    ],
+    "alt": [
+     "pour ne pas rater le bus je me suis levée tôt"
+    ],
+    "x": "Gleiches Subjekt: pour + Infinitiv; ne pas steht zusammen davor."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je prends des notes. Je ne veux rien oublier.",
+    "i": "Verbinde mit «pour ne rien». Beginne mit «Je prends des notes».",
+    "a": [
+     "Je prends des notes pour ne rien oublier."
+    ],
+    "x": "Gleiches Subjekt: pour + Infinitiv statt pour que + subjonctif."
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "level": 3,
+  "rule": "Der subjonctif passé besteht aus dem subjonctif von avoir oder être und dem participe passé: que j'aie fini, qu'elle soit partie. Er steht nach denselben Auslösern wie der subjonctif présent, wenn die Handlung im Nebensatz schon abgeschlossen ist. Ist sie gleichzeitig oder kommt sie erst, steht der subjonctif présent. Für die Angleichung des Partizips gelten die Regeln des passé composé.",
+  "form": "que + aie / sois (subjonctif) + participe passé",
+  "ex": [
+   {
+    "en": "Je suis heureuse que tu aies réussi.",
+    "de": "Ich bin glücklich, dass du es geschafft hast."
+   },
+   {
+    "en": "C'est dommage qu'ils soient déjà partis.",
+    "de": "Schade, dass sie schon gegangen sind."
+   },
+   {
+    "en": "Je doute qu'elle ait dit la vérité.",
+    "de": "Ich bezweifle, dass sie die Wahrheit gesagt hat."
+   }
+  ],
+  "err": {
+   "wrong": "Je regrette que tu n'es pas venu hier.",
+   "right": "Je regrette que tu ne sois pas venu hier.",
+   "why": "Das passé composé ist indicatif. Nach regretter que muss das Hilfsverb im subjonctif stehen."
+  },
+  "tip": "Passé composé bilden und nur das Hilfsverb in den subjonctif setzen: il a dit, qu'il ait dit.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je suis désolée que tu ___ ton match hier.",
+    "h": "perdre",
+    "o": [
+     "aies perdu",
+     "as perdu",
+     "avais perdu",
+     "perdes"
+    ],
+    "x": "Gefühl + que und abgeschlossene Handlung (hier): subjonctif passé."
+   },
+   {
+    "t": "gap",
+    "s": "C'est dommage qu'elles ___ avant la fin du concert d'hier.",
+    "h": "partir",
+    "o": [
+     "soient parties",
+     "sont parties",
+     "soient parti",
+     "aient parti"
+    ],
+    "x": "Partir bildet die Form mit être, und das Partizip richtet sich nach elles."
+   },
+   {
+    "t": "gap",
+    "s": "Je doute qu'il ___ le roman avant d'écrire ce mauvais résumé.",
+    "h": "lire",
+    "o": [
+     "ait lu",
+     "a lu",
+     "avait lu",
+     "aie lu"
+    ],
+    "x": "Douter que verlangt den subjonctif; das Lesen läge vorher: qu'il ait lu."
+   },
+   {
+    "t": "error",
+    "s": "Nous sommes ravis que vous avez réussi votre examen.",
+    "w": "avez",
+    "c": "ayez",
+    "x": "Das Hilfsverb muss im subjonctif stehen: que vous ayez réussi."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je",
+     "suis contente",
+     "que",
+     "tu",
+     "aies trouvé",
+     "un appartement"
+    ],
+    "x": "Gefühl + que + subjonctif passé."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle est arrivée à temps. J'en suis soulagé.",
+    "i": "Verbinde die Sätze. Beginne mit «Je suis soulagé qu'elle».",
+    "a": [
+     "Je suis soulagé qu'elle soit arrivée à temps."
+    ],
+    "x": "Aus est arrivée wird im subjonctif passé soit arrivée."
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "level": 3,
+  "rule": "Im Relativsatz steht der subjonctif, wenn es die Person oder Sache vielleicht gar nicht gibt: nach chercher, vouloir oder avoir besoin de mit un / une sowie nach ne … personne und ne … rien. Ist sie bekannt oder gefunden, steht der indicatif: J'ai trouvé un hôtel qui est calme. Nach einem Superlativ sowie nach le seul, le premier und le dernier steht meist der subjonctif, weil man persönlich urteilt: le plus beau film que j'aie vu.",
+  "form": "gesucht, verneint oder Superlativ + qui / que + subjonctif; gefunden + qui / que + indicatif",
+  "ex": [
+   {
+    "en": "Je cherche un livre qui soit facile à lire.",
+    "de": "Ich suche ein Buch, das leicht zu lesen ist (irgendeines)."
+   },
+   {
+    "en": "J'ai un livre qui est facile à lire.",
+    "de": "Ich habe ein Buch, das leicht zu lesen ist."
+   },
+   {
+    "en": "C'est la plus belle ville que je connaisse.",
+    "de": "Das ist die schönste Stadt, die ich kenne."
+   }
+  ],
+  "err": {
+   "wrong": "C'est le meilleur film que j'ai jamais vu.",
+   "right": "C'est le meilleur film que j'aie jamais vu.",
+   "why": "Im Deutschen steht der Indikativ. In sorgfältigem Französisch folgt auf den Superlativ mit persönlichem Urteil der subjonctif."
+  },
+  "tip": "Gesucht: subjonctif; gefunden: indicatif.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Nous cherchons un guide qui ___ parler japonais, mais nous n'en connaissons aucun.",
+    "h": "savoir",
+    "o": [
+     "sache",
+     "sait",
+     "sachent",
+     "savoir"
+    ],
+    "x": "Es ist offen, ob es einen solchen Guide gibt, also subjonctif."
+   },
+   {
+    "t": "gap",
+    "s": "C'est le plus beau roman que j'___ jamais lu.",
+    "h": "avoir",
+    "o": [
+     "aie",
+     "ai",
+     "avais",
+     "aurai"
+    ],
+    "x": "Nach dem Superlativ mit persönlichem Urteil steht der subjonctif."
+   },
+   {
+    "t": "gap",
+    "s": "J'ai enfin trouvé un appartement qui me ___ beaucoup.",
+    "h": "plaire",
+    "o": [
+     "plaît",
+     "plaise",
+     "plaisent",
+     "plaire"
+    ],
+    "x": "Die Wohnung ist gefunden und gibt es wirklich, also indicatif."
+   },
+   {
+    "t": "error",
+    "s": "Je ne connais personne qui peut réparer cette vieille montre.",
+    "w": "peut",
+    "c": "puisse",
+    "x": "Nach ne … personne qui steht der subjonctif: qui puisse."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "la meilleure soupe",
+     "que",
+     "j'aie",
+     "jamais",
+     "mangée"
+    ],
+    "x": "Superlativ + que + subjonctif; mangée richtet sich nach la soupe."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je n'ai jamais vu un film aussi drôle.",
+    "i": "Beginne mit «C'est le film le plus drôle que» und behalte «jamais».",
+    "a": [
+     "C'est le film le plus drôle que j'aie jamais vu."
+    ],
+    "x": "Nach dem Superlativ steht der subjonctif: que j'aie vu."
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "level": 1,
+  "rule": "Ob vor dem Infinitiv à, de oder nichts steht, hängt vom ersten Verb ab. Ohne Präposition: vouloir, pouvoir, devoir, savoir, aimer, préférer, espérer, il faut. Mit à: commencer, apprendre, réussir, continuer, aider qn, hésiter, s'habituer. Mit de: essayer, oublier, décider, arrêter, refuser, finir, avoir envie, avoir besoin. Das Verb lernt man am besten gleich mit seiner Präposition.",
+  "form": "Verb + – / à / de + Infinitiv",
+  "ex": [
+   {
+    "en": "Je dois partir.",
+    "de": "Ich muss gehen."
+   },
+   {
+    "en": "Il apprend à conduire.",
+    "de": "Er lernt Auto fahren."
+   },
+   {
+    "en": "Elle a décidé de changer d'école.",
+    "de": "Sie hat beschlossen, die Schule zu wechseln."
+   }
+  ],
+  "err": {
+   "wrong": "J'essaie à comprendre.",
+   "right": "J'essaie de comprendre.",
+   "why": "Das deutsche «zu» kann à, de oder gar nichts sein. Essayer verlangt de."
+  },
+  "tip": "Anfangen, lernen, gelingen: à; aufhören, vergessen, versuchen: de; können, müssen, wollen: nichts.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Elle a réussi ___ convaincre le jury.",
+    "o": [
+     "à",
+     "de",
+     "–",
+     "en"
+    ],
+    "x": "Réussir verlangt à + Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "J'ai oublié ___ fermer la fenêtre.",
+    "o": [
+     "de",
+     "à",
+     "–",
+     "en"
+    ],
+    "x": "Oublier verlangt de + Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Ma cousine sait ___ jouer du violon.",
+    "o": [
+     "–",
+     "de",
+     "à",
+     "du"
+    ],
+    "x": "Nach savoir steht der Infinitiv ohne Präposition."
+   },
+   {
+    "t": "error",
+    "s": "Mon frère a arrêté à fumer l'année dernière.",
+    "w": "à",
+    "c": "de",
+    "x": "Arrêter verlangt de + Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "commence",
+     "à",
+     "comprendre",
+     "la grammaire",
+     "française"
+    ],
+    "x": "Commencer à + Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il pleut de nouveau.",
+    "i": "Beginne mit «Il recommence» und verwende den Infinitiv; «de nouveau» fällt weg.",
+    "a": [
+     "Il recommence à pleuvoir."
+    ],
+    "x": "Recommencer verlangt wie commencer à + Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "level": 2,
+  "rule": "Bei gleichem Subjekt ersetzt eine Präposition mit Infinitiv den Nebensatz. Avant de («bevor»), sans («ohne zu») und pour («um zu») stehen mit dem einfachen Infinitiv. Après («nachdem») verlangt den Infinitiv der Vergangenheit: avoir oder être + participe passé. Bei être richtet sich das Partizip nach dem Subjekt: Après être rentrée, elle a dîné. Die Verneinung ne pas steht zusammen vor dem Infinitiv.",
+  "form": "avant de / sans / pour + Infinitiv; après + avoir / être + participe passé",
+  "ex": [
+   {
+    "en": "Réfléchis avant de répondre.",
+    "de": "Denk nach, bevor du antwortest."
+   },
+   {
+    "en": "Après avoir lu la lettre, il a pleuré.",
+    "de": "Nachdem er den Brief gelesen hatte, weinte er."
+   },
+   {
+    "en": "Elle est passée sans me voir.",
+    "de": "Sie ging vorbei, ohne mich zu sehen."
+   }
+  ],
+  "err": {
+   "wrong": "Après manger, nous sommes sortis.",
+   "right": "Après avoir mangé, nous sommes sortis.",
+   "why": "Weil avant de manger mit dem einfachen Infinitiv steht, macht man es bei après gleich. Après braucht in der Schriftsprache avoir oder être + Partizip."
+  },
+  "tip": "Avant: noch nicht geschehen, einfacher Infinitiv; après: schon geschehen, avoir oder être + Partizip.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Lave-toi les mains ___ passer à table.",
+    "o": [
+     "avant de",
+     "avant",
+     "avant que",
+     "après"
+    ],
+    "x": "Vor einem Infinitiv heisst es avant de."
+   },
+   {
+    "t": "gap",
+    "s": "Après ___ ses devoirs, Lina est sortie.",
+    "h": "finir",
+    "o": [
+     "avoir fini",
+     "finir",
+     "être finie",
+     "finissant"
+    ],
+    "x": "Après verlangt den Infinitiv der Vergangenheit, bei finir mit avoir."
+   },
+   {
+    "t": "gap",
+    "s": "Elle est partie sans ___ au revoir.",
+    "h": "dire",
+    "o": [
+     "dire",
+     "disant",
+     "de dire",
+     "dit"
+    ],
+    "x": "Nach sans steht direkt der Infinitiv."
+   },
+   {
+    "t": "error",
+    "s": "Après mangé, nous avons joué aux cartes.",
+    "w": "mangé",
+    "c": "avoir mangé",
+    "x": "Nach après braucht es das Hilfsverb: après avoir mangé."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "a signé",
+     "le contrat",
+     "sans",
+     "le",
+     "lire"
+    ],
+    "alt": [
+     "sans le lire il a signé le contrat"
+    ],
+    "x": "Sans + Infinitiv; das Pronomen steht vor dem Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle est rentrée, puis elle a dîné.",
+    "i": "Beginne mit «Après être».",
+    "a": [
+     "Après être rentrée, elle a dîné."
+    ],
+    "x": "Après être + Partizip; rentrée richtet sich nach elle."
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "level": 2,
+  "rule": "Das gérondif besteht aus en und dem participe présent: nous-Form im présent, -ons durch -ant ersetzen (nous lisons, en lisant). Ausnahmen: étant, ayant, sachant. Es drückt Gleichzeitigkeit («beim», «während»), das Mittel («indem») oder eine Bedingung («wenn») aus. Es hat dasselbe Subjekt wie der Hauptsatz und bleibt immer unverändert. Mit tout en betont man die Gleichzeitigkeit oder einen Gegensatz.",
+  "form": "en + nous-Stamm + -ant",
+  "ex": [
+   {
+    "en": "Il écoute la radio en conduisant.",
+    "de": "Er hört beim Fahren Radio."
+   },
+   {
+    "en": "C'est en lisant qu'on enrichit son vocabulaire.",
+    "de": "Indem man liest, erweitert man seinen Wortschatz."
+   },
+   {
+    "en": "En partant maintenant, tu arriveras à l'heure.",
+    "de": "Wenn du jetzt gehst, kommst du pünktlich an."
+   }
+  ],
+  "err": {
+   "wrong": "Elle chante en faire la cuisine.",
+   "right": "Elle chante en faisant la cuisine.",
+   "why": "«Beim Kochen» verleitet zum Infinitiv. Nach en steht aber die Form auf -ant."
+  },
+  "tip": "En ist die einzige Präposition, nach der kein Infinitiv, sondern -ant steht.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "On apprend une langue en ___ beaucoup.",
+    "h": "lire",
+    "o": [
+     "lisant",
+     "lire",
+     "lu",
+     "lisent"
+    ],
+    "x": "Mittel («indem man liest»): en + participe présent."
+   },
+   {
+    "t": "gap",
+    "s": "Il s'est cassé la jambe ___ du ski.",
+    "h": "faire",
+    "o": [
+     "en faisant",
+     "en faire",
+     "à faire",
+     "par faire"
+    ],
+    "x": "Gleichzeitigkeit («beim Skifahren»): en faisant."
+   },
+   {
+    "t": "gap",
+    "s": "Même en ___ la réponse, il n'a rien dit.",
+    "h": "savoir",
+    "o": [
+     "sachant",
+     "savant",
+     "savoir",
+     "su"
+    ],
+    "x": "Savoir hat eine unregelmässige Form: sachant."
+   },
+   {
+    "t": "error",
+    "s": "Elle écoute de la musique en travailler.",
+    "w": "travailler",
+    "c": "travaillant",
+    "x": "Nach en steht das participe présent, nicht der Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ma sœur",
+     "chante",
+     "en",
+     "prenant",
+     "sa douche"
+    ],
+    "alt": [
+     "en prenant sa douche ma sœur chante"
+    ],
+    "x": "Gérondif: en + prenant drückt Gleichzeitigkeit aus."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il a souri quand il est entré.",
+    "i": "Ersetze den Nebensatz durch ein gérondif. Beginne mit «Il a souri».",
+    "a": [
+     "Il a souri en entrant."
+    ],
+    "x": "Gleiches Subjekt und gleichzeitig: en entrant."
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "level": 3,
+  "rule": "Das participe présent ist ein Verb: Es hat oft ein Objekt oder eine Ergänzung bei sich, ersetzt einen Relativsatz mit qui und bleibt unverändert (des élèves parlant l'italien). Das Verbaladjektiv (adjectif verbal) beschreibt eine Eigenschaft und wird angeglichen (des plantes grimpantes). Manche Paare schreibt man verschieden: fatiguant / fatigant, convainquant / convaincant, provoquant / provocant, négligeant / négligent, précédant / précédent, différant / différent.",
+  "form": "participe présent: -ant, unverändert; Verbaladjektiv: angeglichen, teils andere Schreibung",
+  "ex": [
+   {
+    "en": "Les enfants, fatiguant leur grand-mère, ont dû sortir.",
+    "de": "Die Kinder, die ihre Grossmutter ermüdeten, mussten hinaus."
+   },
+   {
+    "en": "Ces enfants sont fatigants.",
+    "de": "Diese Kinder sind anstrengend."
+   },
+   {
+    "en": "Les personnes possédant un billet entrent ici.",
+    "de": "Personen, die ein Billett besitzen, treten hier ein."
+   }
+  ],
+  "err": {
+   "wrong": "les trains venants de Genève",
+   "right": "les trains venant de Genève",
+   "why": "Venant hat eine Ergänzung (de Genève) und ist hier ein Verb. Ein participe présent wird nie angeglichen."
+  },
+  "tip": "Lässt es sich durch qui + Verb mit Ergänzung ersetzen, bleibt es unverändert; passt très davor, ist es ein Adjektiv.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Garder trois enfants, c'est un travail très ___.",
+    "h": "fatiguer",
+    "o": [
+     "fatigant",
+     "fatiguant",
+     "fatigante",
+     "fatiguer"
+    ],
+    "x": "Nach très steht das Verbaladjektiv, geschrieben ohne u: fatigant."
+   },
+   {
+    "t": "gap",
+    "s": "Les élèves ___ l'allemand peuvent s'inscrire ici.",
+    "h": "parler",
+    "o": [
+     "parlant",
+     "parlants",
+     "parlante",
+     "parlent"
+    ],
+    "x": "Mit Objekt (l'allemand) ist es ein participe présent und bleibt unverändert."
+   },
+   {
+    "t": "gap",
+    "s": "Son argument est plus ___ que le mien.",
+    "h": "convaincre",
+    "o": [
+     "convaincant",
+     "convainquant",
+     "convaincants",
+     "convaincante"
+    ],
+    "x": "Das Verbaladjektiv schreibt man mit c, und argument ist männlich Einzahl."
+   },
+   {
+    "t": "error",
+    "s": "La semaine précédante, elle avait déjà perdu ses clés.",
+    "w": "précédante",
+    "c": "précédente",
+    "x": "Das Adjektiv schreibt man mit e: précédent, précédente; précédant ist das participe présent."
+   },
+   {
+    "t": "order",
+    "p": [
+     "les personnes",
+     "habitant",
+     "près de l'aéroport",
+     "dorment",
+     "mal"
+    ],
+    "x": "Habitant ersetzt «qui habitent» und bleibt unverändert."
+   },
+   {
+    "t": "rewrite",
+    "s": "Les étudiants qui travaillent le soir sont fatigués.",
+    "i": "Ersetze den Relativsatz durch ein participe présent.",
+    "a": [
+     "Les étudiants travaillant le soir sont fatigués."
+    ],
+    "x": "Qui travaillent wird zu travaillant, ohne Mehrzahl-s."
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "level": 2,
+  "rule": "Faire + Infinitiv heisst «machen lassen» im Sinn von veranlassen oder bewirken: Je fais réparer mon vélo. Laisser + Infinitiv heisst «zulassen»: Je laisse dormir le bébé. Das deutsche «lassen» hat also zwei Entsprechungen. Pronomen stehen vor faire oder laisser: Je le fais réparer. Fait bleibt vor einem Infinitiv immer unverändert. Se faire + Infinitiv heisst «sich etwas machen lassen».",
+  "form": "faire + Infinitiv = veranlassen; laisser + Infinitiv = zulassen",
+  "ex": [
+   {
+    "en": "Il fait construire une maison.",
+    "de": "Er lässt ein Haus bauen."
+   },
+   {
+    "en": "Elle laisse ses enfants jouer dehors.",
+    "de": "Sie lässt ihre Kinder draussen spielen."
+   },
+   {
+    "en": "Je me suis fait couper les cheveux.",
+    "de": "Ich habe mir die Haare schneiden lassen."
+   }
+  ],
+  "err": {
+   "wrong": "J'ai laissé laver ma voiture au garage, car elle était sale.",
+   "right": "J'ai fait laver ma voiture au garage, car elle était sale.",
+   "why": "«Lassen» klingt nach laisser. Wer einen Auftrag gibt, braucht aber faire."
+  },
+  "tip": "Auftrag oder Wirkung: faire; Erlaubnis: laisser.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Elle ___ sa voiture par un spécialiste.",
+    "h": "réparer",
+    "o": [
+     "fait réparer",
+     "fait réparée",
+     "fait à réparer",
+     "est fait réparer"
+    ],
+    "x": "«Reparieren lassen» heisst faire + Infinitiv ohne Präposition."
+   },
+   {
+    "t": "gap",
+    "s": "Mes parents ne me ___ pas sortir pendant la semaine.",
+    "o": [
+     "laissent",
+     "permettent",
+     "autorisent",
+     "interdisent"
+    ],
+    "x": "Nur laisser steht direkt mit dem Infinitiv; permettre und interdire brauchen de, autoriser braucht à."
+   },
+   {
+    "t": "gap",
+    "s": "Cette chanson me fait ___ à mon enfance.",
+    "h": "penser",
+    "o": [
+     "penser",
+     "pensant",
+     "pensé",
+     "de penser"
+    ],
+    "x": "Nach faire steht direkt der Infinitiv."
+   },
+   {
+    "t": "error",
+    "s": "Ses blagues font nous rire.",
+    "w": "font nous",
+    "c": "nous font",
+    "x": "Das Pronomen steht vor faire, nicht vor dem Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "le professeur",
+     "nous",
+     "a fait",
+     "apprendre",
+     "un poème",
+     "de Verlaine"
+    ],
+    "x": "Pronomen + faire + Infinitiv + Objekt."
+   },
+   {
+    "t": "rewrite",
+    "s": "Un architecte construit leur maison.",
+    "i": "Sage, dass sie den Auftrag geben. Beginne mit «Ils font» und verwende «par».",
+    "a": [
+     "Ils font construire leur maison par un architecte."
+    ],
+    "x": "Faire + Infinitiv; wer es ausführt, folgt mit par."
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "level": 2,
+  "rule": "«Können» hat zwei Entsprechungen: Savoir + Infinitiv nennt etwas Gelerntes (Je sais nager), pouvoir + Infinitiv eine Möglichkeit oder Erlaubnis (Je peux venir demain). «Müssen» heisst devoir oder il faut. Ne pas devoir heisst «nicht dürfen»; «nicht müssen» sagt man mit ne pas être obligé de. Alle drei Verben stehen mit dem Infinitiv ohne Präposition. Connaître steht nie vor einem Infinitiv.",
+  "form": "savoir (gelernt) / pouvoir (möglich, erlaubt) / devoir (nötig) + Infinitiv",
+  "ex": [
+   {
+    "en": "Tu sais jouer aux échecs ?",
+    "de": "Kannst du Schach spielen?"
+   },
+   {
+    "en": "Je ne peux pas venir, je travaille.",
+    "de": "Ich kann nicht kommen, ich arbeite."
+   },
+   {
+    "en": "Tu ne dois pas mentir.",
+    "de": "Du darfst nicht lügen."
+   }
+  ],
+  "err": {
+   "wrong": "Mon petit frère ne peut pas encore lire, il a quatre ans.",
+   "right": "Mon petit frère ne sait pas encore lire, il a quatre ans.",
+   "why": "Lesen muss man lernen. Für eine gelernte Fähigkeit steht savoir, nicht pouvoir."
+  },
+  "tip": "Gelernt: savoir; möglich oder erlaubt: pouvoir; nötig: devoir.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je ___ nager : j'ai appris à l'âge de quatre ans.",
+    "o": [
+     "sais",
+     "peux",
+     "dois",
+     "connais"
+    ],
+    "x": "Gelernte Fähigkeit: savoir + Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Je ne ___ pas ouvrir cette porte : je n'ai pas la clé.",
+    "o": [
+     "peux",
+     "sais",
+     "dois",
+     "connais"
+    ],
+    "x": "Ohne Schlüssel fehlt die Möglichkeit, nicht das Wissen: pouvoir."
+   },
+   {
+    "t": "gap",
+    "s": "C'est un ordre du médecin : tu ___ rester au lit.",
+    "o": [
+     "dois",
+     "sais",
+     "as",
+     "connais"
+    ],
+    "x": "Eine Notwendigkeit drückt devoir + Infinitiv aus."
+   },
+   {
+    "t": "error",
+    "s": "Elle connaît jouer du piano depuis son enfance.",
+    "w": "connaît",
+    "c": "sait",
+    "x": "Vor einem Infinitiv steht savoir, nie connaître."
+   },
+   {
+    "t": "order",
+    "p": [
+     "pouvez-vous",
+     "me",
+     "dire",
+     "où",
+     "se trouve la gare"
+    ],
+    "x": "Pouvoir + Infinitiv; das Pronomen steht vor dem Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il est interdit de fumer ici.",
+    "i": "Beginne mit «On ne» und verwende «devoir».",
+    "a": [
+     "On ne doit pas fumer ici."
+    ],
+    "x": "Ne pas devoir heisst «nicht dürfen»."
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "level": 1,
+  "rule": "Reflexive Verben haben ein Pronomen, das zum Subjekt passt: je me, tu te, il / elle / on se, nous nous, vous vous, ils / elles se. Vor Vokal und stummem h wird me, te, se zu m', t', s'. Das Pronomen steht vor dem Verb, beim Infinitiv vor dem Infinitiv: Je vais me coucher. Das passé composé bildet man immer mit être: Elle s'est levée. Viele dieser Verben sind im Deutschen nicht reflexiv: se lever (aufstehen), se réveiller (aufwachen).",
+  "form": "me, te, se, nous, vous, se + Verb; passé composé mit être",
+  "ex": [
+   {
+    "en": "Je me lève à sept heures.",
+    "de": "Ich stehe um sieben Uhr auf."
+   },
+   {
+    "en": "Nous nous promenons au bord du lac.",
+    "de": "Wir spazieren am See."
+   },
+   {
+    "en": "Ils se sont rencontrés à Lausanne.",
+    "de": "Sie haben sich in Lausanne kennengelernt."
+   }
+  ],
+  "err": {
+   "wrong": "Je m'ai trompé.",
+   "right": "Je me suis trompé.",
+   "why": "«Ich habe mich geirrt» verleitet zu avoir. Reflexive Verben bilden das passé composé immer mit être."
+  },
+  "tip": "Das Pronomen wechselt mit der Person: nous nous, vous vous; und in der Vergangenheit gilt immer être.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Pendant la semaine, nous ___ à six heures.",
+    "h": "se lever",
+    "o": [
+     "nous levons",
+     "se levons",
+     "nous lève",
+     "levons"
+    ],
+    "x": "Zu nous gehört das Pronomen nous: nous nous levons."
+   },
+   {
+    "t": "gap",
+    "s": "Tu dois ___ dépêcher, le film commence !",
+    "o": [
+     "te",
+     "se",
+     "toi",
+     "tu"
+    ],
+    "x": "Auch vor dem Infinitiv passt sich das Pronomen dem Subjekt an: tu, te."
+   },
+   {
+    "t": "gap",
+    "s": "Hier soir, Emma ___ très tôt.",
+    "h": "se coucher",
+    "o": [
+     "s'est couchée",
+     "s'a couché",
+     "s'est couché",
+     "s'a couchée"
+    ],
+    "x": "Reflexive Verben stehen mit être, und das Partizip richtet sich nach Emma."
+   },
+   {
+    "t": "error",
+    "s": "Il s'a réveillé trop tard ce matin.",
+    "w": "s'a",
+    "c": "s'est",
+    "x": "Das passé composé reflexiver Verben bildet man mit être."
+   },
+   {
+    "t": "order",
+    "p": [
+     "mes voisins",
+     "ne",
+     "se",
+     "parlent",
+     "plus"
+    ],
+    "x": "Ne steht vor dem Reflexivpronomen, plus nach dem Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elles se reposent après le match.",
+    "i": "Setze den Satz ins passé composé.",
+    "a": [
+     "Elles se sont reposées après le match."
+    ],
+    "x": "Être + Partizip, angeglichen an elles."
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "level": 1,
+  "rule": "Der Imperativ hat drei Formen ohne Subjekt: tu, nous («lasst uns») und vous. Man nimmt die Formen des présent; bei Verben auf -er und bei aller fällt in der tu-Form das -s weg: Parle ! Va ! Vor y und en bleibt es: Vas-y ! Unregelmässig sind sois, soyez (être), aie, ayez (avoir), sache, sachez (savoir). Bejaht steht das Pronomen mit Bindestrich nach dem Verb (Lève-toi !), verneint davor (Ne te lève pas !).",
+  "form": "Verb ohne Subjekt; ne + (Pronomen) + Verb + pas",
+  "ex": [
+   {
+    "en": "Écoute bien !",
+    "de": "Hör gut zu!"
+   },
+   {
+    "en": "N'ayez pas peur !",
+    "de": "Habt keine Angst!"
+   },
+   {
+    "en": "Allons au cinéma !",
+    "de": "Gehen wir ins Kino!"
+   },
+   {
+    "en": "Ne t'en fais pas !",
+    "de": "Mach dir keine Sorgen!"
+   }
+  ],
+  "err": {
+   "wrong": "Regardes-moi !",
+   "right": "Regarde-moi !",
+   "why": "Die tu-Form des présent hat ein -s (tu regardes). Im Imperativ der Verben auf -er fällt es weg."
+  },
+  "tip": "Bejaht: Pronomen hinten mit Bindestrich; verneint: Pronomen vorne.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Mesdames et Messieurs, ___ attention à la marche !",
+    "h": "faire",
+    "o": [
+     "faites",
+     "faisez",
+     "fait",
+     "font"
+    ],
+    "x": "Die vous-Form von faire ist unregelmässig: faites."
+   },
+   {
+    "t": "gap",
+    "s": "Ne ___ pas, ma chérie, tout ira bien !",
+    "h": "s'inquiéter",
+    "o": [
+     "t'inquiète",
+     "inquiète-toi",
+     "t'inquiètes",
+     "s'inquiète"
+    ],
+    "x": "Verneint steht das Pronomen vor dem Verb, und die tu-Form hat kein -s."
+   },
+   {
+    "t": "gap",
+    "s": "___ gentil avec ta petite sœur !",
+    "h": "être",
+    "o": [
+     "Sois",
+     "Soit",
+     "Es",
+     "Soyez"
+    ],
+    "x": "Imperativ von être in der tu-Form: sois; ta zeigt, dass man jemanden duzt."
+   },
+   {
+    "t": "error",
+    "s": "Manges tes légumes avant le dessert !",
+    "w": "Manges",
+    "c": "Mange",
+    "x": "Bei Verben auf -er fällt im Imperativ der tu-Form das -s weg."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ne",
+     "me",
+     "dérangez",
+     "pas",
+     "pendant la réunion"
+    ],
+    "alt": [
+     "pendant la réunion ne me dérangez pas"
+    ],
+    "x": "Verneinter Imperativ: ne + Pronomen + Verb + pas."
+   },
+   {
+    "t": "rewrite",
+    "s": "Lève-toi !",
+    "i": "Verneine die Aufforderung mit «ne … pas».",
+    "a": [
+     "Ne te lève pas !"
+    ],
+    "x": "In der Verneinung rückt das Pronomen vor das Verb, und toi wird zu te."
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "level": 1,
+  "rule": "Die Verneinung hat zwei Teile, die das Verb umschliessen: ne … pas (nicht), ne … plus (nicht mehr), ne … jamais (nie), ne … rien (nichts), ne … personne (niemand). Vor Vokal und stummem h wird ne zu n'. Neben plus, jamais, rien und personne steht kein pas. Unbestimmter Artikel und Teilungsartikel werden danach zu de: Je n'ai plus de temps. In der Schriftsprache darf ne nie fehlen.",
+  "form": "ne + Verb + pas / plus / jamais / rien / personne",
+  "ex": [
+   {
+    "en": "Elle ne fume plus.",
+    "de": "Sie raucht nicht mehr."
+   },
+   {
+    "en": "Je n'entends rien.",
+    "de": "Ich höre nichts."
+   },
+   {
+    "en": "Il ne connaît personne ici.",
+    "de": "Er kennt hier niemanden."
+   }
+  ],
+  "err": {
+   "wrong": "Je ne vois pas personne.",
+   "right": "Je ne vois personne.",
+   "why": "Zu ne gehört nur ein zweiter Teil. Personne ersetzt pas."
+  },
+  "tip": "Ne + ein Partner: pas, plus, jamais, rien oder personne, aber nie pas zusammen mit einem anderen.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Avant, il buvait beaucoup d'alcool ; aujourd'hui, il n'en boit ___.",
+    "o": [
+     "plus",
+     "rien",
+     "personne",
+     "encore"
+    ],
+    "x": "Früher ja, heute nicht mehr: ne … plus."
+   },
+   {
+    "t": "gap",
+    "s": "Allume la lampe, je ne vois ___ !",
+    "o": [
+     "rien",
+     "quelque chose",
+     "quelqu'un",
+     "tout"
+    ],
+    "x": "«Nichts» heisst ne … rien."
+   },
+   {
+    "t": "gap",
+    "s": "Je suis restée seule : je n'ai parlé à ___ de tout le week-end.",
+    "o": [
+     "personne",
+     "quelqu'un",
+     "jamais",
+     "pas"
+    ],
+    "x": "«Mit niemandem» heisst ne … à personne."
+   },
+   {
+    "t": "error",
+    "s": "Je ne regarde pas jamais la télévision le matin.",
+    "w": "pas jamais",
+    "c": "jamais",
+    "x": "Jamais ersetzt pas; beide zusammen sind falsch."
+   },
+   {
+    "t": "order",
+    "p": [
+     "Lucas",
+     "ne",
+     "mange",
+     "jamais",
+     "de",
+     "viande"
+    ],
+    "x": "Ne und jamais umschliessen das Verb, danach steht de."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle achète quelque chose.",
+    "i": "Sage das Gegenteil: «Sie kauft nichts.»",
+    "a": [
+     "Elle n'achète rien."
+    ],
+    "x": "Das Gegenteil von quelque chose ist ne … rien."
+   }
+  ]
+ }
+]

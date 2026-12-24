@@ -11,8 +11,10 @@ Stimme: huggingface.co/rhasspy/piper-voices ; Whisper: huggingface.co/Systran/fa
 import json,re,sys,os,hashlib,subprocess,glob,difflib,unicodedata
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');VOICE='siwis-1'
 # Aussprachehilfe: Wörter, die espeak falsch liest, in gleich klingender Schreibung
-SAY={'laid':'lait','indulgent':'indulgeant','compagnie':'compagni'}
-def say(t): return re.sub(r"[A-Za-zÀ-ÿœ]+",lambda m:SAY.get(m[0],m[0]),t)
+SAY={'ia':'i a','ue':'u-eux','bd':'bédé','iphone':'aïfaune','xiv':'quatorze','ii':'deux','iii':'trois','ive':'quatrième','xviiie':'dix-huitième','xixe':'dix-neuvième','xxe':'vingtième','elizabeth':'élisabeth','laid':'lait','indulgent':'indulgeant','compagnie':'compagni','polyvalent':'polyvalant','accumulent':'accumule','reculent':'recule','bronzer':'bronzé','fils':'fisse','dos':'dau',
+ 'thriller':'trileur','vikings':'vikingue','parking':'parkingue','camping':'campingue','ferry':'féri','curry':'curi','foot':'foute','football':'foutebol','gogh':'gogue','jury':'juri','kiev':'kièf','klee':'clé','mail':'mèle','méthane':'métane',
+ 'pull':'pule','pulls':'pule','spleen':'spline','stress':'stresse','waterloo':'ouaterlo','week':'ouic','end':'ène','wifi':'ouifi','york':'yorque','werth':'verte','schœlcher':'chelchère','everest':'éverèste','exupéry':'exupéri','bovary':'bovari','bizet':'bizé','dolly':'doli'}
+def say(t): return re.sub(r"[A-Za-zÀ-ÿœŒ]+",lambda m:SAY.get(m[0].lower(),m[0]),re.sub(r'\bdes os\b','dé-zo',t))
 def items():
     yield 'w:testf',"Vous m'entendez ? Voici votre voix française.",'wf0'
     for w in json.load(open(R+'/data/fr/words.json',encoding='utf-8')):

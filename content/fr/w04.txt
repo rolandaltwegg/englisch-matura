@@ -1,0 +1,287 @@
+n|une matière|Schulfach, Stoff|1|L'histoire est la {matière} qu'elle préfère au lycée.|
+n|un emploi du temps|Stundenplan, Zeitplan|2|Selon mon {emploi du temps}, j'ai deux heures de chimie le lundi matin.|in der Westschweiz sagt man: un horaire
+n|une rentrée|Schulbeginn, Schulanfang|1|En France, la {rentrée} a lieu début septembre, après deux mois de vacances.|la rentrée des classes
+n|une récréation|Pause (in der Schule)|1|Pendant la {récréation}, les élèves jouent au ballon dans la cour.|Pause bei der Arbeit: une pause
+n|une interrogation écrite|schriftliche Prüfung, Test|2|Fermez vos livres : nous allons faire une {interrogation écrite} sur le chapitre trois.|kurz: une interro
+n|un bulletin scolaire|Schulzeugnis|2|Ses parents ont dû signer son {bulletin scolaire}, malgré les mauvaises notes.|
+n|une moyenne|Durchschnitt, Notenschnitt|2|Avec un seul mauvais devoir, sa {moyenne} en maths est passée de cinq à quatre.|avoir la moyenne = eine genügende Note haben
+n|une note|Note|1|J'ai eu une bonne {note} à ma dictée : seulement deux fautes !|auch: Notiz (prendre des notes)
+n|une épreuve|Prüfung (Teil eines Examens)|2|L'{épreuve} orale de français dure un quart d'heure.|auch: schwere Zeit, Belastung
+n|le baccalauréat|französische Matura, Abitur|1|Elle a obtenu son {baccalauréat} avec mention très bien.|kurz: le bac
+n|un diplôme|Diplom, Abschluss|1|Sans {diplôme}, il est difficile de trouver un travail bien payé.|obtenir un diplôme
+n|un échec|Misserfolg, Scheitern|2|Après son {échec} à l'examen, il a décidé de se présenter une seconde fois.|les échecs = Schach
+n|la réussite|Erfolg, Gelingen|2|Toute la famille a fêté sa {réussite} au permis de conduire.|
+n|un redoublement|Wiederholung eines Schuljahres|3|Ses notes étaient si faibles que les professeurs ont proposé le {redoublement}.|
+n|une école maternelle|Kindergarten, Vorschule|2|À trois ans, les petits Français entrent à l'{école maternelle}.|
+n|un collège|Sekundarstufe I (Frankreich)|2|En France, on entre au {collège} à onze ans et on y reste quatre ans.|in Genf und Freiburg: Gymnasium
+n|un lycée|Gymnasium|1|Après le {lycée}, elle voudrait étudier la médecine.|endet auf -ée, trotzdem männlich
+n|un internat|Internat|2|À l'{internat}, les élèves dorment sur place et ne rentrent que le week-end.|
+n|un établissement|Institution, Schulhaus|3|Cet {établissement} accueille huit cents élèves de quinze à dix-neuf ans.|
+n|un proviseur|Schulleiter (Gymnasium)|3|Le {proviseur} a convoqué les parents des lycéens qui avaient triché.|
+n|un enseignant|Lehrperson, Lehrer|1|Un bon {enseignant} sait expliquer un problème compliqué avec des mots simples.|weiblich: une enseignante
+n|un apprenti|Lehrling, Lernender|2|L'{apprenti} boulanger commence sa journée à quatre heures du matin.|weiblich: une apprentie
+n|un apprentissage|Lehre, Erlernen|2|Plutôt que d'aller au gymnase, il a commencé un {apprentissage} de menuisier.|faire un apprentissage de cuisinier
+n|une formation|Ausbildung|1|Pour devenir infirmière, elle a suivi une {formation} de trois ans.|suivre une formation
+n|la formation continue|Weiterbildung|2|Grâce à la {formation continue}, les employés apprennent à utiliser les nouveaux logiciels.|
+n|des études|Studium|1|Il a arrêté ses {études} de droit au bout de deux semestres.|in dieser Bedeutung immer Mehrzahl
+n|une faculté|Fakultät, Universität|2|La {faculté} de médecine se trouve juste à côté de l'hôpital.|umgangssprachlich: la fac
+n|un amphithéâtre|Hörsaal|3|Trois cents étudiants écoutaient le professeur dans un {amphithéâtre} plein à craquer.|kurz: un amphi
+n|une conférence|Vortrag|2|Un historien connu donnera une {conférence} sur Napoléon à l'université.|auch: Konferenz; Sitzung = une réunion
+n|un mémoire|Abschlussarbeit|3|Pour terminer son master, elle rédige un {mémoire} de cent pages sur Camus.|la mémoire = das Gedächtnis
+n|la mémoire|Gedächtnis|1|Elle a une excellente {mémoire} et retient les dates sans effort.|un mémoire = Abschlussarbeit
+n|une thèse|Doktorarbeit, These|3|Après quatre ans de recherches, il a enfin soutenu sa {thèse} de doctorat.|soutenir une thèse
+n|une bourse|Stipendium|2|Comme ses parents gagnaient peu, l'État lui a accordé une {bourse} d'études.|la Bourse = die Börse
+n|des frais d'inscription|Einschreibegebühren, Studiengebühren|3|Dans cette école privée, les {frais d'inscription} dépassent dix mille euros par an.|immer Mehrzahl
+n|une inscription|Anmeldung, Einschreibung|2|L'{inscription} au cours d'italien se fait en ligne avant le 30 juin.|
+n|une colocation|Wohngemeinschaft|2|Pour payer moins de loyer, quatre étudiants vivent en {colocation}.|kurz: une coloc
+n|un séjour linguistique|Sprachaufenthalt|2|Pendant son {séjour linguistique} à Montpellier, elle ne parlait que français.|
+n|une année sabbatique|Zwischenjahr, Auszeit|3|Entre le lycée et l'université, elle a pris une {année sabbatique} pour voyager.|
+n|des connaissances|Kenntnisse, Wissen|2|Ce test permet de vérifier vos {connaissances} en grammaire.|
+n|une compétence|Fähigkeit, Kompetenz|2|La maîtrise de l'anglais est une {compétence} indispensable dans le tourisme.|
+n|un savoir-faire|Können, Know-how|3|Les horlogers suisses sont connus pour leur {savoir-faire}.|unveränderlich
+n|une lacune|Wissenslücke|3|Il a manqué deux mois d'école et doit maintenant combler ses {lacunes}.|combler une lacune
+n|un effort|Anstrengung, Mühe|1|Encore un petit {effort} et tu auras terminé tes révisions !|faire un effort
+n|un brouillon|Entwurf|2|Écris d'abord un {brouillon}, puis recopie ton texte au propre.|
+n|une rédaction|Aufsatz|2|Le professeur nous a demandé d'écrire une {rédaction} sur nos vacances.|auch: Redaktion
+n|une dissertation|Erörterung, Aufsatz|3|Au bac, il faut rédiger une {dissertation} de philosophie en quatre heures.|nicht: Doktorarbeit (= une thèse)
+n|un résumé|Zusammenfassung|1|Fais un {résumé} du roman en dix lignes, sans raconter la fin.|
+n|l'orthographe (f)|Rechtschreibung|2|Vérifie l'{orthographe} de ce mot dans le dictionnaire.|une faute d'orthographe
+n|une faute|Fehler|1|Il y a une {faute} dans ta phrase : le verbe ne prend pas de « s ».|auch: Schuld (c'est ma faute)
+n|une antisèche|Spickzettel|3|Le surveillant a trouvé une {antisèche} cachée dans sa trousse.|umgangssprachlich
+n|une retenue|Nachsitzen, Strafstunde|3|Comme il perturbait la classe, il a eu deux heures de {retenue} mercredi après-midi.|umgangssprachlich: une colle
+n|un cours particulier|Privatunterricht, Nachhilfestunde|2|Une étudiante lui donne un {cours particulier} de maths chaque jeudi.|
+n|le harcèlement scolaire|Mobbing in der Schule|3|Insultée chaque jour par ses camarades, elle a été victime de {harcèlement scolaire}.|
+n|un concours|Aufnahmeprüfung, Wettbewerb|2|Seuls cent candidats sur mille réussissent le {concours} d'entrée de cette école.|bei einem concours ist die Zahl der Plätze begrenzt
+n|la scolarité obligatoire|obligatorische Schulzeit|3|À la fin de la {scolarité obligatoire}, beaucoup de jeunes Suisses choisissent un apprentissage.|
+n|une cantine|Mensa, Kantine|1|À midi, les élèves mangent à la {cantine} parce qu'ils habitent trop loin.|
+n|un manuel|Lehrbuch|2|Ouvrez votre {manuel} de biologie à la page trente.|
+n|le règlement|Hausordnung, Vorschriften|2|Le {règlement} de l'école interdit les téléphones en classe.|
+n|une filière|Studienrichtung, Bildungsgang|3|À seize ans, elle a choisi la {filière} scientifique parce qu'elle aimait la physique.|
+n|l'orientation (f)|Berufs- oder Studienwahl|3|Un conseiller aide les élèves à réfléchir à leur {orientation} professionnelle.|
+n|une licence|Bachelorabschluss (Frankreich)|3|Après trois ans d'université, elle a obtenu sa {licence} d'histoire.|auch: Lizenz
+n|une recherche|Recherche, Forschung|2|Pour mon exposé, j'ai fait des {recherches} à la bibliothèque.|
+n|un exposé|Vortrag (in der Schule), Referat|2|Demain, Léa présentera devant la classe un {exposé} sur les volcans.|
+n|un métier|Beruf|1|Mon grand-père était boulanger et adorait son {métier}.|
+n|un emploi|Arbeitsstelle, Beschäftigung|1|L'usine a fermé, et deux cents personnes ont perdu leur {emploi}.|
+n|un poste|Stelle, Posten|2|Elle occupe un {poste} important au ministère de la Culture.|la poste = die Post
+n|une carrière|Karriere, Laufbahn|1|Elle a fait toute sa {carrière} dans la même banque.|Schreibung: -rr- in der Mitte und accent grave, carrière
+n|un curriculum vitae|Lebenslauf|1|Dans votre {curriculum vitae}, indiquez vos diplômes et vos expériences professionnelles.|meist abgekürzt: un CV
+n|une lettre de motivation|Bewerbungsschreiben, Motivationsschreiben|2|Dans sa {lettre de motivation}, il explique pourquoi ce travail l'intéresse.|
+n|une candidature|Bewerbung|2|Plus de deux cents personnes ont envoyé leur {candidature} pour ce poste.|poser sa candidature = sich bewerben
+n|un entretien d'embauche|Vorstellungsgespräch|2|Il a mis une cravate pour son {entretien d'embauche}.|
+n|une offre d'emploi|Stellenangebot, Stellenanzeige|1|J'ai répondu à une {offre d'emploi} parue dans le journal.|
+n|une embauche|Einstellung (von Personal)|3|Grâce à de nouvelles commandes, l'entreprise prévoit l'{embauche} de vingt ouvriers.|
+n|un licenciement|Entlassung, Kündigung (durch Arbeitgeber)|3|La fermeture du magasin a entraîné le {licenciement} de tous les vendeurs.|
+n|une démission|Kündigung (durch Arbeitnehmer), Rücktritt|2|En conflit avec son patron, il a donné sa {démission} et cherche déjà une autre place.|donner sa démission
+n|le chômage|Arbeitslosigkeit|1|Depuis la fermeture de la mine, le {chômage} touche une famille sur trois.|être au chômage = arbeitslos sein
+n|un chômeur|Arbeitsloser|1|{Chômeur} depuis six mois, il envoie dix lettres par semaine aux entreprises.|weiblich: une chômeuse
+n|un contrat de travail|Arbeitsvertrag|2|Lisez bien votre {contrat de travail} avant de le signer.|
+n|une période d'essai|Probezeit|3|Pendant la {période d'essai}, l'employeur peut renvoyer un nouvel employé très rapidement.|
+n|le temps partiel|Teilzeit|2|Elle travaille à {temps partiel} pour s'occuper de ses enfants l'après-midi.|Gegenteil: à plein temps
+n|un stage|Praktikum|1|Cet été, je fais un {stage} de deux mois chez un architecte.|
+n|un stagiaire|Praktikant|2|Le {stagiaire} n'est là que pour deux mois, mais on lui confie déjà des dossiers.|weiblich: une stagiaire
+n|un salaire|Lohn, Gehalt|1|Son {salaire} est versé sur son compte le 25 de chaque mois.|
+n|un salarié|Arbeitnehmer, Angestellter|2|Chaque {salarié} de l'entreprise a droit à cinq semaines de vacances.|weiblich: une salariée
+n|un employeur|Arbeitgeber|2|Son {employeur} lui paie l'abonnement de train.|weiblich: une employeuse
+n|un patron|Chef, Arbeitgeber|1|Le {patron} du restaurant a engagé deux nouveaux serveurs.|weiblich: une patronne
+n|un cadre|Führungskraft, leitender Angestellter|3|Comme {cadre} supérieur, elle dirige une équipe de quarante personnes.|auch: Rahmen
+n|un chef d'entreprise|Unternehmer|2|Parti de rien, ce {chef d'entreprise} emploie aujourd'hui trois cents personnes.|
+n|une entreprise|Unternehmen, Firma|1|Cette {entreprise} familiale fabrique des meubles depuis 1920.|
+n|une usine|Fabrik|1|Dans cette {usine}, des robots assemblent des voitures jour et nuit.|
+n|un ouvrier|Arbeiter|1|Un {ouvrier} s'est blessé sur le chantier en portant une poutre.|weiblich: une ouvrière
+n|un atelier|Werkstatt, Atelier|2|Le menuisier travaille dans son {atelier}, au milieu des planches et des outils.|
+n|un artisan|Handwerker|2|Cet {artisan} répare des violons à la main.|weiblich: une artisane
+n|un fonctionnaire|Beamter, Staatsangestellter|2|En tant que {fonctionnaire}, il est payé par l'État et ne craint pas le licenciement.|weiblich: une fonctionnaire
+n|un indépendant|Selbstständiger, Freiberufler|2|Comme {indépendant}, il n'a pas de patron, mais il paie lui-même ses assurances.|
+n|un collègue|Arbeitskollege|1|À midi, elle déjeune avec un {collègue} de bureau.|Schulkollege = un camarade
+n|une équipe|Team, Mannschaft|1|Le projet a réussi parce que toute l'{équipe} a travaillé ensemble.|
+n|une réunion|Sitzung, Besprechung|1|La {réunion} du lundi commence à neuf heures dans le bureau du chef.|
+n|une tâche|Aufgabe, Arbeit|2|Répondre au téléphone est la {tâche} la plus ennuyeuse de sa journée.|une tache (ohne Zirkumflex) = Fleck
+n|des heures supplémentaires|Überstunden|2|En décembre, les vendeuses font des {heures supplémentaires} et rentrent tard le soir.|
+n|un horaire|Arbeitszeit, Zeitplan|2|Avec un {horaire} flexible, je peux commencer à sept heures ou à dix heures.|
+n|un congé|Urlaub, freier Tag|2|Il a pris un {congé} de trois jours pour déménager.|être en congé = frei haben
+n|un congé maternité|Mutterschaftsurlaub|3|Son bébé a deux mois, elle est encore en {congé maternité}.|
+n|un jour férié|gesetzlicher Feiertag|2|Le 14 juillet est un {jour férié} : presque tout est fermé en France.|
+n|le télétravail|Homeoffice, Telearbeit|2|Grâce au {télétravail}, elle ne va au bureau que deux jours par semaine.|«home office» ist auf Französisch wenig gebräuchlich
+n|la retraite|Ruhestand, Rente|1|Mon père prendra sa {retraite} à soixante-cinq ans.|prendre sa retraite
+n|une augmentation|Lohnerhöhung, Zunahme|2|Contente de son travail, sa cheffe lui a accordé une {augmentation} de deux cents francs.|
+n|une prime|Prämie, Bonus|3|En fin d'année, les meilleurs vendeurs reçoivent une {prime} de mille euros.|
+n|une promotion|Beförderung|2|Après sa {promotion}, il est devenu chef de service.|auch: Sonderangebot (en promotion)
+n|une responsabilité|Verantwortung|2|Un pilote a une grande {responsabilité} : la vie des passagers dépend de lui.|
+n|la concurrence|Konkurrenz, Wettbewerb|2|À cause de la {concurrence} des supermarchés, le petit épicier a dû fermer.|
+n|un concurrent|Konkurrent, Mitbewerber|2|Notre principal {concurrent} vend le même produit deux euros moins cher.|weiblich: une concurrente
+n|le commerce|Handel, Geschäft|1|Le {commerce} en ligne prend des clients aux magasins du centre-ville.|
+n|un fournisseur|Lieferant|3|Le restaurant a changé de {fournisseur} parce que les légumes arrivaient toujours en retard.|
+n|le marché du travail|Arbeitsmarkt|2|Les jeunes sans expérience ont du mal à entrer sur le {marché du travail}.|
+n|un bénéfice|Gewinn|2|La société a gagné beaucoup d'argent : son {bénéfice} a doublé en un an.|Gegenteil: une perte
+n|une perte|Verlust|2|Après une mauvaise saison, l'hôtel annonce une {perte} de cent mille francs.|
+n|un chiffre d'affaires|Umsatz|3|En ouvrant trois magasins de plus, la marque a augmenté son {chiffre d'affaires}.|
+n|une faillite|Konkurs, Bankrott|2|L'entreprise ne pouvait plus payer ses factures et a fait {faillite}.|faire faillite = Konkurs gehen
+n|une dette|Schuld (Geld)|2|Il a mis dix ans à rembourser sa {dette} à la banque.|avoir des dettes = Schulden haben
+n|un investissement|Investition|2|L'achat de ces machines est un {investissement} qui rapportera dans cinq ans.|
+n|la croissance|Wachstum|2|Avec une {croissance} de trois pour cent, l'économie du pays se porte bien.|
+n|une crise|Krise|1|Pendant la {crise} économique, beaucoup de magasins ont fermé.|
+n|une hausse|Anstieg, Erhöhung|2|La {hausse} du prix de l'essence inquiète les chauffeurs de taxi.|Gegenteil: une baisse
+n|une baisse|Rückgang, Senkung|2|Une {baisse} des ventes a obligé le magasin à réduire son personnel.|
+n|le pouvoir d'achat|Kaufkraft|3|Les prix montent plus vite que les salaires, et le {pouvoir d'achat} diminue.|
+n|la Bourse|Börse|2|Il a perdu toutes ses économies en jouant à la {Bourse}.|une bourse (klein) = Stipendium
+n|une action|Aktie, Handlung|3|Il a acheté une {action} de cette société avant que son prix ne double.|
+n|un actionnaire|Aktionär|3|Chaque {actionnaire} touche une part des bénéfices de la société.|
+n|un emprunt|Kredit, Darlehen|3|Pour ouvrir son salon de coiffure, elle a fait un {emprunt} à la banque.|
+n|une économie|Wirtschaft|1|Le tourisme joue un grand rôle dans l'{économie} de cette région.|des économies = Ersparnisse
+n|une exportation|Export, Ausfuhr|2|L'{exportation} de montres vers l'Asie rapporte des milliards à la Suisse.|Gegenteil: une importation
+n|une marchandise|Ware|2|Le camion livre la {marchandise} au magasin avant six heures.|
+n|un consommateur|Konsument, Verbraucher|2|Le {consommateur} veut savoir d'où vient la viande qu'il achète.|weiblich: une consommatrice
+n|la main-d'œuvre|Arbeitskräfte|3|Au moment des vendanges, les vignerons cherchent de la {main-d'œuvre} supplémentaire.|
+n|une délocalisation|Auslagerung ins Ausland|3|La {délocalisation} de l'usine au Maroc a coûté leur travail à cent ouvriers.|
+n|la mondialisation|Globalisierung|3|Avec la {mondialisation}, un jean peut traverser trois continents avant d'arriver en magasin.|
+n|une pénurie|Mangel, Knappheit|3|Il y a une {pénurie} d'infirmières : les hôpitaux n'en trouvent plus.|
+n|un secteur|Branche, Bereich|2|Le {secteur} de la restauration cherche du personnel, surtout des cuisiniers.|
+n|une filiale|Tochtergesellschaft|3|Ce groupe allemand vient de créer une {filiale} à Lyon.|Filiale eines Ladens = une succursale
+n|la gestion|Leitung, Verwaltung|2|Une mauvaise {gestion} a conduit ce restaurant à la ruine.|Verb: gérer
+n|un comptable|Buchhalter|2|Le {comptable} vérifie toutes les factures à la fin du mois.|weiblich: une comptable
+n|une affaire|Geschäft, Angelegenheit|2|Il a conclu une bonne {affaire} en revendant ce terrain deux fois plus cher.|les affaires = Geschäfte; auch: Sachen
+n|une ambition|Ehrgeiz, Ziel|2|Pleine d'{ambition}, elle veut devenir directrice avant trente ans.|
+n|un objectif|Ziel|2|Notre {objectif} est de vendre mille billets avant la fin du mois.|atteindre un objectif
+n|un projet|Plan, Vorhaben|1|As-tu déjà un {projet} pour l'année prochaine ?|
+n|l'avenir (m)|Zukunft|1|Personne ne sait ce que l'{avenir} nous réserve.|le futur meist: grammatisches Futur
+n|un débouché|Berufsaussicht, Absatzmarkt|3|Le {débouché} le plus courant de ces études de lettres est l'enseignement.|meist Mehrzahl: les débouchés
+n|un défi|Herausforderung|2|Diriger une école de mille élèves est un vrai {défi}.|relever un défi = eine Herausforderung annehmen
+n|un atout|Trumpf, Vorteil|3|Parler quatre langues est un {atout} quand on cherche du travail en Suisse.|
+n|un épuisement professionnel|Burnout|3|Après des mois de stress, elle est en arrêt maladie pour {épuisement professionnel}.|
+n|une vocation|Berufung|3|Soigner les autres n'est pas seulement son travail, c'est une {vocation}.|
+n|une expérience professionnelle|Berufserfahrung|2|Après dix ans dans la vente, il a une solide {expérience professionnelle}.|expérience auch: Experiment
+n|un avantage|Vorteil|1|Habiter près de son bureau est un grand {avantage}.|Gegenteil: un inconvénient
+v|apprendre par cœur|auswendig lernen|1|Pour lundi, nous devons {apprendre par cœur} un poème de Verlaine.|
+v|enseigner|unterrichten, lehren|1|Elle {enseigne} la géographie dans un lycée de Lyon.|enseigner qc à qn
+v|réviser|den Stoff wiederholen, lernen (für Prüfung)|1|Tu devrais {réviser} tes verbes irréguliers avant le contrôle de demain.|
+v|réussir|bestehen, Erfolg haben|1|Il a {réussi} son examen du premier coup.|réussir (à) un examen; réussir à faire qc
+v|échouer|durchfallen, scheitern|2|Elle a {échoué} au permis de conduire pour la troisième fois.|échouer à un examen
+v|rater|nicht bestehen, verpassen|2|S'il {rate} encore son examen, il devra quitter l'école.|umgangssprachlicher als échouer
+v|passer un examen|eine Prüfung ablegen|1|Je suis nerveux, car je dois {passer un examen} de chimie cet après-midi.|nicht «bestehen» (= réussir un examen)
+v|redoubler|ein Schuljahr wiederholen|2|Avec de telles notes, il risque de {redoubler} sa troisième année.|
+v|s'inscrire à|sich anmelden für, sich einschreiben an|2|Après la maturité, elle veut {s'inscrire à} l'Université de Genève.|
+v|tricher|schummeln, betrügen|2|Il a {triché} en copiant les réponses de sa voisine.|
+v|copier|abschreiben, kopieren|1|Arrête de {copier} sur moi, la prof nous regarde !|
+v|corriger|korrigieren|1|Le professeur a passé son dimanche à {corriger} trente rédactions.|
+v|noter|benoten, aufschreiben|2|Notre professeure {note} sévèrement : personne n'a jamais plus de cinq.|
+v|rendre un devoir|eine Arbeit abgeben|2|Vous devez me {rendre un devoir} de deux pages avant vendredi.|faire ses devoirs = Hausaufgaben machen
+v|retenir|behalten, sich merken|2|Je n'arrive pas à {retenir} les numéros de téléphone.|
+v|se concentrer|sich konzentrieren|1|Avec ce bruit, personne n'arrive à {se concentrer}.|se concentrer sur qc
+v|assister à|besuchen, dabei sein bei|2|Tous les étudiants doivent {assister à} ce cours le mardi matin.|falscher Freund: nicht «assistieren»
+v|participer à|teilnehmen an, mitmachen bei|1|Les élèves timides n'osent pas {participer à} la discussion.|
+v|sécher un cours|eine Stunde schwänzen|3|Il faisait si beau qu'ils ont décidé de {sécher un cours} pour aller au lac.|umgangssprachlich
+v|prendre des notes|sich Notizen machen|1|La conférencière parle trop vite pour qu'on puisse {prendre des notes}.|
+v|résoudre|lösen|2|Personne n'a réussi à {résoudre} ce problème de géométrie.|Partizip: résolu
+v|approfondir|vertiefen|3|Ce séminaire permet d'{approfondir} les connaissances acquises en première année.|
+v|améliorer|verbessern|1|Elle lit des romans en français pour {améliorer} son vocabulaire.|
+v|progresser|Fortschritte machen|2|Tu as bien {progressé} en allemand depuis ton séjour à Berlin.|auch: faire des progrès
+v|maîtriser|beherrschen|2|Après cinq ans à Rome, il {maîtrise} parfaitement l'italien.|
+v|obtenir|erhalten, erlangen|1|Elle a {obtenu} son diplôme d'ingénieure en juin.|
+v|se spécialiser dans|sich spezialisieren auf|3|Cette étudiante en droit souhaite {se spécialiser dans} la protection de l'environnement.|im Deutschen auf, im Französischen dans
+v|s'entraîner|üben, trainieren|1|Pour réussir l'oral, il faut {s'entraîner} à parler devant un public.|s'entraîner à faire qc
+v|poser sa candidature|sich bewerben|2|Il a décidé de {poser sa candidature} à la mairie comme jardinier.|sich bewerben um: à un poste
+v|postuler|sich bewerben|2|J'ai {postulé} dans dix entreprises, mais je n'ai reçu aucune réponse.|
+v|engager|einstellen, anstellen|2|L'hôtel {engage} des serveurs supplémentaires pour l'été.|
+v|embaucher|einstellen (Personal)|3|L'usine {embauche} : elle recherche quarante mécaniciens.|Gegenteil: licencier
+v|licencier|entlassen, kündigen|2|Faute de commandes, l'entreprise a dû {licencier} la moitié de son personnel.|jemandem kündigen = licencier qn
+v|démissionner|kündigen, zurücktreten|2|Elle ne supportait plus son chef et a fini par {démissionner}.|nur wer selbst geht; sonst: licencier qn
+v|gagner sa vie|seinen Lebensunterhalt verdienen|2|Difficile de {gagner sa vie} comme musicien quand on n'est pas célèbre.|
+v|diriger|leiten, führen|1|Elle {dirige} une petite entreprise de douze employés.|
+v|gérer|verwalten, umgehen mit|2|C'est ma tante qui {gère} l'hôtel depuis la mort du propriétaire.|gérer son stress = mit Stress umgehen
+v|collaborer|zusammenarbeiten|2|Nos deux équipes {collaborent} depuis des années sur ce projet.|
+v|signer|unterschreiben|1|Lis tout le contrat avant de le {signer}.|
+v|remplacer|ersetzen, vertreten|1|Une jeune professeure {remplace} notre prof de latin, qui est malade.|
+v|exercer un métier|einen Beruf ausüben|3|Il est heureux d'{exercer un métier} qui le met en contact avec la nature.|
+v|nommer|ernennen, nennen|3|On vient de la {nommer} directrice de l'hôpital.|
+v|travailler à son compte|selbstständig arbeiten|3|Lassée d'avoir un chef, elle a choisi de {travailler à son compte}.|
+v|fabriquer|herstellen|1|Dans ce village, on {fabrique} du fromage depuis cinq siècles.|
+v|produire|produzieren, erzeugen|2|Cette région {produit} surtout du vin et de l'huile d'olive.|
+v|livrer|liefern|2|Le fleuriste {livre} les bouquets à domicile avant midi.|livrer un colis à qn
+v|commander|bestellen|1|J'ai {commandé} des livres en ligne, ils arriveront demain.|
+v|investir|investieren|2|Le groupe a {investi} deux millions dans une nouvelle usine.|investir dans qc
+v|emprunter|ausleihen, sich leihen|2|Il a dû {emprunter} de l'argent à son frère pour ouvrir sa boutique.|emprunter à qn; Gegenteil: prêter
+v|rembourser|zurückzahlen, erstatten|2|Je te prête cent francs si tu me {rembourses} avant Noël.|rembourser qn oder rembourser une dette
+v|économiser|sparen|1|Elle {économise} cent francs par mois pour payer ses études.|
+v|financer|finanzieren|2|Pour {financer} son année à l'étranger, il a travaillé dans un bar.|
+v|fournir|liefern, zur Verfügung stellen|3|L'employeur {fournit} les vêtements de travail et les outils.|fournir qc à qn
+v|délocaliser|ins Ausland verlagern|3|Pour payer des salaires plus bas, le groupe {délocalise} sa production en Asie.|
+v|créer|schaffen, gründen|1|Le nouveau centre commercial va {créer} deux cents emplois.|Partizip weiblich: créée
+v|atteindre|erreichen|2|Elle travaille jour et nuit pour {atteindre} ses objectifs.|Partizip: atteint
+v|réaliser|verwirklichen, durchführen|2|À quarante ans, il a enfin {réalisé} son rêve : ouvrir un restaurant.|auch: merken (umgangssprachlicher)
+v|envisager|in Betracht ziehen, erwägen|3|Déçue par son travail, elle {envisage} de reprendre ses études.|envisager de faire qc
+v|prévoir|planen, voraussehen|2|La direction a {prévu} une réunion pour jeudi matin.|comme prévu = wie geplant
+v|espérer|hoffen|1|Nous {espérons} trouver un travail avant la fin de l'été.|ohne Präposition: espérer faire qc
+v|rêver de|träumen von|1|Dans son bureau gris, il lui arrive de {rêver de} voyages lointains.|
+v|hésiter à|zögern, zu (etwas zu tun)|2|Bien payée mais malheureuse, elle semble {hésiter à} changer de métier.|
+v|renoncer à|verzichten auf, aufgeben|3|Faute d'argent, il a dû {renoncer à} ses études de médecine.|
+v|persévérer|durchhalten, beharrlich sein|3|Les débuts sont difficiles, mais si tu {persévères}, tu réussiras.|
+v|relever un défi|eine Herausforderung annehmen|3|À cinquante ans, elle voulait encore {relever un défi} et a créé sa propre marque.|
+v|s'adapter à|sich anpassen an|2|Le personnel a dû {s'adapter à} de nouveaux horaires.|
+v|se débrouiller|zurechtkommen, sich zu helfen wissen|2|Sans l'aide de ses parents, elle a appris à {se débrouiller} toute seule.|
+v|se consacrer à|sich widmen|3|Il a quitté la banque pour {se consacrer à} la peinture.|
+v|se reconvertir|den Beruf wechseln, umsatteln|3|Ancienne avocate, elle a choisi de {se reconvertir} et de devenir boulangère.|
+v|promettre|versprechen|1|Le directeur nous a {promis} une augmentation, mais rien n'a changé.|promettre à qn de faire qc
+v|reporter|verschieben|2|Le chef est malade : on a {reporté} la réunion à lundi.|nicht: berichten
+v|convoquer|vorladen, einbestellen|3|La directrice a {convoqué} l'élève dans son bureau après la bagarre.|
+adj|scolaire|schulisch, Schul-|1|L'année {scolaire} se termine début juillet.|
+adj|professionnel|beruflich, professionell|1|Elle sépare strictement sa vie {professionnelle} de sa vie privée.|weiblich: professionnelle
+adj|obligatoire|obligatorisch|1|Les maths sont {obligatoires}, mais on peut choisir entre l'art et la musique.|Gegenteil: facultatif
+adj|facultatif|freiwillig, fakultativ|2|Le cours de théâtre est {facultatif} : y vient qui veut.|weiblich: facultative
+adj|doué|begabt|2|Elle est très {douée} pour les langues et en parle déjà cinq.|doué pour qc
+adj|studieux|fleissig, lerneifrig|3|C'est une élève {studieuse} qui passe ses soirées à la bibliothèque.|weiblich: studieuse
+adj|paresseux|faul|1|Il est trop {paresseux} pour ouvrir un livre pendant les vacances.|weiblich: paresseuse
+adj|distrait|zerstreut, unaufmerksam|2|{Distrait}, il regarde par la fenêtre au lieu d'écouter le professeur.|weiblich: distraite
+adj|appliqué|fleissig, sorgfältig|3|C'est une apprentie {appliquée} qui soigne chaque détail.|auch: angewandt (sciences appliquées)
+adj|compétent|kompetent, fähig|2|Adressez-vous à Mme Favre : elle est très {compétente} dans ce domaine.|
+adj|qualifié|qualifiziert|2|L'usine cherche des ouvriers {qualifiés}, capables de réparer ces machines.|
+adj|expérimenté|erfahren|2|Pour ce poste difficile, on préfère une infirmière {expérimentée} à une débutante.|
+adj|ambitieux|ehrgeizig|2|Très {ambitieuse}, elle rêve déjà de diriger toute l'entreprise.|weiblich: ambitieuse
+adj|motivé|motiviert|1|Nous cherchons un vendeur {motivé} qui aime le contact avec les clients.|
+adj|exigeant|anspruchsvoll, fordernd|2|Notre professeur de latin est {exigeant} : il n'accepte aucune faute.|weiblich: exigeante
+adj|autonome|selbstständig, eigenständig|3|Une fois {autonome}, le stagiaire pourra s'occuper seul des clients.|
+adj|rentable|rentabel, gewinnbringend|3|Ce magasin n'est plus {rentable} : il coûte plus qu'il ne rapporte.|
+adj|bien payé|gut bezahlt|1|C'est un travail fatigant, mais {bien payé}.|
+adj|épanouissant|erfüllend|3|Travailler avec des enfants est fatigant, mais {épanouissant} : elle n'en changerait pour rien au monde.|
+adj|épuisé|erschöpft|2|{Épuisée} par ses gardes de nuit, l'infirmière s'est endormie dans le bus.|
+adj|surchargé|überlastet, überfüllt|3|Mon chef est {surchargé} de travail et ne prend plus de pause.|
+adj|économique|wirtschaftlich, sparsam|2|La situation {économique} du pays s'améliore : le chômage recule.|
+adj|précaire|unsicher, prekär|3|Sans contrat fixe, beaucoup de jeunes vivent dans une situation {précaire}.|
+adj|prometteur|vielversprechend|3|Ce jeune chercheur {prometteur} vient de recevoir son premier prix.|weiblich: prometteuse
+adj|bilingue|zweisprachig|2|Née à Bienne, elle est {bilingue} et passe du français à l'allemand sans réfléchir.|
+adj|futur|künftig, zukünftig|1|Les {futurs} médecins font leurs premiers stages à l'hôpital.|
+adj|disponible|verfügbar|2|Êtes-vous {disponible} lundi à dix heures pour un entretien ?|
+phr|à l'avenir|in Zukunft, künftig|2|Vous êtes encore en retard ! {À l'avenir}, prenez le bus précédent.|
+phr|à plein temps|Vollzeit, zu hundert Prozent|2|Depuis que ses enfants sont grands, elle travaille de nouveau {à plein temps}.|
+phr|au chômage|arbeitslos|1|Son entreprise a fermé, et il est {au chômage} depuis trois mois.|
+phr|en congé|im Urlaub, frei|2|Mme Dubois est {en congé} jusqu'au 15 août, veuillez la rappeler ensuite.|en congé maladie = krankgeschrieben
+phr|faire carrière|Karriere machen|2|Elle est partie à Paris pour {faire carrière} dans la mode.|ohne Artikel
+phr|faire faillite|Konkurs gehen|2|Sans l'aide de l'État, cette compagnie aérienne allait {faire faillite}.|
+phr|faire des progrès|Fortschritte machen|1|Continue comme ça, tu es en train de {faire des progrès} !|
+phr|avoir de bonnes notes|gute Noten haben|1|Il faut {avoir de bonnes notes} pour entrer dans cette école.|«de» statt «des» vor dem Adjektiv
+phr|mettre en pratique|in die Praxis umsetzen|2|Pendant son stage, elle a pu {mettre en pratique} la théorie apprise à l'école.|
+phr|suivre un cours|einen Kurs besuchen|1|J'aimerais {suivre un cours} de cuisine japonaise le mercredi soir.|nicht: visiter un cours
+phr|faire la grasse matinée|ausschlafen|3|Le dimanche, pas de réveil : les apprentis peuvent enfin {faire la grasse matinée}.|
+phr|avoir du pain sur la planche|viel Arbeit vor sich haben|3|Trente dossiers à terminer avant ce soir : on va {avoir du pain sur la planche} !|
+phr|joindre les deux bouts|finanziell über die Runden kommen|3|Avec un seul petit salaire, la famille a du mal à {joindre les deux bouts}.|
+phr|mettre à la porte|hinauswerfen, entlassen|2|Le patron a menacé de {mettre à la porte} tous les employés en retard.|
+phr|sur mesure|nach Mass, massgeschneidert|3|Un tailleur lui a fait un costume {sur mesure} pour son premier poste de direction.|
+phr|au bout du compte|letzten Endes|3|Le chemin a été long, mais {au bout du compte}, elle a trouvé sa voie.|
+phr|à long terme|langfristig|2|{À long terme}, apprendre un métier rapporte plus que des petits boulots.|Gegenteil: à court terme
+phr|avoir le trac|Lampenfieber haben|2|Il est normal d'{avoir le trac} avant un examen oral.|
+phr|en équipe|im Team|1|Elle déteste être seule au bureau et préfère travailler {en équipe}.|
+phr|être débordé|völlig überlastet sein|2|Il y a tant de commandes à Noël que le personnel dit {être débordé}.|weiblich: être débordée
+phr|un petit boulot|Nebenjob, Gelegenheitsjob|2|Pour gagner un peu d'argent, l'étudiant a trouvé {un petit boulot} dans une pizzeria.|umgangssprachlich
+phr|dans le cadre de|im Rahmen von|3|{Dans le cadre de} ses études, elle a passé six mois au Québec.|
+phr|faire preuve de|beweisen, an den Tag legen|3|Pour réussir dans ce métier, il faut {faire preuve de} patience.|
+phr|prendre sa retraite|in Rente gehen|2|À soixante-cinq ans, le facteur du village va enfin {prendre sa retraite}.|
+phr|avoir la moyenne|eine genügende Note haben|3|Il lui manque un demi-point pour {avoir la moyenne} et réussir son année.|
+phr|du premier coup|auf Anhieb|3|Rares sont ceux qui réussissent ce concours très difficile {du premier coup}.|
+phr|sur le marché|auf dem Markt|2|Ce nouveau téléphone arrivera {sur le marché} au printemps.|au marché = auf dem Wochenmarkt
+phr|en ce qui concerne|was ... betrifft|2|{En ce qui concerne} le salaire, nous en parlerons lors du second entretien.|
+phr|faire la queue|Schlange stehen|1|Les étudiants doivent {faire la queue} pendant une heure pour s'inscrire.|
+phr|remplir un formulaire|ein Formular ausfüllen|1|Pour demander une bourse, il faut {remplir un formulaire} de six pages.|
+n|la direction|Leitung, Geschäftsleitung|2|La {direction} a annoncé aux employés que l'usine fermerait en juin.|auch: Richtung
+n|un remplaçant|Stellvertreter, Ersatzlehrer|2|Notre prof est en congé maladie, c'est un {remplaçant} qui donne le cours.|weiblich: une remplaçante
+n|une perspective|Aussicht, Perspektive|2|La {perspective} de travailler quarante ans au même endroit lui fait peur.|
+n|un bureau|Büro, Schreibtisch|1|Elle travaille dans un {bureau} au cinquième étage, avec trois collègues.|

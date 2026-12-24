@@ -1,0 +1,289 @@
+n|la joie|Freude|1|Elle a sauté de {joie} en apprenant qu'elle avait gagné.|
+n|le bonheur|Glück|1|L'argent ne fait pas le {bonheur}, dit-on souvent.|Glück als Zufall: la chance
+n|la tristesse|Traurigkeit|1|La mort de son chien l'a plongé dans une profonde {tristesse}.|
+n|la colère|Wut, Zorn|1|Rouge de {colère}, il a claqué la porte.|en colère contre qn = wütend auf jdn
+n|la peur|Angst|1|Il dort avec la lumière allumée, car il a {peur} du noir.|avoir peur de
+n|la honte|Scham, Schande|2|Elle avait tellement {honte} d'avoir triché qu'elle n'osait plus regarder son professeur.|avoir honte de = sich schämen für
+n|la fierté|Stolz|2|Les parents ont regardé avec {fierté} leur fille recevoir son diplôme.|
+n|l'orgueil (m)|Hochmut, Stolz|3|Par {orgueil}, il refuse toujours d'admettre qu'il a tort.|meist negativ, la fierté ist positiver
+n|l'amour-propre (m)|Selbstachtung, Eigenliebe|3|Cette remarque humiliante l'a touché dans son {amour-propre}.|
+n|la haine|Hass|2|Après des années de guerre, la {haine} entre les deux clans restait intacte.|la haine, ohne Bindung: h aspiré
+n|l'angoisse (f)|Angst, Beklemmung|2|La nuit, l'{angoisse} de l'examen l'empêchait de dormir.|
+n|l'inquiétude (f)|Sorge, Unruhe|2|Sans nouvelles de leur fils, ses parents cachaient mal leur {inquiétude}.|
+n|un souci|Sorge, Problem|1|Il ne dort plus depuis qu'il a des {soucis} d'argent.|se faire du souci = sich Sorgen machen
+n|la crainte|Furcht, Befürchtung|2|Elle n'a rien dit, par {crainte} de blesser son amie.|
+n|la terreur|Schrecken, panische Angst|2|Les passagers hurlaient de {terreur} pendant que l'avion tombait.|
+n|l'effroi (m)|Entsetzen, Grauen|3|En découvrant le cadavre, elle a poussé un cri d'{effroi}.|gehobene Sprache
+n|le trac|Lampenfieber|2|Avant de monter sur scène, l'actrice a toujours le {trac}.|avoir le trac
+n|l'étonnement (m)|Erstaunen|2|À mon grand {étonnement}, le professeur le plus sévère a éclaté de rire.|
+n|la stupeur|Fassungslosigkeit, Bestürzung|3|L'annonce de sa démission a laissé tout le monde muet de {stupeur}.|
+n|la déception|Enttäuschung|2|Quelle {déception} : le concert a été annulé au dernier moment !|falscher Freund: englisch «deception» = Täuschung
+n|le désespoir|Verzweiflung|2|Au bord du {désespoir}, elle ne voyait plus aucune solution.|
+n|l'espoir (m)|Hoffnung|1|Les médecins gardent l'{espoir} de le sauver.|
+n|le chagrin|Kummer|2|Elle a pleuré tout l'été à cause d'un {chagrin} d'amour.|un chagrin d'amour = Liebeskummer
+n|la nostalgie|Wehmut, Sehnsucht nach früher|2|Mon grand-père parle avec {nostalgie} des étés de sa jeunesse.|
+n|le mal du pays|Heimweh|2|Les premières semaines à l'étranger, elle avait le {mal du pays}.|avoir le mal du pays
+n|la mélancolie|Schwermut|3|Les longs soirs de novembre le remplissent d'une douce {mélancolie}.|
+n|l'ennui (m)|Langeweile|2|Pendant ce discours interminable, la moitié de la salle bâillait d'{ennui}.|Mehrzahl des ennuis = Ärger, Probleme
+n|la lassitude|Überdruss, Müdigkeit|3|Après dix ans du même travail, il ressent une grande {lassitude}.|
+n|l'enthousiasme (m)|Begeisterung|2|Les élèves ont accueilli avec {enthousiasme} l'idée d'un voyage à Paris.|
+n|l'émerveillement (m)|Staunen, Entzücken|3|Les enfants regardaient tomber la première neige avec {émerveillement}.|
+n|la gaieté|Fröhlichkeit|2|Toujours souriante, elle met de la {gaieté} dans notre bureau.|
+n|une humeur|Laune, Stimmung|1|Ne lui parle pas ce matin, il est de mauvaise {humeur}.|l'humour (m) = Humor
+n|un état d'esprit|Geisteshaltung, Verfassung|3|Pour réussir, il faut aborder l'épreuve dans un bon {état d'esprit}.|
+n|le soulagement|Erleichterung|2|Quel {soulagement} quand on a enfin retrouvé l'enfant perdu !|
+n|la satisfaction|Zufriedenheit, Genugtuung|2|Le client, très content, a exprimé sa {satisfaction} dans une lettre.|
+n|le plaisir|Vergnügen, Freude|1|Vous m'invitez à dîner ? J'accepte avec {plaisir} !|
+n|la reconnaissance|Dankbarkeit, Anerkennung|3|Il a offert des fleurs à l'infirmière pour lui montrer sa {reconnaissance}.|
+n|la pitié|Mitleid|2|Le voyant trembler de froid, elle a eu {pitié} de lui.|avoir pitié de qn
+n|la compassion|Mitgefühl|3|Cette bénévole écoute les malades avec beaucoup de {compassion}.|
+n|la bienveillance|Wohlwollen|3|Le jury a écouté la candidate nerveuse avec {bienveillance}, sans la brusquer.|
+n|la gentillesse|Freundlichkeit, Nettigkeit|1|Merci de votre {gentillesse}, vous m'avez beaucoup aidé.|
+n|la générosité|Grosszügigkeit|2|Grâce à la {générosité} des donateurs, l'école a pu être reconstruite.|
+n|l'égoïsme (m)|Egoismus|2|Par pur {égoïsme}, il a mangé tout le gâteau sans rien nous laisser.|
+n|la méchanceté|Bosheit, Gemeinheit|2|Il se moque des plus faibles par pure {méchanceté}.|
+n|la cruauté|Grausamkeit|2|Ce film dénonce la {cruauté} envers les animaux.|
+n|la bonté|Güte|2|Cette femme d'une grande {bonté} nourrit les pauvres du quartier.|
+n|la patience|Geduld|1|Apprendre à lire à un enfant demande beaucoup de {patience}.|
+n|la curiosité|Neugier|1|Par {curiosité}, elle a ouvert la lettre qui ne lui était pas adressée.|
+n|le courage|Mut|1|Il lui a fallu du {courage} pour sauter dans l'eau glacée.|Bon courage ! = Viel Kraft!
+n|la lâcheté|Feigheit|3|S'enfuir au lieu de défendre son ami, c'est de la {lâcheté} !|
+n|l'audace (f)|Kühnheit, Wagemut|3|Elle a eu l'{audace} de contredire le directeur devant tout le monde.|
+n|la timidité|Schüchternheit|2|À cause de sa {timidité}, il n'ose jamais parler en classe.|
+n|la modestie|Bescheidenheit|2|Malgré son prix Nobel, elle parle de ses recherches avec {modestie}.|
+n|la vanité|Eitelkeit|3|Flattez sa {vanité}, et ce vieil acteur fera tout ce que vous voulez.|
+n|l'arrogance (f)|Überheblichkeit|2|Son {arrogance} énerve ses collègues, qu'il traite comme des ignorants.|
+n|l'honnêteté (f)|Ehrlichkeit|2|Elle a eu l'{honnêteté} de rendre le portefeuille avec tout l'argent.|
+n|la franchise|Offenheit|3|Dites-moi avec {franchise} ce que vous pensez de mon roman.|
+n|l'hypocrisie (f)|Heuchelei|2|Il la critique dans son dos et la flatte en face : quelle {hypocrisie} !|
+n|la paresse|Faulheit|2|Prendre l'ascenseur pour monter au premier étage ? Quelle {paresse} !|
+n|l'ambition (f)|Ehrgeiz|2|Poussée par l'{ambition}, elle veut devenir ministre avant quarante ans.|
+n|la volonté|Wille|2|Arrêter de fumer demande beaucoup de {volonté}.|
+n|la persévérance|Ausdauer, Beharrlichkeit|3|À force de {persévérance}, il a réussi l'examen à la troisième tentative.|
+n|l'entêtement (m)|Sturheit|3|Malgré nos conseils, il a refusé d'écouter : son {entêtement} lui a coûté cher.|
+n|la maladresse|Ungeschicklichkeit|2|Par {maladresse}, elle a renversé du vin sur la robe de la mariée.|
+n|la ruse|List|3|Dans la fable, le renard obtient le fromage par la {ruse}.|
+n|la prudence|Vorsicht|2|La route est verglacée : conduisez avec {prudence} !|
+n|la négligence|Nachlässigkeit|3|L'incendie est dû à la {négligence} d'un fumeur.|
+n|la sagesse|Weisheit|2|On vient de loin pour profiter de la {sagesse} de ce vieil homme.|
+n|la folie|Wahnsinn, Verrücktheit|2|Escalader cette falaise sans corde, c'est de la {folie} !|
+n|la bêtise|Dummheit|1|J'ai fait une {bêtise} : j'ai envoyé le message à la mauvaise personne.|
+n|l'esprit (m)|Geist, Verstand|2|La lecture nourrit l'{esprit} autant que le sport entretient le corps.|avoir de l'esprit = geistreich sein
+n|un trait de caractère|Charakterzug|2|La patience est le {trait de caractère} que j'apprécie le plus chez lui.|
+n|une qualité|gute Eigenschaft, Qualität|1|On peut toujours lui faire confiance, c'est sa plus grande {qualité}.|Gegenteil: un défaut
+n|un défaut|Fehler, Charakterschwäche|2|Il est toujours en retard, c'est son principal {défaut}.|
+n|une faiblesse|Schwäche|2|Montrer ses larmes n'est pas un signe de {faiblesse}.|
+n|un sentiment|Gefühl|1|Il est trop timide pour lui avouer ses {sentiments}.|
+n|une émotion|Emotion, Rührung|1|La voix tremblante d'{émotion}, la gagnante a remercié sa mère.|
+n|la sensibilité|Sensibilität, Empfindsamkeit|2|Doté d'une grande {sensibilité}, il pleure souvent au cinéma.|
+n|la rancune|Groll|3|Il ne m'a jamais pardonné et me garde encore {rancune}.|garder rancune à qn
+n|le remords|Gewissensbisse, Reue|3|Rongé par le {remords}, le voleur a fini par rendre les bijoux.|auch im Singular mit s
+n|un regret|Bedauern, Reue|2|Elle a refusé ce poste à Rome et n'a aucun {regret} aujourd'hui.|
+n|la culpabilité|Schuld, Schuldgefühl|3|Depuis l'accident qu'il a causé, un sentiment de {culpabilité} le poursuit.|
+n|un scrupule|Skrupel|3|Cet escroc vole les personnes âgées sans le moindre {scrupule}.|
+n|une envie|Lust, Verlangen|1|J'ai une {envie} folle de manger du chocolat.|auch: Neid
+n|le désir|Wunsch, Begehren|2|Son plus grand {désir} est de revoir son pays natal.|
+n|un souhait|Wunsch|2|J'aimerais une chambre avec vue sur la mer, si ce {souhait} est réalisable.|einen Wunsch aussprechen (Kerzen): faire un vœu
+n|un cauchemar|Albtraum|2|Réveillé par un {cauchemar}, l'enfant criait dans le noir.|
+n|un doute|Zweifel|1|C'est lui le coupable, il n'y a aucun {doute}.|sans doute = wahrscheinlich
+n|une certitude|Gewissheit|2|On soupçonne le voisin, mais on n'a encore aucune {certitude}.|
+n|la conscience|Gewissen, Bewusstsein|2|Je n'ai rien fait de mal, j'ai la {conscience} tranquille.|
+n|l'inconscient (m)|das Unbewusste|3|Selon Freud, les rêves révèlent les désirs cachés dans l'{inconscient}.|
+n|une pensée|Gedanke|2|Perdue dans ses {pensées}, elle n'a pas entendu le téléphone sonner.|
+n|l'imagination (f)|Fantasie, Vorstellungskraft|1|Il faut beaucoup d'{imagination} pour inventer un tel conte.|
+n|un souvenir|Erinnerung, Andenken|1|Cette photo me rappelle un beau {souvenir} de vacances.|
+n|l'oubli (m)|Vergessenheit, Vergessen|3|Célèbre autrefois, ce chanteur est tombé dans l'{oubli}.|tomber dans l'oubli
+n|un choix|Wahl, Auswahl|1|Tu dois décider : rester ou partir, c'est un {choix} difficile.|
+n|une habitude|Gewohnheit|1|Il a l'{habitude} de boire un café chaque matin à six heures.|comme d'habitude = wie gewöhnlich
+n|une manie|Marotte, Tick|3|Elle a la {manie} de vérifier dix fois que la porte est fermée.|
+n|un soupir|Seufzer|2|Elle a poussé un {soupir} de soulagement en voyant arriver les secours.|
+n|une larme|Träne|1|Une {larme} coulait sur sa joue pendant les adieux.|
+n|un sanglot|Schluchzer|3|La voix coupée par les {sanglots}, il racontait l'accident.|
+n|un éclat de rire|schallendes Gelächter, Auflachen|2|Sa plaisanterie a provoqué un {éclat de rire} général.|
+n|un frisson|Schauder|3|Un {frisson} de peur m'a parcouru le dos dans la cave obscure.|
+n|la confiance en soi|Selbstvertrauen|2|Trop critiquée dans son enfance, elle manque de {confiance en soi}.|
+n|un complexe|Komplex, Minderwertigkeitsgefühl|2|Son grand nez lui a longtemps donné des {complexes}.|
+n|le sang-froid|Kaltblütigkeit, Fassung|3|Pendant l'incendie, elle a gardé son {sang-froid} et a évacué la classe.|garder son sang-froid
+n|la maîtrise de soi|Selbstbeherrschung|3|Il est resté calme malgré les insultes : quelle {maîtrise de soi} !|
+n|une attitude|Haltung, Verhalten|2|Les bras croisés, le regard ailleurs : son {attitude} montrait son désaccord.|
+n|la dignité|Würde|3|Le vieux roi a accepté sa défaite avec {dignité}, la tête haute.|
+n|le dégoût|Ekel, Abscheu|2|Elle a repoussé avec {dégoût} l'assiette où nageait une mouche.|
+n|l'amertume (f)|Bitterkeit, Verbitterung|3|Licencié après trente ans, il parle de son entreprise avec {amertume}.|
+n|le malaise|Unbehagen|3|Sa blague raciste a créé un {malaise} dans la salle.|faire un malaise = einen Schwächeanfall haben
+n|l'estime (f)|Achtung, Wertschätzung|3|Par son travail exemplaire, elle a gagné l'{estime} de ses collègues.|
+adj|joyeux|fröhlich|1|Des cris {joyeux} montaient de la cour de récréation.|weiblich: joyeuse
+adj|fier|stolz|1|Elle est {fière} de sa fille, qui vient de réussir sa maturité.|weiblich: fière; fier de
+adj|honteux|beschämt, schändlich|2|{Honteux} d'avoir menti, il n'osait plus lever les yeux.|weiblich: honteuse
+adj|furieux|wütend|1|Mon père était {furieux} quand j'ai abîmé sa voiture neuve.|weiblich: furieuse
+adj|énervé|genervt, gereizt|1|{Énervé} par le bruit, il a crié sur les enfants.|
+adj|déçu|enttäuscht|1|Elle attendait un vélo, alors elle a été {déçue} par ce petit cadeau.|déçu de, déçu par
+adj|inquiet|besorgt, unruhig|1|Il est minuit et mon fils n'est pas rentré : je suis {inquiète}.|weiblich: inquiète
+adj|anxieux|ängstlich, angespannt|2|D'un naturel {anxieux}, elle imagine toujours le pire.|weiblich: anxieuse
+adj|effrayé|erschrocken, verängstigt|2|{Effrayé} par l'orage, le chat s'est caché sous le lit.|
+adj|surpris|überrascht|1|Je suis {surpris} de te voir ici, je te croyais au Canada !|weiblich: surprise
+adj|bouleversé|erschüttert, aufgewühlt|2|{Bouleversée} par la nouvelle de sa mort, elle ne pouvait plus parler.|
+adj|ému|gerührt, bewegt|2|{Ému} aux larmes, il a embrassé sa fille le jour de son mariage.|weiblich: émue
+adj|ravi|hocherfreut, entzückt|2|Je serais {ravie} de vous accueillir chez moi cet été.|
+adj|comblé|überglücklich, rundum zufrieden|3|Un métier passionnant, trois beaux enfants : c'est une femme {comblée}.|
+adj|satisfait|zufrieden|1|Le professeur est {satisfait} de nos progrès.|satisfait de
+adj|soulagé|erleichtert|2|Nous étions {soulagés} d'apprendre que personne n'était blessé.|
+adj|mécontent|unzufrieden|2|Des clients {mécontents} exigent le remboursement de leur billet.|
+adj|malheureux|unglücklich|1|Loin de ses amis, il se sent seul et {malheureux}.|weiblich: malheureuse
+adj|déprimé|deprimiert, niedergeschlagen|2|Depuis son échec, il est {déprimé} et ne sort plus de chez lui.|
+adj|abattu|niedergeschlagen|3|{Abattus} par la défaite, les joueurs ont quitté le terrain en silence.|
+adj|désespéré|verzweifelt|2|Une mère {désespérée} cherche son enfant dans la foule.|
+adj|perplexe|ratlos, verdutzt|3|Sa réponse étrange m'a laissé {perplexe} : je n'y comprenais rien.|
+adj|confus|verworren, verwirrt|2|Ses explications étaient si {confuses} que personne n'a rien compris.|weiblich: confuse
+adj|gêné|verlegen|2|{Gêné} par ce compliment, il a rougi et regardé ses chaussures.|
+adj|vexé|gekränkt, beleidigt|2|Il est {vexé} parce que personne n'a goûté son gâteau.|
+adj|reconnaissant|dankbar|2|Je vous suis très {reconnaissante} de m'avoir aidée.|
+adj|ennuyeux|langweilig|1|Ce film était si {ennuyeux} que je me suis endormi.|weiblich: ennuyeuse
+adj|paisible|friedlich, ruhig|2|Ils mènent une vie {paisible} à la campagne, loin du bruit.|
+adj|serein|gelassen, heiter|3|Bien préparée, elle attend les résultats, tout à fait {sereine}.|weiblich: sereine
+adj|détendu|entspannt|2|Après une semaine à la plage, elle est revenue bronzée et {détendue}.|
+adj|nerveux|nervös|1|Très {nerveux} avant l'entretien, il se rongeait les ongles.|weiblich: nerveuse
+adj|impatient|ungeduldig|1|Les enfants sont {impatients} d'ouvrir leurs cadeaux.|impatient de faire qc
+adj|courageux|mutig|1|Une passante {courageuse} s'est jetée à l'eau pour sauver l'enfant.|weiblich: courageuse
+adj|lâche|feige|2|Trop {lâche} pour lui parler en face, il l'a quittée par SMS.|
+adj|audacieux|kühn, gewagt|3|Le jeune architecte a proposé un projet {audacieux} qui a choqué la ville.|weiblich: audacieuse
+adj|timide|schüchtern|1|Trop {timide} pour l'inviter à danser, il restait près du mur.|
+adj|réservé|zurückhaltend|2|Plutôt {réservée}, elle parle peu d'elle-même.|
+adj|renfermé|verschlossen|3|C'est un adolescent {renfermé} qui ne se confie à personne.|
+adj|bavard|geschwätzig, gesprächig|1|Ma coiffeuse est si {bavarde} qu'elle ne s'arrête jamais de parler.|
+adj|discret|diskret, unauffällig|2|Vous pouvez lui confier ce secret, elle est très {discrète}.|weiblich: discrète
+adj|modeste|bescheiden|2|Il a gagné trois médailles, mais il reste {modeste} et n'en parle jamais.|
+adj|prétentieux|eingebildet, anmassend|2|Quel homme {prétentieux} : il se croit plus intelligent que tout le monde.|weiblich: prétentieuse
+adj|orgueilleux|hochmütig, stolz|3|Trop {orgueilleux} pour demander de l'aide, il a tout perdu.|weiblich: orgueilleuse
+adj|honnête|ehrlich|1|Un chauffeur de taxi {honnête} a rapporté mon portefeuille à la police.|
+adj|sincère|aufrichtig|2|Ses excuses semblaient {sincères}, alors je lui ai pardonné.|
+adj|franc|offen, freimütig|2|Pour être {franc}, je n'aime pas du tout ta nouvelle coiffure.|weiblich: franche
+adj|hypocrite|heuchlerisch, scheinheilig|2|Son sourire {hypocrite} cache mal qu'il nous déteste.|
+adj|sournois|hinterhältig|3|Méfie-toi de lui : il est {sournois} et attaque toujours par-derrière.|weiblich: sournoise
+adj|rusé|schlau, listig|2|{Rusé} comme un renard, il a échappé trois fois à la police.|
+adj|malin|clever, schlau|2|C'est {malin} de réserver tôt, les billets coûtent moitié moins.|weiblich: maligne
+adj|naïf|naiv|2|Elle est assez {naïve} pour croire tout ce qu'on raconte en ligne.|weiblich: naïve
+adj|crédule|leichtgläubig|3|Les escrocs cherchent des victimes {crédules} qui ne posent pas de questions.|
+adj|méfiant|misstrauisch|2|{Méfiante}, la vieille dame n'ouvre jamais sa porte aux inconnus.|
+adj|prudent|vorsichtig|1|Sois {prudent} en traversant la rue !|
+adj|raisonnable|vernünftig|2|Sois {raisonnable} : tu ne peux pas conduire après trois verres de vin.|
+adj|sage|brav, weise|1|Si vous êtes {sages}, les enfants, vous aurez une glace.|
+adj|fou|verrückt|1|Tu es {fou} de rouler aussi vite sous la pluie !|weiblich: folle
+adj|insensé|unsinnig, irrsinnig|3|Traverser l'Atlantique à la rame, seul, en hiver : c'est un projet {insensé} !|
+adj|paresseux|faul|1|Trop {paresseuse} pour cuisiner, elle commande une pizza tous les soirs.|weiblich: paresseuse
+adj|travailleur|fleissig, arbeitsam|2|C'est une élève {travailleuse} qui révise tous les soirs.|weiblich: travailleuse
+adj|ambitieux|ehrgeizig|2|Jeune et {ambitieuse}, elle rêve de diriger sa propre entreprise.|weiblich: ambitieuse
+adj|tenace|hartnäckig, zäh|3|La journaliste, {tenace}, a posé la même question jusqu'à obtenir une réponse.|
+adj|têtu|stur|1|{Têtu} comme une mule, il ne change jamais d'avis.|weiblich: têtue
+adj|borné|engstirnig, beschränkt|3|Discuter avec un homme aussi {borné} ne sert à rien.|
+adj|capricieux|launisch, launenhaft|2|La star, très {capricieuse}, a exigé cinquante roses blanches dans sa loge.|weiblich: capricieuse
+adj|lunatique|launisch|3|Un jour charmant, le lendemain odieux : mon patron est {lunatique}.|falscher Freund: englisch «lunatic» = Irrer
+adj|impulsif|impulsiv|2|Trop {impulsive}, elle répond avant de réfléchir.|weiblich: impulsive
+adj|colérique|jähzornig|2|Mon oncle, très {colérique}, hurle pour un rien.|
+adj|cruel|grausam|2|Les enfants sont parfois {cruels} envers ceux qui sont différents.|weiblich: cruelle
+adj|méchant|böse, gemein|1|N'aie pas peur, ce gros chien n'est pas {méchant}.|
+adj|aimable|liebenswürdig, freundlich|1|La vendeuse, très {aimable}, m'a accompagné jusqu'au bon rayon.|
+adj|chaleureux|herzlich|2|Le public a réservé au chanteur un accueil {chaleureux}.|weiblich: chaleureuse
+adj|insensible|gefühllos, unempfindlich|2|{Insensible} aux larmes de sa victime, il a continué à frapper.|
+adj|sensible|sensibel, empfindlich|1|Ne le gronde pas trop fort, c'est un garçon très {sensible}.|falscher Freund: englisch «sensible» = raisonnable
+adj|susceptible|leicht gekränkt, empfindlich|3|Attention à ce que tu dis, elle est {susceptible} et se vexe vite.|susceptible de faire = könnte etwas tun
+adj|généreux|grosszügig|1|Mon parrain est très {généreux} : il m'a offert un voyage.|weiblich: généreuse
+adj|avare|geizig|2|Mon oncle est si {avare} qu'il réutilise ses sachets de thé.|
+adj|égoïste|egoistisch|1|Ne sois pas {égoïste}, partage tes bonbons avec ta sœur !|
+adj|altruiste|selbstlos|3|{Altruiste}, elle consacre tous ses week-ends aux sans-abri.|
+adj|rancunier|nachtragend|3|Il est si {rancunier} qu'il ne m'a toujours pas pardonné cette vieille blague.|weiblich: rancunière
+adj|tolérant|tolerant|1|Mes parents sont très {tolérants} : ils acceptent toutes les opinions.|
+adj|compréhensif|verständnisvoll|2|Ma patronne s'est montrée {compréhensive} quand mon fils est tombé malade.|weiblich: compréhensive; compréhensible = verständlich
+adj|attentionné|aufmerksam, fürsorglich|3|Son mari, très {attentionné}, lui apporte le petit déjeuner au lit.|attentif = aufmerksam (konzentriert)
+adj|exigeant|anspruchsvoll, streng|2|Notre entraîneur est {exigeant} : il veut toujours de meilleurs résultats.|
+adj|maladroit|ungeschickt|2|Je suis si {maladroit} que je casse un verre par semaine.|weiblich: maladroite
+adj|étourdi|zerstreut, schusselig|3|Quel garçon {étourdi} : il a encore oublié son sac dans le bus !|
+adj|curieux|neugierig|1|{Curieuse} de tout, elle pose des questions toute la journée.|weiblich: curieuse
+adj|indifférent|gleichgültig|2|Les gens, {indifférents}, passaient devant le blessé sans s'arrêter.|
+adj|indécis|unentschlossen|2|{Indécise}, elle a passé une heure à choisir entre deux robes.|weiblich: indécise
+adj|drôle|lustig|1|Son spectacle est si {drôle} que toute la salle pleurait de rire.|
+adj|spirituel|geistreich, geistig|3|Ses remarques {spirituelles} font rire les invités les plus cultivés.|weiblich: spirituelle
+adj|grincheux|mürrisch, griesgrämig|3|Le concierge, vieux et {grincheux}, se plaint du matin au soir.|weiblich: grincheuse
+adj|optimiste|optimistisch|1|Restons {optimistes} : tout finira par s'arranger.|
+adj|pessimiste|pessimistisch|1|Tu es trop {pessimiste}, tu vois toujours le mauvais côté des choses.|
+adj|attachant|liebenswert, einnehmend|3|Le héros du roman a beaucoup de défauts, mais on l'aime : il est {attachant}.|
+adj|insupportable|unerträglich|2|Ce bébé crie toute la nuit, c'est {insupportable} !|
+adj|désinvolte|lässig, ungeniert|3|Il a répondu au juge d'un ton {désinvolte}, les mains dans les poches.|
+adj|docile|fügsam, folgsam|3|Ce cheval {docile} convient parfaitement aux débutants.|
+v|éprouver|empfinden, verspüren|3|Il dit n'{éprouver} aucun remords pour ses crimes.|
+v|ressentir|empfinden, fühlen|2|Elle {ressent} encore de la colère quand elle pense à cette injustice.|
+v|craindre|fürchten, befürchten|2|Les agriculteurs {craignent} que la grêle détruise leurs récoltes.|craindre que + subjonctif
+v|redouter|fürchten, sich scheuen vor|3|Tous les élèves {redoutent} cet examinateur connu pour sa dureté.|
+v|s'inquiéter|sich Sorgen machen|1|Si tu rentres tard, appelle ta mère, elle va {s'inquiéter}.|
+v|effrayer|erschrecken, Angst machen|2|Le tonnerre {effraie} les chevaux, qui s'enfuient au galop.|il effraie oder il effraye
+v|rassurer|beruhigen|2|Le médecin nous a {rassurés} : ce n'est rien de grave.|
+v|consoler|trösten|2|Il a pris l'enfant en pleurs dans ses bras pour le {consoler}.|
+v|calmer|beruhigen, lindern|1|Elle respire profondément pour {calmer} ses nerfs.|
+v|apaiser|besänftigen, lindern|3|Le directeur a promis des réformes afin d'{apaiser} la colère des employés.|
+v|s'énerver|sich aufregen|1|Inutile de {s'énerver}, le train ne partira pas plus vite.|
+v|agacer|nerven, ärgern|3|Arrête de siffler, tu m'{agaces} !|
+v|irriter|reizen, verärgern|2|Le ton moqueur de l'élève {irrite} le professeur.|
+v|vexer|kränken|2|Je l'ai {vexée} sans le vouloir en critiquant sa cuisine.|
+v|humilier|demütigen|2|Le chef l'a {humilié} en le traitant d'incapable devant tous ses collègues.|
+v|décevoir|enttäuschen|2|Travaille bien, ne me {déçois} pas !|falscher Freund: englisch «to deceive» = tromper
+v|étonner|erstaunen, wundern|1|Cela m'{étonne} qu'il fasse du surf, lui qui a peur de l'eau.|s'étonner que + subjonctif
+v|surprendre|überraschen, ertappen|2|Le gardien a {surpris} les voleurs en train de forcer la porte.|
+v|bouleverser|erschüttern, tief bewegen|2|La mort de son meilleur ami l'a profondément {bouleversée}.|
+v|émouvoir|rühren, bewegen|3|La scène finale du film a {ému} toute la salle jusqu'aux larmes.|Partizip: ému
+v|attrister|traurig machen, betrüben|3|Votre départ nous {attriste}, vous allez beaucoup nous manquer.|
+v|se réjouir de|sich freuen über|2|On ne devrait jamais {se réjouir de} l'échec des autres.|
+v|espérer|hoffen|1|J'{espère} que tu guériras vite.|espérer que + indicatif
+v|souhaiter|wünschen|1|Toute la famille te {souhaite} un joyeux anniversaire !|souhaiter que + subjonctif
+v|désirer|wünschen, begehren|2|Que {désirez}-vous boire, madame ?|
+v|regretter|bereuen, bedauern|1|Elle {regrette} d'avoir vendu la maison de son enfance.|regretter que + subjonctif
+v|rougir|erröten|2|Dès que Paul la regarde, elle {rougit} jusqu'aux oreilles.|
+v|pâlir|erblassen|3|En lisant la lettre, il a {pâli} et a dû s'asseoir.|
+v|pleurer|weinen|1|Le bébé {pleure} parce qu'il a faim.|
+v|sangloter|schluchzen|3|Seule dans sa chambre, elle {sanglotait}, le visage dans l'oreiller.|
+v|éclater de rire|in Gelächter ausbrechen|2|Son déguisement ridicule nous a tous fait {éclater de rire}.|
+v|soupirer|seufzen|2|« Encore des devoirs… », {soupire} l'élève en ouvrant son cahier.|
+v|trembler|zittern|2|Ses mains {tremblaient} de peur quand elle a ouvert la porte.|
+v|frissonner|schaudern, frösteln|3|Le vent glacé la faisait {frissonner} dans sa robe légère.|
+v|hurler|brüllen, heulen|2|La foule {hurle} de joie après le but de la victoire.|
+v|détester|hassen, nicht ausstehen können|1|Mon frère {déteste} les épinards et les laisse toujours dans l'assiette.|
+v|s'emporter|aufbrausen, in Wut geraten|3|Dès qu'on le contredit, il ne peut pas s'empêcher de {s'emporter}.|
+v|préférer|lieber mögen, vorziehen|1|Elle {préfère} la montagne à la mer.|préférer qc à qc
+v|apprécier|schätzen|2|Tout le monde l'{apprécie} pour sa bonne humeur.|
+v|s'ennuyer|sich langweilen|1|Sans télévision ni livres, on finit par {s'ennuyer}.|
+v|s'attendre à|rechnen mit, erwarten|2|Avec si peu de travail, il doit {s'attendre à} une mauvaise note.|
+v|douter de|zweifeln an|2|Elle réussit tout, mais elle continue à {douter de} ses capacités.|se douter de = ahnen
+v|soupçonner|verdächtigen, vermuten|3|La police {soupçonne} le jardinier d'avoir volé le collier.|soupçonner qn de qc
+v|hésiter à|zögern|2|Si tu as besoin d'aide, il ne faut pas {hésiter à} m'appeler.|hésiter à faire qc
+v|se décider à|sich entschliessen|2|Après des mois de douleur, il a fini par {se décider à} voir un dentiste.|
+v|renoncer à|verzichten auf, aufgeben|2|Blessée au genou, elle a dû {renoncer à} la compétition.|
+v|oser|wagen, sich trauen|1|Personne n'{ose} contredire le directeur.|oser faire qc, ohne Präposition
+v|réfléchir à|nachdenken über|1|Prenez le temps de {réfléchir à} ma proposition avant de répondre.|
+v|songer à|denken an, erwägen|3|À soixante ans, il commence à {songer à} la retraite.|gehobener als penser à
+v|rêver de|träumen von|1|Fatigué de la ville, il continue de {rêver de} vacances au bord de la mer.|
+v|s'imaginer|sich vorstellen, sich einbilden|2|Il est difficile de {s'imaginer} la vie sans électricité.|
+v|se rendre compte de|sich bewusst werden, merken|2|Il a mis longtemps à {se rendre compte de} son erreur.|
+v|deviner|erraten|2|{Devine} qui j'ai rencontré hier : ton ancien professeur de piano !|
+v|oublier|vergessen|1|N'{oublie} pas ton parapluie, il va pleuvoir.|oublier de faire qc
+v|se rappeler|sich erinnern|2|Elle n'arrive plus à {se rappeler} le nom de son premier instituteur.|se rappeler qc, aber se souvenir de qc
+v|s'habituer à|sich gewöhnen an|2|Après des années au soleil, il a du mal à {s'habituer à} l'hiver suédois.|
+v|se plaindre de|sich beklagen über|2|Les voisins ont raison de {se plaindre de} ce vacarme nocturne.|
+v|se vanter de|prahlen mit, sich rühmen|3|Il ne peut pas s'empêcher de {se vanter de} ses succès devant tout le monde.|
+v|bouder|schmollen|3|Vexé d'avoir perdu, il {boude} dans son coin sans dire un mot.|
+v|ricaner|höhnisch lachen, kichern|3|Au lieu de l'aider à se relever, ses camarades {ricanaient}.|
+v|s'intéresser à|sich interessieren für|1|Dès l'âge de six ans, elle a commencé à {s'intéresser à} l'astronomie.|
+v|se concentrer sur|sich konzentrieren auf|2|Avec cette musique, impossible de {se concentrer sur} ma lecture.|
+v|faire semblant de|so tun als ob|2|Pour éviter la corvée, il préfère {faire semblant de} dormir.|
+phr|avoir de la peine|traurig sein, Kummer haben|2|Elle doit {avoir de la peine} : son meilleur ami vient de mourir.|avoir de la peine à faire = Mühe haben
+phr|avoir le cafard|Trübsal blasen, deprimiert sein|3|Il suffit d'un dimanche pluvieux pour {avoir le cafard}.|umgangssprachlich; le cafard = Küchenschabe
+phr|remonter le moral|aufmuntern|2|Je lui ai apporté du chocolat pour lui {remonter le moral}.|remonter le moral à qn
+phr|garder son calme|ruhig bleiben|2|Même insulté, un bon policier sait {garder son calme}.|
+phr|avoir hâte de|kaum erwarten können, sich freuen auf|2|Après trois mois d'absence, elle doit {avoir hâte de} rentrer chez elle.|j'ai hâte de + Infinitiv
+phr|en avoir marre|die Nase voll haben|2|Après deux heures d'attente, les voyageurs commencent à {en avoir marre}.|umgangssprachlich; en avoir marre de
+phr|fondre en larmes|in Tränen ausbrechen|3|En apprenant la terrible nouvelle, il a vu sa mère {fondre en larmes}.|
+phr|être aux anges|im siebten Himmel sein, überglücklich sein|3|Avec un cadeau pareil, ta fille va {être aux anges} !|
+phr|prendre son courage à deux mains|sich ein Herz fassen|3|Il a dû {prendre son courage à deux mains} pour lui avouer son amour.|
+phr|changer d'avis|die Meinung ändern|1|Elle voulait partir, mais la pluie l'a fait {changer d'avis}.|ohne Artikel: d'avis
+phr|avoir la tête dans les nuages|mit den Gedanken woanders sein|2|Distrait et rêveur, ce garçon semble toujours {avoir la tête dans les nuages}.|
+phr|bien dans sa peau|mit sich im Reinen, selbstsicher|3|Depuis qu'elle fait du théâtre, elle se sent enfin {bien dans sa peau}.|
+adv|à contrecœur|widerwillig, ungern|3|Il a prêté sa voiture {à contrecœur}, avec un long soupir.|
+adv|volontiers|gern|1|« Encore un peu de gâteau ? » « {Volontiers}, il est délicieux ! »|
+adv|exprès|absichtlich|2|Pardon, je ne l'ai pas fait {exprès}, je ne t'avais pas vu.|

@@ -7,7 +7,7 @@ const L = (() => {
   const fresh = () => ({ v: 1, set: { w: 12, r: 1, d: 6, exam: '2028-02-14', sound: true, pack: 'm' }, w: {}, g: {}, days: {}, theme: 1, late: { w: [], g: [] }, base: false, placed: 0, samples: [], blitz: 0, qi: {}, k: {}, kd: {}, kp: {} });
   // Eintrag: [erster Tag, Stufe, fällig, zuletzt, Fehler]
   function grade(S, kind, id, ok, today, known) {
-    let e = S[kind][id]; const isNew = !e;
+    if (!S[kind]) S[kind] = {}; let e = S[kind][id]; const isNew = !e;   // kind: w Wort, g Regel, vb Verbform «venir|sub»
     if (isNew) e = S[kind][id] = [today, 0, today, -1, 0];
     const due = e[2] <= today && e[3] !== today;
     if (ok) {
@@ -17,12 +17,12 @@ const L = (() => {
     e[3] = today;
     const t = S.days[today] = S.days[today] || { w: 0, r: 0, rep: 0, q: 0, ok: 0 };
     t.q++; if (ok) t.ok++;
-    if (isNew) { if (!String(id).startsWith('b_')) kind === 'w' ? t.w++ : t.r++; } else t.rep++;
+    if (isNew && kind !== 'vb') { if (!String(id).startsWith('b_')) kind === 'w' ? t.w++ : t.r++; } else t.rep++;
     return isNew;
   }
   const safe = e => !!e && e[1] >= SAFE;
   const weak = e => !!e && e[4] > 0 && e[1] < SAFE;
-  const due = (S, kind, today) => Object.keys(S[kind]).filter(i => S[kind][i][2] <= today && S[kind][i][3] !== today).sort((a, b) => S[kind][a][2] - S[kind][b][2]);
+  const due = (S, kind, today) => Object.keys(S[kind] || {}).filter(i => S[kind][i][2] <= today && S[kind][i][3] !== today).sort((a, b) => S[kind][a][2] - S[kind][b][2]);
   const learned = d => !!d && d.q >= 10;
   function streak(S, today) {
     const gap = 8 - S.set.d; let n = 0, last = null;
@@ -88,9 +88,15 @@ const L = (() => {
     }
     return out;
   }
+  // Verbform: Pronomen darf mitgetippt werden, bei être zählt jede passende Angleichung
+  function verbe(input, form, i) {
+    const n = s => tidy(s).replace(/^(que |qu')/, '').replace(/^(je |j'|tu |ils? |elles? |on |nous |vous )/, '').replace(/ssaie/, 'ssaye'), a = n(input), b = n(form), m = /^((?:suis|es|est|sommes|êtes|sont) .+?)s?$/.exec(form);
+    const ok = m ? (i === 4 ? ['', 'e', 's', 'es'] : i > 2 ? ['s', 'es'] : ['', 'e']).map(x => n(m[1] + (/s$/.test(m[1]) && x[0] === 's' ? '' : x))) : [b];
+    return !a ? 'no' : ok.includes(a) ? 'ok' : ok.some(x => bare(x) === bare(a)) ? 'acc' : 'no';
+  }
   function valid(o) {
     return !!o && o.v === 1 && o.set && typeof o.set.exam === 'string' && /^\d{4}-\d\d-\d\d$/.test(o.set.exam) && ['w', 'r', 'd'].every(k => Number.isFinite(o.set[k]) && o.set[k] > 0) &&
-      ['w', 'g'].every(k => o[k] && typeof o[k] === 'object' && Object.values(o[k]).every(e => Array.isArray(e) && e.length === 5 && e.every(Number.isFinite))) && !!o.days && typeof o.days === 'object' && (!o.fr || valid(o.fr));
+      ['w', 'g', ...(o.vb ? ['vb'] : [])].every(k => o[k] && typeof o[k] === 'object' && Object.values(o[k]).every(e => Array.isArray(e) && e.length === 5 && e.every(Number.isFinite))) && !!o.days && typeof o.days === 'object' && (!o.fr || valid(o.fr));
   }
   // Zwei Geräte, ein Lernstand: b = letzter gemeinsamer Stand, m = dieses Gerät, t = Server. Was nur eine Seite geändert hat, gilt; Zähler werden zusammengezählt.
   const equal = (a, b) => { if (a === b) return true; if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false; const k = Object.keys(a); return k.length === Object.keys(b).length && k.every(x => x in b && equal(a[x], b[x])); };
@@ -102,7 +108,7 @@ const L = (() => {
     const day = (x, y, z) => { if (!b0 && equal(y, z)) return y; const o = {}; for (const k of ['w', 'r', 'rep', 'q', 'ok']) o[k] = Math.max(0, ((y && y[k]) || 0) + ((z && z[k]) || 0) - ((x && x[k]) || 0)); return o; };
     const key = s => JSON.stringify(s), minus = (a, c) => { c = c.map(key); return a.filter(s => { const i = c.indexOf(key(s)); if (i < 0) return true; c.splice(i, 1); return false; }); };
     const B = b.samples || [], M = m.samples || [], T = t.samples || [], o = { ...t, ...both(b, m, t, mine) };
-    o.set = both(b.set, m.set, t.set, mine); o.w = both(b.w, m.w, t.w, entry); o.g = both(b.g, m.g, t.g, entry); o.days = both(b.days, m.days, t.days, day);
+    o.set = both(b.set, m.set, t.set, mine); o.w = both(b.w, m.w, t.w, entry); o.g = both(b.g, m.g, t.g, entry); if (m.vb || t.vb) o.vb = both(b.vb, m.vb, t.vb, entry); o.days = both(b.days, m.days, t.days, day);
     for (const k of ['k', 'kd', 'qi', 'late']) o[k] = both(b[k], m[k], t[k], mine);
     o.kp = {}; for (const z of new Set([...Object.keys(t.kp || {}), ...Object.keys(m.kp || {})])) o.kp[z] = both((b.kp || {})[z], (m.kp || {})[z], (t.kp || {})[z], mine);
     o.blitz = pick(b.blitz, m.blitz, t.blitz, (x, y, z) => Math.max(y, z)); o.placed = pick(b.placed, m.placed, t.placed, (x, y, z) => Math.max(y, z));
@@ -111,6 +117,6 @@ const L = (() => {
     o.samples = [...minus(T, minus(B, M)), ...minus(minus(M, B), minus(T, B))].sort((x, y) => x[0] - y[0]).slice(-50);
     return o;
   }
-  return { join, equal, INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, carte, saisi, parts, target, shape, shuffle, others, clash, valid };
+  return { join, equal, INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, verbe, bare, carte, saisi, parts, target, shape, shuffle, others, clash, valid };
 })();
 if (typeof module !== 'undefined') module.exports = L;

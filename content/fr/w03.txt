@@ -1,0 +1,289 @@
+n|un logement|Wohnung, Unterkunft|1|Les étudiants ont du mal à trouver un {logement} bon marché à Genève.|
+n|un immeuble|Wohnhaus, Mehrfamilienhaus|1|Dix familles habitent dans notre {immeuble}, au centre-ville.|
+n|un étage|Stock, Etage|1|Sans ascenseur, monter au cinquième {étage} est fatigant.|
+n|un loyer|Miete|2|Il paie un {loyer} de mille francs par mois pour ce studio.|
+n|un locataire|Mieter|2|L'ancien {locataire} a rendu les clés de l'appartement hier.|weiblich: une locataire
+n|un propriétaire|Eigentümer, Vermieter|2|Le {propriétaire} de la maison refuse de réparer le toit.|weiblich: une propriétaire
+n|un bail|Mietvertrag|3|Avant d'emménager, il faut signer le {bail} et verser une caution.|Mehrzahl: des baux
+n|un déménagement|Umzug|2|Pour notre {déménagement}, des amis ont porté tous les cartons.|
+n|un colocataire|Mitbewohner|2|Mon {colocataire} mange mes yaourts et ne range jamais la cuisine commune.|weiblich: une colocataire
+n|un quartier|Quartier, Stadtviertel|1|C'est un {quartier} calme, avec des parcs et une école.|
+n|une banlieue|Vorort, Vorstadt|2|Il habite en {banlieue} et prend le train chaque matin pour aller à Paris.|
+n|le rez-de-chaussée|Erdgeschoss|2|Au {rez-de-chaussée}, il y a une boulangerie ; nous habitons juste au-dessus.|
+n|un grenier|Dachboden, Estrich|2|Sous le toit, dans le {grenier}, dorment de vieilles malles poussiéreuses.|
+n|une cave|Keller|1|Mon père descend à la {cave} chercher une bouteille de vin.|
+n|un plafond|Zimmerdecke|2|Une grosse lampe pend au {plafond} du salon.|
+n|un plancher|Fussboden, Holzboden|3|Le vieux {plancher} en bois craque à chaque pas.|
+n|un couloir|Gang, Flur|1|Sa chambre se trouve au bout du {couloir}, la dernière porte à gauche.|
+n|un escalier|Treppe|1|L'ascenseur ne marche pas, il faut prendre l'{escalier}.|
+n|un toit|Dach|1|La tempête a arraché plusieurs tuiles du {toit}.|
+n|une serrure|Türschloss|3|La clé tourne dans la {serrure}, mais la porte ne s'ouvre pas.|
+n|une poignée|Griff, Türklinke|3|Il a tiré si fort que la {poignée} de la porte lui est restée dans la main.|auch: une poignée de main = Händedruck
+n|un volet|Fensterladen|3|Chaque soir, elle ferme les {volets} bleus de ses fenêtres.|
+n|un rideau|Vorhang|1|Tire les {rideaux}, le soleil m'éblouit !|
+n|un tapis|Teppich|1|Le chien dort sur le {tapis}, devant la cheminée.|falscher Freund: Tapete = le papier peint
+n|une étagère|Regal, Gestell|2|Tous ses livres sont rangés sur une {étagère} en bois.|
+n|un tiroir|Schublade|2|Les cuillères sont dans le premier {tiroir} de la cuisine.|
+n|un placard|Wandschrank, Einbauschrank|2|Range les assiettes dans le {placard}, au-dessus de la cuisinière.|falscher Freund: Plakat = une affiche
+n|un évier|Spülbecken, Schüttstein|3|La vaisselle sale s'entasse dans l'{évier} de la cuisine.|im Badezimmer: un lavabo
+n|un robinet|Wasserhahn|2|Ferme bien le {robinet}, l'eau coule encore !|
+n|une fuite|Leck, Flucht|3|Il y a une {fuite} d'eau sous la baignoire : le sol est inondé.|
+n|un plombier|Sanitärinstallateur, Klempner|2|Le {plombier} est venu déboucher les toilettes.|
+n|une prise|Steckdose|2|Je cherche une {prise} pour recharger mon téléphone.|auch: une prise de courant
+n|une ampoule|Glühbirne, Blase am Fuss|3|La lampe ne s'allume plus, il faut changer l'{ampoule}.|
+n|le chauffage|Heizung|2|Il gèle dehors, mets donc le {chauffage} !|
+n|un four|Backofen|2|Laissez le gâteau quarante minutes au {four} à 180 degrés.|falscher Freund: englisch «four» = quatre
+n|un congélateur|Tiefkühler|2|La glace fond, remets-la vite au {congélateur} !|
+n|un lave-vaisselle|Geschirrspüler|1|Mets les verres sales dans le {lave-vaisselle}, s'il te plaît.|Mehrzahl unverändert: des lave-vaisselle
+n|un aspirateur|Staubsauger|2|Le samedi, il passe l'{aspirateur} sur la moquette du salon.|passer l'aspirateur = staubsaugen
+n|un balai|Besen|2|Prends un {balai} pour ramasser les miettes sous la table.|
+n|une éponge|Schwamm|2|Elle nettoie la table avec une {éponge} humide.|
+n|la poussière|Staub|2|Personne n'a ouvert ces livres depuis des années, ils sont couverts de {poussière}.|
+n|une tache|Fleck|2|Cette {tache} de vin rouge ne partira jamais de ma chemise.|nicht verwechseln: une tâche = Aufgabe
+n|le désordre|Unordnung|1|Quel {désordre} dans ta chambre : range-moi tout ça !|
+n|des tâches ménagères|Hausarbeiten|2|Dans ce couple, on partage les {tâches ménagères}, du repassage aux poubelles.|
+n|la vaisselle|Geschirr, Abwasch|1|Après le repas, c'est mon tour de laver la {vaisselle}.|
+n|la lessive|Wäsche, Waschmittel|2|Je n'ai plus de chaussettes propres, je dois faire la {lessive}.|
+n|une poubelle|Abfalleimer|1|Jette cette vieille banane à la {poubelle} !|
+n|des ordures|Abfall, Müll|3|Le camion ramasse les {ordures} tous les mardis matin.|
+n|un drap|Leintuch, Bettlaken|2|À l'hôtel, on change les {draps} du lit tous les deux jours.|
+n|un oreiller|Kopfkissen|2|Dès que sa tête touche l'{oreiller}, il s'endort.|
+n|une couverture|Wolldecke|2|J'ai froid, donne-moi une {couverture} plus chaude pour la nuit.|auch: Umschlag eines Buches
+n|une casserole|Kochtopf, Pfanne|2|Fais bouillir l'eau des pâtes dans une grande {casserole}.|
+n|une poêle|Bratpfanne|2|Il fait sauter les crêpes dans une {poêle} bien chaude.|le poêle (männlich) = Ofen
+n|une assiette|Teller|1|Finis ton {assiette}, il reste encore des légumes !|
+n|des couverts|Besteck|2|À droite et à gauche des assiettes, on place les {couverts}.|
+n|une nappe|Tischtuch|2|Pour Noël, elle étend une {nappe} blanche sur la grande table.|
+n|un torchon|Geschirrtuch|3|Prends un {torchon} et essuie les verres.|
+n|un meuble|Möbelstück|1|Nous avons acheté nos {meubles} chez un antiquaire : une table, un lit et deux armoires.|
+n|un canapé|Sofa|1|Affalé sur le {canapé}, il regarde la télévision toute la soirée.|
+n|une recette|Rezept (Küche)|1|Suis bien la {recette} : trois œufs, du sucre et de la farine.|Arztrezept = une ordonnance
+n|un goût|Geschmack|1|Cette sauce a un drôle de {goût}, elle est peut-être trop vieille.|
+n|une saveur|Geschmack, Aroma|3|Ces tomates du jardin ont une {saveur} incomparable.|
+n|un régime|Diät|2|Il suit un {régime} sans sel à cause de son cœur.|être au régime = auf Diät sein
+n|la nourriture|Nahrung, Essen|1|Des tonnes de {nourriture} finissent à la poubelle dans les cantines.|
+n|un aliment|Nahrungsmittel|2|Le pain est l'{aliment} de base dans beaucoup de pays.|
+n|des restes|Essensreste|3|On ne cuisine pas ce soir, on finit les {restes} du déjeuner.|
+n|une tranche|Scheibe|2|Coupe-moi une {tranche} de pain, s'il te plaît.|
+n|une pincée|Prise (kleine Menge)|3|Ajoutez une {pincée} de sel aux blancs d'œufs.|
+n|une épice|Gewürz|2|Le curry est un mélange de plusieurs {épices} venues d'Inde.|
+n|l'appétit (m)|Appetit|1|Malade depuis hier, elle n'a pas d'{appétit} et refuse de manger.|
+n|un poumon|Lunge|2|Le tabac abîme les {poumons} et rend la respiration difficile.|meist Mehrzahl: les poumons
+n|un foie|Leber|3|L'abus d'alcool détruit peu à peu le {foie}.|gleich ausgesprochen wie la foi (Glaube) und une fois
+n|un rein|Niere|3|Elle a donné un {rein} à son frère gravement malade.|les reins = auch: Kreuz, unterer Rücken
+n|un os|Knochen|2|Le chien ronge un {os} sous la table.|Mehrzahl des os: s stumm
+n|un muscle|Muskel|2|Sans échauffement, on risque de se déchirer un {muscle}.|
+n|une cheville|Fussknöchel|2|Elle s'est tordu la {cheville} en descendant du trottoir.|
+n|un poignet|Handgelenk|2|Il porte une montre en or au {poignet} gauche.|
+n|un coude|Ellbogen|2|Ne mets pas les {coudes} sur la table quand tu manges !|
+n|un genou|Knie|1|L'enfant est tombé de vélo et s'est écorché le {genou}.|Mehrzahl: des genoux
+n|une épaule|Schulter|1|Il porte son petit garçon sur ses {épaules} pour qu'il voie le défilé.|
+n|un front|Stirn|2|Elle lui a posé la main sur le {front} pour voir s'il avait de la fièvre.|
+n|un menton|Kinn|3|Une longue barbe lui cache le {menton}.|
+n|une joue|Wange|1|Sa grand-mère l'embrasse sur les deux {joues}.|
+n|un sourcil|Augenbraue|3|Étonnée, elle a levé un {sourcil} sans rien dire.|l am Ende stumm
+n|une paupière|Augenlid|3|Il avait tellement sommeil que ses {paupières} se fermaient toutes seules.|
+n|une nuque|Nacken|3|Après des heures devant l'écran, il a la {nuque} raide.|
+n|un pouce|Daumen|2|Le bébé suce son {pouce} pour s'endormir.|
+n|une hanche|Hüfte|3|Depuis son opération de la {hanche}, ma grand-mère marche avec une canne.|la hanche, ohne Bindung: h aspiré
+n|une cuisse|Oberschenkel, Schenkel|3|Le cycliste a des {cuisses} énormes à force de pédaler.|
+n|un orteil|Zehe|3|Pieds nus, je me suis cogné l'{orteil} contre le lit.|
+n|la peau|Haut|1|Mets de la crème : le soleil brûle la {peau}.|
+n|le sang|Blut|1|Il s'est coupé le doigt, il y a du {sang} partout.|
+n|un cerveau|Gehirn|2|Le {cerveau} humain continue de travailler pendant le sommeil.|Mehrzahl: des cerveaux
+n|la gorge|Hals, Kehle|1|J'ai si mal à la {gorge} que je ne peux plus avaler.|aussen am Körper: le cou
+n|une maladie|Krankheit|1|La rougeole est une {maladie} très contagieuse.|
+n|une toux|Husten|2|Sa {toux} sèche l'empêche de dormir depuis une semaine.|
+n|un rhume|Schnupfen, Erkältung|1|J'ai le nez qui coule, c'est sûrement un simple {rhume}.|
+n|une grippe|Grippe|1|Cloué au lit par la {grippe}, il a quarante de fièvre.|
+n|la fièvre|Fieber|1|Le thermomètre indique trente-neuf : tu as de la {fièvre} !|
+n|une angine|Angina, Mandelentzündung|3|Le médecin a regardé sa gorge rouge et a diagnostiqué une {angine}.|
+n|une blessure|Verletzung|2|Le joueur est absent à cause d'une {blessure} au genou.|
+n|une plaie|Wunde|3|L'infirmière désinfecte la {plaie} avant de poser un pansement.|
+n|un bleu|blauer Fleck|3|En se cognant contre la table, elle s'est fait un {bleu} à la jambe.|
+n|une entorse|Verstauchung|3|Ce n'est pas cassé, c'est seulement une {entorse} de la cheville.|
+n|une fracture|Knochenbruch|2|La radio montre une {fracture} du bras droit.|
+n|une douleur|Schmerz|1|Une vive {douleur} dans le dos l'empêche de se lever.|
+n|une crise cardiaque|Herzinfarkt|2|Victime d'une {crise cardiaque}, il a été sauvé grâce à un défibrillateur.|
+n|le rhume des foins|Heuschnupfen|2|Au printemps, à cause du pollen, il souffre du {rhume des foins}.|
+n|une insomnie|Schlaflosigkeit|2|À cause de ses {insomnies}, elle lit souvent jusqu'à quatre heures du matin.|
+n|une dépendance|Sucht, Abhängigkeit|2|La nicotine crée une forte {dépendance} dont il est difficile de se libérer.|
+n|une ordonnance|Arztrezept|2|Le pharmacien ne vend pas cet antibiotique sans {ordonnance}.|Kochrezept = une recette
+n|un médicament|Medikament|1|Prenez ce {médicament} trois fois par jour, avant les repas.|
+n|un comprimé|Tablette|2|Elle avale un {comprimé} d'aspirine avec un verre d'eau.|
+n|une pommade|Salbe|3|Appliquez cette {pommade} sur la peau irritée matin et soir.|
+n|un pansement|Verband, Pflaster|2|J'ai mis un {pansement} sur mon doigt coupé.|
+n|une piqûre|Spritze, Insektenstich|2|Le petit garçon pleure, car il a peur des {piqûres} chez le docteur.|
+n|un vaccin|Impfstoff, Impfung|2|Grâce au {vaccin}, la variole a disparu dans le monde entier.|
+n|une guérison|Genesung, Heilung|3|Toute l'équipe te souhaite une prompte {guérison} après ton opération.|
+n|un chirurgien|Chirurg|2|Le {chirurgien} l'a opérée du cœur pendant six heures.|weiblich: une chirurgienne
+n|les urgences|Notaufnahme|2|Après son accident, une ambulance l'a transporté aux {urgences}.|Einzahl une urgence = Notfall
+n|un infirmier|Krankenpfleger|1|À l'hôpital, un {infirmier} passe chaque matin prendre ma tension.|weiblich: une infirmière
+n|une assurance maladie|Krankenversicherung|2|En Suisse, l'{assurance maladie} est obligatoire pour tous les habitants.|
+n|l'espérance de vie (f)|Lebenserwartung|2|Grâce aux progrès de la médecine, l'{espérance de vie} dépasse quatre-vingts ans.|
+n|un effet secondaire|Nebenwirkung|3|Ce médicament a un {effet secondaire} gênant : il donne des vertiges.|
+n|une béquille|Krücke|3|La jambe dans le plâtre, il se déplace avec des {béquilles}.|
+n|le bien-être|Wohlbefinden|2|Le yoga contribue au {bien-être} du corps et de l'esprit.|
+n|un achat|Einkauf, Kauf|1|Elle est rentrée de la ville les bras chargés d'{achats}.|
+n|une caisse|Kasse|1|Vous pouvez payer à la {caisse}, près de la sortie.|
+n|un ticket de caisse|Kassenzettel|2|Sans le {ticket de caisse}, le magasin n'échange pas les articles.|in der Schweiz auch: la quittance
+n|une remise|Rabatt|3|Le vendeur m'a accordé une {remise} de dix pour cent.|
+n|des soldes|Ausverkauf|2|Elle attend les {soldes} de janvier pour acheter son manteau à moitié prix.|in dieser Bedeutung männlich, immer Mehrzahl
+n|une bonne affaire|Schnäppchen|2|Ce vélo presque neuf pour cinquante francs, c'est une {bonne affaire} !|
+n|un rayon|Abteilung, Verkaufsregal|2|Le lait se trouve au {rayon} des produits frais, au fond du supermarché.|auch: Strahl
+n|une file d'attente|Warteschlange|2|La {file d'attente} devant le musée s'étend jusqu'au coin de la rue.|
+n|une marque|Marke|1|Beaucoup de jeunes préfèrent les chaussures de {marque}, même très chères.|
+n|une facture|Rechnung|2|La {facture} d'électricité a doublé cet hiver.|im Restaurant: l'addition (f)
+n|une dépense|Ausgabe|2|Il note chaque {dépense} pour contrôler son budget.|
+n|des économies|Ersparnisse|2|Il a dépensé toutes ses {économies} pour acheter une moto.|faire des économies = sparen
+n|une dette|Schuld (Geld)|2|Il a perdu au casino et doit maintenant rembourser ses {dettes}.|
+n|l'argent de poche (m)|Taschengeld|1|Mes parents me donnent dix francs d'{argent de poche} par semaine.|
+n|la monnaie|Wechselgeld, Kleingeld|1|Le boulanger m'a rendu la {monnaie} sur mon billet de vingt francs.|falscher Freund: englisch «money» = l'argent
+n|un compte|Konto|2|Elle a ouvert un {compte} à la banque pour y déposer son salaire.|
+n|un porte-monnaie|Geldbeutel, Portemonnaie|1|Il n'avait que trois pièces dans son {porte-monnaie}.|Mehrzahl: des porte-monnaie
+n|le pouvoir d'achat|Kaufkraft|3|Quand les prix montent plus vite que les salaires, le {pouvoir d'achat} baisse.|
+n|le coût de la vie|Lebenshaltungskosten|2|Le {coût de la vie} est si élevé à Zurich que beaucoup déménagent.|
+n|le gaspillage|Verschwendung|3|Jeter du pain encore bon, c'est du {gaspillage} !|
+n|un emballage|Verpackung|2|Ces biscuits sont vendus dans un {emballage} en plastique inutile.|
+adj|meublé|möbliert|2|Il loue une chambre {meublée} : un lit, une table et une armoire.|
+adj|spacieux|geräumig|2|L'appartement est {spacieux} : cinq grandes pièces et deux balcons.|weiblich: spacieuse
+adj|étroit|eng, schmal|2|Le couloir est si {étroit} qu'on ne peut pas s'y croiser.|weiblich: étroite
+adj|confortable|bequem|1|Ce fauteuil est tellement {confortable} que je m'y endors.|mit n; von Personen: être à l'aise
+adj|bruyant|laut, lärmig|1|Notre rue est très {bruyante}, surtout quand les bars ferment.|weiblich: bruyante
+adj|propre|sauber|1|Mets une chemise {propre}, celle-ci est pleine de taches.|vor dem Nomen: eigen (ma propre chambre)
+adj|sale|schmutzig|1|Tes mains sont {sales}, va les laver avant de manger !|
+adj|humide|feucht|2|Les murs de la cave sont si {humides} que le papier peint se décolle.|
+adj|sombre|dunkel, düster|1|Avec sa seule petite fenêtre, la pièce est très {sombre}.|
+adj|lumineux|hell, leuchtend|2|Grâce aux grandes baies vitrées, le salon est très {lumineux}.|weiblich: lumineuse
+adj|délabré|heruntergekommen, baufällig|3|Personne n'habite plus cette ferme {délabrée} au toit percé.|
+adj|encombré|vollgestellt, überfüllt|3|Son bureau est si {encombré} qu'il n'y a plus de place pour une tasse.|
+adj|fade|fad, geschmacklos|3|Cette soupe est {fade}, ajoute donc un peu de sel.|
+adj|épicé|scharf, würzig|2|Ce curry est si {épicé} que j'en ai les larmes aux yeux.|
+adj|salé|salzig|1|L'eau de mer est trop {salée} pour être bue.|
+adj|amer|bitter|2|Sans sucre, je trouve le café trop {amer}.|weiblich: amère
+adj|aigre|sauer (verdorben, herb)|3|Le lait est devenu {aigre} : il ne faut plus le boire.|angenehm sauer (Zitrone): acide
+adj|mûr|reif|2|Ces bananes vertes ne sont pas encore {mûres}.|weiblich: mûre
+adj|cru|roh|2|Les sushis se préparent souvent avec du poisson {cru}.|weiblich: crue
+adj|cuit|gekocht, gar|1|Les pâtes sont {cuites}, tu peux les égoutter.|
+adj|gras|fettig, fett|2|Évitez les plats trop {gras}, comme les frites et les saucisses.|weiblich: grasse
+adj|pourri|faul, verfault|2|Une seule pomme {pourrie} suffit à gâter tout le panier.|
+adj|périmé|abgelaufen|3|Regarde la date : ce yaourt est {périmé} depuis deux semaines.|
+adj|surgelé|tiefgekühlt|2|Je n'ai pas le temps de cuisiner, je réchauffe une pizza {surgelée}.|
+adj|enrhumé|erkältet|2|Je suis {enrhumée}, passe-moi un mouchoir, s'il te plaît.|
+adj|contagieux|ansteckend|2|N'approche pas, j'ai la grippe et je suis encore {contagieux} !|weiblich: contagieuse
+adj|enflé|geschwollen|3|Après la piqûre de guêpe, sa main était rouge et {enflée}.|
+adj|épuisé|erschöpft|2|{Épuisés} par douze heures de marche, les randonneurs se sont effondrés.|
+adj|essoufflé|ausser Atem|3|Il a monté les six étages en courant et il est tout {essoufflé}.|zwei s, zwei f
+adj|sourd|taub, gehörlos|2|{Sourd} de naissance, il communique en langue des signes.|weiblich: sourde
+adj|aveugle|blind|2|{Aveugle} de naissance, ce pianiste joue tout de mémoire.|
+adj|handicapé|behindert|2|Ces places de parking sont réservées aux personnes {handicapées}.|
+adj|sain|gesund|2|Une alimentation {saine} contient beaucoup de fruits et de légumes.|Person ohne Krankheit: en bonne santé
+adj|fauché|pleite|3|Je suis {fauché}, tu peux me payer mon billet de cinéma ?|umgangssprachlich
+adj|gratuit|gratis, kostenlos|1|L'entrée du musée est {gratuite} le premier dimanche du mois.|
+adj|abordable|erschwinglich|3|Ce restaurant propose des menus {abordables}, même pour des étudiants.|
+adj|coûteux|kostspielig|2|Refaire toute la cuisine serait trop {coûteux} pour notre budget.|weiblich: coûteuse
+adj|douillet|gemütlich, kuschelig|3|Blottie dans son lit {douillet}, elle n'a aucune envie de se lever.|weiblich: douillette; von Personen: wehleidig
+adj|nourrissant|nahrhaft|3|Un plat de lentilles, c'est simple, bon marché et {nourrissant}.|
+v|louer|mieten, vermieten|1|Pour les vacances, nous {louons} un petit chalet à la montagne.|
+v|déménager|umziehen, ausziehen|1|Nous {déménageons} à Berne parce que mon père y a trouvé du travail.|sich umziehen (Kleider) = se changer
+v|emménager|einziehen|2|Les nouveaux voisins {emménagent} aujourd'hui, leur camion est devant la porte.|zwei m; Gegenteil: déménager
+v|s'installer|sich niederlassen, sich einrichten|2|Ils ont quitté la ville pour {s'installer} dans un village breton.|
+v|ranger|aufräumen, versorgen|1|Avant de sortir, {range} ta chambre, tes affaires traînent partout !|
+v|nettoyer|putzen, reinigen|1|Il {nettoie} les vitres avec du papier journal.|
+v|balayer|wischen, fegen|2|Le coiffeur {balaie} les cheveux tombés sur le sol.|
+v|essuyer|abtrocknen, abwischen|2|Lave les verres, moi, je les {essuie} avec le torchon.|
+v|repasser|bügeln|2|Elle {repasse} sa chemise froissée avant l'entretien.|
+v|rincer|spülen, ausspülen|3|{Rincez} la salade à l'eau froide pour enlever la terre.|
+v|plier|falten, zusammenlegen|2|Aide-moi à {plier} ces grands draps avant de les mettre dans l'armoire.|
+v|tondre|mähen, scheren|3|Mon voisin {tond} sa pelouse tous les samedis.|
+v|brancher|einstecken, anschliessen|3|La télé ne marche pas parce que tu as oublié de la {brancher}.|Gegenteil: débrancher
+v|éteindre|ausschalten, löschen|1|{Éteins} la lumière avant de quitter la pièce.|
+v|allumer|einschalten, anzünden|1|Il fait nuit, {allume} la lampe !|
+v|fermer à clé|abschliessen|2|N'oublie pas de {fermer à clé} la porte d'entrée en partant.|
+v|réparer|reparieren, flicken|1|Le mécanicien a {réparé} ma voiture en une heure.|
+v|bricoler|basteln, heimwerken|2|Le dimanche, il {bricole} dans son garage et fabrique des étagères.|
+v|éplucher|schälen|3|Il pleure chaque fois qu'il {épluche} des oignons.|
+v|mélanger|mischen|1|{Mélangez} la farine et les œufs dans un grand bol.|
+v|remuer|umrühren, bewegen|2|{Remue} la soupe avec une cuillère en bois pour qu'elle n'attache pas.|
+v|griller|grillieren, rösten|2|En été, on {grille} des saucisses au bord du lac.|
+v|goûter|kosten, probieren|1|{Goûte} cette confiture, c'est moi qui l'ai faite !|goûter à qc = etwas (erstmals) kosten
+v|avaler|schlucken|2|Le bébé a {avalé} une petite pièce de monnaie.|
+v|mâcher|kauen|3|{Mâche} bien ta viande avant de l'avaler !|
+v|grignoter|knabbern|3|Au lieu de déjeuner, elle {grignote} des biscuits toute la journée.|
+v|dévorer|verschlingen|2|Affamés après le match, les garçons ont {dévoré} trois pizzas.|
+v|digérer|verdauen|3|Le soir, je {digère} mal les repas trop lourds.|
+v|se nourrir de|sich ernähren von|2|Les pandas peuvent {se nourrir de} bambou toute l'année.|
+v|réchauffer|aufwärmen|2|Je vais {réchauffer} les restes d'hier au micro-ondes.|
+v|verser|giessen, einschenken|2|{Versez} l'eau bouillante sur le thé et attendez trois minutes.|
+v|respirer|atmen|1|Ouvre la fenêtre, on ne peut plus {respirer} ici !|
+v|tousser|husten|2|Il fume trop et {tousse} du matin au soir.|
+v|éternuer|niesen|3|Le poivre me fait toujours {éternuer}. « À tes souhaits ! »|
+v|s'évanouir|in Ohnmacht fallen|3|Pâle et affamée, elle semblait sur le point de {s'évanouir}.|
+v|vomir|erbrechen|2|Malade en bateau, il a {vomi} pendant toute la traversée.|
+v|saigner|bluten|2|Appuie sur la plaie, elle {saigne} encore.|
+v|se blesser|sich verletzen|1|Range ce couteau, un enfant pourrait {se blesser} !|
+v|se brûler|sich verbrennen|2|Attention, le four est chaud, on risque de {se brûler} !|
+v|boiter|hinken|3|Depuis sa chute à ski, il {boite} de la jambe gauche.|
+v|guérir|heilen, gesund werden|2|Ce traitement a {guéri} des milliers de malades.|
+v|se remettre de|sich erholen von|3|Il lui a fallu un mois pour {se remettre de} sa pneumonie.|
+v|attraper froid|sich erkälten|2|Mets un bonnet, sinon tu vas {attraper froid} !|
+v|souffrir de|leiden an|2|Beaucoup de gens assis toute la journée finissent par {souffrir de} maux de dos.|je souffre, j'ai souffert
+v|se reposer|sich ausruhen|1|Après une semaine de travail épuisante, il veut simplement {se reposer}.|
+v|se gratter|sich kratzen|3|Couvert de piqûres de moustiques, il ne cesse de {se gratter}.|
+v|transpirer|schwitzen|2|Il fait trente-cinq degrés, tout le monde {transpire} dans le bus.|
+v|bâiller|gähnen|3|Fatigué, il {bâille} sans même mettre la main devant la bouche.|
+v|ronfler|schnarchen|2|Mon mari {ronfle} si fort que je dors avec des bouchons d'oreilles.|
+v|s'endormir|einschlafen|1|Elle lit quelques pages au lit avant de {s'endormir}.|
+v|grossir|zunehmen, dicker werden|1|Il a {grossi} de cinq kilos pendant les fêtes.|
+v|maigrir|abnehmen, dünner werden|2|Son pantalon tombe, tellement elle a {maigri} pendant sa maladie.|
+v|prescrire|verschreiben|3|Le médecin m'a {prescrit} des antibiotiques pour dix jours.|wird wie écrire konjugiert
+v|dépenser|ausgeben|1|Elle {dépense} la moitié de son salaire en vêtements.|
+v|économiser|sparen|1|Il {économise} cent francs par mois pour s'offrir un voyage.|
+v|emprunter|ausleihen, borgen|2|J'ai {emprunté} ce livre à la bibliothèque, je dois le rendre lundi.|emprunter qc à qn = sich etw. von jdm leihen
+v|prêter|leihen, ausleihen|1|Peux-tu me {prêter} ton stylo ? Je te le rends tout de suite.|prêter qc à qn; Gegenteil: emprunter
+v|rembourser|zurückzahlen, erstatten|2|Prête-moi dix francs, je te {rembourserai} demain.|
+v|gaspiller|verschwenden|2|Ferme le robinet, tu {gaspilles} l'eau !|
+v|marchander|feilschen|3|Au marché de Marrakech, il faut {marchander} pour obtenir un bon prix.|
+v|essayer|anprobieren, versuchen|1|Où sont les cabines ? Je voudrais {essayer} cette robe.|essayer de faire qc = versuchen
+v|échanger|umtauschen, austauschen|2|Ce pull est trop petit, je voudrais l'{échanger} contre une taille plus grande.|
+v|se dépêcher|sich beeilen|1|Le train part dans cinq minutes, il faut {se dépêcher} !|
+v|ramper|kriechen|3|Les soldats doivent {ramper} sous les barbelés, le ventre dans la boue.|
+v|trébucher|stolpern|3|Il a {trébuché} sur une racine et s'est étalé par terre.|
+v|glisser|ausrutschen, gleiten|2|Elle a {glissé} sur le trottoir verglacé et s'est cassé le bras.|
+v|s'agenouiller|niederknien|3|Pour cueillir les fraises, il faut {s'agenouiller} dans l'herbe.|
+v|se pencher|sich hinauslehnen, sich bücken|2|Il est dangereux de {se pencher} par la fenêtre d'un train.|
+v|s'étirer|sich strecken, sich dehnen|3|Au réveil, le chat commence toujours par {s'étirer} longuement.|
+v|grimper|klettern|2|Les enfants {grimpent} dans l'arbre pour cueillir des cerises.|
+v|bondir|springen, aufspringen|3|Le tigre a {bondi} sur sa proie.|
+v|ramasser|aufheben, einsammeln|2|{Ramasse} le papier que tu viens de jeter par terre !|
+v|flâner|schlendern, bummeln|3|Les touristes {flânent} le long de la Seine sans but précis.|
+phr|mettre la table|den Tisch decken|1|Les invités arrivent dans dix minutes, il faut {mettre la table} !|
+phr|débarrasser la table|den Tisch abräumen|2|Après le dessert, les enfants aident à {débarrasser la table}.|
+phr|faire les courses|einkaufen, Einkäufe machen|1|Le frigo est vide, je dois {faire les courses} au supermarché.|
+phr|faire le ménage|putzen, den Haushalt machen|1|Le samedi matin, on passe l'aspirateur : c'est le moment de {faire le ménage}.|
+phr|avoir mal au cœur|Übelkeit verspüren|3|En voiture, dans les virages, il lui arrive d'{avoir mal au cœur}.|falscher Freund: nicht Herzschmerzen
+phr|en pleine forme|in Topform, topfit|2|À quatre-vingts ans, il court encore dix kilomètres : il est {en pleine forme}.|
+phr|joindre les deux bouts|über die Runden kommen|3|Avec un seul petit salaire, la famille a du mal à {joindre les deux bouts}.|
+phr|coûter les yeux de la tête|ein Vermögen kosten|3|Un diamant de cette taille doit {coûter les yeux de la tête}.|
+phr|jeter l'argent par les fenêtres|das Geld zum Fenster hinauswerfen|2|Acheter un troisième téléphone, c'est {jeter l'argent par les fenêtres} !|
+phr|faire la grasse matinée|ausschlafen, lange im Bett bleiben|2|Le dimanche, elle adore {faire la grasse matinée} jusqu'à onze heures.|
+phr|avoir un petit creux|ein wenig Hunger haben|3|Vers quatre heures, il m'arrive d'{avoir un petit creux}, alors je mange une pomme.|umgangssprachlich
+phr|avoir l'eau à la bouche|das Wasser läuft einem im Mund zusammen|3|Devant la vitrine de ce pâtissier, on ne peut qu'{avoir l'eau à la bouche}.|
+phr|passer une nuit blanche|die ganze Nacht nicht schlafen|3|Avec ce bébé qui hurlait, nous avons dû {passer une nuit blanche}.|
+phr|hors de prix|unerschwinglich, überteuert|2|Dans ce quartier chic, les appartements sont {hors de prix}.|
+phr|sur la pointe des pieds|auf Zehenspitzen|3|Pour ne pas réveiller le bébé, il est sorti {sur la pointe des pieds}.|
+phr|prendre rendez-vous|einen Termin vereinbaren|2|J'ai mal aux dents, je vais {prendre rendez-vous} chez le dentiste.|ohne Artikel
+phr|tomber dans les pommes|umkippen, ohnmächtig werden|3|Dès qu'il voit du sang, il risque de {tomber dans les pommes}.|umgangssprachlich für s'évanouir
+phr|faire la queue|Schlange stehen|1|Il a fallu {faire la queue} une heure devant le guichet.|
+phr|d'occasion|gebraucht, aus zweiter Hand|2|Une voiture neuve est trop chère, je cherche un modèle {d'occasion}.|une occasion = Gelegenheit
+phr|tomber en panne|eine Panne haben, ausfallen|2|Notre vieille machine à laver vient encore de {tomber en panne}.|
+phr|prendre une douche|duschen|1|En sueur après le match, il est allé {prendre une douche}.|
+phr|à jeun|nüchtern, mit leerem Magen|3|Pour la prise de sang, il faut venir {à jeun}, sans avoir rien mangé.|
+n|un chariot|Einkaufswagen|2|Elle pousse son {chariot} rempli de provisions vers la caisse.|
+n|un interrupteur|Lichtschalter|3|Dans le noir, il cherche l'{interrupteur} à tâtons le long du mur.|
+n|un couvercle|Deckel|3|Pose le {couvercle} sur la casserole, l'eau bouillira plus vite.|
+n|un en-cas|Zwischenmahlzeit, Snack|2|Pour la randonnée, emporte un petit {en-cas} : une pomme et des noix.|Mehrzahl unverändert: des en-cas
+n|un mal de tête|Kopfschmerzen|1|Avec ce bruit et cette chaleur, j'ai un terrible {mal de tête}.|Mehrzahl: des maux de tête
+n|une allergie|Allergie|2|À cause d'une {allergie} aux noix, il lit toutes les étiquettes.|
+n|un vertige|Schwindel, Höhenangst|2|Elle a été prise de {vertiges} en se levant trop vite.|avoir le vertige = nicht schwindelfrei sein
+n|une brûlure|Verbrennung|2|En touchant le fer à repasser, elle s'est fait une {brûlure} à la main.|

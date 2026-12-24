@@ -1,0 +1,2161 @@
+[
+ {
+  "id": 28,
+  "level": 1,
+  "rule": "Qui ist das Subjekt des Relativsatzes: Danach folgt direkt das Verb (oder ne bzw. ein Objektpronomen). Que ist das direkte Objekt: Danach folgt ein neues Subjekt. Beide stehen für Personen und für Sachen. Vor Vokal wird que zu qu', qui bleibt immer unverändert.",
+  "form": "Nomen + qui + Verb | Nomen + que/qu' + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "La femme qui parle est ma prof de français.",
+    "de": "Die Frau, die spricht, ist meine Französischlehrerin."
+   },
+   {
+    "en": "Le livre que je lis est passionnant.",
+    "de": "Das Buch, das ich lese, ist spannend."
+   },
+   {
+    "en": "Voilà un ami qui habite à Lyon et qu'elle connaît bien.",
+    "de": "Das ist ein Freund, der in Lyon wohnt und den sie gut kennt."
+   }
+  ],
+  "err": {
+   "wrong": "Le garçon qui j'ai rencontré est belge.",
+   "right": "Le garçon que j'ai rencontré est belge.",
+   "why": "Man denkt bei Personen an «wer» und setzt qui. Entscheidend ist aber die Funktion: «den ich getroffen habe» ist direktes Objekt, also que."
+  },
+  "tip": "Folgt gleich das Verb: qui. Folgt ein neues Subjekt: que.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "C'est une autrice ___ écrit surtout des romans policiers.",
+    "o": [
+     "qui",
+     "que",
+     "dont",
+     "où"
+    ],
+    "x": "Das Relativpronomen ist Subjekt von écrit, also qui."
+   },
+   {
+    "t": "gap",
+    "s": "Le film ___ nous avons vu hier soir finit très mal.",
+    "o": [
+     "que",
+     "qui",
+     "dont",
+     "où"
+    ],
+    "x": "Nous ist das Subjekt, «den Film» das direkte Objekt, also que."
+   },
+   {
+    "t": "gap",
+    "s": "La voisine ___ mon frère aide chaque samedi a quatre-vingt-dix ans.",
+    "o": [
+     "que",
+     "qui",
+     "dont",
+     "où"
+    ],
+    "x": "Aider qn hat ein direktes Objekt; Subjekt ist mon frère, also que, auch bei einer Person."
+   },
+   {
+    "t": "error",
+    "s": "Je connais une fille que joue très bien du violon.",
+    "w": "que",
+    "c": "qui",
+    "x": "Das Mädchen spielt selbst: Subjekt, also qui."
+   },
+   {
+    "t": "order",
+    "p": [
+     "le pull",
+     "que",
+     "tu portes",
+     "te va",
+     "très bien"
+    ],
+    "x": "Que tu portes ergänzt le pull; das Hauptverb te va folgt nach dem Relativsatz."
+   },
+   {
+    "t": "rewrite",
+    "s": "J'ai acheté un vélo. Il ne marche plus.",
+    "i": "Verbinde zu einem Satz mit einem Relativpronomen. Beginne mit «Le vélo».",
+    "a": [
+     "Le vélo que j'ai acheté ne marche plus."
+    ],
+    "x": "Le vélo ist direktes Objekt von acheter, also que."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "level": 2,
+  "rule": "Où steht für eine Ortsangabe («wo, in dem, wohin») und auch für eine Zeitangabe («als, an dem»): le jour où, l'année où, au moment où. Mit Präposition gibt es d'où («woher») und par où («durch das»). Ist der Ort aber direktes Objekt (visiter, aimer, traverser une ville), steht que.",
+  "form": "Ort oder Zeitnomen + où + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "La rue où j'habite est très calme.",
+    "de": "Die Strasse, in der ich wohne, ist sehr ruhig."
+   },
+   {
+    "en": "Le jour où elle est née, il neigeait.",
+    "de": "An dem Tag, als sie geboren wurde, schneite es."
+   },
+   {
+    "en": "Le pays d'où il vient est en guerre.",
+    "de": "Das Land, aus dem er kommt, ist im Krieg."
+   }
+  ],
+  "err": {
+   "wrong": "Le jour quand je l'ai rencontré, il pleuvait.",
+   "right": "Le jour où je l'ai rencontré, il pleuvait.",
+   "why": "Deutsch sagt «der Tag, als …». Nach einem Zeitnomen steht im Französischen où, nicht quand."
+  },
+  "tip": "Où heisst nicht nur «wo», sondern nach jour, année, moment auch «als».",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Voici le café ___ Sartre et Beauvoir se retrouvaient.",
+    "o": [
+     "où",
+     "que",
+     "qui",
+     "dont"
+    ],
+    "x": "«In dem sie sich trafen»: Ortsangabe, also où."
+   },
+   {
+    "t": "gap",
+    "s": "Je me souviens du jour ___ nous avons déménagé à Berne.",
+    "o": [
+     "où",
+     "quand",
+     "qui",
+     "dont"
+    ],
+    "x": "Nach einem Zeitnomen wie jour steht où."
+   },
+   {
+    "t": "gap",
+    "s": "La région ___ nous traversons est très sauvage.",
+    "o": [
+     "que",
+     "où",
+     "dont",
+     "qui"
+    ],
+    "x": "Traverser qc hat ein direktes Objekt; darum trotz Ort que und nicht où."
+   },
+   {
+    "t": "error",
+    "s": "Neuchâtel est une ville que je me sens bien.",
+    "w": "que",
+    "c": "où",
+    "x": "Man fühlt sich «in der Stadt» wohl: Ortsangabe, also où."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je cherche",
+     "un café",
+     "où",
+     "on",
+     "peut",
+     "travailler",
+     "au calme"
+    ],
+    "x": "Où + Subjekt + Verb ergänzt das Nomen café.",
+    "alt": [
+     "je cherche un café au calme où on peut travailler"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Nous avons grandi dans ce village.",
+    "i": "Bilde einen Relativsatz mit où. Beginne mit «Voici le village».",
+    "a": [
+     "Voici le village où nous avons grandi."
+    ],
+    "x": "Dans ce village ist eine Ortsangabe und wird zu où."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "level": 2,
+  "rule": "Dont ersetzt eine Ergänzung mit de. Es steht bei Verben und Ausdrücken mit de (parler de, avoir besoin de, se servir de, être fier de) und für den Besitz («dessen, deren»). Nach dont folgt immer die normale Wortstellung: Subjekt + Verb. Beim Besitz behält das Nomen seinen Artikel: dont le père.",
+  "form": "Nomen + dont + Subjekt + Verb (statt de + Nomen)",
+  "ex": [
+   {
+    "en": "Le film dont je t'ai parlé passe ce soir.",
+    "de": "Der Film, von dem ich dir erzählt habe, läuft heute Abend."
+   },
+   {
+    "en": "C'est un métier dont elle rêve depuis longtemps.",
+    "de": "Das ist ein Beruf, von dem sie schon lange träumt."
+   },
+   {
+    "en": "J'ai un ami dont la mère est juge.",
+    "de": "Ich habe einen Freund, dessen Mutter Richterin ist."
+   }
+  ],
+  "err": {
+   "wrong": "La personne que je t'ai parlé est là.",
+   "right": "La personne dont je t'ai parlé est là.",
+   "why": "Que steht nur für ein direktes Objekt. Man sagt parler de qn, also braucht es dont."
+  },
+  "tip": "Verb oder Ausdruck mit de? Dann dont.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "C'est exactement le livre ___ j'ai besoin pour mon exposé.",
+    "o": [
+     "dont",
+     "que",
+     "où",
+     "qui"
+    ],
+    "x": "Avoir besoin de qc: Die Ergänzung mit de wird zu dont."
+   },
+   {
+    "t": "gap",
+    "s": "Elle a un frère ___ elle est très fière.",
+    "o": [
+     "dont",
+     "que",
+     "qui",
+     "où"
+    ],
+    "x": "Être fier de qn verlangt dont."
+   },
+   {
+    "t": "gap",
+    "s": "Le documentaire ___ nous avons regardé en classe parle du climat.",
+    "o": [
+     "que",
+     "dont",
+     "qui",
+     "où"
+    ],
+    "x": "Regarder qc hat ein direktes Objekt ohne de, also que. Das parle du climat gehört zum Hauptsatz."
+   },
+   {
+    "t": "error",
+    "s": "Voici le dictionnaire que je me sers tous les jours.",
+    "w": "que",
+    "c": "dont",
+    "x": "Se servir de qc: Wegen de steht dont."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "une femme",
+     "dont",
+     "le fils",
+     "travaille",
+     "au Canada"
+    ],
+    "x": "Dont + Artikel + Nomen drückt den Besitz aus: «deren Sohn»."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je rêve de ce voyage.",
+    "i": "Bilde einen Relativsatz mit dont. Beginne mit «Voici le voyage».",
+    "a": [
+     "Voici le voyage dont je rêve."
+    ],
+    "x": "Rêver de qc: De ce voyage wird zu dont."
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "level": 3,
+  "rule": "Nach einer Präposition steht für Sachen lequel, laquelle, lesquels, lesquelles; die Form richtet sich nach dem Bezugsnomen. Mit à verschmilzt es zu auquel, à laquelle, auxquels, auxquelles, mit de zu duquel, de laquelle, desquels, desquelles. Duquel braucht man nach Präpositionen wie à côté de, au bord de; nach einfachem de steht normalerweise dont. Für Personen ist nach Präposition auch qui üblich: l'ami avec qui.",
+  "form": "Nomen + Präposition + lequel/laquelle/lesquels/lesquelles + Subjekt + Verb",
+  "ex": [
+   {
+    "en": "La chaise sur laquelle tu es assis est cassée.",
+    "de": "Der Stuhl, auf dem du sitzt, ist kaputt."
+   },
+   {
+    "en": "C'est un détail auquel personne n'a pensé.",
+    "de": "Das ist ein Detail, an das niemand gedacht hat."
+   },
+   {
+    "en": "Le parc à côté duquel nous habitons ferme à vingt heures.",
+    "de": "Der Park, neben dem wir wohnen, schliesst um zwanzig Uhr."
+   }
+  ],
+  "err": {
+   "wrong": "Le stylo avec que j'écris est vide.",
+   "right": "Le stylo avec lequel j'écris est vide.",
+   "why": "Im Deutschen bleibt nach der Präposition dieselbe Form («mit dem»). Que kann im Französischen nie nach einer Präposition stehen."
+  },
+  "tip": "Präposition + Sache: lequel, angeglichen an das Nomen davor.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Le projet sur ___ elle travaille depuis un an avance enfin.",
+    "o": [
+     "lequel",
+     "laquelle",
+     "que",
+     "auquel"
+    ],
+    "x": "Nach sur steht lequel, weil projet männlich ist; auquel enthält schon ein à."
+   },
+   {
+    "t": "gap",
+    "s": "Les questions ___ il faut répondre sont affichées au tableau.",
+    "o": [
+     "auxquelles",
+     "auxquels",
+     "lesquelles",
+     "desquelles"
+    ],
+    "x": "Répondre à + les questions (weiblich, Mehrzahl) ergibt auxquelles."
+   },
+   {
+    "t": "gap",
+    "s": "Nous avons longé un canal au bord ___ poussent de vieux arbres.",
+    "o": [
+     "duquel",
+     "dont",
+     "de laquelle",
+     "auquel"
+    ],
+    "x": "Nach au bord de steht nicht dont, sondern duquel; canal ist männlich."
+   },
+   {
+    "t": "error",
+    "s": "La raison pour lequel il est parti reste un mystère.",
+    "w": "lequel",
+    "c": "laquelle",
+    "x": "La raison ist weiblich: pour laquelle."
+   },
+   {
+    "t": "order",
+    "p": [
+     "voilà",
+     "l'outil",
+     "avec lequel",
+     "elle",
+     "a ouvert",
+     "la boîte"
+    ],
+    "x": "Die Präposition steht immer vor lequel, nie am Satzende."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je pense souvent à ce problème.",
+    "i": "Bilde einen Relativsatz. Beginne mit «C'est un problème».",
+    "a": [
+     "C'est un problème auquel je pense souvent."
+    ],
+    "x": "Penser à + le problème ergibt auquel."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "level": 2,
+  "rule": "Fehlt ein Bezugsnomen, heisst «was» ce qui, ce que oder ce dont. Ce qui ist Subjekt, ce que direktes Objekt, ce dont ersetzt eine Ergänzung mit de. Auch nach tout braucht es ce: tout ce que. In der indirekten Frage wird qu'est-ce qui zu ce qui und qu'est-ce que zu ce que.",
+  "form": "ce qui + Verb | ce que + Subjekt + Verb | ce dont + Subjekt + Verb mit de",
+  "ex": [
+   {
+    "en": "Fais ce qui te plaît.",
+    "de": "Mach, was dir gefällt."
+   },
+   {
+    "en": "Je ne sais pas ce qu'elle veut.",
+    "de": "Ich weiss nicht, was sie will."
+   },
+   {
+    "en": "Voilà ce dont j'ai envie.",
+    "de": "Das ist es, worauf ich Lust habe."
+   },
+   {
+    "en": "C'est tout ce que je peux dire.",
+    "de": "Das ist alles, was ich sagen kann."
+   }
+  ],
+  "err": {
+   "wrong": "Je ne sais pas qu'est-ce que je dois faire.",
+   "right": "Je ne sais pas ce que je dois faire.",
+   "why": "Qu'est-ce que gehört in die direkte Frage. In einem Nebensatz steht ce que."
+  },
+  "tip": "«Was» im Nebensatz beginnt mit ce, und «alles, was» heisst tout ce qui oder tout ce que.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je ne comprends pas ___ se passe ici.",
+    "o": [
+     "ce qui",
+     "ce que",
+     "qui",
+     "ce dont"
+    ],
+    "x": "«Was» ist Subjekt von se passe, also ce qui."
+   },
+   {
+    "t": "gap",
+    "s": "Raconte-moi ___ tu as vu pendant ton voyage.",
+    "o": [
+     "ce que",
+     "ce qui",
+     "quoi",
+     "ce dont"
+    ],
+    "x": "Tu ist das Subjekt, «was» das direkte Objekt von voir, also ce que."
+   },
+   {
+    "t": "gap",
+    "s": "___ j'ai peur, c'est de ne pas finir à temps.",
+    "o": [
+     "Ce dont",
+     "Ce que",
+     "Ce qui",
+     "Dont"
+    ],
+    "x": "Avoir peur de qc: «wovor» heisst hier ce dont."
+   },
+   {
+    "t": "error",
+    "s": "Tout que tu racontes me semble vrai.",
+    "w": "que",
+    "c": "ce que",
+    "x": "«Alles, was» heisst tout ce que; ce darf nicht fehlen."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "fait",
+     "toujours",
+     "ce que",
+     "tu",
+     "lui",
+     "demandes"
+    ],
+    "x": "Ce que leitet das Objekt von demander ein; danach folgen Subjekt, Pronomen und Verb.",
+    "alt": [
+     "il fait ce que tu lui demandes toujours"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Qu'est-ce que tu cherches?",
+    "i": "Forme in eine indirekte Frage um. Beginne mit «Je ne sais pas».",
+    "a": [
+     "Je ne sais pas ce que tu cherches."
+    ],
+    "x": "Qu'est-ce que wird in der indirekten Frage zu ce que."
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "level": 3,
+  "rule": "Was im Deutschen die Betonung leistet, macht das Französische mit einem Rahmen (mise en relief). Das Subjekt hebt man mit c'est … qui hervor, alles andere (Objekt, Ort, Zeit, Ergänzung mit Präposition) mit c'est … que. Pronomen stehen in der betonten Form, und das Verb nach qui richtet sich nach der hervorgehobenen Person: c'est moi qui ai. Eine zweite Möglichkeit ist ce qui …, c'est … oder ce que …, c'est …",
+  "form": "c'est + Subjekt + qui + Verb | c'est + anderer Satzteil + que + Subjekt + Verb | ce qui/ce que …, c'est …",
+  "ex": [
+   {
+    "en": "C'est Marie qui a gagné.",
+    "de": "Marie hat gewonnen (und niemand sonst)."
+   },
+   {
+    "en": "C'est à Genève que Rousseau est né.",
+    "de": "In Genf wurde Rousseau geboren."
+   },
+   {
+    "en": "C'est toi qui as raison.",
+    "de": "Du hast recht."
+   },
+   {
+    "en": "Ce que j'aime, c'est la fin du roman.",
+    "de": "Was ich mag, ist der Schluss des Romans."
+   }
+  ],
+  "err": {
+   "wrong": "C'est moi qui a appelé.",
+   "right": "C'est moi qui ai appelé.",
+   "why": "Nach qui setzt man gern die 3. Person. Das Verb richtet sich aber nach moi, also j'ai."
+  },
+  "tip": "Lass c'est … qui oder c'est … que weg: Es muss ein normaler Satz übrig bleiben.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "C'est mon grand-père ___ m'a appris à nager.",
+    "o": [
+     "qui",
+     "que",
+     "dont",
+     "à qui"
+    ],
+    "x": "Mon grand-père ist das Subjekt von a appris, also c'est … qui."
+   },
+   {
+    "t": "gap",
+    "s": "C'est dans ce théâtre ___ j'ai vu ma première pièce.",
+    "o": [
+     "que",
+     "où",
+     "qui",
+     "dont"
+    ],
+    "x": "Hervorgehoben ist die ganze Ortsangabe mit dans; dann steht que, nicht où."
+   },
+   {
+    "t": "gap",
+    "s": "C'est moi qui ___ raison, et tu le sais très bien.",
+    "h": "avoir",
+    "o": [
+     "ai",
+     "a",
+     "est",
+     "as"
+    ],
+    "x": "Das Verb richtet sich nach moi: j'ai raison."
+   },
+   {
+    "t": "error",
+    "s": "C'est nous qui ont gagné le match.",
+    "w": "ont",
+    "c": "avons",
+    "x": "Nach c'est nous qui steht das Verb in der nous-Form."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "à toi",
+     "que",
+     "je",
+     "voulais",
+     "parler"
+    ],
+    "x": "Die Ergänzung mit à wird durch c'est … que hervorgehoben."
+   },
+   {
+    "t": "rewrite",
+    "s": "Le prix m'étonne.",
+    "i": "Hebe das Subjekt hervor. Beginne mit «Ce qui».",
+    "a": [
+     "Ce qui m'étonne, c'est le prix.",
+     "Ce qui m'étonne est le prix."
+    ],
+    "x": "Ce qui + Verb, dann c'est + hervorgehobenes Subjekt."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "level": 1,
+  "rule": "Verben auf -er haben die Endungen -e, -es, -e, -ons, -ez, -ent; Verben wie finir -is, -is, -it, -issons, -issez, -issent; Verben auf -re wie vendre -s, -s, –, -ons, -ez, -ent. Damit die Aussprache gleich bleibt, schreibt man bei nous mangeons ein e und bei nous commençons eine Cedille. In den Formen mit stummer Endung ändert sich bei manchen Verben der Stamm: j'appelle, je jette, j'achète, je préfère, j'envoie, aber nous appelons, nous achetons, nous envoyons.",
+  "form": "Stamm + -e/-es/-e/-ons/-ez/-ent; -is/-is/-it/-issons/-issez/-issent; -s/-s/–/-ons/-ez/-ent",
+  "ex": [
+   {
+    "en": "Nous changeons de train à Olten.",
+    "de": "Wir steigen in Olten um."
+   },
+   {
+    "en": "Ils choisissent toujours le même plat.",
+    "de": "Sie wählen immer das gleiche Gericht."
+   },
+   {
+    "en": "J'achète le pain et vous achetez le fromage.",
+    "de": "Ich kaufe das Brot und ihr kauft den Käse."
+   }
+  ],
+  "err": {
+   "wrong": "Nous voyagons souvent en train.",
+   "right": "Nous voyageons souvent en train.",
+   "why": "Ohne e würde man das g vor o wie in «Gold» sprechen. Darum steht -geons."
+  },
+  "tip": "Vor o und a: g wird zu ge, c wird zu ç.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "À midi, nous ___ toujours à la cantine.",
+    "h": "manger",
+    "o": [
+     "mangeons",
+     "mangons",
+     "mangent",
+     "mangez"
+    ],
+    "x": "Verben auf -ger haben bei nous ein zusätzliches e."
+   },
+   {
+    "t": "gap",
+    "s": "Elle ___ ses parents tous les dimanches.",
+    "h": "appeler",
+    "o": [
+     "appelle",
+     "appele",
+     "appèle",
+     "appelles"
+    ],
+    "x": "Vor stummer Endung verdoppelt appeler das l; bei elle endet die Form auf -e."
+   },
+   {
+    "t": "gap",
+    "s": "Est-ce que vous ___ vos devoirs avant le repas?",
+    "h": "finir",
+    "o": [
+     "finissez",
+     "finez",
+     "finissent",
+     "finisez"
+    ],
+    "x": "Verben wie finir haben in der Mehrzahl -iss-: vous finissez."
+   },
+   {
+    "t": "error",
+    "s": "Nous commencons le cours à huit heures.",
+    "w": "commencons",
+    "c": "commençons",
+    "x": "Vor o braucht c eine Cedille, damit es wie s klingt."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "ne",
+     "jette",
+     "rien",
+     "à la",
+     "poubelle"
+    ],
+    "x": "Jeter verdoppelt vor stummem e das t; ne und rien umschliessen das Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je change souvent d'avis.",
+    "i": "Setze in die 1. Person Mehrzahl. Beginne mit «Nous».",
+    "a": [
+     "Nous changeons souvent d'avis."
+    ],
+    "x": "Changer schreibt man bei nous mit -geons."
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "level": 1,
+  "rule": "Das passé composé besteht aus avoir oder être im présent und dem Partizip. Die meisten Verben brauchen avoir. Être steht bei allen reflexiven Verben und bei Verben wie aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, retourner, naître, mourir, devenir. Haben monter, descendre, sortir, rentrer ein direktes Objekt, steht avoir: elle a sorti le chien.",
+  "form": "avoir/être im présent + participe passé",
+  "ex": [
+   {
+    "en": "J'ai lu ce roman en deux jours.",
+    "de": "Ich habe diesen Roman in zwei Tagen gelesen."
+   },
+   {
+    "en": "Elle est née à Sion.",
+    "de": "Sie ist in Sitten geboren."
+   },
+   {
+    "en": "Il a nagé jusqu'à l'île.",
+    "de": "Er ist bis zur Insel geschwommen."
+   },
+   {
+    "en": "Nous avons monté les valises.",
+    "de": "Wir haben die Koffer hinaufgetragen."
+   }
+  ],
+  "err": {
+   "wrong": "Je suis nagé dans le lac.",
+   "right": "J'ai nagé dans le lac.",
+   "why": "Deutsch sagt «ich bin geschwommen». Im Französischen haben nager, courir, marcher, voyager avoir."
+  },
+  "tip": "Être für Kommen, Gehen, Bleiben, Werden, Geburt und Tod; die Art der Bewegung (nager, courir) hat avoir.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Nous ___ à la gare avec dix minutes de retard.",
+    "h": "arriver",
+    "o": [
+     "sommes arrivés",
+     "avons arrivé",
+     "sommes arrivé",
+     "avons arrivés"
+    ],
+    "x": "Arriver bildet das passé composé mit être, das Partizip richtet sich nach nous."
+   },
+   {
+    "t": "gap",
+    "s": "Hier, mon père ___ la voiture du garage.",
+    "h": "sortir",
+    "o": [
+     "a sorti",
+     "est sorti",
+     "a sortie",
+     "est sortie"
+    ],
+    "x": "Hier hat sortir ein direktes Objekt (la voiture), darum avoir."
+   },
+   {
+    "t": "gap",
+    "s": "Il ___ pendant une heure, donc il est fatigué.",
+    "h": "courir",
+    "o": [
+     "a couru",
+     "est couru",
+     "a couri",
+     "est couri"
+    ],
+    "x": "Anders als im Deutschen («ist gelaufen») steht courir mit avoir; das Partizip heisst couru."
+   },
+   {
+    "t": "error",
+    "s": "Elle a resté à la maison parce qu'elle était malade.",
+    "w": "a resté",
+    "c": "est restée",
+    "x": "Rester bildet das passé composé mit être und gleicht sich an."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ils",
+     "ne",
+     "sont",
+     "pas",
+     "encore",
+     "rentrés",
+     "de vacances"
+    ],
+    "x": "Die Verneinung umschliesst das Hilfsverb; das Partizip folgt danach."
+   },
+   {
+    "t": "rewrite",
+    "s": "Les enfants montent dans le train.",
+    "i": "Setze ins passé composé.",
+    "a": [
+     "Les enfants sont montés dans le train."
+    ],
+    "x": "Monter ohne direktes Objekt steht mit être."
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "level": 1,
+  "rule": "Man nimmt den Stamm der nous-Form im présent und hängt -ais, -ais, -ait, -ions, -iez, -aient an: nous finissons, je finissais. Einzige Ausnahme ist être: j'étais. Das imparfait beschreibt Zustände, Gewohnheiten und Hintergrund in der Vergangenheit: wie etwas war oder was man früher jeweils tat.",
+  "form": "Stamm der nous-Form + -ais/-ais/-ait/-ions/-iez/-aient",
+  "ex": [
+   {
+    "en": "Quand j'étais petite, j'avais peur du noir.",
+    "de": "Als ich klein war, hatte ich Angst im Dunkeln."
+   },
+   {
+    "en": "Tous les soirs, mon père nous lisait une histoire.",
+    "de": "Jeden Abend las uns mein Vater eine Geschichte vor."
+   },
+   {
+    "en": "La mer était calme et le soleil brillait.",
+    "de": "Das Meer war ruhig und die Sonne schien."
+   }
+  ],
+  "err": {
+   "wrong": "Autrefois, ils prendaient le bateau.",
+   "right": "Autrefois, ils prenaient le bateau.",
+   "why": "Der Stamm kommt nicht vom Infinitiv, sondern von nous prenons."
+  },
+  "tip": "Nous-Form ohne -ons, dann -ais: So stimmt jedes Verb ausser être.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "À cette époque-là, nous ___ dans un petit appartement.",
+    "h": "vivre",
+    "o": [
+     "vivions",
+     "vivons",
+     "vivaient",
+     "viviez"
+    ],
+    "x": "Zustand in der Vergangenheit, Endung -ions bei nous."
+   },
+   {
+    "t": "gap",
+    "s": "Chaque été, mes grands-parents ___ à la mer en train, car ils n'avaient pas de voiture.",
+    "h": "aller",
+    "o": [
+     "allaient",
+     "vont",
+     "allait",
+     "alleraient"
+    ],
+    "x": "Gewohnheit in der Vergangenheit; bei ils endet das imparfait auf -aient."
+   },
+   {
+    "t": "gap",
+    "s": "Avant, on ___ des lettres; aujourd'hui, on envoie des messages.",
+    "h": "écrire",
+    "o": [
+     "écrivait",
+     "écrit",
+     "écrivaient",
+     "écrira"
+    ],
+    "x": "Nous écrivons gibt den Stamm écriv-; avant zeigt die frühere Gewohnheit."
+   },
+   {
+    "t": "error",
+    "s": "Quand j'avais dix ans, je mangais beaucoup de chocolat.",
+    "w": "mangais",
+    "c": "mangeais",
+    "x": "Vor a braucht das g ein e, damit die Aussprache gleich bleibt."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "faisait",
+     "froid",
+     "et",
+     "personne",
+     "ne",
+     "parlait"
+    ],
+    "alt": [
+     "personne ne parlait et il faisait froid"
+    ],
+    "x": "Beide Verben beschreiben eine Situation, also imparfait."
+   },
+   {
+    "t": "rewrite",
+    "s": "Nous étudions à Fribourg.",
+    "i": "Setze ins imparfait. Beginne mit «Autrefois».",
+    "a": [
+     "Autrefois, nous étudiions à Fribourg."
+    ],
+    "x": "Der Stamm étudi- endet auf i, dazu kommt -ions: also zwei i."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "level": 2,
+  "rule": "Das passé composé erzählt, was geschah: einzelne, abgeschlossene Handlungen, die die Geschichte weiterbringen. Das imparfait beschreibt, was schon im Gang war oder wie es war: Hintergrund, Zustand, Gewohnheit. Unterbricht ein Ereignis eine laufende Handlung, steht das Laufende im imparfait und das Ereignis im passé composé. Signalwörter: soudain, tout à coup, puis, un jour (passé composé); d'habitude, chaque jour, pendant que (meist imparfait).",
+  "form": "Hintergrund: imparfait | Ereignis: passé composé",
+  "ex": [
+   {
+    "en": "Je lisais quand tu as frappé à la porte.",
+    "de": "Ich las gerade, als du an die Tür geklopft hast."
+   },
+   {
+    "en": "Il pleuvait, alors nous avons pris un taxi.",
+    "de": "Es regnete, also nahmen wir ein Taxi."
+   },
+   {
+    "en": "D'habitude elle venait à pied, mais ce jour-là elle a pris le bus.",
+    "de": "Normalerweise kam sie zu Fuss, aber an jenem Tag nahm sie den Bus."
+   }
+  ],
+  "err": {
+   "wrong": "Un jour, elle quittait son mari et partait pour l'Afrique.",
+   "right": "Un jour, elle a quitté son mari et est partie pour l'Afrique.",
+   "why": "Das deutsche Präteritum («verliess») steht für beides. Im Französischen brauchen Ereignisse das passé composé."
+  },
+  "tip": "«Was war?»: imparfait. «Was geschah dann?»: passé composé.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Nous ___ tranquillement quand le téléphone a sonné.",
+    "h": "dormir",
+    "o": [
+     "dormions",
+     "avons dormi",
+     "dormons",
+     "dormirons"
+    ],
+    "x": "Das Schlafen war im Gang, als das Telefon klingelte: imparfait."
+   },
+   {
+    "t": "gap",
+    "s": "Soudain, la lumière ___ et tout le monde a crié.",
+    "h": "s'éteindre",
+    "o": [
+     "s'est éteinte",
+     "s'éteignait",
+     "s'éteint",
+     "s'éteindra"
+    ],
+    "x": "Soudain leitet ein plötzliches Ereignis ein: passé composé."
+   },
+   {
+    "t": "gap",
+    "s": "Hier soir, il ___ la porte, il a posé son sac et il s'est assis.",
+    "h": "ouvrir",
+    "o": [
+     "a ouvert",
+     "ouvrait",
+     "ouvre",
+     "ouvrira"
+    ],
+    "x": "Eine Kette von Handlungen nacheinander steht im passé composé."
+   },
+   {
+    "t": "error",
+    "s": "Tout à coup, le chien sautait sur la table.",
+    "w": "sautait",
+    "c": "a sauté",
+    "x": "Tout à coup verlangt das passé composé, weil etwas plötzlich geschieht."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "pleuvait",
+     "quand",
+     "nous",
+     "sommes",
+     "sortis"
+    ],
+    "alt": [
+     "quand nous sommes sortis il pleuvait",
+     "nous sommes sortis quand il pleuvait",
+     "quand il pleuvait nous sommes sortis"
+    ],
+    "x": "Der Regen ist Hintergrund (imparfait), das Hinausgehen das Ereignis (passé composé)."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je regarde un film quand tu m'appelles.",
+    "i": "Setze in die Vergangenheit (imparfait und passé composé). Beginne mit «Je».",
+    "a": [
+     "Je regardais un film quand tu m'as appelé.",
+     "Je regardais un film quand tu m'as appelée."
+    ],
+    "x": "Die laufende Handlung steht im imparfait, der Anruf im passé composé."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "level": 2,
+  "rule": "Das plus-que-parfait drückt aus, was vor einer anderen Handlung in der Vergangenheit schon geschehen war («hatte gemacht»). Man bildet es mit avoir oder être im imparfait und dem Partizip. Für die Wahl des Hilfsverbs und die Angleichung gelten dieselben Regeln wie beim passé composé.",
+  "form": "avais/étais … + participe passé",
+  "ex": [
+   {
+    "en": "Il a raté le bus parce qu'il s'était levé trop tard.",
+    "de": "Er verpasste den Bus, weil er zu spät aufgestanden war."
+   },
+   {
+    "en": "Elle connaissait la ville: elle y avait vécu.",
+    "de": "Sie kannte die Stadt: Sie hatte dort gelebt."
+   },
+   {
+    "en": "Quand nous sommes entrés, le film avait déjà commencé.",
+    "de": "Als wir hineingingen, hatte der Film schon begonnen."
+   }
+  ],
+  "err": {
+   "wrong": "J'ai dit que j'ai déjà mangé avant leur arrivée.",
+   "right": "J'ai dit que j'avais déjà mangé avant leur arrivée.",
+   "why": "In der Mundart gibt es oft nur ein Perfekt. Was vor dem anderen Ereignis geschah, braucht im Französischen das plus-que-parfait."
+  },
+  "tip": "«Hatte» oder «war» + Partizip im Deutschen: plus-que-parfait.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Quand nous sommes arrivés sur le quai, le train ___ depuis cinq minutes.",
+    "h": "partir",
+    "o": [
+     "était parti",
+     "est parti",
+     "avait parti",
+     "partait"
+    ],
+    "x": "Der Zug war schon vorher abgefahren; partir steht mit être."
+   },
+   {
+    "t": "gap",
+    "s": "Ce soir-là, elle n'avait plus faim parce qu'elle ___ avant de venir.",
+    "h": "manger",
+    "o": [
+     "avait mangé",
+     "a mangé",
+     "mangera",
+     "était mangé"
+    ],
+    "x": "Das Essen lag vor jenem Abend in der Vergangenheit: plus-que-parfait mit avoir."
+   },
+   {
+    "t": "gap",
+    "s": "Lundi, il a retrouvé les clés qu'il ___ la veille.",
+    "h": "perdre",
+    "o": [
+     "avait perdues",
+     "a perdues",
+     "était perdues",
+     "perdait"
+    ],
+    "x": "Er verlor sie vor dem Wiederfinden: plus-que-parfait."
+   },
+   {
+    "t": "error",
+    "s": "Quand je suis arrivée, mes amis avaient déjà partis.",
+    "w": "avaient",
+    "c": "étaient",
+    "x": "Partir bildet auch das plus-que-parfait mit être."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "a relu",
+     "le roman",
+     "qu'elle",
+     "avait",
+     "tant",
+     "aimé"
+    ],
+    "x": "Zuerst mochte sie den Roman (plus-que-parfait), später las sie ihn wieder; tant steht vor dem Partizip."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il a oublié son passeport.",
+    "i": "Drücke die Vorzeitigkeit aus. Beginne mit «Il a remarqué qu'il».",
+    "a": [
+     "Il a remarqué qu'il avait oublié son passeport."
+    ],
+    "x": "Das Vergessen geschah vor dem Bemerken, also plus-que-parfait."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "level": 3,
+  "rule": "Das passé simple ist die Erzählzeit der Literatur: Es steht für einzelne abgeschlossene Handlungen, wo man mündlich das passé composé braucht. Verben auf -er haben -ai, -as, -a, -âmes, -âtes, -èrent, viele andere -is, -is, -it, -îmes, -îtes, -irent oder -us, -us, -ut, -ûmes, -ûtes, -urent. Wichtig sind vor allem die 3. Personen: il fut (être), il eut (avoir), il fit (faire), il vint (venir), il vit (voir), il naquit (naître). Für die Prüfung muss man die Formen erkennen, selbst schreiben muss man sie kaum.",
+  "form": "-er: il -a, ils -èrent | andere: il -it/-ut/-int, ils -irent/-urent/-inrent",
+  "ex": [
+   {
+    "en": "Il entra, regarda autour de lui et sortit.",
+    "de": "Er trat ein, blickte um sich und ging hinaus."
+   },
+   {
+    "en": "Ils furent heureux et eurent trois enfants.",
+    "de": "Sie waren glücklich und bekamen drei Kinder."
+   },
+   {
+    "en": "Elle ne répondit rien et fit un pas vers la porte.",
+    "de": "Sie antwortete nichts und machte einen Schritt zur Tür."
+   }
+  ],
+  "err": {
+   "wrong": "Il fut une erreur en ouvrant la lettre.",
+   "right": "Il fit une erreur en ouvrant la lettre.",
+   "why": "Fut (être) und fit (faire) werden leicht verwechselt; «einen Fehler machen» braucht faire."
+  },
+  "tip": "Fut kommt von être, fit von faire, eut von avoir, vit meist von voir.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Victor Hugo ___ à Besançon en 1802.",
+    "h": "naître",
+    "o": [
+     "naquit",
+     "naquirent",
+     "naissa",
+     "naquis"
+    ],
+    "x": "Naître hat ein unregelmässiges passé simple; in der 3. Person Einzahl naquit."
+   },
+   {
+    "t": "gap",
+    "s": "Les soldats ___ la ville au petit matin, puis le silence revint.",
+    "h": "quitter",
+    "o": [
+     "quittèrent",
+     "quitta",
+     "quittâmes",
+     "quittirent"
+    ],
+    "x": "Verben auf -er haben bei ils die Endung -èrent."
+   },
+   {
+    "t": "gap",
+    "s": "La forme «ils vinrent» est le passé simple du verbe ___.",
+    "o": [
+     "venir",
+     "vivre",
+     "voir",
+     "vaincre"
+    ],
+    "x": "Ils vinrent kommt von venir; voir hat ils virent, vivre ils vécurent, vaincre ils vainquirent."
+   },
+   {
+    "t": "error",
+    "s": "Le roi eut peur et quittèrent la salle.",
+    "w": "quittèrent",
+    "c": "quitta",
+    "x": "Le roi ist Einzahl, also -a und nicht -èrent."
+   },
+   {
+    "t": "order",
+    "p": [
+     "la reine",
+     "ne",
+     "put",
+     "jamais",
+     "oublier",
+     "ce jour"
+    ],
+    "alt": [
+     "jamais la reine ne put oublier ce jour"
+    ],
+    "x": "Put ist das passé simple von pouvoir; jamais steht nach dem konjugierten Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle prit la lettre et sourit.",
+    "i": "Ersetze das passé simple durch das passé composé.",
+    "a": [
+     "Elle a pris la lettre et a souri.",
+     "Elle a pris la lettre et elle a souri.",
+     "Elle a pris la lettre et souri."
+    ],
+    "x": "Prit kommt von prendre (pris), sourit von sourire (souri), beide mit avoir."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "level": 1,
+  "rule": "Mit drei Umschreibungen ordnet man eine Handlung zeitlich ein. Venir de + Infinitiv: Es ist soeben geschehen. Être en train de + Infinitiv: Es geschieht gerade jetzt. Aller + Infinitiv (futur proche): Es wird gleich oder bald geschehen; hier steht keine Präposition. In der Vergangenheit setzt man aller, venir und être ins imparfait: il venait de partir.",
+  "form": "venir de + Infinitiv | être en train de + Infinitiv | aller + Infinitiv",
+  "ex": [
+   {
+    "en": "Je viens de lire ton message.",
+    "de": "Ich habe deine Nachricht soeben gelesen."
+   },
+   {
+    "en": "Elle est en train d'écrire son travail de maturité.",
+    "de": "Sie schreibt gerade an ihrer Maturaarbeit."
+   },
+   {
+    "en": "Le concert va commencer.",
+    "de": "Das Konzert fängt gleich an."
+   }
+  ],
+  "err": {
+   "wrong": "Je suis juste rentré.",
+   "right": "Je viens de rentrer.",
+   "why": "«Ich bin gerade heimgekommen» wird wörtlich übersetzt. «Soeben» drückt man mit venir de + Infinitiv aus."
+  },
+  "tip": "Venir de blickt zurück, aller blickt voraus, en train de ist mittendrin.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Désolé, il n'est plus au bureau: il vient ___ partir.",
+    "o": [
+     "de",
+     "à",
+     "–",
+     "par"
+    ],
+    "x": "«Soeben gegangen»: venir de + Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Chut! Les élèves ___ en train de passer un examen.",
+    "o": [
+     "sont",
+     "ont",
+     "vont",
+     "font"
+    ],
+    "x": "Der feste Ausdruck heisst être en train de."
+   },
+   {
+    "t": "gap",
+    "s": "Attention, le vase ___ tomber!",
+    "o": [
+     "va",
+     "vient",
+     "est",
+     "a"
+    ],
+    "x": "Gleich wird es geschehen: aller + Infinitiv; venir bräuchte hier de."
+   },
+   {
+    "t": "error",
+    "s": "Je suis en train à préparer le repas.",
+    "w": "à",
+    "c": "de",
+    "x": "Nach en train steht de + Infinitiv."
+   },
+   {
+    "t": "order",
+    "p": [
+     "nous",
+     "venons",
+     "de",
+     "manger",
+     "une",
+     "fondue"
+    ],
+    "x": "Venir de + Infinitiv für die ganz nahe Vergangenheit."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il est parti il y a une minute.",
+    "i": "Drücke es mit «venir de» aus, ohne Zeitangabe. Beginne mit «Il».",
+    "a": [
+     "Il vient de partir."
+    ],
+    "x": "Was soeben geschehen ist, steht mit venir de + Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "level": 2,
+  "rule": "Depuis («seit») steht, wenn etwas noch andauert, und zwar mit dem présent: j'habite ici depuis 2020. Pendant («während, lang») nennt eine abgeschlossene Dauer. Il y a («vor») nennt den Abstand zu heute und steht mit der Vergangenheit. En nennt die Zeit, die man für etwas gebraucht hat («innerhalb von»), pour eine geplante Dauer: partir pour un an.",
+  "form": "présent + depuis | passé composé + pendant/il y a/en | partir, venir + pour",
+  "ex": [
+   {
+    "en": "Nous attendons depuis vingt minutes.",
+    "de": "Wir warten seit zwanzig Minuten."
+   },
+   {
+    "en": "Il a neigé pendant trois jours.",
+    "de": "Es hat drei Tage lang geschneit."
+   },
+   {
+    "en": "Je l'ai vue il y a une semaine.",
+    "de": "Ich habe sie vor einer Woche gesehen."
+   },
+   {
+    "en": "Elle a fait le trajet en deux heures.",
+    "de": "Sie hat die Strecke in zwei Stunden zurückgelegt."
+   }
+  ],
+  "err": {
+   "wrong": "Avant deux ans, j'ai visité Rome.",
+   "right": "Il y a deux ans, j'ai visité Rome.",
+   "why": "«Vor» wird mit avant übersetzt. Für den Abstand zu heute steht aber il y a."
+  },
+  "tip": "Dauert es noch an? Dann depuis mit dem présent.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Elle apprend le russe ___ trois ans et elle n'a pas l'intention d'arrêter.",
+    "o": [
+     "depuis",
+     "pendant",
+     "il y a",
+     "en"
+    ],
+    "x": "Sie lernt immer noch: présent + depuis."
+   },
+   {
+    "t": "gap",
+    "s": "J'ai rencontré Paul ___ deux ans, lors d'un mariage.",
+    "o": [
+     "il y a",
+     "depuis",
+     "pendant",
+     "dans"
+    ],
+    "x": "Ein Zeitpunkt in der Vergangenheit, «vor zwei Jahren»: il y a."
+   },
+   {
+    "t": "gap",
+    "s": "Il a lu tout le roman ___ une seule nuit: quel record!",
+    "o": [
+     "en",
+     "depuis",
+     "il y a",
+     "pour"
+    ],
+    "x": "Es geht um die benötigte Zeit («in einer einzigen Nacht»): en."
+   },
+   {
+    "t": "error",
+    "s": "J'habite à Bâle il y a cinq ans et je m'y plais toujours.",
+    "w": "il y a",
+    "c": "depuis",
+    "x": "Der Zustand dauert an: présent + depuis."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "ne",
+     "fume",
+     "plus",
+     "depuis",
+     "deux",
+     "ans"
+    ],
+    "alt": [
+     "depuis deux ans elle ne fume plus"
+    ],
+    "x": "Seit zwei Jahren bis heute: présent + depuis."
+   },
+   {
+    "t": "rewrite",
+    "s": "J'ai commencé ce travail il y a six mois.",
+    "i": "Sag, dass es noch andauert. Beginne mit «Je fais».",
+    "a": [
+     "Je fais ce travail depuis six mois."
+    ],
+    "x": "Il y a nennt den Anfang, depuis mit présent die Dauer bis heute."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "level": 1,
+  "rule": "Steht das Verb mit être, richtet sich das Partizip nach dem Subjekt wie ein Adjektiv: weiblich -e, männliche Mehrzahl -s, weibliche Mehrzahl -es. Ist die Gruppe gemischt, nimmt man die männliche Mehrzahl. Bei je, tu, nous, vous zählt, wer gemeint ist. Für reflexive Verben gelten eigene Regeln.",
+  "form": "Subjekt + être + participe passé (+ e / s / es)",
+  "ex": [
+   {
+    "en": "Elles sont parties sans dire au revoir.",
+    "de": "Sie sind gegangen, ohne sich zu verabschieden."
+   },
+   {
+    "en": "Ma sœur est devenue avocate.",
+    "de": "Meine Schwester ist Anwältin geworden."
+   },
+   {
+    "en": "Léa et Marc sont restés à la maison.",
+    "de": "Léa und Marc sind zu Hause geblieben."
+   }
+  ],
+  "err": {
+   "wrong": "Ma cousine est né en avril.",
+   "right": "Ma cousine est née en avril.",
+   "why": "Das deutsche Partizip («geboren») bleibt immer gleich. Im Französischen gleicht es sich mit être an."
+  },
+  "tip": "Mit être verhält sich das Partizip wie ein Adjektiv.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Hier, ma mère est ___ à minuit.",
+    "h": "rentrer",
+    "o": [
+     "rentrée",
+     "rentré",
+     "rentrées",
+     "rentrer"
+    ],
+    "x": "Subjekt weiblich Einzahl: -e."
+   },
+   {
+    "t": "gap",
+    "s": "Paul et ses deux sœurs sont ___ en Italie.",
+    "h": "partir",
+    "o": [
+     "partis",
+     "parties",
+     "parti",
+     "partie"
+    ],
+    "x": "Eine gemischte Gruppe verlangt die männliche Mehrzahl."
+   },
+   {
+    "t": "gap",
+    "s": "Julie et Emma, à quelle heure êtes-vous ___ ce matin?",
+    "h": "arriver",
+    "o": [
+     "arrivées",
+     "arrivés",
+     "arrivée",
+     "arriver"
+    ],
+    "x": "Vous steht hier für zwei Frauen: -es."
+   },
+   {
+    "t": "error",
+    "s": "Mes tantes sont venus nous voir hier.",
+    "w": "venus",
+    "c": "venues",
+    "x": "Mes tantes ist weiblich Mehrzahl: venues."
+   },
+   {
+    "t": "order",
+    "p": [
+     "la lettre",
+     "est",
+     "arrivée",
+     "avec",
+     "deux jours",
+     "de retard"
+    ],
+    "x": "La lettre ist weiblich, darum arrivée."
+   },
+   {
+    "t": "rewrite",
+    "s": "Le prince est mort très jeune.",
+    "i": "Ersetze «Le prince» durch «La princesse».",
+    "a": [
+     "La princesse est morte très jeune."
+    ],
+    "x": "Mit être gleicht sich das Partizip an das weibliche Subjekt an: morte."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "level": 2,
+  "rule": "Mit avoir richtet sich das Partizip nie nach dem Subjekt. Es gleicht sich nur an ein direktes Objekt an, das vor dem Verb steht. Das kommt vor allem in drei Fällen vor: nach que im Relativsatz, nach den Pronomen la, les, nous, vous, me, te und in Fragen mit quel oder combien de. Bei lui, leur und en gibt es keine Angleichung.",
+  "form": "direktes Objekt davor + avoir + Partizip mit -e/-s/-es | Objekt danach: Partizip unverändert",
+  "ex": [
+   {
+    "en": "J'ai écrit des lettres.",
+    "de": "Ich habe Briefe geschrieben."
+   },
+   {
+    "en": "Les lettres que j'ai écrites sont longues.",
+    "de": "Die Briefe, die ich geschrieben habe, sind lang."
+   },
+   {
+    "en": "Cette série? Je l'ai déjà vue.",
+    "de": "Diese Serie? Die habe ich schon gesehen."
+   },
+   {
+    "en": "Quelles langues as-tu apprises?",
+    "de": "Welche Sprachen hast du gelernt?"
+   }
+  ],
+  "err": {
+   "wrong": "Elles ont mangées une pizza.",
+   "right": "Elles ont mangé une pizza.",
+   "why": "Die Regel für être wird auf avoir übertragen. Mit avoir spielt das Subjekt keine Rolle."
+  },
+  "tip": "Mit avoir fragen: Was? Steht die Antwort schon vor dem Verb, gleicht man an.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Les photos que tu as ___ à Marseille sont magnifiques.",
+    "h": "prendre",
+    "o": [
+     "prises",
+     "pris",
+     "prise",
+     "prendre"
+    ],
+    "x": "Que steht für les photos (weiblich Mehrzahl) und steht vor dem Verb: prises."
+   },
+   {
+    "t": "gap",
+    "s": "Elle a ___ trois lettres à sa grand-mère.",
+    "h": "écrire",
+    "o": [
+     "écrit",
+     "écrites",
+     "écrite",
+     "écrits"
+    ],
+    "x": "Das direkte Objekt trois lettres folgt erst nach dem Verb: keine Angleichung."
+   },
+   {
+    "t": "gap",
+    "s": "Tes lunettes? Je les ai ___ sur la table.",
+    "h": "laisser",
+    "o": [
+     "laissées",
+     "laissé",
+     "laissés",
+     "laissée"
+    ],
+    "x": "Les steht für les lunettes (weiblich Mehrzahl) und steht vor dem Verb."
+   },
+   {
+    "t": "error",
+    "s": "Les erreurs que j'ai fait sont vraiment bêtes.",
+    "w": "fait",
+    "c": "faites",
+    "x": "Que steht für les erreurs, weiblich Mehrzahl: faites."
+   },
+   {
+    "t": "order",
+    "p": [
+     "voici",
+     "la robe",
+     "que",
+     "ma sœur",
+     "a",
+     "choisie"
+    ],
+    "x": "La robe steht als Objekt vor dem Verb, darum choisie."
+   },
+   {
+    "t": "rewrite",
+    "s": "J'ai vu cette pièce.",
+    "i": "Bilde einen Relativsatz. Beginne mit «C'est la pièce».",
+    "a": [
+     "C'est la pièce que j'ai vue."
+    ],
+    "x": "Durch que steht das weibliche Objekt vor dem Verb: vue."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "level": 3,
+  "rule": "Reflexive Verben stehen mit être. Ist das Reflexivpronomen direktes Objekt, gleicht sich das Partizip an: elle s'est lavée. Folgt ein direktes Objekt, ist das Pronomen indirekt («sich die Hände»), und es gibt keine Angleichung: elle s'est lavé les mains. Ebenso ohne Angleichung sind Verben mit à qn: se parler, se téléphoner, s'écrire, se plaire, se sourire. Steht das direkte Objekt davor, richtet man sich nach diesem: les mains qu'elle s'est lavées.",
+  "form": "se = direktes Objekt: angleichen | se = indirektes Objekt (à qn): nicht angleichen",
+  "ex": [
+   {
+    "en": "Elle s'est lavée.",
+    "de": "Sie hat sich gewaschen."
+   },
+   {
+    "en": "Elle s'est lavé les mains.",
+    "de": "Sie hat sich die Hände gewaschen."
+   },
+   {
+    "en": "Elles se sont vues, mais elles ne se sont pas parlé.",
+    "de": "Sie haben sich gesehen, aber nicht miteinander gesprochen."
+   }
+  ],
+  "err": {
+   "wrong": "Elle s'est lavée les mains.",
+   "right": "Elle s'est lavé les mains.",
+   "why": "Man gleicht wegen être automatisch an. Gewaschen hat sie aber die Hände, und dieses Objekt steht nach dem Verb."
+  },
+  "tip": "Frage «wen oder was?»: Ist die Antwort «sich», gleicht man an; bei «wem?» nicht.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Elle s'est ___ les cheveux avant de sortir.",
+    "h": "laver",
+    "o": [
+     "lavé",
+     "lavée",
+     "lavés",
+     "lavées"
+    ],
+    "x": "Direktes Objekt ist les cheveux, und es steht nach dem Verb: keine Angleichung."
+   },
+   {
+    "t": "gap",
+    "s": "Les deux sœurs se sont ___ très tôt ce matin.",
+    "h": "lever",
+    "o": [
+     "levées",
+     "levé",
+     "levés",
+     "levée"
+    ],
+    "x": "Es folgt kein anderes Objekt; se ist direktes Objekt und weiblich Mehrzahl."
+   },
+   {
+    "t": "gap",
+    "s": "Ils se sont ___ pendant des heures au téléphone.",
+    "h": "parler",
+    "o": [
+     "parlé",
+     "parlés",
+     "parlées",
+     "parler"
+    ],
+    "x": "Parler à qn: se ist indirektes Objekt, darum keine Angleichung."
+   },
+   {
+    "t": "error",
+    "s": "Elles se sont téléphonées tous les soirs.",
+    "w": "téléphonées",
+    "c": "téléphoné",
+    "x": "Téléphoner à qn hat ein indirektes Objekt: keine Angleichung."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elles",
+     "ne",
+     "se",
+     "sont",
+     "jamais",
+     "écrit"
+    ],
+    "alt": [
+     "jamais elles ne se sont écrit"
+    ],
+    "x": "Ne steht vor se, jamais nach dem Hilfsverb; écrire à qn: keine Angleichung."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle se coupe le doigt.",
+    "i": "Setze ins passé composé.",
+    "a": [
+     "Elle s'est coupé le doigt."
+    ],
+    "x": "Das direkte Objekt le doigt folgt nach dem Verb, darum coupé ohne -e."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "level": 1,
+  "rule": "Das futur simple bildet man mit dem Infinitiv und den Endungen -ai, -as, -a, -ons, -ez, -ont; bei Verben auf -re fällt das e weg: je prendrai. Unregelmässige Stämme muss man lernen: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-, voir verr-, pouvoir pourr-, vouloir voudr-, devoir devr-, savoir saur-, envoyer enverr-, falloir il faudra. Es steht für Pläne, Vorhersagen und Versprechen und klingt etwas förmlicher als aller + Infinitiv.",
+  "form": "Infinitiv (ohne End-e) + -ai/-as/-a/-ons/-ez/-ont",
+  "ex": [
+   {
+    "en": "Je t'écrirai dès demain.",
+    "de": "Ich schreibe dir gleich morgen."
+   },
+   {
+    "en": "Il fera froid ce week-end.",
+    "de": "Am Wochenende wird es kalt."
+   },
+   {
+    "en": "Vous pourrez poser vos questions à la fin.",
+    "de": "Ihr könnt eure Fragen am Schluss stellen."
+   }
+  ],
+  "err": {
+   "wrong": "Demain, je serai apprendre le vocabulaire.",
+   "right": "Demain, j'apprendrai le vocabulaire.",
+   "why": "«Ich werde lernen» wird Wort für Wort gebaut. Das französische Futur ist ein einziges Wort."
+  },
+  "tip": "Vor der Endung steht im futur simple immer ein r.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Demain, nous ___ enfin les résultats.",
+    "h": "avoir",
+    "o": [
+     "aurons",
+     "avrons",
+     "auront",
+     "avions"
+    ],
+    "x": "Avoir hat den Stamm aur-, bei nous die Endung -ons."
+   },
+   {
+    "t": "gap",
+    "s": "Un jour, tu ___ que j'avais raison.",
+    "h": "voir",
+    "o": [
+     "verras",
+     "voiras",
+     "verra",
+     "voirras"
+    ],
+    "x": "Voir hat den Stamm verr-, bei tu die Endung -as."
+   },
+   {
+    "t": "gap",
+    "s": "La semaine prochaine, elle ___ une conférence sur Camus.",
+    "h": "faire",
+    "o": [
+     "fera",
+     "faira",
+     "feras",
+     "faisait"
+    ],
+    "x": "Faire hat den Stamm fer-, bei elle die Endung -a."
+   },
+   {
+    "t": "error",
+    "s": "Samedi prochain, mes cousins veniront nous voir.",
+    "w": "veniront",
+    "c": "viendront",
+    "x": "Venir hat den unregelmässigen Stamm viendr-."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "ne",
+     "faudra",
+     "pas",
+     "oublier",
+     "les billets"
+    ],
+    "x": "Il faudra ist das futur von il faut; die Verneinung umschliesst das konjugierte Verb."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je vais envoyer un message.",
+    "i": "Ersetze das futur proche durch das futur simple.",
+    "a": [
+     "J'enverrai un message."
+    ],
+    "x": "Envoyer hat den Stamm enverr-."
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "level": 2,
+  "rule": "Meint ein Nebensatz mit quand, lorsque, dès que oder aussitôt que die Zukunft, steht auch in diesem Nebensatz das Futur. Im Deutschen steht dort meist das Präsens. Im Hauptsatz folgt Futur oder Imperativ. Nach si («falls») steht dagegen nie das Futur.",
+  "form": "quand/lorsque/dès que + futur, futur oder Imperativ",
+  "ex": [
+   {
+    "en": "Quand je serai grande, je serai pilote.",
+    "de": "Wenn ich gross bin, werde ich Pilotin."
+   },
+   {
+    "en": "Dès qu'il arrivera, nous mangerons.",
+    "de": "Sobald er kommt, essen wir."
+   },
+   {
+    "en": "Appelle-moi quand tu auras le temps.",
+    "de": "Ruf mich an, wenn du Zeit hast."
+   }
+  ],
+  "err": {
+   "wrong": "Quand je suis à Paris la semaine prochaine, je visiterai le Louvre.",
+   "right": "Quand je serai à Paris la semaine prochaine, je visiterai le Louvre.",
+   "why": "«Wenn ich in Paris bin» steht im Deutschen im Präsens. Nach quand braucht die Zukunft das futur."
+  },
+  "tip": "Zukunft nach quand: futur. Nach si: présent.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je t'appellerai demain dès que je ___ à la gare.",
+    "h": "être",
+    "o": [
+     "serai",
+     "suis",
+     "serais",
+     "étais"
+    ],
+    "x": "Dès que mit Bezug auf die Zukunft verlangt das futur."
+   },
+   {
+    "t": "gap",
+    "s": "Quand elle ___ dix-huit ans l'année prochaine, elle passera son permis.",
+    "h": "avoir",
+    "o": [
+     "aura",
+     "a",
+     "aurait",
+     "avait"
+    ],
+    "x": "Es geht um die Zukunft, also auch nach quand futur."
+   },
+   {
+    "t": "gap",
+    "s": "Lorsque vous ___ votre maturité, vous pourrez étudier à l'université.",
+    "h": "obtenir",
+    "o": [
+     "obtiendrez",
+     "obtenez",
+     "obteniez",
+     "obtiendriez"
+    ],
+    "x": "Lorsque + zukünftiges Ereignis: futur in beiden Teilen."
+   },
+   {
+    "t": "error",
+    "s": "Demain soir, dès que le film commence, j'éteindrai mon téléphone.",
+    "w": "commence",
+    "c": "commencera",
+    "x": "Auch der Nebensatz mit dès que liegt in der Zukunft: futur."
+   },
+   {
+    "t": "order",
+    "p": [
+     "on",
+     "partira",
+     "dès que",
+     "la pluie",
+     "s'arrêtera"
+    ],
+    "alt": [
+     "dès que la pluie s'arrêtera on partira"
+    ],
+    "x": "Beide Verben stehen im futur."
+   },
+   {
+    "t": "rewrite",
+    "s": "Quand il fait beau, nous sortons.",
+    "i": "Setze beide Verben ins futur simple. Beginne mit «Quand».",
+    "a": [
+     "Quand il fera beau, nous sortirons."
+    ],
+    "x": "Nach quand steht für die Zukunft ebenfalls das futur."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "level": 3,
+  "rule": "Das futur antérieur drückt aus, dass etwas in der Zukunft schon abgeschlossen sein wird, bevor etwas anderes geschieht. Man bildet es mit avoir oder être im futur simple und dem Partizip. Es steht oft nach quand, dès que, lorsque, une fois que und mit Angaben wie d'ici vendredi. Es kann auch eine Vermutung ausdrücken: il aura oublié («er wird es vergessen haben»).",
+  "form": "aurai/serai … + participe passé",
+  "ex": [
+   {
+    "en": "Quand tu auras lu ce livre, tu me le rendras.",
+    "de": "Wenn du dieses Buch gelesen hast, gibst du es mir zurück."
+   },
+   {
+    "en": "D'ici ce soir, ils seront arrivés.",
+    "de": "Bis heute Abend werden sie angekommen sein."
+   },
+   {
+    "en": "Elle n'est pas là: elle aura manqué son train.",
+    "de": "Sie ist nicht da: Sie wird ihren Zug verpasst haben."
+   }
+  ],
+  "err": {
+   "wrong": "Quand j'ai fini mes devoirs, je t'appellerai.",
+   "right": "Quand j'aurai fini mes devoirs, je t'appellerai.",
+   "why": "Deutsch braucht hier das Perfekt («wenn ich fertig gemacht habe»). Im Französischen steht das futur antérieur."
+  },
+  "tip": "Zuerst fertig (futur antérieur), dann das Nächste (futur simple).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Quand nous ___ nos études, nous ferons le tour du monde.",
+    "h": "finir",
+    "o": [
+     "aurons fini",
+     "aurions fini",
+     "avons fini",
+     "serons finis"
+    ],
+    "x": "Das Studium ist vor der Reise abgeschlossen: futur antérieur mit avoir."
+   },
+   {
+    "t": "gap",
+    "s": "Elle te rappellera dès qu'elle ___ du bureau.",
+    "h": "rentrer",
+    "o": [
+     "sera rentrée",
+     "aura rentré",
+     "est rentrée",
+     "serait rentrée"
+    ],
+    "x": "Rentrer ohne Objekt steht mit être; die Heimkehr ist vor dem Anruf abgeschlossen."
+   },
+   {
+    "t": "gap",
+    "s": "D'ici vendredi prochain, les profs ___ tous les examens.",
+    "h": "corriger",
+    "o": [
+     "auront corrigé",
+     "ont corrigé",
+     "auront corrigés",
+     "avaient corrigé"
+    ],
+    "x": "Bis dann wird es erledigt sein: futur antérieur; das Objekt folgt nach dem Verb, darum keine Angleichung."
+   },
+   {
+    "t": "error",
+    "s": "Lorsque tu auras parti, la maison sera bien vide.",
+    "w": "auras",
+    "c": "seras",
+    "x": "Partir braucht auch im futur antérieur être."
+   },
+   {
+    "t": "order",
+    "p": [
+     "tu",
+     "sortiras",
+     "quand",
+     "tu",
+     "auras",
+     "rangé",
+     "ta chambre"
+    ],
+    "alt": [
+     "quand tu auras rangé ta chambre tu sortiras",
+     "tu auras rangé ta chambre quand tu sortiras",
+     "quand tu sortiras tu auras rangé ta chambre"
+    ],
+    "x": "Zuerst aufräumen (futur antérieur), dann ausgehen (futur simple)."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je finis ce livre, puis je te le prête.",
+    "i": "Drücke es in der Zukunft aus. Beginne mit «Quand j'aurai».",
+    "a": [
+     "Quand j'aurai fini ce livre, je te le prêterai."
+    ],
+    "x": "Die erste Handlung steht im futur antérieur, die zweite im futur simple."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "level": 1,
+  "rule": "Das conditionnel présent bildet man mit dem Stamm des futur simple und den Endungen des imparfait: je voudrais, tu devrais, il pourrait. Es drückt einen Wunsch (j'aimerais), einen Rat (tu devrais, à ta place je …) oder eine höfliche Bitte (pourriez-vous) aus. Die Endung -ais (conditionnel) ist nicht mit -ai (futur) zu verwechseln.",
+  "form": "Futurstamm + -ais/-ais/-ait/-ions/-iez/-aient",
+  "ex": [
+   {
+    "en": "J'aimerais vivre au bord de la mer.",
+    "de": "Ich möchte gern am Meer leben."
+   },
+   {
+    "en": "Tu devrais lire ce roman.",
+    "de": "Du solltest diesen Roman lesen."
+   },
+   {
+    "en": "Auriez-vous une minute?",
+    "de": "Hätten Sie eine Minute Zeit?"
+   }
+  ],
+  "err": {
+   "wrong": "Tu dois lire ce livre, si tu as envie. C'est juste un conseil.",
+   "right": "Tu devrais lire ce livre, si tu as envie. C'est juste un conseil.",
+   "why": "«Du musst» und «du solltest» sind zweierlei. Ein Rat steht mit devoir im conditionnel."
+  },
+  "tip": "Futurstamm + imparfait-Endung = würde, möchte, sollte, könnte.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "À ta place, je ___ un peu plus: tu as l'air épuisé.",
+    "h": "dormir",
+    "o": [
+     "dormirais",
+     "dormirai",
+     "dors",
+     "dormais"
+    ],
+    "x": "À ta place («an deiner Stelle») leitet einen Rat ein: conditionnel."
+   },
+   {
+    "t": "gap",
+    "s": "Bonjour Madame, je ___ un renseignement, s'il vous plaît.",
+    "h": "vouloir",
+    "o": [
+     "voudrais",
+     "voudrai",
+     "voudrait",
+     "voulait"
+    ],
+    "x": "Die höfliche Bitte heisst je voudrais, bei je mit -ais."
+   },
+   {
+    "t": "gap",
+    "s": "Vous êtes bien pâle: vous ___ consulter un médecin.",
+    "h": "devoir",
+    "o": [
+     "devriez",
+     "devraient",
+     "devrais",
+     "devreriez"
+    ],
+    "x": "Ein Rat steht mit devoir im conditionnel, bei vous mit -iez."
+   },
+   {
+    "t": "error",
+    "s": "J'aimerai bien partir au Japon, mais je n'ai pas assez d'argent.",
+    "w": "J'aimerai",
+    "c": "J'aimerais",
+    "x": "Ein Wunsch steht im conditionnel: -ais, nicht -ai."
+   },
+   {
+    "t": "order",
+    "p": [
+     "pourriez-vous",
+     "me",
+     "dire",
+     "où",
+     "se trouve",
+     "la poste"
+    ],
+    "alt": [
+     "pourriez-vous me dire où la poste se trouve"
+    ],
+    "x": "Die höfliche Bitte beginnt mit pourriez-vous + Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Peux-tu m'aider?",
+    "i": "Formuliere höflicher mit dem conditionnel. Behalte die Inversion.",
+    "a": [
+     "Pourrais-tu m'aider?"
+    ],
+    "x": "Pouvoir hat den Stamm pourr-, bei tu die Endung -ais."
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "level": 3,
+  "rule": "Das conditionnel passé drückt aus, was in der Vergangenheit hätte geschehen können oder sollen, aber nicht geschah. Man bildet es mit avoir oder être im conditionnel présent und dem Partizip. Besonders häufig sind j'aurais dû («ich hätte sollen»), j'aurais pu («ich hätte können») und j'aurais voulu oder j'aurais aimé («ich hätte gern») + Infinitiv. So äussert man Bedauern und Vorwurf.",
+  "form": "aurais/serais … + participe passé (+ Infinitiv)",
+  "ex": [
+   {
+    "en": "J'aurais dû t'écouter.",
+    "de": "Ich hätte auf dich hören sollen."
+   },
+   {
+    "en": "Vous auriez pu nous prévenir!",
+    "de": "Ihr hättet uns Bescheid geben können!"
+   },
+   {
+    "en": "Elle serait venue, mais elle était malade.",
+    "de": "Sie wäre gekommen, aber sie war krank."
+   }
+  ],
+  "err": {
+   "wrong": "J'aurais travailler dû plus.",
+   "right": "J'aurais dû travailler plus.",
+   "why": "Im Deutschen steht «sollen» am Schluss. Im Französischen folgt dû direkt auf das Hilfsverb, dann kommt der Infinitiv."
+  },
+  "tip": "«Hätte sollen» heisst aurais dû, «hätte können» aurais pu.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tu ___ me prévenir hier! Je t'ai attendu une heure pour rien.",
+    "h": "devoir",
+    "o": [
+     "aurais dû",
+     "aurais devoir",
+     "devras",
+     "serais dû"
+    ],
+    "x": "Ein Vorwurf über Vergangenes: «du hättest sollen», aurais dû."
+   },
+   {
+    "t": "gap",
+    "s": "À leur place, nous ___ plus tôt, mais maintenant c'est trop tard.",
+    "h": "partir",
+    "o": [
+     "serions partis",
+     "aurions parti",
+     "serons partis",
+     "étions partis"
+    ],
+    "x": "Irreales in der Vergangenheit: conditionnel passé, partir mit être."
+   },
+   {
+    "t": "gap",
+    "s": "Elle ___ devenir médecin, mais ses parents n'avaient pas assez d'argent.",
+    "h": "vouloir",
+    "o": [
+     "aurait voulu",
+     "aurait voulue",
+     "serait voulue",
+     "voudra"
+    ],
+    "x": "«Sie wäre gern Ärztin geworden»: aurait voulu + Infinitiv."
+   },
+   {
+    "t": "error",
+    "s": "Sans la grève, elle aurait venue à la fête.",
+    "w": "aurait",
+    "c": "serait",
+    "x": "Venir braucht auch im conditionnel passé être."
+   },
+   {
+    "t": "order",
+    "p": [
+     "tu",
+     "aurais",
+     "pu",
+     "me",
+     "le",
+     "dire",
+     "en face"
+    ],
+    "x": "Aurais pu + Infinitiv; die Pronomen me le stehen vor dem Infinitiv."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je n'ai pas appris le latin et je le regrette.",
+    "i": "Drücke das Bedauern aus. Beginne mit «J'aurais dû».",
+    "a": [
+     "J'aurais dû apprendre le latin."
+    ],
+    "x": "«Ich hätte lernen sollen»: aurais dû + Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "level": 1,
+  "rule": "Eine reale Bedingung («wenn, falls») steht mit si + présent. Im Hauptsatz folgt futur, présent oder Imperativ. Nach diesem si steht nie futur und nie conditionnel, auch wenn die Zukunft gemeint ist. Vor il und ils wird si zu s', vor elle und on nicht.",
+  "form": "si + présent, futur / présent / Imperativ",
+  "ex": [
+   {
+    "en": "Si tu viens ce soir, je ferai une tarte.",
+    "de": "Wenn du heute Abend kommst, mache ich einen Kuchen."
+   },
+   {
+    "en": "S'il pleut, on reste à la maison.",
+    "de": "Wenn es regnet, bleiben wir zu Hause."
+   },
+   {
+    "en": "Appelle-moi si tu as un problème.",
+    "de": "Ruf mich an, wenn du ein Problem hast."
+   }
+  ],
+  "err": {
+   "wrong": "S'il pleuvra demain, nous resterons ici.",
+   "right": "S'il pleut demain, nous resterons ici.",
+   "why": "Weil die Zukunft gemeint ist, setzt man gern beide Verben ins Futur. Es gehört nur in den Hauptsatz."
+  },
+  "tip": "Nach dem si der Bedingung stehen weder futur noch conditionnel.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Si tu ___ trop de café ce soir, tu dormiras mal.",
+    "h": "boire",
+    "o": [
+     "bois",
+     "boiras",
+     "boirais",
+     "buvais"
+    ],
+    "x": "Nach si steht das présent, im Hauptsatz das futur."
+   },
+   {
+    "t": "gap",
+    "s": "S'il fait beau samedi, nous ___ en montagne.",
+    "h": "aller",
+    "o": [
+     "irons",
+     "irions",
+     "allions",
+     "sommes allés"
+    ],
+    "x": "Reale Bedingung mit si + présent, im Hauptsatz futur."
+   },
+   {
+    "t": "gap",
+    "s": "Si vous avez une question, ___ la main, s'il vous plaît.",
+    "h": "lever",
+    "o": [
+     "levez",
+     "leviez",
+     "lèveriez",
+     "lever"
+    ],
+    "x": "Der Hauptsatz kann eine Aufforderung sein: Imperativ mit vous."
+   },
+   {
+    "t": "error",
+    "s": "Si j'aurai le temps demain, je passerai te voir.",
+    "w": "j'aurai",
+    "c": "j'ai",
+    "x": "Nach si steht das présent, nie das futur."
+   },
+   {
+    "t": "order",
+    "p": [
+     "s'il",
+     "neige",
+     "les cours",
+     "seront",
+     "annulés"
+    ],
+    "alt": [
+     "les cours seront annulés s'il neige"
+    ],
+    "x": "S'il + présent, im Hauptsatz futur."
+   },
+   {
+    "t": "rewrite",
+    "s": "Dépêche-toi, sinon tu manqueras le bus.",
+    "i": "Bilde einen Bedingungssatz ohne sinon. Beginne mit «Si tu ne».",
+    "a": [
+     "Si tu ne te dépêches pas, tu manqueras le bus.",
+     "Si tu ne te dépêches pas, tu vas manquer le bus."
+    ],
+    "x": "Si + présent (verneint), im Hauptsatz futur."
+   }
+  ]
+ }
+]

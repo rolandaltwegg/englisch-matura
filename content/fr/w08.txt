@@ -1,0 +1,285 @@
+n|une époque|Epoche, Zeit|1|À l'{époque} de Molière, les acteurs jouaient à la lumière des bougies.|à l'époque = damals
+n|un siècle|Jahrhundert|1|La Suisse n'a pas connu de guerre sur son sol depuis plus d'un {siècle}.|
+n|l'Antiquité (f)|Altertum, Antike|2|Nîmes possède des arènes romaines qui datent de l'{Antiquité}.|
+n|le Moyen Âge|Mittelalter|1|Au {Moyen Âge}, les villes étaient entourées de murailles.|au Moyen Âge = im Mittelalter
+n|la Renaissance|Renaissance|2|Léonard de Vinci et Michel-Ange sont les grands génies de la {Renaissance}.|
+n|le siècle des Lumières|Zeitalter der Aufklärung|2|Voltaire et Diderot sont des penseurs majeurs du {siècle des Lumières}.|les Lumières = die Aufklärung
+n|une ère|Ära, Zeitalter|3|La machine à vapeur a ouvert l'{ère} industrielle.|
+n|une décennie|Jahrzehnt|2|Les années soixante ont été une {décennie} de grands changements.|une décade = eigentlich zehn Tage
+n|un millénaire|Jahrtausend|3|Ces grottes peintes ont été oubliées pendant des {millénaires}.|
+n|la préhistoire|Urgeschichte, Vorgeschichte|2|Les peintures de Lascaux sont un trésor de la {préhistoire}.|
+n|un événement|Ereignis|1|La chute du mur de Berlin est un {événement} majeur du vingtième siècle.|auch: évènement
+n|un tournant|Wendepunkt|2|La bataille de Stalingrad a marqué un {tournant} dans la guerre.|
+n|l'histoire (f)|Geschichte|1|Au lycée, nous étudions l'{histoire} de la Révolution française.|
+n|un historien|Historiker|1|L'{historien} a passé dix ans dans les archives pour écrire ce livre.|weiblich: une historienne
+n|une source|Quelle|1|Une lettre écrite par un soldat est une {source} précieuse pour les chercheurs.|
+n|des archives|Archiv, Archivbestände|2|Elle a retrouvé l'acte de naissance de son aïeul dans les {archives} de la ville.|immer weiblich und Mehrzahl
+n|un vestige|Überrest|3|À Avenches, on peut visiter les {vestiges} d'un théâtre romain.|meist Mehrzahl
+n|des fouilles|Ausgrabungen|3|Les {fouilles} ont permis de découvrir une villa romaine sous le parking.|une fouille = Durchsuchung
+n|un archéologue|Archäologe|2|L'{archéologue} nettoie avec un pinceau le vase qu'il vient de déterrer.|weiblich: une archéologue
+n|un empire|Reich, Kaiserreich|2|À son apogée, l'{empire} colonial français s'étendait sur plusieurs continents.|
+n|un empereur|Kaiser|1|Napoléon devint {empereur} des Français en 1804.|weiblich: une impératrice
+n|un royaume|Königreich|1|La Belgique est un petit {royaume} où l'on parle trois langues officielles.|
+n|un souverain|Herrscher|3|Louis XIV, {souverain} absolu, prenait seul toutes les grandes décisions.|weiblich: une souveraine
+n|la monarchie|Monarchie|2|En 1792, la France abolit la {monarchie} et devint une république.|
+n|l'Ancien Régime (m)|Ancien Régime, vorrevolutionäre Zeit|3|Sous l'{Ancien Régime}, la société était divisée en trois ordres.|
+n|la noblesse|Adel|2|Avant 1789, la {noblesse} ne payait presque pas d'impôts.|
+n|le clergé|Klerus, Geistlichkeit|3|Les évêques et les prêtres formaient le {clergé}, premier ordre du pays.|
+n|la bourgeoisie|Bürgertum|2|Enrichie par le commerce, la {bourgeoisie} réclamait plus de pouvoir politique.|
+n|un seigneur|Feudalherr, Herr|2|Les paysans devaient donner une partie de leur récolte au {seigneur} du village.|
+n|un chevalier|Ritter|2|Le {chevalier} partit au combat avec son épée et son armure.|
+n|un château fort|Burg|2|Du haut de ce {château fort}, les gardes surveillaient toute la vallée.|Mehrzahl: des châteaux forts
+n|une cour|Hof, Königshof|2|À la {cour} de Versailles, chacun cherchait à plaire au roi.|nicht verwechseln: un cours, une course
+n|un courtisan|Höfling|3|Le {courtisan} flattait le roi dans l'espoir d'obtenir une faveur.|weiblich: une courtisane = Kurtisane
+n|une couronne|Krone|1|Le jour du sacre, on posa la {couronne} sur la tête du roi.|
+n|un trône|Thron|2|Louis XIV n'avait pas cinq ans quand il monta sur le {trône}.|
+n|un règne|Herrschaft, Regierungszeit|2|Le {règne} de Louis XIV a duré soixante-douze ans.|
+n|une dynastie|Dynastie, Herrscherhaus|3|Les Capétiens forment une {dynastie} qui a gouverné la France pendant des siècles.|
+n|un privilège|Vorrecht, Privileg|2|Dans la nuit du 4 août 1789, l'Assemblée supprima les {privilèges} des nobles.|
+n|une révolution|Revolution|1|La {révolution} de 1789 a mis fin au pouvoir absolu du roi.|
+n|une révolte|Aufstand, Revolte|2|Le prix du pain provoqua une {révolte} des Parisiens affamés.|
+n|un soulèvement|Volksaufstand, Erhebung|3|L'armée écrasa le {soulèvement} populaire en trois jours.|
+n|un traité|Vertrag, Abkommen|2|Le {traité} de Versailles fut signé en juin 1919.|
+n|un armistice|Waffenstillstand|3|L'{armistice} du 11 novembre 1918 mit fin aux combats.|Endung wie «-iss» gesprochen
+n|une bataille|Schlacht|1|Napoléon perdit définitivement le pouvoir après la {bataille} de Waterloo en 1815.|
+n|une conquête|Eroberung|2|La {conquête} de la Gaule rendit Jules César célèbre.|
+n|un conquérant|Eroberer|3|Guillaume, duc de Normandie, fut surnommé le {Conquérant} après sa victoire en Angleterre.|
+n|une croisade|Kreuzzug|3|Des milliers de chevaliers partirent en {croisade} vers Jérusalem.|
+n|une invasion|Invasion, Einfall|2|En 1940, l'{invasion} allemande jeta des millions de Français sur les routes.|
+n|une tranchée|Schützengraben|3|Les soldats vivaient dans la boue et le froid des {tranchées}.|
+n|un ancien combattant|Kriegsveteran|3|Chaque 11 novembre, un {ancien combattant} dépose des fleurs devant le monument.|Mehrzahl: des anciens combattants
+n|l'Occupation (f)|deutsche Besatzungszeit|2|Pendant l'{Occupation}, les Parisiens manquaient de nourriture et de charbon.|gross: die Zeit 1940–1944
+n|la Résistance|französische Widerstandsbewegung|2|Jean Moulin, héros de la {Résistance}, fut arrêté en 1943.|
+n|un résistant|Widerstandskämpfer|2|Le {résistant} cachait des tracts contre l'occupant sous son manteau.|weiblich: une résistante
+n|la Libération|Befreiung Frankreichs|2|À la {Libération}, en août 1944, la foule dansait dans les rues de Paris.|
+n|le débarquement|Landung (der Alliierten)|3|Le {débarquement} allié eut lieu sur les plages de Normandie.|
+n|la déportation|Deportation, Verschleppung|2|Simone Veil a survécu à la {déportation} et a raconté Auschwitz.|
+n|un survivant|Überlebender|2|Les derniers {survivants} des camps témoignent encore dans les écoles.|weiblich: une survivante
+n|un témoignage|Zeugenbericht, Zeugnis|2|Le {témoignage} de cette ancienne déportée a ému toute la classe.|
+n|un témoin|Zeuge|2|Ma grand-mère a été {témoin} de l'arrivée des soldats américains.|auch für Frauen: elle est témoin
+n|la mémoire|Gedächtnis, Erinnerung|1|Ce musée garde vivante la {mémoire} des victimes de la guerre.|un mémoire = schriftliche Arbeit
+n|le devoir de mémoire|Pflicht zur Erinnerung|3|Visiter Auschwitz avec des élèves fait partie du {devoir de mémoire}.|
+n|une commémoration|Gedenkfeier|3|La {commémoration} du débarquement réunit chaque année des chefs d'État.|
+n|une colonie|Kolonie|2|Le Sénégal a été une {colonie} française jusqu'en 1960.|une colonie de vacances = Ferienlager
+n|un colon|Siedler, Kolonist|3|Le {colon} s'installa sur des terres prises aux paysans algériens.|
+n|la colonisation|Kolonisierung|2|La {colonisation} a imposé la langue française à de nombreux peuples d'Afrique.|
+n|la décolonisation|Entkolonialisierung|3|Pendant la {décolonisation}, dix-sept pays africains devinrent libres en 1960.|
+n|l'indépendance (f)|Unabhängigkeit|2|L'Algérie a obtenu son {indépendance} en 1962, après huit ans de guerre.|
+n|l'esclavage (m)|Sklaverei|2|La France a définitivement aboli l'{esclavage} dans ses colonies en 1848.|
+n|un esclave|Sklave|2|Le navire transportait des centaines d'{esclaves} enchaînés vers les Antilles.|
+n|la traite négrière|Sklavenhandel|3|Au XVIIIe siècle, Nantes s'enrichit grâce à la {traite négrière}.|
+n|l'abolition (f)|Abschaffung|3|Victor Schœlcher s'est battu pour l'{abolition} de l'esclavage.|
+n|l'exploitation (f)|Ausbeutung|2|Les colonies ont subi l'{exploitation} de leurs richesses naturelles.|
+n|une métropole|Mutterland, Grossstadt|3|Des milliers d'Antillais ont quitté leur île pour travailler en {métropole}.|la métropole = Frankreich auf dem Kontinent
+n|l'outre-mer (m)|Überseegebiete|3|La Réunion et la Martinique font partie de l'{outre-mer} français.|
+n|un peuple|Volk|1|Le {peuple} de Paris prit la Bastille le 14 juillet 1789.|
+n|une tribu|Stamm|2|Avant les Romains, chaque {tribu} gauloise avait son propre chef.|
+n|une civilisation|Zivilisation, Kultur|2|Les pyramides témoignent du génie de la {civilisation} égyptienne.|
+n|une patrie|Vaterland, Heimat|2|Réfugié en Suisse, il rêvait de revoir un jour sa {patrie}.|
+n|le patriotisme|Patriotismus|2|Agiter un drapeau ne suffit pas à prouver son {patriotisme}.|
+n|un hymne national|Nationalhymne|2|La Marseillaise est l'{hymne national} de la France.|hymne ist hier männlich
+n|une devise|Wahlspruch, Motto|2|« Liberté, Égalité, Fraternité » est la {devise} de la République française.|auch: Fremdwährung
+n|la fraternité|Brüderlichkeit|2|Le troisième mot inscrit sur les mairies françaises est « {fraternité} ».|
+n|un drapeau|Fahne, Flagge|1|Le {drapeau} suisse est carré, avec une croix blanche.|
+n|une croix|Kreuz|1|Une grande {croix} en bois se dresse au sommet de la montagne.|
+v|régner|herrschen, regieren|2|Louis XIV a {régné} sur la France pendant plus de soixante-dix ans.|
+v|gouverner|regieren|2|La reine mère {gouvernait} le pays en attendant que son fils grandisse.|
+v|conquérir|erobern|2|Jules César a {conquis} la Gaule en moins de dix ans.|Partizip: conquis
+v|envahir|einmarschieren in, überfallen|2|En mai 1940, l'armée allemande {envahit} la Belgique et la France.|
+v|occuper|besetzen|1|De 1940 à 1944, l'armée allemande a {occupé} Paris.|
+v|libérer|befreien|1|Les Alliés ont {libéré} la ville sous les applaudissements des habitants.|
+v|coloniser|kolonisieren|2|La Belgique a {colonisé} le Congo, un pays bien plus grand qu'elle.|
+v|exploiter|ausbeuten, nutzen|2|Les planteurs {exploitaient} des esclaves dans les champs de canne à sucre.|
+v|abolir|abschaffen|2|La France a {aboli} la peine de mort en 1981.|
+n|une identité|Identität|1|Pour beaucoup de Québécois, la langue française est au cœur de leur {identité}.|
+n|l'appartenance (f)|Zugehörigkeit|2|Porter le maillot du club renforce le sentiment d'{appartenance} au groupe.|l'appartenance à
+n|une origine|Herkunft, Ursprung|1|Son nom de famille révèle ses {origines} italiennes.|
+n|des racines|Wurzeln|2|Née à Lausanne, elle voyage au Vietnam pour retrouver ses {racines}.|
+n|le patrimoine|Kulturerbe|2|Les Journées du {patrimoine} permettent de visiter des monuments souvent fermés.|auch: Vermögen
+n|une tradition|Tradition, Brauch|1|Manger une bûche à Noël est une {tradition} bien française.|
+n|une coutume|Brauch, Sitte|2|Selon la {coutume}, on offre du muguet le premier mai.|le costume = Anzug, Kostüm
+n|un rite|Ritus, Ritual|3|Dans cette tribu, un {rite} marque le passage à l'âge adulte.|
+n|une fête nationale|Nationalfeiertag|1|Le 14 juillet, jour de {fête nationale}, un défilé descend les Champs-Élysées.|
+n|un jour férié|Feiertag|1|Le lundi de Pâques est un {jour férié} : les magasins sont fermés.|
+n|une fête foraine|Jahrmarkt, Chilbi|2|À la {fête foraine}, les enfants font la queue devant les manèges.|
+n|le carnaval|Fasnacht, Karneval|1|Pendant le {carnaval}, tout le monde se déguise et lance des confettis.|
+n|un défilé|Umzug, Parade|2|Les fanfares ouvrent le {défilé} dans les rues du village.|auch: Modenschau
+n|un cortège|Festzug, Umzug|2|Lors de l'Escalade, un {cortège} en costumes d'époque traverse la vieille ville de Genève.|
+n|un feu d'artifice|Feuerwerk|1|Le {feu d'artifice} a illuminé le lac pendant une demi-heure.|Mehrzahl: des feux d'artifice
+n|un costume traditionnel|Tracht|2|Les danseuses alsaciennes portent un {costume traditionnel} avec une grande coiffe noire.|
+n|le folklore|Folklore, Volkskunst|2|Le cor des Alpes et le yodel appartiennent au {folklore} suisse.|
+n|la désalpe|Alpabzug|3|En automne, lors de la {désalpe}, les vaches descendent des alpages décorées de fleurs.|Schweizer Französisch
+n|un vigneron|Winzer, Weinbauer|2|La Fête des {Vignerons} a lieu à Vevey environ tous les vingt ans.|
+n|le terroir|regionale Herkunft, Heimatboden|3|Ce restaurant sert uniquement des produits du {terroir}, comme le fromage de la vallée.|
+n|la gastronomie|Kochkunst, Gastronomie|2|Lyon est souvent appelée la capitale de la {gastronomie} française.|
+n|une spécialité|Spezialität|1|Le papet vaudois, à base de poireaux et de saucisse, est une {spécialité} régionale.|
+n|la francophonie|Frankophonie|2|Le Sénégal et le Québec sont des membres importants de la {Francophonie}.|gross: die Organisation, klein: die Sprecher
+n|un francophone|Französischsprachiger|1|Au Canada, la plupart des {francophones} vivent au Québec.|auch Adjektiv
+n|un Romand|Welscher, Westschweizer|1|Un {Romand} et un Zurichois se parlent parfois en anglais.|weiblich: une Romande
+n|un Alémanique|Deutschschweizer|2|Au bureau de Berne, un {Alémanique} m'a appris quelques mots de dialecte.|
+n|la Suisse romande|Westschweiz, Romandie|1|Lausanne et Genève sont les plus grandes villes de {Suisse romande}.|en Suisse romande
+n|le plurilinguisme|Mehrsprachigkeit|3|Avec ses quatre langues nationales, la Suisse est un modèle de {plurilinguisme}.|
+n|une langue maternelle|Muttersprache|1|Pour cet élève du Tessin, l'italien est la {langue maternelle}.|
+n|une langue nationale|Landessprache|2|Le romanche est la quatrième {langue nationale} de la Suisse.|
+n|un dialecte|Dialekt, Mundart|1|Les Romands comprennent l'allemand standard, mais rarement le {dialecte} bernois.|
+n|un patois|lokale Mundart|3|Dans le village d'Évolène, des habitants parlent encore le {patois}.|oft leicht abwertend
+n|le créole|Kreolisch|3|En Haïti, on parle français et {créole}.|
+n|un accent|Akzent|1|À son {accent} chantant, on devine qu'il vient de Marseille.|
+n|un anglicisme|Anglizismus|3|Les Québécois disent « fin de semaine » pour éviter l'{anglicisme} « week-end ».|
+n|le bilinguisme|Zweisprachigkeit|2|À Bienne, le {bilinguisme} est visible partout : les rues ont deux noms.|
+n|une barrière linguistique|Sprachbarriere, Sprachgrenze|2|Malgré la {barrière linguistique}, les deux voisins se comprennent par gestes.|
+n|un cliché|Klischee|2|Le Français avec son béret et sa baguette est un vieux {cliché}.|
+n|un stéréotype|Stereotyp|2|L'idée que tous les Suisses sont ponctuels est un {stéréotype}.|
+n|un préjugé|Vorurteil|2|Vivre un an à l'étranger l'a débarrassé de ses {préjugés}.|un préjudice = Schaden
+n|une minorité|Minderheit|2|En Suisse, les italophones forment une {minorité} d'environ huit pour cent.|
+n|la diversité|Vielfalt|2|Avec ses vingt nationalités, notre lycée est fier de sa {diversité}.|
+n|un métissage|kulturelle Vermischung|3|Le jazz est né d'un {métissage} entre musiques africaines et européennes.|
+n|un mélange|Mischung|1|La cuisine mauricienne est un {mélange} de saveurs indiennes, chinoises et françaises.|
+n|l'intégration (f)|Integration|2|Apprendre la langue du pays facilite l'{intégration} des nouveaux arrivants.|
+n|un choc culturel|Kulturschock|2|Après dix ans à Dakar, le retour à Paris fut un vrai {choc culturel}.|
+n|le mal du pays|Heimweh|2|Loin de sa famille et de ses montagnes, elle a eu le {mal du pays}.|avoir le mal du pays
+n|le déracinement|Entwurzelung|3|Obligé de fuir son village, l'exilé souffre surtout du {déracinement}.|
+n|un exil|Exil, Verbannung|2|Victor Hugo passa près de vingt ans en {exil}, surtout à Guernesey.|
+n|une terre d'accueil|Aufnahmeland|3|Pour les huguenots persécutés, Genève fut une {terre d'accueil}.|
+n|une religion|Religion|1|Le bouddhisme est la {religion} principale de la Thaïlande.|
+n|la foi|Glaube|2|Malgré tous ses malheurs, le vieux prêtre n'a jamais perdu la {foi}.|ohne e; le foie = Leber
+n|une croyance|Glaube, Überzeugung|2|Selon une ancienne {croyance}, les âmes des morts reviennent en novembre.|
+n|un croyant|Gläubiger|2|Le vendredi, les {croyants} se rendent à la mosquée.|weiblich: une croyante
+n|le christianisme|Christentum|2|Le {christianisme} devint la religion officielle de l'Empire romain au IVe siècle.|
+n|l'islam (m)|Islam|1|Le ramadan est l'un des cinq piliers de l'{islam}.|
+n|le judaïsme|Judentum|2|Le samedi est le jour de repos dans le {judaïsme}.|
+n|un protestant|Protestant|2|Fidèles à Calvin, les {protestants} français étaient appelés huguenots.|
+n|la Réforme|Reformation|2|Calvin a fait de Genève une capitale de la {Réforme}.|une réforme = Reform
+n|un pèlerinage|Wallfahrt, Pilgerreise|2|Chaque année, des milliers de malades font un {pèlerinage} à Lourdes.|
+n|un pèlerin|Pilger|2|Le {pèlerin} marche depuis Le Puy jusqu'à Saint-Jacques-de-Compostelle.|
+n|un lieu de culte|Gotteshaus, Kultstätte|3|Église, temple ou mosquée : chaque {lieu de culte} doit être protégé.|
+n|une cathédrale|Kathedrale|1|La {cathédrale} de Chartres est célèbre pour ses vitraux.|
+n|un vitrail|Glasfenster, Kirchenfenster|3|Le soleil traverse le {vitrail} et colore les murs de l'église.|Mehrzahl: des vitraux
+n|une messe|Messe, Gottesdienst|2|Mes grands-parents vont à la {messe} tous les dimanches matin.|
+n|une prière|Gebet|2|À genoux devant l'autel, elle murmure une {prière}.|
+n|le baptême|Taufe|2|Le jour de son {baptême}, le bébé portait une longue robe blanche.|p wird nicht gesprochen
+n|un saint|Heiliger|2|Selon la légende, François d'Assise est le {saint} qui parlait aux oiseaux.|weiblich: une sainte
+n|un prêtre|Priester|1|Dans l'Église catholique, un {prêtre} n'a pas le droit de se marier.|
+n|la laïcité|Laizität, Trennung von Staat und Religion|3|Au nom de la {laïcité}, l'école publique française interdit les signes religieux ostensibles.|
+n|la tolérance|Toleranz|1|Voltaire a défendu la {tolérance} religieuse dans un célèbre traité.|
+n|une persécution|Verfolgung|3|Des milliers de huguenots ont fui la France à cause des {persécutions}.|
+n|un athée|Atheist|3|En {athée} convaincu, mon oncle a refusé de se marier à l'église.|auch Adjektiv
+n|une superstition|Aberglaube|2|Croire qu'un chat noir porte malheur est une simple {superstition}.|
+n|un mythe|Mythos|2|Le {mythe} de Sisyphe raconte un effort éternel et inutile.|
+v|appartenir à|gehören zu, angehören|2|La Corse a cessé d'{appartenir à} la République de Gênes en 1768.|
+v|transmettre|weitergeben, überliefern|2|Les grands-parents {transmettent} aux plus jeunes les chansons du village.|
+v|préserver|bewahren, schützen|2|Cette association lutte pour {préserver} les langues menacées.|
+v|perpétuer|weiterführen, aufrechterhalten|3|En sonnant les cloches à la main, ils {perpétuent} une coutume très ancienne.|
+v|célébrer|feiern|1|Les Suisses {célèbrent} leur fête nationale le premier août.|
+v|commémorer|gedenken, einer Sache gedenken|3|Le 11 novembre, on {commémore} la fin de la Première Guerre mondiale.|
+v|croire en|glauben an|1|Il va à l'église sans vraiment {croire en} Dieu.|croire à qc, croire en Dieu
+v|prier|beten|2|Agenouillés dans la chapelle, les fidèles {prient} en silence.|auch: bitten
+v|convertir|bekehren|3|Les missionnaires voulaient {convertir} les habitants de l'île au christianisme.|
+v|persécuter|verfolgen|3|Sous Louis XIV, on a {persécuté} les protestants à cause de leur foi.|poursuivre = jagen, nachlaufen
+v|s'intégrer|sich integrieren|2|Grâce au club de football, le jeune réfugié a pu {s'intégrer} rapidement.|
+v|s'identifier à|sich identifizieren mit|2|Les jeunes d'ici ont tendance à {s'identifier à} leur quartier.|Präposition à, nicht avec
+v|s'adapter à|sich anpassen an|2|En arrivant au Japon, il a dû {s'adapter à} des usages très différents.|
+v|s'enraciner|Wurzeln schlagen|3|Il faut souvent des années pour {s'enraciner} dans un nouveau pays.|
+v|émigrer|auswandern|2|Au XIXe siècle, beaucoup de Suisses pauvres ont {émigré} en Amérique.|immigrer = einwandern
+v|découvrir|entdecken|1|En 1940, quatre adolescents ont {découvert} la grotte de Lascaux.|
+v|fonder|gründen|2|Selon la légende, Romulus a {fondé} Rome en 753 avant Jésus-Christ.|fonder ≠ fondre (schmelzen)
+v|bâtir|erbauen, bauen|2|Les Romains ont {bâti} le Pont du Gard pour transporter l'eau.|
+v|détruire|zerstören|1|En 1944, les bombardements ont {détruit} presque toute la ville du Havre.|
+n|une œuvre d'art|Kunstwerk|1|La Joconde est sans doute l'{œuvre d'art} la plus connue du monde.|
+n|les beaux-arts|schöne Künste, bildende Kunst|2|Après sa maturité, elle veut étudier la peinture à l'école des {beaux-arts}.|
+n|un peintre|Maler|1|Claude Monet est le {peintre} des nymphéas.|auch für Frauen: une peintre
+n|une peinture|Malerei, Gemälde|1|Picasso a appris la {peinture} avec son père.|
+n|un tableau|Gemälde, Bild|1|Ce {tableau} de Van Gogh représente un champ de blé sous un ciel sombre.|auch: Wandtafel
+n|une toile|Leinwand, Gemälde|3|Monet installait sa {toile} dans le jardin et peignait en plein air.|auch: Spinnennetz
+n|une aquarelle|Aquarell|3|Pour cette {aquarelle}, il a mélangé très peu de bleu avec beaucoup d'eau.|im Französischen weiblich
+n|un autoportrait|Selbstporträt|2|Van Gogh se peint avec une oreille bandée dans un célèbre {autoportrait}.|
+n|une nature morte|Stillleben|3|Cette {nature morte} de Cézanne montre des pommes sur une nappe blanche.|Mehrzahl: des natures mortes
+n|un sculpteur|Bildhauer|2|Auguste Rodin est le {sculpteur} du Penseur.|p wird nicht gesprochen; weiblich: une sculptrice
+n|une statue|Statue|1|Bartholdi a créé la {statue} de la Liberté offerte aux États-Unis.|
+n|une exposition|Ausstellung|1|L'{exposition} consacrée à Paul Klee attire des milliers de visiteurs.|
+n|un vernissage|Vernissage|2|Le soir du {vernissage}, l'artiste a présenté ses photos aux premiers invités.|
+n|un atelier|Atelier, Werkstatt|2|Le sculpteur travaille dans un {atelier} plein de poussière.|auch: Workshop
+n|un mécène|Mäzen|3|Sans l'argent d'un riche {mécène}, ce jeune compositeur n'aurait pas pu créer son opéra.|
+n|un conservateur|Museumskurator|3|Le {conservateur} du musée a refusé de prêter ce dessin fragile.|auch: Konservativer; weiblich: une conservatrice
+n|l'impressionnisme (m)|Impressionismus|2|L'{impressionnisme} doit son nom à un tableau de Monet, « Impression, soleil levant ».|
+n|un mouvement artistique|Kunstrichtung|2|Le surréalisme est un {mouvement artistique} qui s'inspire du rêve.|
+n|un musicien|Musiker|1|Un {musicien} joue de l'accordéon dans le métro.|weiblich: une musicienne
+n|un compositeur|Komponist|2|Maurice Ravel est le {compositeur} du célèbre Boléro.|weiblich: une compositrice
+n|un orchestre|Orchester|1|Les quatre-vingts musiciens de l'{orchestre} attendent le signal du chef.|
+n|un chef d'orchestre|Dirigent|2|Le {chef d'orchestre} lève sa baguette et le concert commence.|
+n|une chorale|Chor|2|Ma mère chante chaque jeudi soir dans une {chorale}.|
+n|une chanson engagée|politisches Lied, Protestsong|3|Avec « Le Déserteur », Boris Vian a écrit une {chanson engagée} contre la guerre.|
+n|un air|Melodie|2|Je connais cet {air}, mais j'ai oublié les paroles.|auch: Luft, Miene
+n|des paroles|Liedtext|2|Le public connaît toutes les {paroles} de la chanson par cœur.|falscher Freund: Parole = un slogan
+n|un spectacle|Vorstellung, Aufführung|1|À la fin du {spectacle}, le public s'est levé pour applaudir.|falscher Freund: Spektakel = du tapage
+n|une représentation|Aufführung, Darstellung|2|La première {représentation} du ballet aura lieu samedi soir à l'opéra.|
+n|un opéra|Oper|1|Carmen est un {opéra} de Bizet qui se passe à Séville.|im Französischen männlich
+n|un cinéaste|Filmemacher|2|Jean-Luc Godard, {cinéaste} franco-suisse, a tourné « À bout de souffle ».|
+n|le septième art|Filmkunst|3|Les frères Lumière sont des pionniers du {septième art}.|
+n|une bande dessinée|Comic|1|Tintin est le héros d'une {bande dessinée} belge.|kurz: une BD
+n|l'architecture (f)|Architektur|1|Le Corbusier, né à La Chaux-de-Fonds, a révolutionné l'{architecture} moderne.|ch wie sch gesprochen
+n|un monument|Denkmal, Bauwerk|1|La tour Eiffel est le {monument} parisien le plus photographié.|
+n|un monument aux morts|Kriegerdenkmal|3|Les noms des soldats tombés en 1914 sont gravés sur le {monument aux morts}.|
+n|une restauration|Restaurierung|3|Après l'incendie de 2019, la {restauration} de Notre-Dame a duré cinq ans.|auch: Gastgewerbe
+n|un artisan|Handwerker|2|Dans son petit atelier, l'{artisan} fabrique des cloches à la main.|
+n|l'horlogerie (f)|Uhrenindustrie, Uhrmacherei|3|La vallée de Joux vit de l'{horlogerie} et de ses montres de luxe.|
+n|un savoir-faire|Fachkönnen, Know-how|3|Ce fromager transmet à son apprenti un {savoir-faire} vieux de deux siècles.|unveränderlich in der Mehrzahl
+n|une légende|Sage, Legende|1|Selon la {légende}, Guillaume Tell a tiré sur une pomme posée sur la tête de son fils.|
+n|un conteur|Geschichtenerzähler|3|En Afrique de l'Ouest, le {conteur} réunit le village sous un grand arbre.|weiblich: une conteuse
+n|le mode de vie|Lebensweise|2|Les nomades du Sahara tiennent à leur {mode de vie}.|la mode = Mode, le mode = Art und Weise
+n|des mœurs|Sitten|3|Dans les « Lettres persanes », un Persan s'étonne des {mœurs} des Parisiens.|immer Mehrzahl, weiblich
+n|un ressortissant|Staatsangehöriger|3|Le consulat aide tout {ressortissant} suisse en difficulté à l'étranger.|weiblich: une ressortissante
+n|un chef-d'œuvre|Meisterwerk|2|« Guernica » est considéré comme le {chef-d'œuvre} de Picasso.|f nicht gesprochen; Mehrzahl: des chefs-d'œuvre
+v|peindre|malen|1|Monet a {peint} la cathédrale de Rouen une trentaine de fois.|Partizip: peint
+v|sculpter|bildhauern, schnitzen|3|Camille Claudel a {sculpté} « La Valse » dans l'ombre de Rodin.|p wird nicht gesprochen
+v|exposer|ausstellen|2|Cette jeune photographe {expose} ses images dans une galerie de Vevey.|
+v|composer|komponieren|2|Ravel a {composé} un concerto pour un pianiste qui avait perdu un bras.|
+v|restaurer|restaurieren|2|Des spécialistes ont {restauré} les fresques abîmées par l'humidité.|
+v|s'inspirer de|sich inspirieren lassen von|2|Beaucoup de peintres modernes ont choisi de {s'inspirer de} l'art africain.|
+v|remonter à|zurückgehen auf|2|Cette fête populaire semble {remonter à} l'époque des Romains.|
+v|se dérouler|stattfinden, sich abspielen|2|Le festival de jazz va {se dérouler} au bord du lac, à Montreux.|
+v|assister à|beiwohnen, dabei sein bei|1|Des milliers de touristes viennent {assister à} la relève de la garde.|falscher Freund: helfen = aider
+v|se déguiser|sich verkleiden|1|Pour le carnaval, elle veut {se déguiser} en sorcière.|
+v|s'exiler|ins Exil gehen|3|Opposé à Napoléon III, Victor Hugo a dû {s'exiler} pendant de longues années.|
+v|renier|verleugnen|3|Il a changé de nom et {renié} ses origines paysannes.|
+adj|historique|historisch, geschichtlich|1|Le centre {historique} de Berne est entouré par l'Aar.|
+adj|médiéval|mittelalterlich|2|Carcassonne est une cité {médiévale} entourée de remparts.|männliche Mehrzahl: médiévaux
+adj|antique|antik|2|Les touristes admirent le théâtre {antique} construit par les Romains à Orange.|
+adj|gaulois|gallisch|2|Le chef {gaulois} Vercingétorix fut vaincu par César à Alésia.|weiblich: gauloise
+adj|révolutionnaire|revolutionär|2|Robespierre fut l'un des chefs {révolutionnaires} les plus redoutés.|
+adj|royal|königlich|1|Le château de Chambord était une résidence {royale}.|männliche Mehrzahl: royaux
+adj|impérial|kaiserlich|3|L'aigle était le symbole de la garde {impériale} de Napoléon.|männliche Mehrzahl: impériaux
+adj|colonial|kolonial|2|La France doit encore affronter son passé {colonial} en Algérie.|männliche Mehrzahl: coloniaux
+adj|guerrier|kriegerisch|3|Les Vikings étaient un peuple {guerrier} redouté dans toute l'Europe.|weiblich: guerrière
+adj|ancestral|uralt, von den Ahnen überliefert|3|Les Aborigènes d'Australie peignent selon des techniques {ancestrales}.|
+adj|contemporain|zeitgenössisch|2|Le Centre Pompidou est connu pour sa collection d'art moderne et {contemporain}.|weiblich: contemporaine
+adj|artistique|künstlerisch|1|Paris était alors le centre de la vie {artistique} européenne.|
+adj|abstrait|abstrakt|2|Dans ce tableau {abstrait}, on ne voit que des lignes et des carrés.|weiblich: abstraite
+adj|musical|musikalisch, Musik-|1|Le groupe mélange plusieurs styles {musicaux}, du rap à la valse.|männliche Mehrzahl: musicaux
+adj|populaire|volkstümlich, beliebt|1|Au bal du village, on danse sur des airs {populaires}.|
+adj|traditionnel|traditionell|1|À l'Escalade, on casse la {traditionnelle} marmite en chocolat.|weiblich: traditionnelle
+adj|culturel|kulturell|1|Avec ses théâtres et ses musées, la ville offre une vie {culturelle} très riche.|weiblich: culturelle
+adj|religieux|religiös|1|Pour des raisons {religieuses}, il ne mange pas de porc.|weiblich: religieuse
+adj|sacré|heilig|2|Pour les hindous, la vache est un animal {sacré}.|
+adj|laïque|weltlich, laizistisch|3|À l'école {laïque}, aucun crucifix n'est accroché au mur.|männlich auch: laïc
+adj|pieux|fromm|3|Très {pieuse}, ma grand-mère lisait la Bible chaque soir.|weiblich: pieuse
+adj|catholique|katholisch|1|Fribourg est un canton de tradition {catholique}.|
+adj|juif|jüdisch|1|Le 16 juillet 1942, la police française arrêta des milliers de familles {juives}.|weiblich: juive
+adj|musulman|muslimisch|2|Dans les pays {musulmans}, le ramadan rythme la vie quotidienne pendant un mois.|weiblich: musulmane
+adj|multiculturel|multikulturell|1|Bruxelles est une ville {multiculturelle} où se côtoient plus de cent nationalités.|weiblich: multiculturelle
+adj|bilingue|zweisprachig|1|Né d'un père allemand et d'une mère française, il est parfaitement {bilingue}.|
+adj|helvétique|schweizerisch|3|La neutralité {helvétique} a été reconnue par les grandes puissances en 1815.|
+adj|autochtone|einheimisch, indigen|3|Au Canada, les peuples {autochtones} vivaient là bien avant les Européens.|
+adj|natif|gebürtig, aus ... stammend|3|Jean-Jacques Rousseau était {natif} de Genève.|weiblich: native; natif de
+adj|métis|gemischter Herkunft|3|Il est {métis} : sa mère est normande et son père camerounais.|s wird gesprochen; weiblich: métisse
+adj|chauvin|chauvinistisch, übertrieben patriotisch|3|Ce commentateur {chauvin} ne parle que des joueurs de son pays.|weiblich: chauvine
+adv|jadis|einst, ehemals|3|Cette ruine était {jadis} un puissant château.|literarisch; s wird gesprochen
+adv|autrefois|früher, einst|1|{Autrefois}, on lavait le linge à la rivière.|
+adv|à l'époque|damals|1|Mon arrière-grand-mère n'a pas voté : {à l'époque}, les femmes n'en avaient pas le droit.|
+phr|au cours de|im Laufe von|2|La ville a changé trois fois de pays {au cours de} son histoire.|
+phr|avant Jésus-Christ|vor Christus|2|La bataille d'Alésia eut lieu en 52 {avant Jésus-Christ}.|kurz: av. J.-C.
+phr|tomber dans l'oubli|in Vergessenheit geraten|3|Sans ce musée, le vieux métier de sabotier risquerait de {tomber dans l'oubli}.|
+phr|être originaire de|stammen aus|2|Mon voisin marseillais dit {être originaire de} Corse, où vivent encore ses cousins.|
+phr|se sentir chez soi|sich zu Hause fühlen|2|Il faut parfois des années pour {se sentir chez soi} dans un pays étranger.|
+phr|entrer dans l'histoire|in die Geschichte eingehen|2|En marchant sur la Lune, Neil Armstrong savait qu'il allait {entrer dans l'histoire}.|
+phr|prendre le pouvoir|die Macht ergreifen|2|En 1799, Bonaparte profita d'un coup d'État pour {prendre le pouvoir}.|

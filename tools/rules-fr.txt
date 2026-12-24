@@ -1,0 +1,96 @@
+1|Artikel, Nomen, Mengen|1|Bestimmter, unbestimmter und zusammengezogener Artikel (au, du, aux, des)
+2|Artikel, Nomen, Mengen|1|Teilungsartikel: du pain, de la chance
+3|Artikel, Nomen, Mengen|1|de nach Mengen und nach Verneinung
+4|Artikel, Nomen, Mengen|2|Artikel bei aimer, préférer und allgemeinen Aussagen
+5|Artikel, Nomen, Mengen|2|Geschlecht an der Endung erkennen (-age, -ment, -tion, -té)
+6|Artikel, Nomen, Mengen|2|Mehrzahl der Nomen: chevaux, travaux, yeux
+7|Artikel, Nomen, Mengen|2|Artikel bei Ländern, Wohnort und Herkunft: en Suisse, au Japon, du Canada
+8|Adjektive und Adverbien|1|Angleichung des Adjektivs, besondere weibliche Formen
+9|Adjektive und Adverbien|1|Stellung des Adjektivs: un grand homme, un homme grand
+10|Adjektive und Adverbien|2|beau, bel, belle; nouveau, vieux
+11|Adjektive und Adverbien|2|Adverbien auf -ment: lentement, évidemment, couramment
+12|Adjektive und Adverbien|2|bon oder bien, meilleur oder mieux
+13|Adjektive und Adverbien|1|Vergleich: plus, moins, aussi … que
+14|Adjektive und Adverbien|2|Superlativ und plus de, autant de, le plus de
+15|Adjektive und Adverbien|2|tout, toute, tous, toutes
+16|Pronomen|1|Direkte und indirekte Objektpronomen: le, la, les; lui, leur
+17|Pronomen|1|Stellung der Pronomen im Satz und beim Infinitiv
+18|Pronomen|2|y: Ort und à + Sache
+19|Pronomen|2|en: Menge und de + Sache
+20|Pronomen|2|Zwei Pronomen: il me le donne, je lui en parle
+21|Pronomen|2|Pronomen beim Imperativ: donne-le-moi, vas-y
+22|Pronomen|1|Betonte Pronomen: moi, toi, lui, eux
+23|Pronomen|1|Possessivbegleiter: mon amie, leur, leurs
+24|Pronomen|2|Possessivpronomen: le mien, la leur
+25|Pronomen|2|Demonstrativbegleiter und celui, celle, ceux
+26|Pronomen|2|c'est oder il est
+27|Pronomen|3|Unbestimmte Pronomen: chacun, quelques-uns, aucun, n'importe qui
+28|Relativsätze|1|qui und que
+29|Relativsätze|2|où für Ort und Zeit
+30|Relativsätze|2|dont
+31|Relativsätze|3|lequel, auquel, duquel
+32|Relativsätze|2|ce qui, ce que, ce dont
+33|Relativsätze|3|Hervorhebung: C'est … qui, c'est … que, ce qui … c'est
+34|Zeiten|1|Présent: regelmässige Verben und besondere Schreibung (mange, appelle, commençons)
+35|Zeiten|1|Passé composé mit avoir oder être
+36|Zeiten|1|Imparfait bilden und verwenden
+37|Zeiten|2|Passé composé oder imparfait
+38|Zeiten|2|Plus-que-parfait
+39|Zeiten|3|Passé simple erkennen und verstehen
+40|Zeiten|1|venir de, être en train de, aller + Infinitiv
+41|Zeiten|2|depuis, pendant, il y a, en, pour
+42|Angleichung des Partizips|1|Partizip mit être: elles sont parties
+43|Angleichung des Partizips|2|Partizip mit avoir: les lettres que j'ai écrites
+44|Angleichung des Partizips|3|Partizip bei reflexiven Verben: elle s'est lavé les mains
+45|Zukunft und Conditionnel|1|Futur simple
+46|Zukunft und Conditionnel|2|Futur nach quand, dès que, lorsque
+47|Zukunft und Conditionnel|3|Futur antérieur
+48|Zukunft und Conditionnel|1|Conditionnel présent: Wunsch, Rat, Höflichkeit
+49|Zukunft und Conditionnel|3|Conditionnel passé: Bedauern und Vorwurf
+50|Bedingungssätze|1|si + présent: reale Bedingung
+51|Bedingungssätze|2|si + imparfait: irreale Gegenwart
+52|Bedingungssätze|3|si + plus-que-parfait: irreale Vergangenheit
+53|Bedingungssätze|2|si oder quand; si im indirekten Fragesatz
+54|Bedingungssätze|3|au cas où, à condition que, sinon, sans
+55|Subjonctif|1|Subjonctif présent bilden
+56|Subjonctif|2|Unregelmässige Formen: soit, ait, fasse, puisse, aille
+57|Subjonctif|1|il faut que, vouloir que
+58|Subjonctif|2|Subjonctif nach Gefühl und Wertung: content que, dommage que
+59|Subjonctif|2|penser que oder ne pas penser que
+60|Subjonctif|2|Subjonctif nach bien que, pour que, avant que
+61|Subjonctif|3|Indicatif oder subjonctif: après que, espérer que, il est probable que
+62|Subjonctif|3|Infinitiv statt subjonctif bei gleichem Subjekt
+63|Subjonctif|3|Subjonctif passé
+64|Subjonctif|3|Subjonctif im Relativsatz und nach dem Superlativ
+65|Infinitiv, Partizip, Gérondif|1|Infinitiv mit à, de oder ohne Präposition
+66|Infinitiv, Partizip, Gérondif|2|avant de, après avoir, sans, pour + Infinitiv
+67|Infinitiv, Partizip, Gérondif|2|Gérondif: en travaillant
+68|Infinitiv, Partizip, Gérondif|3|Participe présent oder Verbaladjektiv
+69|Infinitiv, Partizip, Gérondif|2|faire und laisser + Infinitiv
+70|Infinitiv, Partizip, Gérondif|2|devoir, pouvoir, savoir: können und müssen
+71|Infinitiv, Partizip, Gérondif|1|Reflexive Verben
+72|Infinitiv, Partizip, Gérondif|1|Imperativ, auch verneint
+73|Verneinung|1|ne … pas, plus, jamais, rien, personne
+74|Verneinung|2|Stellung der Verneinung im passé composé und beim Infinitiv
+75|Verneinung|2|ne … que, ne … ni … ni, ne … aucun
+76|Verneinung|3|personne und rien als Subjekt; ne ohne pas
+77|Fragen und Satzbau|1|Fragen: Betonung, est-ce que, Inversion
+78|Fragen und Satzbau|2|Inversion mit -t- und mit Nomen: Paul vient-il?
+79|Fragen und Satzbau|1|Fragewörter: quel, qu'est-ce qui, qu'est-ce que, qui est-ce qui
+80|Fragen und Satzbau|2|lequel, laquelle in Fragen; Fragen mit Präposition
+81|Fragen und Satzbau|2|Wortstellung im Aussagesatz, Stellung der Adverbien
+82|Fragen und Satzbau|3|Inversion nach peut-être, ainsi, à peine und bei Zitaten
+83|Passiv und Umschreibung|2|Passiv bilden, par oder de
+84|Passiv und Umschreibung|2|Passiv in allen Zeiten
+85|Passiv und Umschreibung|2|on und se statt Passiv: ça se dit, on parle
+86|Indirekte Rede|2|Indirekte Rede in der Gegenwart, indirekte Fragen und Aufforderungen
+87|Indirekte Rede|3|Indirekte Rede in der Vergangenheit: Zeitenfolge
+88|Indirekte Rede|3|Zeitangaben in der indirekten Rede: la veille, le lendemain
+89|Präpositionen|1|à, de, chez, dans, sur, en bei Ort und Richtung
+90|Präpositionen|2|Präpositionen der Zeit: dans, en, dès, jusqu'à, d'ici
+91|Präpositionen|2|Verben mit à oder de + Objekt: penser à, se souvenir de
+92|Präpositionen|3|Verben, die im Deutschen anders gebaut sind: aider qn, demander à qn, manquer à
+93|Satzverknüpfung|2|Grund und Folge: parce que, puisque, comme, donc, si … que
+94|Satzverknüpfung|2|Gegensatz: mais, pourtant, malgré, bien que, alors que, tandis que
+95|Satzverknüpfung|3|Zweck und Zeit: afin de, pour que, pendant que, dès que, jusqu'à ce que
+96|Satzverknüpfung|3|Verknüpfer für Aufsätze: en effet, d'ailleurs, en revanche, par conséquent

@@ -1,0 +1,287 @@
+n|un roman|Roman|1|« L'Étranger » est un court {roman} d'Albert Camus publié en 1942.|
+n|un romancier|Romanautor|2|Balzac était un {romancier} infatigable qui écrivait souvent la nuit.|weiblich: une romancière
+n|un écrivain|Schriftsteller|1|Charles Ferdinand Ramuz est un grand {écrivain} vaudois.|weiblich: une écrivaine
+n|un auteur|Autor, Verfasser|1|Victor Hugo est l'{auteur} de « Notre-Dame de Paris ».|weiblich: une autrice, une auteure
+n|un dramaturge|Dramatiker, Bühnenautor|3|Le {dramaturge} Jean Racine a surtout écrit des tragédies.|falscher Freund: nicht «Dramaturg»
+n|un poète|Dichter|1|Arthur Rimbaud était un {poète} de génie qui a cessé d'écrire vers vingt ans.|weiblich: une poétesse, une poète
+n|une nouvelle|Novelle, Kurzgeschichte|2|« La Parure » est une {nouvelle} de Maupassant qui se lit en vingt minutes.|auch: Neuigkeit
+n|un conte|Märchen, Erzählung|2|Charles Perrault a rendu célèbre le {conte} du Petit Chaperon rouge.|nicht verwechseln: compte, comte
+n|un conte philosophique|philosophische Erzählung|3|Dans son {conte philosophique} « Candide », Voltaire se moque de l'optimisme.|
+n|une fable|Fabel|1|Dans cette {fable} de La Fontaine, un corbeau perd son fromage à cause d'un renard.|
+n|un récit|Erzählung, Bericht|2|Le narrateur commence son {récit} par un souvenir d'enfance.|
+n|un genre littéraire|literarische Gattung|2|Le roman policier est un {genre littéraire} très apprécié des lecteurs.|
+n|un roman policier|Kriminalroman|1|Dans un {roman policier}, le lecteur cherche le coupable avec l'inspecteur.|umgangssprachlich: un polar
+n|un roman d'apprentissage|Bildungsroman|3|Le jeune héros naïf mûrit peu à peu : c'est un vrai {roman d'apprentissage}.|
+n|un roman épistolaire|Briefroman|3|« Les Liaisons dangereuses », composé uniquement de lettres, est un {roman épistolaire}.|
+n|une autobiographie|Autobiografie|2|Dans « Les Confessions », son {autobiographie}, Rousseau veut tout dire sur lui-même.|
+n|une biographie|Biografie|1|Avant de lire l'œuvre, cherchez une courte {biographie} de l'auteur.|
+n|un journal intime|Tagebuch|1|Chaque soir, l'héroïne confie ses secrets à son {journal intime}.|
+n|la poésie|Dichtung, Lyrik|1|Baudelaire a renouvelé la {poésie} française avec « Les Fleurs du mal ».|
+n|un recueil|Sammlung, Band|2|« Les Fleurs du mal » est un {recueil} de poèmes de Baudelaire.|Aussprache: rö-köj
+n|un sonnet|Sonett|2|Deux quatrains et deux tercets forment un {sonnet}.|
+n|un vers|Vers, Verszeile|2|Le premier {vers} du poème compte douze syllabes.|s stumm; un verre = Glas
+n|une strophe|Strophe|2|Dans la dernière {strophe}, le poète s'adresse à la femme aimée.|
+n|une rime|Reim|2|Dans ce poème, les mots « nuage » et « voyage » forment une {rime}.|
+n|un alexandrin|Alexandriner, Zwölfsilbler|3|Racine écrit ses tragédies en {alexandrins}, donc en vers de douze syllabes.|
+n|une syllabe|Silbe|2|Le mot « liberté » compte trois {syllabes}.|
+n|la prose|Prosa|2|« Le Spleen de Paris » réunit de petits poèmes en {prose}.|
+n|une pièce de théâtre|Theaterstück|1|Nous avons joué une {pièce de théâtre} de Molière devant les parents.|kurz: une pièce
+n|une tragédie|Tragödie|2|« Phèdre » est une {tragédie} de Racine qui finit par la mort de l'héroïne.|
+n|une comédie|Komödie|1|Molière fait rire le public avec sa {comédie} « L'Avare ».|
+n|une scène|Szene, Bühne|1|Dans la première {scène} de « Dom Juan », un valet fait l'éloge du tabac.|sc wie s gesprochen
+n|un acte|Akt|1|La tragédie classique se compose de cinq {actes}.|un acte = auch Tat
+n|une réplique|Replik, Theatertext|2|L'acteur a oublié sa {réplique} et un long silence s'est installé.|auch: Nachbildung
+n|une tirade|langer Redetext, Tirade|3|La célèbre {tirade} du nez montre tout l'esprit de Cyrano de Bergerac.|
+n|un monologue|Monolog|2|Seul sur scène, Harpagon pleure son argent volé dans un {monologue} comique.|
+n|un monologue intérieur|innerer Monolog|3|Grâce au {monologue intérieur}, le lecteur suit directement les pensées du personnage.|
+n|un dialogue|Dialog|1|Le {dialogue} entre le Petit Prince et le renard porte sur l'amitié.|
+n|un aparté|Beiseitesprechen|3|Dans cet {aparté}, le valet parle au public sans que son maître l'entende.|im Französischen männlich
+n|une didascalie|Regieanweisung|3|La {didascalie} « il sort en courant » guide le jeu de l'acteur.|
+n|un dénouement|Ausgang, Auflösung|2|Au {dénouement} de la comédie, les jeunes amoureux peuvent enfin se marier.|
+n|une intrigue|Handlung, Plot|2|L'{intrigue} de ce polar est si compliquée qu'on perd vite le fil.|auch: Intrige
+n|une action|Handlung, Geschehen|1|L'{action} de « La Peste » se passe à Oran, en Algérie.|
+n|un personnage|Figur, Romanfigur|1|Julien Sorel est le {personnage} principal du roman « Le Rouge et le Noir ».|auch für Frauen: un personnage
+n|un personnage secondaire|Nebenfigur|2|Le facteur, un {personnage secondaire}, n'apparaît que dans deux chapitres.|
+n|un protagoniste|Hauptfigur, Protagonist|2|Meursault, le {protagoniste} de « L'Étranger », semble indifférent à tout.|weiblich: une protagoniste
+n|un héros|Held|1|Le {héros} de « Germinal », Étienne Lantier, prend la tête d'une grève.|kein Apostroph: le héros, aber l'héroïne
+n|une héroïne|Heldin|1|Emma Bovary, l'{héroïne} de Flaubert, rêve d'une vie passionnée.|auch: Heroin
+n|un antihéros|Antiheld|3|Lâche, paresseux et sans idéal, il est l'exemple même de l'{antihéros}.|
+n|un narrateur|Erzähler|2|Dans « La Peste », le {narrateur} ne révèle son identité qu'à la fin.|weiblich: une narratrice; nicht = Autor
+n|un narrateur omniscient|allwissender Erzähler|3|Le {narrateur omniscient} connaît les pensées et le passé de tous les personnages.|
+n|un point de vue|Perspektive, Standpunkt|1|L'histoire est racontée du {point de vue} d'un enfant de dix ans.|
+n|la focalisation interne|Innensicht, personale Perspektive|3|Avec la {focalisation interne}, nous ne savons que ce que pense Emma.|
+n|un lecteur|Leser|1|Dès la première page, le {lecteur} se demande qui a commis le crime.|weiblich: une lectrice; Verlagslektor = un éditeur
+n|un chapitre|Kapitel|1|Le roman se termine par un {chapitre} très court.|
+n|un extrait|Auszug, Textausschnitt|1|À l'examen oral, vous devez présenter un {extrait} d'une vingtaine de lignes.|
+n|un passage|Textstelle, Abschnitt|1|Relisez le {passage} où Meursault tue l'Arabe sur la plage.|
+n|un paragraphe|Absatz, Abschnitt|1|Le deuxième {paragraphe}, à la ligne 12, décrit la maison abandonnée.|
+n|un titre|Titel|1|Le {titre} du livre, « Bonjour tristesse », vient d'un poème d'Éluard.|
+n|un incipit|Romananfang, Anfangszeilen|3|« Aujourd'hui, maman est morte » est un {incipit} connu dans le monde entier.|das t wird gesprochen
+n|une préface|Vorwort|3|Dans la {préface}, au début du livre, l'autrice explique son projet.|
+n|un cadre|Rahmen, Schauplatz|2|Un petit village des Alpes sert de {cadre} à ce roman de Ramuz.|auch: leitender Angestellter
+n|un lieu|Ort|1|Dans « Huis clos » de Sartre, l'action se passe en un seul {lieu}.|Mehrzahl: des lieux
+n|une atmosphère|Atmosphäre, Stimmung|2|Le brouillard et le silence créent une {atmosphère} inquiétante.|
+n|un climat|Klima, Stimmung|2|L'auteur installe dès le début un {climat} de peur et de méfiance.|
+n|un nœud|Knoten, Höhepunkt des Konflikts|3|Après l'exposition vient le {nœud}, le moment où le conflit éclate.|d wird nicht gesprochen
+n|une péripétie|unerwartete Wendung, Zwischenfall|3|Naufrages, enlèvements, duels : chaque chapitre apporte une nouvelle {péripétie}.|-tie wird -si gesprochen
+n|un coup de théâtre|überraschende Wendung|2|{Coup de théâtre} au dernier acte : le mendiant est en réalité le fils du comte.|
+n|un rebondissement|plötzliche Wende|3|Ce thriller plein de {rebondissements} ne nous laisse jamais deviner la fin.|
+n|un retour en arrière|Rückblende|2|Au chapitre trois, un {retour en arrière} nous ramène à l'enfance du héros.|im Film: un flash-back
+n|une ellipse|Zeitsprung, Auslassung|3|Une {ellipse} de dix ans sépare la première partie de la deuxième.|
+n|la chute|Schlusspointe, überraschender Schluss|3|La {chute} de « La Parure » surprend : le collier perdu était un faux.|auch: Sturz, Fall
+n|le suspense|Spannung|1|Le lecteur tourne les pages de plus en plus vite, tant le {suspense} est grand.|
+n|un résumé|Zusammenfassung|1|Faites un {résumé} du roman en dix phrases, sans donner votre avis.|falscher Freund: Resümee = une conclusion
+n|une œuvre|Werk|1|« Les Misérables » est l'{œuvre} la plus connue de Victor Hugo.|
+n|un classique|Klassiker|1|Ce livre de Camus est un {classique} que l'on étudie dans tous les lycées.|
+n|un best-seller|Bestseller|1|Vendu à des millions d'exemplaires, ce roman de Joël Dicker est un {best-seller}.|
+n|un éditeur|Verleger, Verlag|2|Plusieurs {éditeurs} ont refusé son manuscrit avant qu'il soit publié.|weiblich: une éditrice
+n|un prix littéraire|Literaturpreis|2|Le Goncourt est le {prix littéraire} le plus prestigieux de France.|
+n|un manuscrit|Manuskript, Handschrift|2|Sur le {manuscrit}, on voit toutes les corrections faites à la plume par Flaubert.|
+n|un critique|Kritiker|2|Le {critique} du journal a trouvé la pièce longue et ennuyeuse.|une critique = Kritik
+n|une critique|Kritik, Rezension|1|Son premier livre a reçu une excellente {critique} dans « Le Temps ».|un critique = Kritiker
+n|une analyse|Analyse|1|Votre {analyse} du poème doit porter sur la forme et sur le contenu.|
+n|une interprétation|Deutung, Interpretation|1|La fin ouverte du roman permet plus d'une {interprétation}.|
+n|une citation|Zitat|1|Appuyez votre argument sur une {citation} tirée du texte.|
+n|des guillemets|Anführungszeichen|2|En français, une citation se place entre {guillemets} : « ... ».|immer Mehrzahl; entre guillemets
+n|un procédé stylistique|Stilmittel|2|La répétition est un {procédé stylistique} simple mais efficace.|
+n|une figure de style|Stilfigur|2|La métaphore est la {figure de style} préférée de ce poète.|
+n|une métaphore|Metapher|2|« Cette femme est une tempête » est une {métaphore}.|
+n|une comparaison|Vergleich|1|« Fort comme un lion » est une {comparaison}, car on y trouve le mot « comme ».|
+n|une image|sprachliches Bild, Bild|1|Le poète crée une belle {image} en comparant la lune à une barque.|
+n|une personnification|Personifikation|2|« Le vent pleure » est une {personnification}, car seul un être humain pleure.|
+n|une allégorie|Allegorie|3|La Mort en vieille femme armée d'une faux est une {allégorie} classique.|
+n|une antithèse|Antithese, Gegenüberstellung|3|« Je vis, je meurs » : cette {antithèse} ouvre un sonnet de Louise Labé.|
+n|une hyperbole|Übertreibung, Hyperbel|3|« Mourir de faim » après une matinée de cours est une {hyperbole}.|
+n|une litote|Untertreibung, Litotes|3|« Va, je ne te hais point » : par cette {litote}, Chimène avoue son amour.|
+n|un euphémisme|Euphemismus, Beschönigung|3|Dire « il nous a quittés » pour « il est mort » est un {euphémisme}.|
+n|une anaphore|Anapher|3|La répétition de « J'accuse » en début de phrase est une {anaphore}.|
+n|une répétition|Wiederholung|1|La {répétition} du mot « jamais » donne au refrain une grande force.|am Theater: Probe
+n|une énumération|Aufzählung|2|Une longue {énumération} de plats montre la richesse du banquet.|
+n|un oxymore|Oxymoron|3|« Cette obscure clarté » est un {oxymore} célèbre de Corneille.|
+n|une allitération|Alliteration, Stabreim|3|Dans l'{allitération} de Racine « ces serpents qui sifflent », le son [s] imite l'animal.|
+n|une question rhétorique|rhetorische Frage|2|« Qui ne veut pas être heureux ? » est une {question rhétorique}.|
+n|un jeu de mots|Wortspiel|2|Le traducteur n'a pas réussi à rendre ce {jeu de mots} en allemand.|Mehrzahl: des jeux de mots
+n|un champ lexical|Wortfeld|2|Voile, vague, port : le {champ lexical} de la mer domine le poème.|
+n|une allusion|Anspielung|2|Le prénom Ève est une {allusion} évidente à la Bible.|une allusion à
+n|une connotation|Konnotation, Beiklang|3|Le mot « bagnole » a une {connotation} plus familière que « voiture ».|
+n|un sous-entendu|unausgesprochene Andeutung|3|Leur conversation polie est pleine de {sous-entendus} que seuls les initiés comprennent.|
+n|l'ironie (f)|Ironie|1|« Quel temps magnifique ! », dit-il avec {ironie} sous la pluie battante.|
+n|une satire|Satire|2|« Candide » est une {satire} féroce de la guerre et du fanatisme.|
+n|une parodie|Parodie|2|Avec ses chevaliers ridicules, ce film est une {parodie} des romans médiévaux.|
+n|l'humour (m)|Humor|1|Malgré un sujet grave, l'autrice raconte sa maladie avec beaucoup d'{humour}.|l'humeur (f) = Laune
+n|l'absurde (m)|das Absurde|2|Avec « Rhinocéros », Ionesco est un maître du théâtre de l'{absurde}.|
+n|un symbole|Symbol|1|Dans « La Peste », la maladie est aussi un {symbole} du nazisme.|
+n|un thème|Thema|1|Le refus de parler à l'ennemi est le {thème} central du « Silence de la mer ».|
+n|un motif|Motiv, Leitmotiv|2|Le {motif} du miroir revient dans presque tous les contes de ce livre.|auch: Beweggrund
+n|un fil conducteur|roter Faden|3|La recherche du père disparu sert de {fil conducteur} à tout le récit.|
+n|un message|Botschaft, Aussage|1|Quel {message} l'auteur veut-il transmettre à travers cette fable ?|
+n|une morale|Moral|1|La {morale} de cette fable est claire : il ne faut pas écouter les flatteurs.|
+n|un style|Stil|1|Le {style} de Camus est sobre : des phrases courtes et des mots simples.|
+n|un registre|Sprachebene, Register|2|Le narrateur passe d'un {registre} soutenu à l'argot des banlieues.|un registre familier, courant, soutenu
+n|l'argot (m)|Slang, Umgangssprache|2|Zola fut critiqué pour avoir utilisé l'{argot} des ouvriers dans « L'Assommoir ».|t wird nicht gesprochen
+n|un ton|Tonfall, Ton|1|Le {ton} de la lettre est froid et presque méprisant.|
+n|un portrait|Porträt, Beschreibung|1|Le premier chapitre fait le {portrait} d'un vieil homme avare et méfiant.|
+n|une description|Beschreibung|1|La {description} de la mine occupe plusieurs pages de « Germinal ».|
+n|un trait de caractère|Charakterzug|2|La générosité est le principal {trait de caractère} de Jean Valjean après sa conversion.|
+n|un défaut|Fehler, Schwäche|1|Harpagon a un grand {défaut} : il aime l'argent plus que ses enfants.|
+n|une qualité|gute Eigenschaft, Qualität|1|Sa plus belle {qualité} est le courage : elle ose dire non au roi.|
+n|une évolution|Entwicklung|2|L'{évolution} du personnage est frappante : le lâche du début finit en héros.|
+n|un conflit intérieur|innerer Konflikt|2|Partagé entre l'amour et l'honneur, Rodrigue vit un terrible {conflit intérieur}.|
+n|un dilemme|Dilemma, Zwickmühle|2|Venger son père ou garder Chimène : tel est le {dilemme} de Rodrigue.|
+n|le destin|Schicksal|2|Dans les tragédies antiques, nul n'échappe à son {destin}.|
+n|la fatalité|Verhängnis, Schicksal|3|Phèdre se croit victime de la {fatalité} et de la colère de la déesse Vénus.|
+n|une quête|Suche, Streben|3|Le roman raconte la {quête} d'un jeune homme qui cherche le sens de sa vie.|auch: Kollekte
+n|la culpabilité|Schuld, Schuldgefühl|2|Après la mort de son frère, elle est rongée par la {culpabilité}.|
+n|un remords|Gewissensbiss, Reue|3|Tourmenté par le {remords}, l'assassin finit par tout avouer.|auch in der Einzahl mit s
+n|la rédemption|Erlösung, Läuterung|3|En sauvant l'enfant, l'ancien criminel trouve enfin la {rédemption}.|
+n|la passion|Leidenschaft|1|Dans ce roman, la {passion} amoureuse mène les amants à la mort.|
+n|un amant|Geliebter|2|Emma attend en secret une lettre de son {amant} Rodolphe.|weiblich: une amante, meist: une maîtresse
+n|un rival|Rivale, Nebenbuhler|2|Les deux {rivaux} se battent en duel pour la même femme.|Mehrzahl: des rivaux; weiblich: une rivale
+n|un marginal|Aussenseiter|3|Sans travail ni domicile, ce {marginal} vit loin des règles de la société.|Mehrzahl: des marginaux
+n|un avare|Geizhals|2|L'{avare} de Molière cache sa cassette pleine d'or dans le jardin.|auch Adjektiv
+n|un valet|Diener|2|Chez Molière, le {valet} est souvent plus malin que son maître.|
+n|un méchant|Bösewicht|1|Dans les contes, le {méchant} est presque toujours puni à la fin.|
+n|la misère|Elend, Not|2|Hugo dénonce la {misère} des enfants qui travaillent et ont faim.|
+n|une illusion|Illusion, Täuschung|2|Après son mariage, Emma perd vite toutes ses {illusions} romantiques.|
+n|le désespoir|Verzweiflung|2|Ruinée et abandonnée de tous, l'héroïne se suicide par {désespoir}.|
+n|la folie|Wahnsinn|2|Dans « Le Horla », le narrateur sombre peu à peu dans la {folie}.|
+n|la mélancolie|Melancholie, Wehmut|2|La pluie d'automne exprime la {mélancolie} du poète.|
+n|le romantisme|Romantik|2|Victor Hugo est le chef de file du {romantisme} en France.|die Epoche; Adjektiv: romantique
+n|le réalisme|Realismus|2|Soucieux de décrire la société telle qu'elle est, Balzac annonce le {réalisme}.|
+n|le naturalisme|Naturalismus|3|Zola, chef du {naturalisme}, prenait des notes sur le terrain comme un savant.|
+n|le classicisme|Klassik (17. Jahrhundert)|3|Clarté, ordre et raison sont les idéaux du {classicisme} de Racine et Boileau.|
+n|le symbolisme|Symbolismus|3|Avec ses vers musicaux et mystérieux, Mallarmé est un maître du {symbolisme}.|
+n|le surréalisme|Surrealismus|2|André Breton, théoricien du {surréalisme}, voulait libérer l'inconscient.|
+n|l'existentialisme (m)|Existenzialismus|3|« L'homme est condamné à être libre » résume l'{existentialisme} de Sartre.|
+n|la littérature engagée|engagierte Literatur|3|Pour Sartre, un écrivain doit agir sur son temps : c'est la {littérature engagée}.|
+n|la vraisemblance|Glaubwürdigkeit, Wahrscheinlichkeit|3|Le théâtre classique respecte la {vraisemblance} : rien d'incroyable sur scène.|
+v|narrer|erzählen|3|Le vieux marin {narre} ses aventures d'une voix lente et grave.|gehoben für raconter
+v|décrire|beschreiben|1|Dans « Germinal », Zola {décrit} avec précision le travail des mineurs.|Partizip: décrit
+v|analyser|analysieren|1|Pour demain, vous devez {analyser} les images du poème.|
+v|interpréter|deuten, interpretieren|2|On peut {interpréter} la couleur noire comme un signe de deuil.|im Theater: eine Rolle spielen
+v|résumer|zusammenfassen|1|Pouvez-vous {résumer} l'histoire en trois phrases ?|falscher Freund: engl. to resume = reprendre
+v|citer|zitieren, nennen|1|N'oubliez pas de {citer} le texte entre guillemets pour prouver votre idée.|
+v|dénoncer|anprangern, denunzieren|2|Dans « J'accuse », Zola {dénonce} l'injustice faite au capitaine Dreyfus.|
+v|dépeindre|schildern, darstellen|3|Maupassant {dépeint} sans pitié l'égoïsme des bourgeois de Normandie.|konjugiert wie peindre
+v|évoquer|heraufbeschwören, erwähnen|2|Le goût de la madeleine {évoque} au narrateur les matins de son enfance.|
+v|symboliser|symbolisieren|2|Dans ce poème, la colombe blanche {symbolise} la paix.|
+v|incarner|verkörpern|3|Tartuffe, le faux dévot, {incarne} l'hypocrisie religieuse.|auch im Theater: eine Rolle verkörpern
+v|souligner|betonen, unterstreichen|2|La répétition du mot « seul » {souligne} l'isolement du héros.|
+v|suggérer|andeuten, nahelegen|2|L'auteur ne dit rien clairement, il {suggère} seulement que le mari est coupable.|auch: vorschlagen
+v|révéler|enthüllen, offenbaren|2|La dernière page {révèle} enfin le nom de l'assassin.|
+v|traiter de|behandeln, handeln von|2|L'écrivaine a choisi de {traiter de} la condition des femmes au Sénégal.|traiter qn de = beschimpfen als
+v|aborder|zur Sprache bringen, ansprechen|2|Ce roman pour adolescents {aborde} avec délicatesse la question du suicide.|
+v|exprimer|ausdrücken|1|Par ces vers, le poète {exprime} sa douleur après la mort de sa fille.|
+v|publier|veröffentlichen|1|Flaubert a {publié} « Madame Bovary » en 1857, après un procès.|
+v|rédiger|verfassen, schreiben|2|Vous avez deux heures pour {rédiger} un commentaire de texte.|
+v|traduire|übersetzen|1|Baudelaire a {traduit} en français les histoires d'Edgar Allan Poe.|Partizip: traduit
+v|adapter|bearbeiten, adaptieren|2|François Ozon a {adapté} « L'Étranger » dans un film en noir et blanc.|adapter un roman au cinéma
+phr|jouer un rôle|eine Rolle spielen|1|Dans une nouvelle, chaque détail peut {jouer un rôle} important.|
+v|captiver|fesseln, in Bann ziehen|3|Ce récit d'aventures m'a {captivé} au point que j'ai lu toute la nuit.|
+v|émouvoir|berühren, rühren|3|La mort du petit Gavroche continue d'{émouvoir} les lecteurs.|Partizip: ému
+v|bouleverser|erschüttern, aufwühlen|2|La fin tragique du roman m'a {bouleversé} : j'en ai pleuré.|
+v|s'interroger sur|sich Fragen stellen über|2|Le lecteur est amené à {s'interroger sur} les vraies raisons du crime.|
+v|se mettre dans la peau de|sich hineinversetzen in|2|L'auteur réussit à {se mettre dans la peau de} son héroïne malade.|
+v|se situer|spielen, sich befinden|1|L'action semble {se situer} dans un futur proche.|
+v|se révolter contre|sich auflehnen gegen|2|Antigone ose {se révolter contre} les ordres de son oncle Créon.|
+v|se sacrifier|sich opfern|2|Il est prêt à {se sacrifier} pour sauver ses compagnons.|
+v|se venger de|sich rächen an|2|Le comte de Monte-Cristo veut {se venger de} ceux qui l'ont envoyé en prison.|
+v|renoncer à|verzichten auf|2|À la fin, l'héroïne doit {renoncer à} l'homme qu'elle aime.|
+v|triompher de|siegen über, überwinden|3|Dans ce conte optimiste, le bien finit par {triompher de} tous les obstacles.|
+v|échouer|scheitern|2|Julien Sorel {échoue} dans son ascension sociale et finit sur l'échafaud.|échouer à un examen = durchfallen
+v|se faire passer pour|sich ausgeben als|3|L'escroc réussit à {se faire passer pour} un riche baron.|
+v|mettre en scène|inszenieren, auf die Bühne bringen|2|Une jeune comédienne genevoise veut {mettre en scène} « Antigone » avec des masques.|
+v|faire l'éloge de|loben, rühmen|3|Dans ce discours, le poète semble {faire l'éloge de} la paresse.|un éloge
+v|rimer avec|sich reimen auf|2|Pour ce vers, je cherche un mot qui puisse {rimer avec} « soleil ».|
+v|feuilleter|durchblättern|2|Au marché aux livres, elle {feuillette} un vieux dictionnaire sans l'acheter.|
+v|dévorer|verschlingen|2|Passionné de lecture, il {dévore} trois romans par semaine.|
+v|dédier|widmen|3|Saint-Exupéry a {dédié} « Le Petit Prince » à son ami Léon Werth.|se consacrer à = sich widmen
+v|idéaliser|idealisieren|3|Aveuglée par ses lectures, Emma {idéalise} la vie des riches Parisiens.|
+v|condamner|verurteilen|2|À la fin de « L'Étranger », le tribunal {condamne} Meursault à mort.|m wird nicht gesprochen
+v|ridiculiser|lächerlich machen|3|Dans « Le Malade imaginaire », Molière {ridiculise} les médecins ignorants.|
+v|contraster avec|im Gegensatz stehen zu|2|Le calme du paysage semble {contraster avec} la violence du crime.|
+v|accentuer|verstärken, betonen|2|La musique triste {accentue} encore l'effet tragique de la scène.|
+v|parodier|parodieren|3|L'humoriste {parodie} une fable de La Fontaine en remplaçant le corbeau par un banquier.|
+adj|littéraire|literarisch|1|Notre professeur anime un club {littéraire} où l'on discute de romans.|
+adj|poétique|poetisch, dichterisch|2|Colette décrit les plantes et les animaux dans une langue très {poétique}.|
+adj|lyrique|lyrisch, gefühlvoll|3|Le poète {lyrique} chante son amour perdu à la première personne.|l'art lyrique = Oper
+adj|dramatique|dramatisch|1|La scène de l'adieu est si {dramatique} que toute la salle retient son souffle.|
+adj|tragique|tragisch|2|Le destin {tragique} de Phèdre s'achève par un suicide.|
+adj|comique|komisch|1|Caché dans un sac, le maître reçoit des coups : cette scène {comique} fait rire la salle.|
+adj|satirique|satirisch|2|Ce dessin {satirique} montre le ministre en roi couronné.|
+adj|ironique|ironisch|1|« Bravo, quel génie ! », lance-t-il d'un ton {ironique} à celui qui a tout raté.|
+adj|autobiographique|autobiografisch|2|« La Place », récit {autobiographique} d'Annie Ernaux, parle de son père.|
+adj|fictif|fiktiv, erfunden|2|Yonville, le village de « Madame Bovary », est un lieu {fictif}.|weiblich: fictive
+adj|réaliste|realistisch|1|Les dialogues sont {réalistes} : on croirait entendre de vrais adolescents.|
+adj|fantastique|fantastisch, unheimlich|2|Un fantôme apparaît dans cette nouvelle {fantastique} de Maupassant.|Gattung: das Übernatürliche im Alltag
+adj|merveilleux|wunderbar, märchenhaft|2|Fées, ogres et bottes de sept lieues peuplent l'univers {merveilleux} des contes.|weiblich: merveilleuse
+adj|symbolique|symbolisch|1|La rose a une valeur {symbolique} : elle représente l'amour fragile.|
+adj|métaphorique|metaphorisch, bildlich|3|Le mot « prison » a ici un sens {métaphorique} : il désigne le mariage.|
+adj|figuré|übertragen, bildlich|2|Au sens {figuré}, « dévorer un livre » signifie le lire très vite.|Gegenteil: au sens propre
+adj|ambigu|mehrdeutig, zweideutig|3|La fin reste {ambiguë} : on ne sait pas si elle part ou si elle meurt.|weiblich: ambiguë (Trema auf dem e)
+adj|explicite|ausdrücklich, explizit|2|La critique du roi n'est jamais {explicite}, elle se cache derrière les animaux.|
+adj|implicite|unausgesprochen, implizit|3|Il faut lire entre les lignes pour saisir le reproche {implicite} de l'auteur.|
+adj|soutenu|gehoben|2|Écrire « demeurer » au lieu de « habiter » relève du langage {soutenu}.|
+adj|familier|umgangssprachlich, vertraut|2|« Bouquin » est un mot {familier} pour dire « livre ».|weiblich: familière
+adj|concis|knapp, prägnant|3|En style {concis}, l'autrice raconte toute une vie en trente pages.|weiblich: concise
+adj|sobre|schlicht, nüchtern|2|Sans adjectifs inutiles, le style {sobre} d'Annie Ernaux va droit à l'essentiel.|
+adj|chronologique|chronologisch|1|Les événements sont racontés dans l'ordre {chronologique}, de la naissance à la mort.|
+adj|linéaire|geradlinig, linear|3|Le récit n'est pas {linéaire} : il saute sans cesse du passé au présent.|
+adj|captivant|fesselnd|2|Ce polar est si {captivant} que j'ai raté mon arrêt de bus.|weiblich: captivante
+adj|émouvant|ergreifend, rührend|1|La lettre {émouvante} d'Oscar à Dieu m'a fait pleurer.|weiblich: émouvante
+adj|bouleversant|erschütternd|2|« Si c'est un homme », le récit {bouleversant} de Primo Levi, raconte Auschwitz.|weiblich: bouleversante
+adj|touchant|berührend, rührend|2|L'amitié entre Momo et la vieille Madame Rosa est {touchante}.|weiblich: touchante
+adj|prévisible|vorhersehbar|2|La fin est trop {prévisible} : dès la page dix, j'avais deviné le coupable.|
+adj|invraisemblable|unglaubwürdig, unwahrscheinlich|3|Que les trois frères se retrouvent par hasard sur la même île me paraît {invraisemblable}.|
+adj|crédible|glaubwürdig|2|Le personnage n'est pas {crédible} : aucun enfant de six ans ne parle ainsi.|
+adj|attachant|liebenswert, sympathisch|3|Malgré ses bêtises, le Petit Nicolas est un garçon {attachant}.|weiblich: attachante
+adj|sombre|düster|1|Dans ce roman très {sombre}, presque tous les personnages meurent.|
+adj|inquiétant|beunruhigend, unheimlich|2|Des pas {inquiétants} résonnent la nuit dans le château vide.|weiblich: inquiétante
+adj|mystérieux|geheimnisvoll|1|Une femme {mystérieuse}, dont personne ne sait le nom, arrive au village.|weiblich: mystérieuse
+adj|naïf|naiv|2|Candide, jeune homme {naïf}, croit tout ce que dit son maître Pangloss.|weiblich: naïve
+adj|rusé|listig, schlau|2|Le renard {rusé} flatte le corbeau pour obtenir son fromage.|
+adj|lâche|feige|2|Trop {lâche} pour dire la vérité, Rodolphe quitte Emma par lettre.|lâcher = loslassen
+adj|courageux|mutig|1|Seule contre le roi, la {courageuse} Antigone enterre son frère.|weiblich: courageuse
+adj|hypocrite|heuchlerisch, scheinheilig|2|L'{hypocrite} Tartuffe parle de Dieu mais convoite la femme de son hôte.|
+adj|avide de|gierig nach|3|Rastignac, jeune provincial {avide de} succès, veut conquérir Paris.|
+adj|ambitieux|ehrgeizig|2|Fils de charpentier, l'{ambitieux} Julien Sorel veut s'élever dans la société.|weiblich: ambitieuse
+adj|cruel|grausam|2|La marquise de Merteuil est {cruelle} : elle détruit ses victimes par jeu.|weiblich: cruelle
+adj|impitoyable|erbarmungslos|3|L'{impitoyable} inspecteur Javert poursuit Jean Valjean pendant des années.|
+adj|passionné|leidenschaftlich|2|Leur amour {passionné} fait scandale dans la petite ville.|
+adj|désespéré|verzweifelt|2|{Désespéré} par la mort de son fils, le père refuse de manger.|
+adj|révolté|empört, aufrührerisch|2|Adolescent {révolté}, Rimbaud fuit plusieurs fois la maison de sa mère.|
+adj|indifférent|gleichgültig|2|Meursault ne pleure pas à l'enterrement : il paraît {indifférent}.|weiblich: indifférente; indifférent à
+adj|énigmatique|rätselhaft|3|Son sourire {énigmatique} ne laisse rien deviner de ses intentions.|
+adj|omniprésent|allgegenwärtig|3|Dans les romans de Ramuz, la montagne est {omniprésente}.|weiblich: omniprésente
+adj|classique|klassisch|1|La tragédie {classique} respecte la règle des trois unités.|
+adj|romantique|romantisch|1|Lamartine, poète {romantique}, pleure la femme aimée au bord d'un lac.|
+adj|posthume|postum, nach dem Tod erschienen|3|« Le Premier Homme » est un roman {posthume} de Camus, paru en 1994.|
+adv|ironiquement|ironischerweise, ironisch|2|{Ironiquement}, le médecin de l'histoire meurt de la maladie qu'il a vaincue.|
+adv|au sens propre|im wörtlichen Sinn|2|« Avoir le cœur brisé » ne se comprend pas {au sens propre}.|Gegenteil: au sens figuré
+adv|en filigrane|unterschwellig, zwischen den Zeilen|3|Derrière cette histoire d'animaux, on lit {en filigrane} une critique du pouvoir.|
+phr|à la première personne|in der Ich-Form|2|Meursault raconte son histoire {à la première personne}, en disant « je ».|
+phr|se passer à|spielen in, sich abspielen in|2|Le premier chapitre du roman semble {se passer à} Marseille, près du port.|
+phr|raconter l'histoire de|die Geschichte erzählen von|1|Ce livre veut {raconter l'histoire de} deux sœurs séparées par la guerre.|
+phr|être tiré de|entnommen sein aus, stammen aus|2|Chaque exemple de votre commentaire doit {être tiré de} l'œuvre étudiée.|
+phr|attirer l'attention sur|die Aufmerksamkeit lenken auf|2|Par cette exclamation, l'auteur veut {attirer l'attention sur} l'injustice.|
+phr|tenir en haleine|in Atem halten|3|L'auteur sait {tenir en haleine} le lecteur jusqu'à la dernière ligne.|
+phr|lire entre les lignes|zwischen den Zeilen lesen|2|Rien n'est dit clairement : il faut {lire entre les lignes}.|
+phr|connaître par cœur|auswendig kennen|1|À force de le répéter, elle semble {connaître par cœur} tout le poème.|
+phr|en vers|in Versen|2|« L'Avare » est écrit en prose, mais « Tartuffe » est une comédie {en vers}.|
+phr|au fil des pages|im Laufe des Buches|2|{Au fil des pages}, on s'attache à ce vieux grincheux.|
+n|une fin ouverte|offener Schluss, offenes Ende|1|Le roman a une {fin ouverte} : chacun peut imaginer la suite.|
+n|un être de papier|Kunstfigur, blosse Buchfigur|3|Un personnage n'est pas une vraie personne, c'est un {être de papier}.|
+phr|connaître un grand succès|grossen Erfolg haben|2|Personne ne pensait que ce petit livre allait {connaître un grand succès}.|
+phr|sous le pseudonyme de|unter dem Pseudonym|2|Jean-Baptiste Poquelin est devenu célèbre {sous le pseudonyme de} Molière.|p am Anfang wird gesprochen
+n|un metteur en scène|Regisseur|2|Le {metteur en scène} demande aux acteurs de rejouer le deuxième acte plus lentement.|weiblich: une metteuse en scène
+n|un comédien|Schauspieler|2|Molière était à la fois auteur et {comédien} : il jouait dans ses propres pièces.|weiblich: une comédienne; nicht nur Komiker
+n|un décor|Bühnenbild, Kulisse|2|Un arbre nu au bord d'une route : voilà tout le {décor} d'« En attendant Godot ».|
+n|une adaptation|Bearbeitung, Verfilmung|2|Le film est une {adaptation} fidèle du roman, seule la fin a changé.|
+n|un refrain|Refrain, Kehrreim|2|Entre les strophes, le même {refrain} revient quatre fois.|
+n|un courant littéraire|literarische Strömung|2|Le romantisme est le {courant littéraire} de Lamartine et de Musset.|
+n|un contraste|Gegensatz, Kontrast|2|Le {contraste} entre le palais doré et la rue sale choque le lecteur.|
+n|la ponctuation|Zeichensetzung|2|Apollinaire a supprimé toute la {ponctuation} de son recueil « Alcools » : ni points ni virgules.|
+n|une ambiguïté|Mehrdeutigkeit, Zweideutigkeit|3|L'{ambiguïté} de la dernière phrase laisse le lecteur dans le doute.|Trema auf dem i
+n|un bouc émissaire|Sündenbock|3|Dans la fable, l'âne sert de {bouc émissaire} : on l'accuse d'avoir causé la peste.|
+n|une mise en abyme|Spiegelung, Werk im Werk|3|Un romancier qui écrit sur un romancier : c'est une {mise en abyme}.|
+v|commenter|kommentieren, erläutern|2|À l'oral, il faut lire l'extrait à voix haute, puis le {commenter}.|

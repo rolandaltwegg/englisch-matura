@@ -1,0 +1,286 @@
+n|l'environnement (m)|Umwelt|1|Prendre le vélo plutôt que la voiture, c'est bon pour l'{environnement}.|mit nn: environnement
+n|la nature|Natur|1|Le dimanche, nous quittons la ville pour marcher dans la {nature}.|
+n|le climat|Klima|1|Le {climat} de la Méditerranée est doux en hiver et sec en été.|
+n|le changement climatique|Klimawandel|1|À cause du {changement climatique}, les glaciers des Alpes reculent.|
+n|le réchauffement|Erwärmung|2|Le {réchauffement} de la planète fait monter le niveau des mers.|
+n|l'effet de serre (m)|Treibhauseffekt|2|Le CO2 renforce l'{effet de serre} et la température augmente.|une serre = Gewächshaus
+n|un gaz à effet de serre|Treibhausgas|2|Le méthane produit par les vaches est un {gaz à effet de serre}.|
+n|les gaz d'échappement (m)|Abgase|3|Les {gaz d'échappement} des camions rendent l'air du tunnel irrespirable.|
+n|la couche d'ozone|Ozonschicht|2|La {couche d'ozone} nous protège des rayons du soleil.|
+n|la pollution|Umweltverschmutzung|1|La {pollution} de l'air provoque des maladies respiratoires dans les grandes villes.|
+n|un polluant|Schadstoff|3|Les voitures diesel rejettent des {polluants} dangereux pour les poumons.|
+n|une marée noire|Ölpest|3|Le naufrage du pétrolier a causé une {marée noire} sur les côtes bretonnes.|
+n|les déchets (m)|Abfall, Abfälle|1|Ne laissez pas vos {déchets} sur la plage, emportez-les !|Einzahl: un déchet
+n|une poubelle|Abfalleimer, Mülleimer|1|Jette ton chewing-gum dans la {poubelle}, pas par terre.|
+n|une décharge|Mülldeponie|3|Des tonnes de vieux téléphones finissent dans une {décharge} au Ghana.|
+n|le tri|Trennung, Sortieren|2|Grâce au {tri} des déchets, le verre et le papier sont réutilisés.|
+n|le recyclage|Recycling|2|Le {recyclage} d'une bouteille en verre permet d'en fabriquer une nouvelle.|
+n|un emballage|Verpackung|2|Chaque biscuit est vendu dans son propre {emballage} en plastique.|
+n|un sac en plastique|Plastiksack|1|Une tortue de mer peut prendre un {sac en plastique} pour une méduse.|
+n|le gaspillage|Verschwendung|2|Jeter du pain encore bon, quel {gaspillage} !|
+n|une ressource|Ressource|2|L'eau potable est une {ressource} précieuse et limitée.|mit ss (englisch: resource)
+n|une matière première|Rohstoff|3|Le cobalt est une {matière première} indispensable pour les batteries.|
+n|une énergie renouvelable|erneuerbare Energie|2|Le vent est une {énergie renouvelable}, contrairement au charbon.|
+n|une éolienne|Windrad|3|Sur la colline, une {éolienne} tourne lentement dans le vent.|
+n|un panneau solaire|Solarpanel, Sonnenkollektor|2|Chaque {panneau solaire} sur le toit transforme la lumière en électricité.|Mehrzahl: des panneaux solaires
+n|une centrale nucléaire|Atomkraftwerk|2|La {centrale nucléaire} de Mühleberg ne produit plus d'électricité depuis 2019.|
+n|le charbon|Kohle|2|Autrefois, les trains à vapeur roulaient au {charbon}.|
+n|le pétrole|Erdöl|2|On extrait du {pétrole} au large de la Norvège.|nicht: Petroleum
+n|l'essence (f)|Benzin|1|Il faut s'arrêter à la station-service, nous n'avons plus d'{essence}.|
+n|un barrage|Staudamm, Staumauer|3|Le {barrage} de la Grande Dixence retient les eaux d'un immense lac.|
+n|le développement durable|nachhaltige Entwicklung|2|Le {développement durable} pense aussi aux besoins des générations futures.|
+n|l'empreinte écologique (f)|ökologischer Fussabdruck|3|Un vol vers New York alourdit beaucoup notre {empreinte écologique}.|
+n|un écologiste|Umweltschützer, Grüner|2|Un {écologiste} s'est attaché à un arbre pour empêcher son abattage.|weiblich: une écologiste
+n|la biodiversité|Artenvielfalt|2|Les pesticides menacent la {biodiversité} : les abeilles et les papillons disparaissent.|
+n|une espèce|Art, Spezies|2|Le panda est une {espèce} protégée depuis des dizaines d'années.|
+n|la disparition|Verschwinden, Aussterben|2|La chasse a causé la {disparition} du loup dans cette région.|
+n|la protection de la nature|Naturschutz|1|Cette association lutte pour la {protection de la nature} dans les Alpes.|
+n|une réserve naturelle|Naturschutzgebiet|2|Il est interdit de cueillir des fleurs dans cette {réserve naturelle}.|
+n|la déforestation|Abholzung, Entwaldung|3|La {déforestation} de l'Amazonie détruit chaque année des millions d'arbres.|
+n|la surpêche|Überfischung|3|À cause de la {surpêche}, le thon rouge a presque disparu de cette mer.|
+n|l'agriculture (f)|Landwirtschaft|2|L'{agriculture} biologique interdit les engrais chimiques.|
+n|un agriculteur|Bauer, Landwirt|1|L'{agriculteur} se lève à cinq heures pour traire ses vaches.|weiblich: une agricultrice
+n|un engrais|Dünger|3|Pour que ses tomates poussent mieux, elle utilise un {engrais} naturel.|
+n|une récolte|Ernte|2|La grêle a détruit toute la {récolte} de pommes.|
+n|une sécheresse|Dürre, Trockenheit|2|Après trois mois de {sécheresse}, la rivière n'a plus d'eau.|
+n|une canicule|Hitzewelle|2|Pendant la {canicule}, il a fait presque 40 degrés à Genève.|
+n|une inondation|Überschwemmung|2|L'{inondation} a rempli d'eau toutes les caves du quartier.|
+n|un incendie de forêt|Waldbrand|2|Une cigarette mal éteinte a provoqué l'{incendie de forêt}.|
+n|un tremblement de terre|Erdbeben|2|Le {tremblement de terre} a fait s'écrouler des centaines de maisons.|
+n|un raz-de-marée|Flutwelle|3|Le {raz-de-marée} a emporté les bateaux jusqu'au centre du village.|Mehrzahl unverändert: des raz-de-marée
+n|un ouragan|Hurrikan, Orkan|3|L'{ouragan} a arraché les toits de l'île avec des vents de 250 km/h.|
+n|une avalanche|Lawine|2|Deux skieurs ont été ensevelis sous une {avalanche}.|
+n|une éruption|Ausbruch, Eruption|3|L'{éruption} du volcan a couvert la ville de cendres.|
+n|une catastrophe naturelle|Naturkatastrophe|2|Après l'ouragan, le gouvernement a déclaré l'état de {catastrophe naturelle}.|
+n|le temps|Wetter, Zeit|1|Quel {temps} fait-il chez vous ? Ici, il pleut.|
+n|la météo|Wetterbericht, Wetter|1|La {météo} annonce de la neige pour demain matin.|
+n|une averse|Regenschauer|3|Surpris par une {averse}, nous nous sommes abrités sous un arbre.|
+n|un orage|Gewitter|1|Pendant l'{orage}, le chien se cache sous le lit.|
+n|une tempête|Sturm|2|La {tempête} a déraciné des arbres et coupé l'électricité.|
+n|un éclair|Blitz|2|Un {éclair} a illuminé le ciel, puis on a entendu un bruit terrible.|
+n|le tonnerre|Donner|2|On compte les secondes entre l'éclair et le {tonnerre}.|
+n|la foudre|Blitz, Blitzschlag|3|La {foudre} est tombée sur le clocher de l'église.|coup de foudre = Liebe auf den ersten Blick
+n|le brouillard|Nebel|2|Le {brouillard} est si épais qu'on ne voit pas la maison d'en face.|
+n|un nuage|Wolke|1|Pas un {nuage} dans le ciel, on peut étendre le linge dehors.|
+n|la grêle|Hagel|3|La {grêle} a laissé des dizaines de bosses sur la voiture.|
+n|le gel|Frost, Gel|3|Une nuit de {gel} en avril a tué les fleurs des abricotiers.|
+n|le verglas|Glatteis|3|À cause du {verglas}, la voiture a glissé dans le fossé.|
+n|la chaleur|Hitze, Wärme|1|Par cette {chaleur}, je ne sors qu'après le coucher du soleil.|
+n|une éclaircie|Aufhellung|3|Profitons de l'{éclaircie} pour sortir avant la prochaine pluie.|
+n|un arc-en-ciel|Regenbogen|2|Après la pluie, un {arc-en-ciel} aux sept couleurs est apparu.|Mehrzahl: des arcs-en-ciel
+n|un paysage|Landschaft|1|Par la fenêtre du train, elle admirait le {paysage} enneigé.|
+n|une montagne|Berg, Gebirge|1|Le Cervin est la {montagne} la plus célèbre de Suisse.|à la montagne = in den Bergen
+n|un sommet|Gipfel|2|Du {sommet}, on voit jusqu'au Mont-Blanc.|
+n|une colline|Hügel|2|Le château domine la ville du haut d'une petite {colline}.|
+n|une vallée|Tal|2|Le Rhône traverse toute la {vallée} entre les montagnes.|
+n|une falaise|Klippe, Steilküste|3|Les vagues frappent le pied de la {falaise}, cent mètres plus bas.|
+n|un glacier|Gletscher|2|Le {glacier} d'Aletsch perd chaque année plusieurs mètres d'épaisseur.|
+n|une forêt|Wald|1|Nous avons ramassé des champignons dans la {forêt}.|
+n|un champ|Feld|1|Derrière la ferme s'étend un grand {champ} de blé.|
+n|une prairie|Wiese|2|Au printemps, la {prairie} se couvre de fleurs sauvages.|
+n|un fleuve|Strom, grosser Fluss|2|La Loire est le plus long {fleuve} de France.|un fleuve mündet ins Meer, une rivière nicht
+n|une rivière|Fluss|1|Les enfants se baignent dans la {rivière} derrière le moulin.|
+n|un ruisseau|Bach|2|On peut traverser le {ruisseau} d'un seul saut.|
+n|un étang|Teich, Weiher|3|Des grenouilles coassent la nuit au bord de l'{étang}.|
+n|une chute d'eau|Wasserfall|2|La {chute d'eau} fait un tel bruit qu'il faut crier.|
+n|une rive|Ufer|2|Lausanne se trouve sur la {rive} nord du lac Léman.|
+n|une côte|Küste|2|La {côte} normande est connue pour ses longues plages.|auch: Rippe, Hang
+n|une vague|Welle|1|Une énorme {vague} a renversé le petit bateau.|
+n|la marée|Gezeiten, Flut|3|À {marée} basse, on peut rejoindre l'île à pied.|marée haute = Flut, marée basse = Ebbe
+n|le sable|Sand|1|Les enfants construisent un château de {sable} sur la plage.|
+n|un rocher|Fels, Felsblock|2|L'alpiniste a grimpé sur un {rocher} pour admirer la vue.|
+n|une île|Insel|1|La Corse est une {île} française de la Méditerranée.|
+n|un désert|Wüste|2|Traverser le {désert} sans eau, c'est risquer sa vie.|le dessert = Nachtisch
+n|un sentier|Wanderweg, Pfad|2|Le {sentier} est trop étroit pour marcher à deux.|
+n|la campagne|Land, ländliche Gegend|1|Fatigués du bruit de la ville, ils se sont installés à la {campagne}.|auch: Kampagne
+n|un endroit|Ort, Stelle|1|Connais-tu un {endroit} tranquille pour pique-niquer ?|
+n|la banquise|Packeis|3|L'ours polaire chasse le phoque sur la {banquise}.|
+n|un animal domestique|Haustier|1|Le chat est l'{animal domestique} préféré des Suisses.|Mehrzahl: des animaux domestiques
+n|une bête|Tier, Biest|2|Le berger compte ses {bêtes} chaque soir avant la nuit.|
+n|un oiseau|Vogel|1|Un {oiseau} a fait son nid sous notre toit.|Mehrzahl: des oiseaux
+n|un nid|Nest|2|La mère nourrit ses petits dans le {nid} en haut de l'arbre.|
+n|une aile|Flügel|2|L'aigle blessé à l'{aile} ne pouvait plus voler.|
+n|une plume|Feder|2|Le chat dormait, une {plume} de pigeon encore dans la gueule.|
+n|un insecte|Insekt|1|La fourmi est un {insecte} capable de porter bien plus que son poids.|
+n|une abeille|Biene|2|Sans l'{abeille}, il n'y aurait ni miel ni pommes.|
+n|une guêpe|Wespe|3|Une {guêpe} m'a piqué pendant que je mangeais une glace.|
+n|un moustique|Stechmücke|2|Un {moustique} m'a empêché de dormir toute la nuit.|
+n|un papillon|Schmetterling|2|La chenille se transforme peu à peu en {papillon}.|
+n|une araignée|Spinne|2|L'{araignée} a tissé sa toile dans un coin de la cave.|
+n|un serpent|Schlange|2|Le {serpent} a mordu le randonneur à la cheville.|
+n|un loup|Wolf|1|Cette nuit, le {loup} a tué trois moutons à l'alpage.|weiblich: une louve
+n|un renard|Fuchs|2|Un {renard} roux est entré dans le poulailler.|
+n|un cerf|Hirsch|3|Le {cerf} porte de grands bois sur la tête.|das f wird meist nicht gesprochen
+n|un écureuil|Eichhörnchen|3|L'{écureuil} cache des noisettes pour l'hiver.|
+n|une baleine|Wal|2|La {baleine} bleue est le plus gros animal du monde.|
+n|un requin|Hai|2|La plage est fermée parce qu'un {requin} a attaqué un surfeur.|
+n|un troupeau|Herde|3|Un {troupeau} de vaches bloque la route de l'alpage.|
+n|une proie|Beute|3|L'aigle plonge du ciel pour saisir sa {proie}.|
+n|un chasseur|Jäger|2|En automne, le {chasseur} part à l'aube avec son fusil et ses chiens.|weiblich: une chasseuse
+n|l'élevage (m)|Tierzucht, Viehhaltung|3|La ferme pratique l'{élevage} de poulets en plein air.|
+n|une plante|Pflanze|1|Cette {plante} a besoin de beaucoup de lumière et de peu d'eau.|
+n|une feuille|Blatt|1|En automne, chaque {feuille} devient jaune ou rouge avant de tomber.|
+n|une racine|Wurzel|2|Les {racines} du vieux chêne soulèvent le trottoir.|
+n|une branche|Ast, Zweig|2|Le vent a cassé une grosse {branche} du cerisier.|
+n|un sapin|Tanne|2|À Noël, nous décorons le {sapin} avec des boules rouges.|
+n|une graine|Samen, Samenkorn|3|Plante cette {graine} en avril et tu auras un tournesol en été.|
+n|un moyen de transport|Verkehrsmittel|1|À Amsterdam, le vélo est le {moyen de transport} le plus populaire.|
+n|les transports en commun (m)|öffentliche Verkehrsmittel|2|Je laisse ma voiture au garage et je prends les {transports en commun}.|in der Schweiz auch: les transports publics
+n|la circulation|Verkehr|1|La {circulation} est interdite aux voitures dans la vieille ville.|
+n|un embouteillage|Stau|2|Coincés dans un {embouteillage}, nous avons raté l'avion.|auch: un bouchon
+n|une autoroute|Autobahn|1|Sur l'{autoroute}, la vitesse est limitée à 120 km/h en Suisse.|weiblich: une autoroute
+n|un carrefour|Kreuzung|2|Au prochain {carrefour}, tournez à gauche après le feu.|
+n|un feu rouge|rote Ampel|1|Il a payé une amende pour avoir brûlé un {feu rouge}.|brûler un feu rouge = bei Rot durchfahren
+n|un passage piéton|Fussgängerstreifen|2|Les voitures doivent s'arrêter devant le {passage piéton}.|
+n|un piéton|Fussgänger|2|Le camion a renversé un {piéton} qui traversait la rue.|weiblich: une piétonne
+n|un trottoir|Trottoir, Gehsteig|1|Marche sur le {trottoir}, la route est dangereuse !|
+n|une piste cyclable|Radweg|2|Grâce à la {piste cyclable}, je vais au lycée à vélo sans danger.|
+n|un cycliste|Radfahrer|1|Un {cycliste} sans casque a été blessé à la tête.|weiblich: une cycliste
+n|un conducteur|Fahrer, Lenker|2|Le {conducteur} du bus a freiné brusquement pour éviter un chien.|weiblich: une conductrice
+n|un permis de conduire|Führerausweis, Führerschein|1|Elle a raté deux fois l'examen du {permis de conduire}.|
+n|une limitation de vitesse|Geschwindigkeitsbegrenzung|2|Le radar flashe ceux qui ne respectent pas la {limitation de vitesse}.|
+n|un camion|Lastwagen|1|Un {camion} de dix tonnes livre les meubles devant la maison.|
+n|une station-service|Tankstelle|2|On s'est arrêtés à une {station-service} pour faire le plein.|Mehrzahl: des stations-service
+n|un parking|Parkplatz, Parkhaus|1|Le {parking} du supermarché est complet le samedi.|
+n|le covoiturage|Mitfahren, Fahrgemeinschaft|3|Grâce au {covoiturage}, quatre collègues partagent la même voiture chaque matin.|
+n|une voiture électrique|Elektroauto|1|Il faut trente minutes pour recharger cette {voiture électrique}.|
+n|une gare|Bahnhof|1|Le train entre en {gare} avec dix minutes de retard.|
+n|un quai|Bahnsteig, Perron|2|Le train pour Paris partira du {quai} numéro trois.|auch: Kai, Uferstrasse
+n|une correspondance|Anschluss, Umsteigen|3|Notre train avait du retard et nous avons manqué la {correspondance} à Lyon.|auch: Briefwechsel
+n|un trajet|Strecke, Fahrt|2|Pendant le {trajet} en bus, elle lit son journal.|
+n|un contrôleur|Kontrolleur, Zugbegleiter|2|Le {contrôleur} m'a demandé mon billet et ma carte d'identité.|weiblich: une contrôleuse
+n|un aller-retour|Hin- und Rückfahrt|2|Un {aller-retour} pour Berne en deuxième classe, s'il vous plaît.|Mehrzahl: des allers-retours
+n|un téléphérique|Luftseilbahn|3|Le {téléphérique} nous monte à 3000 mètres en dix minutes.|
+n|un aéroport|Flughafen|1|Il faut être à l'{aéroport} deux heures avant le départ du vol.|
+n|un avion|Flugzeug|1|Elle a peur de prendre l'{avion}, surtout au décollage.|
+n|une escale|Zwischenlandung, Zwischenstopp|3|L'avion fait une {escale} de deux heures à Dubaï.|
+n|un décollage|Start (Flugzeug)|2|Attachez votre ceinture pendant le {décollage} de l'avion.|
+n|un atterrissage|Landung|2|Après l'{atterrissage}, les passagers ont applaudi le pilote.|
+n|le décalage horaire|Zeitverschiebung, Jetlag|3|À cause du {décalage horaire}, elle s'est réveillée à trois heures du matin.|
+n|un bateau|Schiff, Boot|1|Nous avons traversé le lac en {bateau}.|Mehrzahl: des bateaux
+n|une croisière|Kreuzfahrt|2|Mes grands-parents ont fait une {croisière} sur le Nil.|
+n|une traversée|Überfahrt|3|La {traversée} de la Manche en ferry dure une heure et demie.|
+n|un voyage|Reise|1|Leur {voyage} autour du monde a duré onze mois.|
+n|un voyageur|Reisender|1|Les {voyageurs} attendent le train avec leurs valises.|weiblich: une voyageuse
+n|un séjour|Aufenthalt|2|Pendant son {séjour} de trois semaines à Nice, elle a suivi un cours de langue.|
+n|un itinéraire|Route, Reiseroute|2|L'application nous a proposé un {itinéraire} plus court par la montagne.|
+n|un péage|Maut, Mautstelle|3|Au {péage} de l'autoroute, on paie par carte sans sortir de la voiture.|
+n|une agence de voyages|Reisebüro|1|L'{agence de voyages} nous a réservé l'hôtel et les billets d'avion.|
+n|un forfait|Pauschale, Pauschalangebot|3|Le {forfait} comprend le vol, l'hôtel et les repas.|un forfait de ski = Skipass
+n|la basse saison|Nebensaison|3|En {basse saison}, les hôtels sont vides et coûtent moitié moins cher.|haute saison = Hochsaison
+n|le tourisme de masse|Massentourismus|2|Le {tourisme de masse} chasse peu à peu les habitants de Venise.|
+n|un vacancier|Feriengast, Urlauber|3|En août, chaque {vacancier} cherche une place pour sa serviette sur le sable.|weiblich: une vacancière
+n|une station balnéaire|Badeort|3|Cette {station balnéaire} compte vingt hôtels le long de la plage.|station de ski = Skiort
+n|une auberge de jeunesse|Jugendherberge|2|À l'{auberge de jeunesse}, nous dormions à six par chambre.|
+n|un hébergement|Unterkunft|3|Le prix comprend l'{hébergement} et le petit déjeuner, mais pas le vol.|
+n|un camping|Campingplatz, Camping|1|Nous avons planté notre tente dans un {camping} au bord de la mer.|
+n|une tente|Zelt|1|Il a plu toute la nuit et l'eau est entrée dans la {tente}.|la tante = Tante
+n|un sac à dos|Rucksack|1|Elle est partie en Asie avec un simple {sac à dos}.|
+n|un bagage|Gepäckstück|1|Chaque passager a droit à un seul {bagage} en cabine.|meist Mehrzahl: les bagages
+n|la douane|Zoll|2|À la {douane}, on a ouvert toutes nos valises.|
+n|un passeport|Reisepass|1|Votre {passeport} n'est plus valable, vous ne pouvez pas embarquer.|ohne Schluss-e: passeport
+n|un dépliant|Prospekt, Faltblatt|3|L'office du tourisme distribue un {dépliant} avec un plan de la ville.|
+n|un guide|Fremdenführer, Reiseführer|1|Notre {guide} nous a raconté l'histoire du château salle par salle.|
+n|une visite guidée|Führung|2|La {visite guidée} de la cathédrale commence à dix heures.|
+n|une randonnée|Wanderung|2|Après six heures de {randonnée}, nous avions mal aux pieds.|
+n|un dépaysement|Tapetenwechsel, Ortswechsel|3|Un mois au Vietnam, quel {dépaysement} pour un garçon de la campagne !|positiv: das Gefühl, weit weg zu sein
+n|la mobilité douce|Langsamverkehr, sanfte Mobilität|3|Pour encourager la {mobilité douce}, la ville offre des vélos en libre-service.|
+v|polluer|verschmutzen|1|Cette usine {pollue} la rivière avec ses produits chimiques.|
+v|contaminer|verseuchen, kontaminieren|3|L'accident nucléaire a {contaminé} le sol pour des siècles.|
+v|gaspiller|verschwenden|2|Ferme le robinet, tu {gaspilles} de l'eau !|
+v|jeter|wegwerfen, werfen|1|Ne {jette} pas ces restes, on peut encore les manger.|il jette, nous jetons
+v|trier|sortieren, trennen|2|Chez nous, on {trie} le verre, le papier et le plastique.|
+v|recycler|rezyklieren, wiederverwerten|1|On peut {recycler} les vieilles bouteilles pour en faire des pulls.|
+v|réutiliser|wiederverwenden|2|Garde ce bocal vide, tu pourras le {réutiliser} pour la confiture.|
+v|réduire|reduzieren, verringern|2|Pour {réduire} ses émissions, la ville interdit les vieux diesels.|Partizip: réduit
+v|sauver|retten|1|Des volontaires ont {sauvé} des oiseaux couverts de pétrole.|
+v|menacer|bedrohen|2|La fonte des glaces {menace} la survie de l'ours polaire.|
+v|disparaître|verschwinden, aussterben|2|Sans protection, le tigre va {disparaître} d'ici vingt ans.|
+v|s'éteindre|aussterben, erlöschen|3|Cette espèce d'oiseau risque de {s'éteindre} si on continue à la chasser.|
+v|survivre à|überleben|2|Peu de plantes peuvent {survivre à} un hiver aussi froid.|survivre à qc
+v|se réchauffer|sich erwärmen|2|Les océans continuent de {se réchauffer} et les coraux meurent.|
+v|fondre|schmelzen|2|À cause de la chaleur, la neige a {fondu} en quelques heures.|
+v|geler|gefrieren, frieren|2|Il a fait si froid que le lac a {gelé} et qu'on peut y patiner.|
+v|pleuvoir|regnen|1|Prends un parapluie, il va {pleuvoir} toute la journée.|il pleut, il a plu
+v|souffler|wehen, blasen|2|Le mistral {souffle} si fort qu'il est difficile de marcher.|
+v|briller|scheinen, glänzen|1|Le soleil {brille}, allons manger sur la terrasse !|
+v|s'éclaircir|sich aufhellen|3|Après l'orage, le ciel commence à {s'éclaircir}.|
+v|déborder|über die Ufer treten, überlaufen|3|Après trois jours de pluie, la rivière a {débordé} et inondé les champs.|
+v|inonder|überschwemmen|2|L'eau a {inondé} le sous-sol de l'école.|
+v|s'effondrer|einstürzen|3|Pendant le séisme, plusieurs immeubles ont commencé à {s'effondrer}.|
+v|ravager|verwüsten|3|Les flammes ont {ravagé} des centaines d'hectares de pins.|
+v|abattre|fällen, niederschlagen|3|On a {abattu} vingt arbres pour construire une route.|Partizip: abattu
+v|planter|pflanzen|1|Les élèves ont {planté} un pommier dans la cour de l'école.|
+v|cultiver|anbauen, bebauen|2|Dans cette vallée, on {cultive} des abricots et de la vigne.|
+v|pousser|wachsen, stossen|2|Rien ne {pousse} dans ce sol sec et salé.|grandir = wachsen (Menschen)
+v|récolter|ernten|2|Les paysans {récoltent} les pommes de terre en septembre.|
+v|cueillir|pflücken|2|Elle a {cueilli} des fraises dans le jardin pour le dessert.|
+v|arroser|giessen, bewässern|2|Pendant mes vacances, la voisine {arrose} mes plantes.|
+v|chasser|jagen, vertreiben|1|Les lions {chassent} surtout la nuit, en groupe.|
+v|nourrir|füttern, ernähren|2|Il est interdit de {nourrir} les animaux du zoo.|
+v|aboyer|bellen|2|Le chien du voisin {aboie} dès que quelqu'un passe.|
+v|apprivoiser|zähmen, zutraulich machen|3|Dans Le Petit Prince, le renard demande au garçon de l'{apprivoiser}.|
+v|voyager|reisen|1|Elle rêve de {voyager} seule à travers l'Amérique du Sud.|passé composé mit avoir
+v|visiter|besichtigen, besuchen (Ort)|1|Nous avons {visité} trois musées en une seule journée.|nur für Orte; Personen: rendre visite à
+v|réserver|reservieren, buchen|1|J'ai {réservé} une chambre avec vue sur la mer.|
+v|embarquer|an Bord gehen, einsteigen|3|Les passagers du vol 215 peuvent {embarquer} porte B.|
+v|décoller|abheben, starten|2|L'avion va {décoller} dans cinq minutes, éteignez vos téléphones.|
+v|atterrir|landen|2|Le pilote a réussi à {atterrir} malgré le brouillard.|
+v|conduire|fahren, lenken|1|En Angleterre, on {conduit} à gauche.|Partizip: conduit
+v|dépasser|überholen, übertreffen|2|Le motard nous a {dépassés} à toute vitesse dans le virage.|doubler = ebenfalls überholen
+v|freiner|bremsen|2|Un enfant a couru sur la route et j'ai dû {freiner} d'un coup.|
+v|se garer|parkieren, parken|2|Dans le centre-ville, il est impossible de {se garer} gratuitement.|
+v|se déplacer|sich fortbewegen, unterwegs sein|2|Pour {se déplacer} en ville, elle préfère la trottinette.|
+v|se perdre|sich verirren, sich verlaufen|1|Avec une bonne carte, on risque moins de {se perdre} dans la forêt.|
+v|s'éloigner de|sich entfernen von|2|Par sécurité, les enfants ne doivent pas {s'éloigner de} la plage.|
+v|se baigner|baden|1|Le lac est assez chaud pour {se baigner} dès le mois de juin.|
+v|bronzer|sich bräunen, braun werden|2|Elle reste des heures au soleil pour {bronzer}.|
+v|randonner|wandern|3|Chaque été, ils partent {randonner} de cabane en cabane dans les Alpes.|häufiger: faire de la randonnée
+v|grimper|klettern|2|Le chat a {grimpé} dans l'arbre et n'ose plus descendre.|
+v|parcourir|zurücklegen, durchqueren|3|En trois semaines, les cyclistes vont {parcourir} plus de 3000 kilomètres.|Partizip: parcouru
+v|longer|entlanggehen, entlangführen|3|La route {longe} la mer pendant vingt kilomètres.|
+adj|écologique|umweltfreundlich, ökologisch|1|Le train est plus {écologique} que l'avion.|
+adj|durable|nachhaltig, dauerhaft|2|Ce meuble en bois local est un achat {durable}, il servira à vos petits-enfants.|
+adj|biologique|biologisch|1|Ces légumes {biologiques} ont poussé sans aucun pesticide.|kurz: bio (unveränderlich)
+adj|nocif|schädlich|3|La fumée de cette usine est {nocive} pour les poumons.|weiblich: nocive
+adj|toxique|giftig|2|Des produits {toxiques} ont tué tous les poissons du lac.|
+adj|polluant|umweltbelastend|2|L'avion est un moyen de transport très {polluant}.|
+adj|jetable|Wegwerf-, Einweg-|3|Remplacez les gobelets {jetables} par une vraie tasse.|
+adj|menacé|bedroht|2|Le gorille est une espèce {menacée} : il n'en reste que quelques milliers.|
+adj|sauvage|wild|1|Le chat {sauvage} ne se laisse jamais caresser.|
+adj|apprivoisé|zahm|3|Un corbeau {apprivoisé} mangeait dans la main du vieux paysan.|
+adj|venimeux|giftig (Tiere)|3|La morsure de ce serpent {venimeux} peut tuer en une heure.|weiblich: venimeuse; Pflanzen: vénéneux
+adj|féroce|wild, reissend|3|Dans le conte, un loup {féroce} dévore la grand-mère.|
+adj|naturel|natürlich|1|Cette grotte est {naturelle}, personne ne l'a creusée.|weiblich: naturelle
+adj|ensoleillé|sonnig|2|Installons-nous sur la terrasse {ensoleillée}, il y fait bon.|
+adj|nuageux|bewölkt|2|Le ciel est trop {nuageux} pour voir les étoiles.|weiblich: nuageuse
+adj|pluvieux|regnerisch|2|Après un été {pluvieux}, les vacanciers sont rentrés tout pâles.|weiblich: pluvieuse
+adj|orageux|gewittrig|3|Il fait lourd, le temps est {orageux}, on entend déjà gronder au loin.|weiblich: orageuse
+adj|humide|feucht|2|L'air de la forêt tropicale est chaud et {humide}.|
+adj|sec|trocken|1|Le sol est si {sec} qu'il se fend, il n'a pas plu depuis mai.|weiblich: sèche
+adj|glacial|eisig, eiskalt|2|Un vent {glacial} nous gelait les oreilles.|weiblich: glaciale
+adj|étouffant|drückend heiss, stickig|3|Ouvre la fenêtre, la chaleur est {étouffante} dans ce bus !|
+adj|enneigé|verschneit|2|Les pistes sont bien {enneigées}, la saison de ski peut commencer.|
+adj|montagneux|gebirgig|2|La Suisse est un pays {montagneux}, avec 48 sommets de plus de 4000 mètres.|weiblich: montagneuse
+adj|raide|steil|2|La pente est si {raide} que les skieurs débutants ont peur.|
+adj|profond|tief|1|Ne nage pas là-bas, l'eau est trop {profonde}.|
+adj|rural|ländlich|2|Dans cette région {rurale}, il y a plus de vaches que d'habitants.|Mehrzahl: ruraux
+adj|urbain|städtisch|2|Dans le paysage {urbain}, un arbre entre deux immeubles fait du bien.|weiblich: urbaine
+adj|pittoresque|malerisch|2|Les touristes photographient les ruelles {pittoresques} du vieux village.|
+adj|touristique|touristisch|1|Cette ville est trop {touristique} : on n'y voit que des cars et des boutiques de souvenirs.|
+adj|dépaysant|exotisch, fern vom Alltag|3|Dormir sous une yourte en Mongolie, quelle expérience {dépaysante} !|
+adj|ferroviaire|Eisenbahn-|3|La Suisse possède le réseau {ferroviaire} le plus dense d'Europe.|
+adj|aérien|Luft-, Flug-|3|À cause du volcan, le trafic {aérien} a été interrompu.|weiblich: aérienne
+adv|à l'étranger|im Ausland, ins Ausland|1|Avant ses études, elle veut passer un an {à l'étranger}.|
+adv|en plein air|im Freien|2|En été, le théâtre joue {en plein air}, sous les étoiles.|
+phr|faire du stop|Autostopp machen|2|Sans argent pour le train, ils ont décidé de {faire du stop}.|
+phr|faire le plein|volltanken|2|Il faut {faire le plein} avant de prendre l'autoroute, le réservoir est presque vide.|
+phr|faire sa valise|den Koffer packen|1|Il part demain et il n'a pas encore commencé à {faire sa valise}.|
+phr|en voie de disparition|vom Aussterben bedroht|2|Le rhinocéros noir est une espèce {en voie de disparition}.|
+phr|il pleut des cordes|es giesst in Strömen|3|Reste à la maison, {il pleut des cordes} et tu n'as pas de parapluie.|wörtlich: es regnet Seile
+phr|un froid de canard|eine Hundekälte|3|Mets ton bonnet, il fait {un froid de canard} ce matin !|
+phr|sortir des sentiers battus|abseits der üblichen Pfade gehen|3|Pour {sortir des sentiers battus}, nous évitons les lieux cités dans tous les guides.|
+phr|prendre soin de|Sorge tragen zu|2|Nous devons {prendre soin de} notre planète, nous n'en avons qu'une.|
+n|un vol direct|Direktflug|2|Avec un {vol direct}, on arrive à Tokyo sans changer d'avion.|
+n|un visa|Visum|2|Pour entrer en Chine, il lui fallait un {visa} dans son passeport.|männlich, Mehrzahl: des visas
+n|une boussole|Kompass|3|Dans le brouillard, seule la {boussole} nous indiquait encore le nord.|un compas = Zirkel

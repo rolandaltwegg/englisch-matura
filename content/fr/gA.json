@@ -1,0 +1,2577 @@
+[
+ {
+  "id": 1,
+  "level": 1,
+  "rule": "Der bestimmte Artikel (le, la, l', les) steht bei Bekanntem, der unbestimmte (un, une, des) bei neu Eingeführtem. Anders als im Deutschen gibt es auch in der Mehrzahl einen unbestimmten Artikel: des amis = Freunde. Nach à und de verschmelzen le und les mit der Präposition: au, aux, du, des. La und l' verschmelzen nie: à la gare, de l'école.",
+  "form": "à + le = au | à + les = aux | de + le = du | de + les = des",
+  "ex": [
+   {
+    "en": "Nous allons au théâtre ce soir.",
+    "de": "Wir gehen heute Abend ins Theater."
+   },
+   {
+    "en": "C'est la voiture du médecin.",
+    "de": "Das ist das Auto des Arztes."
+   },
+   {
+    "en": "Elle parle aux clients.",
+    "de": "Sie spricht mit den Kunden."
+   },
+   {
+    "en": "J'ai des amis à Lyon.",
+    "de": "Ich habe Freunde in Lyon."
+   }
+  ],
+  "err": {
+   "wrong": "J'ai cousins en France.",
+   "right": "J'ai des cousins en France.",
+   "why": "Im Deutschen steht in der Mehrzahl kein unbestimmter Artikel («Ich habe Cousins»). Im Französischen braucht es des."
+  },
+  "tip": "«à le», «à les», «de le» und «de les» gibt es als Artikel nie: immer au, aux, du, des.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Le samedi, ma grand-mère va ___ marché avec un grand panier.",
+    "o": [
+     "au",
+     "à le",
+     "du",
+     "aux"
+    ],
+    "x": "Aller à + le marché: à und le verschmelzen zu au."
+   },
+   {
+    "t": "gap",
+    "s": "Voici les photos ___ enfants de ma sœur; ils ont six et huit ans.",
+    "o": [
+     "des",
+     "de les",
+     "du",
+     "aux"
+    ],
+    "x": "Besitz mit de: de + les enfants wird zu des enfants."
+   },
+   {
+    "t": "gap",
+    "s": "Je me souviens bien ___ professeur de musique que nous avions en primaire.",
+    "o": [
+     "du",
+     "de le",
+     "au",
+     "des"
+    ],
+    "x": "Se souvenir de + le professeur ergibt du professeur."
+   },
+   {
+    "t": "error",
+    "s": "Nous avons joué à les cartes toute la soirée.",
+    "w": "à les",
+    "c": "aux",
+    "x": "Jouer à + les cartes: à und les verschmelzen zu aux."
+   },
+   {
+    "t": "order",
+    "p": [
+     "la fille",
+     "du",
+     "boulanger",
+     "veut",
+     "travailler",
+     "au théâtre",
+     "municipal"
+    ],
+    "x": "Du = de + le (Zugehörigkeit), au = à + le (Ort)."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je vais à la piscine.",
+    "i": "Ersetze «piscine» durch «cinéma» und passe den Artikel an.",
+    "a": [
+     "Je vais au cinéma."
+    ],
+    "x": "Cinéma ist männlich, und à + le wird zu au."
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "level": 1,
+  "rule": "Der Teilungsartikel (article partitif) bezeichnet eine unbestimmte Menge von etwas, das man nicht zählt: Esswaren, Stoffe, Eigenschaften, Tätigkeiten. Er heisst du vor männlichen, de la vor weiblichen Nomen und de l' vor Vokal oder stummem h. Im Deutschen steht hier gar kein Artikel. Häufig ist er auch nach faire und avoir: faire du sport, avoir de la chance.",
+  "form": "du + männlich | de la + weiblich | de l' + Vokal oder stummes h",
+  "ex": [
+   {
+    "en": "Je mange du pain avec de la confiture.",
+    "de": "Ich esse Brot mit Konfitüre."
+   },
+   {
+    "en": "Il faut de l'argent pour voyager.",
+    "de": "Zum Reisen braucht man Geld."
+   },
+   {
+    "en": "Tu as du courage!",
+    "de": "Du hast Mut!"
+   },
+   {
+    "en": "Elle fait de l'escalade.",
+    "de": "Sie klettert (als Sport)."
+   }
+  ],
+  "err": {
+   "wrong": "Je bois eau à midi.",
+   "right": "Je bois de l'eau à midi.",
+   "why": "Im Deutschen heisst es ohne Artikel «Ich trinke Wasser». Im Französischen braucht das Nomen den Teilungsartikel."
+  },
+  "tip": "Könnte man auf Deutsch «etwas» davorsetzen (etwas Brot, etwas Glück), braucht es du, de la oder de l'.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Au petit déjeuner, mon père boit toujours ___ café noir.",
+    "o": [
+     "du",
+     "de la",
+     "de",
+     "des"
+    ],
+    "x": "Café ist männlich und die Menge unbestimmt, also du café."
+   },
+   {
+    "t": "gap",
+    "s": "Pour cette sauce, il faut ___ et un peu de sel.",
+    "h": "huile",
+    "o": [
+     "de l'huile",
+     "du huile",
+     "de la huile",
+     "d'huile"
+    ],
+    "x": "Vor stummem h heisst der Teilungsartikel de l'."
+   },
+   {
+    "t": "gap",
+    "s": "Tu as trouvé un billet à la dernière minute? Tu as vraiment eu ___ chance!",
+    "o": [
+     "de la",
+     "du",
+     "de",
+     "des"
+    ],
+    "x": "Avoir de la chance: Auch Abstraktes wie chance (weiblich) braucht den Teilungsartikel."
+   },
+   {
+    "t": "error",
+    "s": "Ma sœur fait danse depuis l'âge de six ans.",
+    "w": "fait danse",
+    "c": "fait de la danse",
+    "x": "Nach faire + Sport oder Kunst steht der Teilungsartikel: faire de la danse."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il faut",
+     "de l'argent",
+     "pour",
+     "ouvrir",
+     "un restaurant"
+    ],
+    "alt": [
+     "pour ouvrir un restaurant il faut de l'argent"
+    ],
+    "x": "Argent beginnt mit Vokal, also de l'argent für eine unbestimmte Menge."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle mange une pomme.",
+    "i": "Ersetze «une pomme» durch «salade» und setze den Teilungsartikel.",
+    "a": [
+     "Elle mange de la salade."
+    ],
+    "x": "Salade ist weiblich, die Menge unbestimmt: de la salade."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "level": 1,
+  "rule": "Nach Mengenangaben (beaucoup, trop, assez, un peu, un kilo, une bouteille) steht nur de, ohne Artikel. Auch nach einer Verneinung werden un, une, du, de la, des zu de: J'ai un chat. – Je n'ai pas de chat. Vor Vokal und stummem h heisst es d'. Ausnahme ist être: Ce n'est pas du vin. Bestimmte Artikel bleiben auch verneint stehen: Je n'aime pas le vin.",
+  "form": "Menge + de/d' + Nomen | ne … pas de/d' + Nomen (nicht bei être)",
+  "ex": [
+   {
+    "en": "Elle a beaucoup d'amis.",
+    "de": "Sie hat viele Freunde."
+   },
+   {
+    "en": "Je voudrais un verre d'eau.",
+    "de": "Ich möchte ein Glas Wasser."
+   },
+   {
+    "en": "Il n'y a plus de lait.",
+    "de": "Es hat keine Milch mehr."
+   },
+   {
+    "en": "Ce n'est pas de la soie.",
+    "de": "Das ist keine Seide."
+   }
+  ],
+  "err": {
+   "wrong": "J'ai trop des devoirs.",
+   "right": "J'ai trop de devoirs.",
+   "why": "Weil devoirs in der Mehrzahl steht, setzt man gern des. Nach einer Menge steht aber immer das blosse de."
+  },
+  "tip": "Menge und Null (pas, plus, jamais) haben dasselbe Zeichen: de.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Il me faut un kilo ___ pommes de terre pour la soupe.",
+    "o": [
+     "de",
+     "des",
+     "les",
+     "du"
+    ],
+    "x": "Nach der Mengenangabe un kilo steht nur de, auch in der Mehrzahl."
+   },
+   {
+    "t": "gap",
+    "s": "Nous n'avons plus ___ pain; la boulangerie est déjà fermée.",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "de la"
+    ],
+    "x": "Nach der Verneinung ne … plus wird du zu de."
+   },
+   {
+    "t": "gap",
+    "s": "Attention, ce n'est pas ___, c'est du vinaigre blanc!",
+    "h": "eau",
+    "o": [
+     "de l'eau",
+     "d'eau",
+     "eau",
+     "du eau"
+    ],
+    "x": "Bei être bleibt der Teilungsartikel auch in der Verneinung stehen."
+   },
+   {
+    "t": "error",
+    "s": "Il y avait beaucoup des touristes devant la cathédrale.",
+    "w": "beaucoup des",
+    "c": "beaucoup de",
+    "x": "Beaucoup ist eine Mengenangabe, danach steht de ohne Artikel."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "n'a",
+     "jamais",
+     "eu",
+     "de",
+     "patience",
+     "avec ses frères"
+    ],
+    "x": "Nach ne … jamais wird de la patience zu de patience.",
+    "alt": [
+     "avec ses frères elle n'a jamais eu de patience"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "J'ai un vélo.",
+    "i": "Verneine den Satz mit «ne … pas».",
+    "a": [
+     "Je n'ai pas de vélo."
+    ],
+    "x": "Un wird nach der Verneinung zu de."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "level": 2,
+  "rule": "Nach Verben der Vorliebe und Abneigung (aimer, adorer, préférer, détester) steht der bestimmte Artikel, weil die Sache als Ganzes gemeint ist: J'aime le chocolat. Dasselbe gilt für allgemeine Aussagen: Les enfants aiment jouer. Im Deutschen fehlt der Artikel oft. Auch verneint bleibt er stehen: Je n'aime pas le café. Geht es nur um eine Menge (boire, manger, acheter), braucht es den Teilungsartikel.",
+  "form": "aimer / adorer / préférer / détester + le, la, l', les + Nomen",
+  "ex": [
+   {
+    "en": "J'adore les films de Truffaut.",
+    "de": "Ich liebe die Filme von Truffaut."
+   },
+   {
+    "en": "La patience est une vertu.",
+    "de": "Geduld ist eine Tugend."
+   },
+   {
+    "en": "Il déteste l'injustice.",
+    "de": "Er hasst Ungerechtigkeit."
+   },
+   {
+    "en": "Elle aime le thé et elle boit du thé tous les jours.",
+    "de": "Sie mag Tee und trinkt jeden Tag Tee."
+   }
+  ],
+  "err": {
+   "wrong": "J'aime du chocolat.",
+   "right": "J'aime le chocolat.",
+   "why": "Man überträgt den Teilungsartikel von «manger du chocolat». Bei aimer ist aber Schokolade überhaupt gemeint."
+  },
+  "tip": "Mögen meint das Ganze (le), konsumieren nur einen Teil (du).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "J'adore ___ chocolat noir, surtout avec un café.",
+    "o": [
+     "le",
+     "du",
+     "de",
+     "de la"
+    ],
+    "x": "Nach adorer steht der bestimmte Artikel: Schokolade im Allgemeinen."
+   },
+   {
+    "t": "gap",
+    "s": "En général, ___ enfants apprennent vite une nouvelle langue.",
+    "o": [
+     "les",
+     "–",
+     "de",
+     "aux"
+    ],
+    "x": "Eine allgemeine Aussage über alle Kinder verlangt les; ganz ohne Artikel geht es im Französischen nicht."
+   },
+   {
+    "t": "gap",
+    "s": "Je n'aime pas ___ poisson, mais j'en mange parfois chez ma tante.",
+    "o": [
+     "le",
+     "de",
+     "du",
+     "–"
+    ],
+    "x": "Nach aimer bleibt der bestimmte Artikel auch in der Verneinung stehen."
+   },
+   {
+    "t": "error",
+    "s": "Mon frère préfère du thé au café.",
+    "w": "du thé",
+    "c": "le thé",
+    "x": "Préférer verlangt den bestimmten Artikel; au café enthält ihn ebenfalls (à + le)."
+   },
+   {
+    "t": "order",
+    "p": [
+     "la patience",
+     "est",
+     "la première",
+     "qualité",
+     "d'un",
+     "bon professeur"
+    ],
+    "alt": [
+     "la première qualité d'un bon professeur est la patience"
+    ],
+    "x": "Abstrakte Begriffe stehen in allgemeinen Aussagen mit bestimmtem Artikel: la patience."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je bois du café.",
+    "i": "Ersetze das Verb durch die richtige Form von «aimer» und passe den Artikel an.",
+    "a": [
+     "J'aime le café."
+    ],
+    "x": "Boire du café (Menge), aber aimer le café (allgemein)."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "level": 2,
+  "rule": "Die Endung verrät oft das Geschlecht. Männlich sind meist Nomen auf -age (le voyage), -ment (le gouvernement), -isme und -eau. Weiblich sind meist Nomen auf -tion und -sion (la nation, la décision), -té (la liberté), -ence, -ance und -ette. Wichtige Ausnahmen: la page, la plage, l'image, la cage; l'été, le côté, le comité (männlich); le silence; l'eau und la peau (weiblich).",
+  "form": "männlich: -age, -ment, -isme, -eau | weiblich: -tion, -sion, -té, -ence, -ance, -ette",
+  "ex": [
+   {
+    "en": "Le changement fait parfois peur.",
+    "de": "Veränderung macht manchmal Angst."
+   },
+   {
+    "en": "La solution est simple.",
+    "de": "Die Lösung ist einfach."
+   },
+   {
+    "en": "La beauté du paysage nous a surpris.",
+    "de": "Die Schönheit der Landschaft hat uns überrascht."
+   },
+   {
+    "en": "Tourne la page!",
+    "de": "Blättere um!"
+   }
+  ],
+  "err": {
+   "wrong": "la garage, la étage",
+   "right": "le garage, l'étage (männlich)",
+   "why": "Im Deutschen heisst es «die Garage», «die Etage». Im Französischen sind die Nomen auf -age fast alle männlich."
+  },
+  "tip": "Neues Nomen immer mit un oder une lernen: un étage, une image.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "___ fromage que tu as acheté sent très fort.",
+    "o": [
+     "Le",
+     "La",
+     "Les",
+     "Cette"
+    ],
+    "x": "Nomen auf -age sind meist männlich: le fromage."
+   },
+   {
+    "t": "gap",
+    "s": "___ liberté de la presse est garantie par la Constitution.",
+    "o": [
+     "La",
+     "Le",
+     "Les",
+     "Un"
+    ],
+    "x": "Nomen auf -té sind meist weiblich: la liberté."
+   },
+   {
+    "t": "gap",
+    "s": "Cette photo de guerre est ___ image qui a fait le tour du monde.",
+    "o": [
+     "une",
+     "un",
+     "des",
+     "cet"
+    ],
+    "x": "Image gehört zu den weiblichen Ausnahmen auf -age, wie page und plage."
+   },
+   {
+    "t": "error",
+    "s": "Le gouvernement a réagi, mais le situation reste difficile.",
+    "w": "le situation",
+    "c": "la situation",
+    "x": "Nomen auf -tion sind weiblich: la situation."
+   },
+   {
+    "t": "order",
+    "p": [
+     "la",
+     "nouvelle",
+     "génération",
+     "attend",
+     "un changement",
+     "profond"
+    ],
+    "x": "-tion ist weiblich (nouvelle), -ment männlich (un, profond).",
+    "alt": [
+     "un changement profond attend la nouvelle génération"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Le problème est sérieux.",
+    "i": "Ersetze «problème» durch «situation» und passe alles an.",
+    "a": [
+     "La situation est sérieuse."
+    ],
+    "x": "Situation ist weiblich (-tion), also la und sérieuse."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "level": 2,
+  "rule": "Die Mehrzahl hat normalerweise ein stummes -s. Nomen auf -s, -x und -z bleiben gleich: un prix, des prix. Nomen auf -al bilden -aux (cheval, chevaux), ausser bal, carnaval, festival und wenigen anderen (+ -s). Nomen auf -eau und -eu bekommen -x (gâteaux, jeux; aber pneus). Sonderfälle: travail, travaux; œil, yeux; dazu sieben Nomen auf -ou mit -x, zum Beispiel bijoux, genoux, choux.",
+  "form": "-al → -aux | -eau, -eu → + x | -s, -x, -z → unverändert | sonst + s",
+  "ex": [
+   {
+    "en": "Les journaux sont en grève.",
+    "de": "Die Zeitungen streiken."
+   },
+   {
+    "en": "Elle a les yeux bleus.",
+    "de": "Sie hat blaue Augen."
+   },
+   {
+    "en": "Il y a des travaux dans la rue.",
+    "de": "In der Strasse wird gebaut."
+   },
+   {
+    "en": "Les festivals d'été attirent beaucoup de monde.",
+    "de": "Die Sommerfestivals ziehen viele Leute an."
+   }
+  ],
+  "err": {
+   "wrong": "Les animals ont besoin d'eau.",
+   "right": "Les animaux ont besoin d'eau.",
+   "why": "Man hängt einfach -s an, wie beim englischen animals. Nomen auf -al bilden aber die Mehrzahl auf -aux."
+  },
+  "tip": "Aus -al wird -aux: un journal, des journaux; nur Feste feiern mit -s: bals, carnavals, festivals.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Dans cette ferme, les enfants peuvent monter sur de vrais ___.",
+    "h": "cheval",
+    "o": [
+     "chevaux",
+     "chevals",
+     "cheval",
+     "chevaus"
+    ],
+    "x": "Nomen auf -al bilden die Mehrzahl auf -aux."
+   },
+   {
+    "t": "gap",
+    "s": "La route est fermée à cause de ___ importants.",
+    "h": "travail",
+    "o": [
+     "travaux",
+     "travails",
+     "travail",
+     "travaus"
+    ],
+    "x": "Die Mehrzahl von travail ist travaux; im Sinn von Bauarbeiten steht sie immer."
+   },
+   {
+    "t": "gap",
+    "s": "En tombant de vélo, il s'est blessé aux deux ___.",
+    "h": "genou",
+    "o": [
+     "genoux",
+     "genous",
+     "genou",
+     "genoues"
+    ],
+    "x": "Genou gehört zu den sieben Nomen auf -ou mit -x in der Mehrzahl."
+   },
+   {
+    "t": "error",
+    "s": "Cet acteur a des œils verts magnifiques.",
+    "w": "œils",
+    "c": "yeux",
+    "x": "Œil hat die unregelmässige Mehrzahl yeux."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ces bijoux",
+     "en or",
+     "appartenaient",
+     "à mes",
+     "grands-parents",
+     "maternels"
+    ],
+    "x": "Bijou bildet die Mehrzahl mit -x; bei grands-parents haben beide Teile ein -s."
+   },
+   {
+    "t": "rewrite",
+    "s": "Ce travail a abîmé le tableau.",
+    "i": "Setze beide Nomen in die Mehrzahl und passe alles an.",
+    "a": [
+     "Ces travaux ont abîmé les tableaux."
+    ],
+    "x": "Travail wird zu travaux, tableau zu tableaux; ce wird zu ces, a zu ont."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "level": 2,
+  "rule": "Ländernamen haben im Französischen einen Artikel: la Suisse, le Japon, les États-Unis. Für «in» und «nach» steht en bei weiblichen Ländern und bei männlichen mit Vokal am Anfang (en France, en Iran), au bei den übrigen männlichen, aux in der Mehrzahl. Für die Herkunft gilt entsprechend de/d' (de France, d'Iran), du und des. Städte stehen mit à und de: à Berne, de Berne. Fast alle Länder auf -e sind weiblich; Ausnahmen sind zum Beispiel le Mexique und le Cambodge.",
+  "form": "weiblich oder Vokal: en / de, d' | männlich: au / du | Mehrzahl: aux / des | Stadt: à / de, d'",
+  "ex": [
+   {
+    "en": "Elle habite en Suisse, à Fribourg.",
+    "de": "Sie wohnt in der Schweiz, in Freiburg."
+   },
+   {
+    "en": "Il rentre du Canada demain.",
+    "de": "Er kommt morgen aus Kanada zurück."
+   },
+   {
+    "en": "Nous partons aux Pays-Bas.",
+    "de": "Wir reisen in die Niederlande."
+   },
+   {
+    "en": "La Norvège est un pays magnifique.",
+    "de": "Norwegen ist ein wunderschönes Land."
+   }
+  ],
+  "err": {
+   "wrong": "Je vais à France.",
+   "right": "Je vais en France.",
+   "why": "«Nach» wird bei Städten mit à übersetzt, bei weiblichen Ländern aber mit en."
+  },
+  "tip": "Endet das Land auf -e, heisst es meist en; sonst meist au.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "L'année prochaine, elle fera un stage ___ Portugal.",
+    "o": [
+     "au",
+     "en",
+     "à",
+     "aux"
+    ],
+    "x": "Le Portugal ist männlich und beginnt mit Konsonant, also au."
+   },
+   {
+    "t": "gap",
+    "s": "Ce café vient ___ Brésil.",
+    "o": [
+     "du",
+     "de",
+     "de la",
+     "des"
+    ],
+    "x": "Herkunft aus einem männlichen Land: de + le Brésil = du Brésil."
+   },
+   {
+    "t": "gap",
+    "s": "Mes cousins habitent ___ États-Unis depuis dix ans.",
+    "o": [
+     "aux",
+     "en",
+     "au",
+     "des"
+    ],
+    "x": "Les États-Unis steht in der Mehrzahl: à + les = aux."
+   },
+   {
+    "t": "error",
+    "s": "Mon oncle travaille dans la Suisse depuis 2015.",
+    "w": "dans la Suisse",
+    "c": "en Suisse",
+    "x": "«In der Schweiz» heisst en Suisse, ohne Artikel."
+   },
+   {
+    "t": "order",
+    "p": [
+     "le Japon",
+     "est",
+     "un pays",
+     "qui",
+     "me",
+     "fascine"
+    ],
+    "x": "Als Subjekt braucht der Ländername den bestimmten Artikel: le Japon.",
+    "alt": [
+     "un pays qui me fascine est le Japon"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Je vais en Italie.",
+    "i": "Ersetze «Italie» durch «Maroc» und passe die Präposition an.",
+    "a": [
+     "Je vais au Maroc."
+    ],
+    "x": "Le Maroc ist männlich, also au."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "level": 1,
+  "rule": "Das Adjektiv richtet sich in Geschlecht und Zahl nach dem Nomen, auch nach être: Elles sont contentes. Weiblich hängt man meist -e an, in der Mehrzahl -s. Viele Endungen verändern sich: -eux → -euse, -if → -ive, -er → -ère, -en → -enne, -el → -elle. Einzeln lernen: blanc/blanche, long/longue, doux/douce, gentil/gentille, public/publique, sec/sèche. Unveränderlich sind einige Farben, die von Nomen kommen, etwa marron und orange: des chaussures marron.",
+  "form": "männlich – | weiblich + e | Mehrzahl + s (weiblich + es)",
+  "ex": [
+   {
+    "en": "Ses filles sont très curieuses.",
+    "de": "Ihre Töchter sind sehr neugierig."
+   },
+   {
+    "en": "C'est une longue histoire.",
+    "de": "Das ist eine lange Geschichte."
+   },
+   {
+    "en": "La première leçon est gratuite.",
+    "de": "Die erste Lektion ist gratis."
+   },
+   {
+    "en": "J'aime la musique douce.",
+    "de": "Ich mag sanfte Musik."
+   }
+  ],
+  "err": {
+   "wrong": "Les fenêtres sont ouvert.",
+   "right": "Les fenêtres sont ouvertes.",
+   "why": "Im Deutschen bleibt das Adjektiv nach «sein» unverändert («Die Fenster sind offen»). Im Französischen wird es immer angeglichen."
+  },
+  "tip": "Zuerst das Nomen suchen, dann fragen: weiblich? Mehrzahl?",
+  "q": [
+   {
+    "t": "gap",
+    "s": "À 85 ans, ma grand-mère est encore très ___; elle nage tous les jours.",
+    "h": "actif",
+    "o": [
+     "active",
+     "actif",
+     "actives",
+     "activ"
+    ],
+    "x": "Weibliche Einzahl: -if wird zu -ive."
+   },
+   {
+    "t": "gap",
+    "s": "Ta chemise ___ est déjà dans la machine à laver.",
+    "h": "blanc",
+    "o": [
+     "blanche",
+     "blanc",
+     "blance",
+     "blanches"
+    ],
+    "x": "Chemise ist weiblich; die besondere Form heisst blanche."
+   },
+   {
+    "t": "gap",
+    "s": "Les premières journées de mars étaient encore ___.",
+    "h": "pluvieux",
+    "o": [
+     "pluvieuses",
+     "pluvieux",
+     "pluvieuse",
+     "pluvieus"
+    ],
+    "x": "Journées ist weiblich und Mehrzahl: -eux wird zu -euses."
+   },
+   {
+    "t": "error",
+    "s": "Elle a été très gentil avec les nouveaux voisins.",
+    "w": "gentil",
+    "c": "gentille",
+    "x": "Das Subjekt elle ist weiblich, also gentille."
+   },
+   {
+    "t": "order",
+    "p": [
+     "cette",
+     "longue",
+     "histoire",
+     "n'est",
+     "pas",
+     "très",
+     "originale"
+    ],
+    "x": "Histoire ist weiblich, darum longue und originale.",
+    "alt": [
+     "cette histoire originale n'est pas très longue"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Mon frère est sportif et travailleur.",
+    "i": "Ersetze «Mon frère» durch «Ma sœur» und passe alles an.",
+    "a": [
+     "Ma sœur est sportive et travailleuse."
+    ],
+    "x": "-if wird zu -ive, travailleur zu travailleuse."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "level": 1,
+  "rule": "Die meisten Adjektive stehen hinter dem Nomen, immer Farben, Nationalitäten und Formen: une robe verte, un film italien. Davor stehen einige kurze, häufige: petit, grand, gros, beau, joli, bon, mauvais, jeune, vieux, nouveau, long sowie Ordnungszahlen. Einige ändern je nach Stellung den Sinn: un grand homme (ein bedeutender Mann), un homme grand (ein grosser Mann); mon ancien prof (mein früherer Lehrer), un meuble ancien (ein altes Möbel); ma propre chambre (mein eigenes Zimmer), une chambre propre (ein sauberes Zimmer).",
+  "form": "kurz und häufig + Nomen | Nomen + Farbe, Nationalität, Form, lange Adjektive",
+  "ex": [
+   {
+    "en": "Elle porte une petite robe bleue.",
+    "de": "Sie trägt ein kleines blaues Kleid."
+   },
+   {
+    "en": "J'adore la cuisine italienne.",
+    "de": "Ich liebe die italienische Küche."
+   },
+   {
+    "en": "Le pauvre homme a perdu son chien.",
+    "de": "Der bedauernswerte Mann hat seinen Hund verloren."
+   },
+   {
+    "en": "C'est une famille pauvre.",
+    "de": "Das ist eine arme Familie (ohne Geld)."
+   }
+  ],
+  "err": {
+   "wrong": "une noire voiture",
+   "right": "une voiture noire",
+   "why": "Im Deutschen steht das Adjektiv immer vor dem Nomen («ein schwarzes Auto»). Farben stehen im Französischen immer dahinter."
+  },
+  "tip": "Wörtlicher Sinn dahinter, übertragener Sinn davor: une maison ancienne (alt), mon ancienne maison (ehemalig).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Pour ses vingt ans, elle s'est acheté ___.",
+    "h": "voiture, rouge",
+    "o": [
+     "une voiture rouge",
+     "une rouge voiture",
+     "une voiture rouges",
+     "un rouge voiture"
+    ],
+    "x": "Farbadjektive stehen immer hinter dem Nomen."
+   },
+   {
+    "t": "gap",
+    "s": "Henri Dunant n'a pas seulement fondé une organisation: pour l'histoire, c'est un ___, même s'il était de petite taille.",
+    "h": "homme, grand",
+    "o": [
+     "grand homme",
+     "homme grand",
+     "grande homme",
+     "homme grande"
+    ],
+    "x": "Vor dem Nomen bedeutet grand «bedeutend», dahinter wäre die Körpergrösse gemeint."
+   },
+   {
+    "t": "gap",
+    "s": "Mon ___ de chimie est à la retraite; il m'a enseigné pendant trois ans.",
+    "h": "professeur, ancien",
+    "o": [
+     "ancien professeur",
+     "professeur ancien",
+     "anciens professeur",
+     "professeur anciens"
+    ],
+    "x": "Im Sinn von «ehemalig» steht ancien vor dem Nomen."
+   },
+   {
+    "t": "error",
+    "s": "Nous avons goûté un suisse fromage au marché.",
+    "w": "suisse fromage",
+    "c": "fromage suisse",
+    "x": "Adjektive der Nationalität stehen hinter dem Nomen."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ils",
+     "habitent",
+     "une",
+     "petite",
+     "maison",
+     "blanche"
+    ],
+    "x": "Petite steht vor dem Nomen, die Farbe blanche dahinter."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle a acheté une robe.",
+    "i": "Beschreibe «robe» mit «joli» und «noir» (richtige Form und Stellung, ohne «et»).",
+    "a": [
+     "Elle a acheté une jolie robe noire."
+    ],
+    "x": "Joli steht davor, die Farbe dahinter, beide in der weiblichen Form."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "level": 2,
+  "rule": "Beau, nouveau und vieux haben vor einem männlichen Nomen in der Einzahl, das mit Vokal oder stummem h beginnt, eine besondere Form: bel, nouvel, vieil. Sie klingen wie die weiblichen Formen belle, nouvelle, vieille und erleichtern die Aussprache. Entscheidend ist das Wort, das direkt folgt. Nach être oder vor Konsonant steht die normale Form: Cet arbre est beau. Die männliche Mehrzahl ist immer beaux, nouveaux, vieux.",
+  "form": "bel, nouvel, vieil + männlich Einzahl mit Vokal oder stummem h",
+  "ex": [
+   {
+    "en": "C'est un vieil ami de mon père.",
+    "de": "Das ist ein alter Freund meines Vaters."
+   },
+   {
+    "en": "Le nouvel an commence bien.",
+    "de": "Das neue Jahr fängt gut an."
+   },
+   {
+    "en": "Quelle belle surprise!",
+    "de": "Was für eine schöne Überraschung!"
+   },
+   {
+    "en": "Ces beaux arbres sont très vieux.",
+    "de": "Diese schönen Bäume sind sehr alt."
+   }
+  ],
+  "err": {
+   "wrong": "un beau homme",
+   "right": "un bel homme",
+   "why": "Man nimmt die gelernte männliche Form. Vor Vokal und stummem h stossen aber zwei Vokale zusammen, darum bel."
+  },
+  "tip": "Dasselbe Prinzip wie bei cet: cet homme, un bel homme.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Derrière l'église se trouve un ___ arbre de trois cents ans.",
+    "h": "vieux",
+    "o": [
+     "vieil",
+     "vieux",
+     "vieille",
+     "vieilles"
+    ],
+    "x": "Arbre ist männlich und beginnt mit Vokal, also vieil."
+   },
+   {
+    "t": "gap",
+    "s": "Ils viennent d'emménager dans un ___ appartement près du lac.",
+    "h": "nouveau",
+    "o": [
+     "nouvel",
+     "nouveau",
+     "nouvelle",
+     "nouveaux"
+    ],
+    "x": "Appartement ist männlich und beginnt mit Vokal, also nouvel."
+   },
+   {
+    "t": "gap",
+    "s": "Nous avons passé un très ___ week-end à la montagne.",
+    "h": "beau",
+    "o": [
+     "beau",
+     "bel",
+     "belle",
+     "beaux"
+    ],
+    "x": "Week-end ist männlich und beginnt mit Konsonant, darum bleibt es bei beau."
+   },
+   {
+    "t": "error",
+    "s": "Cet hôtel est bel, mais les chambres sont petites.",
+    "w": "bel",
+    "c": "beau",
+    "x": "Bel steht nur direkt vor dem Nomen; nach être heisst es beau."
+   },
+   {
+    "t": "order",
+    "p": [
+     "mes",
+     "nouveaux",
+     "voisins",
+     "ont",
+     "un",
+     "bel",
+     "accent",
+     "italien"
+    ],
+    "x": "Nouveaux ist die männliche Mehrzahl, bel steht vor dem Vokal von accent."
+   },
+   {
+    "t": "rewrite",
+    "s": "C'est un beau tableau.",
+    "i": "Ersetze «tableau» durch «objet» und passe das Adjektiv an.",
+    "a": [
+     "C'est un bel objet."
+    ],
+    "x": "Objet ist männlich und beginnt mit Vokal: bel."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "level": 2,
+  "rule": "Ein Adverb bestimmt ein Verb, ein Adjektiv oder ein anderes Adverb und ist unveränderlich. Meist hängt man -ment an die weibliche Form: lent, lente, lentement. Endet die männliche Form auf Vokal, hängt man -ment direkt an: vrai, vraiment; poli, poliment. Aus -ant wird -amment, aus -ent wird -emment (beide gesprochen «amã»): courant, couramment; évident, évidemment. Besonders: gentiment, brièvement, précisément, énormément.",
+  "form": "weibliches Adjektiv + -ment | -ant → -amment | -ent → -emment",
+  "ex": [
+   {
+    "en": "Elle parle couramment trois langues.",
+    "de": "Sie spricht drei Sprachen fliessend."
+   },
+   {
+    "en": "Évidemment, il a oublié ses clés.",
+    "de": "Natürlich hat er seine Schlüssel vergessen."
+   },
+   {
+    "en": "Malheureusement, le musée est fermé.",
+    "de": "Leider ist das Museum geschlossen."
+   },
+   {
+    "en": "Ils ont attendu patiemment.",
+    "de": "Sie haben geduldig gewartet."
+   }
+  ],
+  "err": {
+   "wrong": "Il conduit très prudent.",
+   "right": "Il conduit très prudemment.",
+   "why": "Im Deutschen sehen Adjektiv und Adverb gleich aus («Er fährt vorsichtig»). Beim Verb braucht das Französische die Adverbform."
+  },
+  "tip": "Wie ist jemand? Adjektiv. Wie tut jemand etwas? Adverb.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Pourriez-vous parler plus ___, s'il vous plaît? Je ne comprends pas tout.",
+    "h": "lent",
+    "o": [
+     "lentement",
+     "lent",
+     "lente",
+     "lentment"
+    ],
+    "x": "Das Adverb bestimmt parler: weibliche Form lente + -ment."
+   },
+   {
+    "t": "gap",
+    "s": "Après deux ans à Genève, elle parle ___ le français.",
+    "h": "courant",
+    "o": [
+     "couramment",
+     "courament",
+     "courantement",
+     "courant"
+    ],
+    "x": "-ant wird zu -amment, mit zwei m."
+   },
+   {
+    "t": "gap",
+    "s": "La dernière question de l'examen était ___ difficile.",
+    "h": "vrai",
+    "o": [
+     "vraiment",
+     "vraiement",
+     "vrai",
+     "vraie"
+    ],
+    "x": "Vrai endet auf Vokal, darum -ment ohne e; das Adverb bestimmt difficile."
+   },
+   {
+    "t": "error",
+    "s": "Il a répondu très gentil à toutes nos questions.",
+    "w": "gentil",
+    "c": "gentiment",
+    "x": "Répondre wird durch ein Adverb bestimmt; gentil bildet gentiment."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "est",
+     "absolument",
+     "sûre",
+     "de sa",
+     "réponse"
+    ],
+    "x": "Das Adverb absolument steht vor dem Adjektiv, das es bestimmt."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il conduit de façon prudente.",
+    "i": "Ersetze «de façon prudente» durch ein einziges Adverb.",
+    "a": [
+     "Il conduit prudemment."
+    ],
+    "x": "Prudent endet auf -ent, das Adverb heisst prudemment."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "level": 2,
+  "rule": "Bon ist ein Adjektiv, gehört zu einem Nomen und wird angeglichen: une bonne idée. Bien ist ein Adverb, gehört meist zu einem Verb und bleibt unverändert: Elle chante bien. Der Komparativ von bon ist meilleur(e)(s), der von bien ist mieux. Im Superlativ heisst es le meilleur, la meilleure und le mieux. Feste Wendungen: sentir bon (gut riechen), avoir bon goût (Geschmack haben).",
+  "form": "Nomen: bon → meilleur → le meilleur | Verb: bien → mieux → le mieux",
+  "ex": [
+   {
+    "en": "C'est un bon livre, mais le film est très mauvais.",
+    "de": "Das ist ein gutes Buch, aber der Film ist sehr schlecht."
+   },
+   {
+    "en": "J'ai bien dormi.",
+    "de": "Ich habe gut geschlafen."
+   },
+   {
+    "en": "Ta soupe est meilleure que la mienne.",
+    "de": "Deine Suppe ist besser als meine."
+   },
+   {
+    "en": "Il écrit mieux que moi.",
+    "de": "Er schreibt besser als ich."
+   }
+  ],
+  "err": {
+   "wrong": "Elle chante meilleur que moi.",
+   "right": "Elle chante mieux que moi.",
+   "why": "Deutsch kennt für beides nur «gut» und «besser». Beim Verb (wie singt sie?) steht bien oder mieux."
+  },
+  "tip": "Bon – meilleur beim Nomen, bien – mieux beim Verb.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tu chantes vraiment ___; tu devrais t'inscrire à la chorale.",
+    "o": [
+     "bien",
+     "bon",
+     "bonne",
+     "meilleur"
+    ],
+    "x": "Das Verb chanter wird durch das Adverb bien bestimmt."
+   },
+   {
+    "t": "gap",
+    "s": "C'est la ___ tarte aux pommes de toute la ville.",
+    "o": [
+     "meilleure",
+     "mieux",
+     "meilleur",
+     "plus bonne"
+    ],
+    "x": "Superlativ von bon beim weiblichen Nomen tarte: la meilleure."
+   },
+   {
+    "t": "gap",
+    "s": "Avec ses nouvelles lunettes, il voit beaucoup ___ qu'avant.",
+    "o": [
+     "mieux",
+     "meilleur",
+     "meilleurs",
+     "plus bien"
+    ],
+    "x": "Beim Verb voir steht der Komparativ von bien: mieux."
+   },
+   {
+    "t": "error",
+    "s": "J'ai très bon dormi dans le train de nuit.",
+    "w": "bon",
+    "c": "bien",
+    "x": "Zum Verb dormir gehört das Adverb bien."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "joue",
+     "mieux",
+     "du piano",
+     "que",
+     "son professeur"
+    ],
+    "alt": [
+     "il joue du piano mieux que son professeur"
+    ],
+    "x": "Beim Verb jouer steht mieux, der Vergleich folgt mit que."
+   },
+   {
+    "t": "rewrite",
+    "s": "Marie est une bonne nageuse.",
+    "i": "Beginne mit «Marie nage».",
+    "a": [
+     "Marie nage bien."
+    ],
+    "x": "Beim Nomen nageuse steht bonne, beim Verb nager das Adverb bien."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "level": 1,
+  "rule": "Den Komparativ bildet man mit plus (mehr), moins (weniger) oder aussi (gleich) vor dem Adjektiv oder Adverb. «Als» und «wie» heissen beim Vergleich beide que. Das Adjektiv wird wie immer angeglichen. Nach que steht das betonte Pronomen: plus grand que moi. Bon hat die eigene Form meilleur.",
+  "form": "plus / moins / aussi + Adjektiv oder Adverb + que",
+  "ex": [
+   {
+    "en": "Ma sœur est plus grande que moi.",
+    "de": "Meine Schwester ist grösser als ich."
+   },
+   {
+    "en": "Le bus est moins cher que le train.",
+    "de": "Der Bus ist weniger teuer als der Zug."
+   },
+   {
+    "en": "Il court aussi vite que son entraîneur.",
+    "de": "Er rennt so schnell wie sein Trainer."
+   }
+  ],
+  "err": {
+   "wrong": "Elle est plus âgée comme moi.",
+   "right": "Elle est plus âgée que moi.",
+   "why": "«Als» und «wie» werden mit comme übersetzt. Beim Vergleich mit plus, moins, aussi steht aber immer que."
+  },
+  "tip": "Plus, moins, aussi: Der Partner heisst immer que.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "La Suisse est ___ que la France; on la traverse en quelques heures.",
+    "o": [
+     "plus petite",
+     "plus petit",
+     "aussi petite",
+     "plus grande"
+    ],
+    "x": "La Suisse ist weiblich, darum plus petite que."
+   },
+   {
+    "t": "gap",
+    "s": "Cet exercice est plus facile ___ le précédent.",
+    "o": [
+     "que",
+     "comme",
+     "de",
+     "qui"
+    ],
+    "x": "Nach plus + Adjektiv folgt der Vergleich mit que."
+   },
+   {
+    "t": "gap",
+    "s": "Les deux frères mesurent 1 mètre 75: Paul est ___ grand que Luc.",
+    "o": [
+     "aussi",
+     "autant",
+     "plus",
+     "moins"
+    ],
+    "x": "Gleichheit beim Adjektiv: aussi … que; autant steht bei Verben und Nomen."
+   },
+   {
+    "t": "error",
+    "s": "Mon sac est aussi lourd comme le tien.",
+    "w": "comme",
+    "c": "que",
+    "x": "«So … wie» heisst aussi … que."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "est",
+     "beaucoup",
+     "plus",
+     "patiente",
+     "que",
+     "moi"
+    ],
+    "x": "Beaucoup verstärkt plus; nach que steht das betonte Pronomen moi."
+   },
+   {
+    "t": "rewrite",
+    "s": "Le train est plus rapide que le bus.",
+    "i": "Beginne mit «Le bus» und verwende «moins».",
+    "a": [
+     "Le bus est moins rapide que le train."
+    ],
+    "x": "Plus rapide que wird umgekehrt zu moins rapide que."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "level": 2,
+  "rule": "Der Superlativ besteht aus dem bestimmten Artikel + plus oder moins + Adjektiv. Steht das Adjektiv hinter dem Nomen, wird der Artikel wiederholt: le livre le plus intéressant. «In» oder «von» danach heisst de: la plus haute tour de la ville. Mengen vergleicht man mit plus de, moins de, autant de + Nomen + que; am meisten heisst le plus de. Beim Adverb und beim Verb steht immer le plus: Elle court le plus vite.",
+  "form": "le/la/les plus + Adjektiv (+ de) | plus de, moins de, autant de + Nomen + que | le plus de + Nomen",
+  "ex": [
+   {
+    "en": "C'est la plus belle plage de Bretagne.",
+    "de": "Das ist der schönste Strand der Bretagne."
+   },
+   {
+    "en": "Voilà l'exercice le moins difficile.",
+    "de": "Da ist die am wenigsten schwierige Übung."
+   },
+   {
+    "en": "Il a autant de travail que toi.",
+    "de": "Er hat gleich viel Arbeit wie du."
+   },
+   {
+    "en": "Qui a marqué le plus de buts?",
+    "de": "Wer hat am meisten Tore geschossen?"
+   }
+  ],
+  "err": {
+   "wrong": "C'est le roman plus connu de Zola.",
+   "right": "C'est le roman le plus connu de Zola.",
+   "why": "Der Artikel steht scheinbar schon vor dem Nomen. Hinter dem Nomen muss er vor plus wiederholt werden."
+  },
+  "tip": "Adjektiv hinter dem Nomen: zweimal Artikel (la ville la plus chère).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "C'est ___ longue rue de la ville: elle mesure trois kilomètres.",
+    "o": [
+     "la plus",
+     "plus",
+     "le plus",
+     "la plus de"
+    ],
+    "x": "Superlativ vor dem weiblichen Nomen rue: la plus longue."
+   },
+   {
+    "t": "gap",
+    "s": "Cette année, nous avons ___ devoirs que l'année dernière; c'est épuisant.",
+    "o": [
+     "plus de",
+     "plus",
+     "plus des",
+     "aussi de"
+    ],
+    "x": "Beim Vergleich von Mengen steht plus de vor dem Nomen."
+   },
+   {
+    "t": "gap",
+    "s": "Il possède ___ livres que sa sœur: trois cents chacun.",
+    "o": [
+     "autant de",
+     "aussi de",
+     "autant",
+     "autant des"
+    ],
+    "x": "Gleiche Menge: autant de + Nomen + que."
+   },
+   {
+    "t": "error",
+    "s": "C'était la question plus difficile de tout l'examen.",
+    "w": "plus",
+    "c": "la plus",
+    "x": "Steht der Superlativ hinter dem Nomen, wird der Artikel wiederholt."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "lui",
+     "qui",
+     "a fait",
+     "le plus",
+     "de",
+     "fautes"
+    ],
+    "x": "Le plus de + Nomen: die grösste Menge."
+   },
+   {
+    "t": "rewrite",
+    "s": "Aucune rue n'est plus longue que la rue du Lac.",
+    "i": "Drücke dasselbe mit einem Superlativ aus. Beginne mit «La rue du Lac est la rue».",
+    "a": [
+     "La rue du Lac est la rue la plus longue.",
+     "La rue du Lac est la rue la plus longue de toutes.",
+     "La rue du Lac est la rue la plus longue de la ville."
+    ],
+    "x": "Hinter dem Nomen wird der Artikel wiederholt: la rue la plus longue."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "level": 2,
+  "rule": "Als Begleiter richtet sich tout nach dem Nomen, und danach folgt meist der Artikel: tout le temps (die ganze Zeit), toute la nuit, tous les jours (jeden Tag), toutes les semaines. In der Einzahl heisst es «ganz», in der Mehrzahl «alle» oder «jeder». Als Pronomen steht es allein: tout (alles), tous und toutes (alle); beim Pronomen tous spricht man das -s. Als Adverb («ganz») bleibt tout unverändert, ausser vor weiblichen Adjektiven mit Konsonant: toute seule.",
+  "form": "tout le | toute la | tous les | toutes les + Nomen",
+  "ex": [
+   {
+    "en": "Il a plu toute la nuit.",
+    "de": "Es hat die ganze Nacht geregnet."
+   },
+   {
+    "en": "Tous les élèves sont là.",
+    "de": "Alle Schüler sind da."
+   },
+   {
+    "en": "Tout est possible.",
+    "de": "Alles ist möglich."
+   },
+   {
+    "en": "Mes amies sont toutes venues.",
+    "de": "Meine Freundinnen sind alle gekommen."
+   }
+  ],
+  "err": {
+   "wrong": "Je cours toutes les jours.",
+   "right": "Je cours tous les jours.",
+   "why": "Vor les ist das Geschlecht nicht sichtbar. Jour ist männlich, also tous; toutes steht bei semaines oder années."
+  },
+  "tip": "Die männliche Mehrzahl verliert das zweite t: tous, nie «touts».",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Elle a passé ___ la journée à la bibliothèque.",
+    "o": [
+     "toute",
+     "tout",
+     "toutes",
+     "tous"
+    ],
+    "x": "Journée ist weiblich und Einzahl: toute la journée."
+   },
+   {
+    "t": "gap",
+    "s": "___ les invités sont arrivés en retard à cause de la neige.",
+    "o": [
+     "Tous",
+     "Tout",
+     "Toutes",
+     "Touts"
+    ],
+    "x": "Invités ist männlich und Mehrzahl: tous."
+   },
+   {
+    "t": "gap",
+    "s": "J'ai lu les lettres de Flaubert; ___ sont passionnantes.",
+    "o": [
+     "toutes",
+     "tous",
+     "tout",
+     "toute"
+    ],
+    "x": "Das Pronomen ersetzt les lettres (weiblich, Mehrzahl): toutes."
+   },
+   {
+    "t": "error",
+    "s": "Il fait du jogging tout les matins avant le travail.",
+    "w": "tout",
+    "c": "tous",
+    "x": "Matins ist männlich und Mehrzahl: tous les matins."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "a",
+     "tout",
+     "raconté",
+     "à sa",
+     "meilleure amie"
+    ],
+    "x": "Das Pronomen tout (alles) steht zwischen Hilfsverb und Partizip.",
+    "alt": [
+     "à sa meilleure amie elle a tout raconté"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Toute la classe a ri.",
+    "i": "Ersetze «la classe» durch «les filles» und passe alles an.",
+    "a": [
+     "Toutes les filles ont ri."
+    ],
+    "x": "Filles ist weiblich und Mehrzahl: toutes les filles ont."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "level": 1,
+  "rule": "Direkte Objektpronomen (ohne Präposition: Qui? Quoi?) sind me, te, le, la, les, nous, vous. Indirekte (à + Person: À qui?) sind me, te, lui, leur, nous, vous. Nur in der dritten Person sind die Formen verschieden; lui gilt für «ihm» und «ihr». Vor Vokal werden me, te, le, la zu m', t', l'. Entscheidend ist das französische Verb: téléphoner à, demander à, aber aider quelqu'un, écouter quelqu'un.",
+  "form": "direkt: le, la, l', les | indirekt (à + Person): lui, leur",
+  "ex": [
+   {
+    "en": "Ce livre? Je le lis pour l'école.",
+    "de": "Dieses Buch? Ich lese es für die Schule."
+   },
+   {
+    "en": "Je lui écris une carte.",
+    "de": "Ich schreibe ihm (oder ihr) eine Karte."
+   },
+   {
+    "en": "Nous leur faisons confiance.",
+    "de": "Wir vertrauen ihnen."
+   },
+   {
+    "en": "Elle l'a vu hier.",
+    "de": "Sie hat ihn gestern gesehen."
+   }
+  ],
+  "err": {
+   "wrong": "Je lui aide.",
+   "right": "Je l'aide.",
+   "why": "Im Deutschen steht bei «helfen» der Dativ (ihm). Aider hat im Französischen ein direktes Objekt."
+  },
+  "tip": "Verb + à + Person: lui oder leur; ohne à: le, la, les.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tu connais les voisins du troisième? – Oui, je ___ vois souvent dans l'escalier.",
+    "o": [
+     "les",
+     "leur",
+     "eux",
+     "la"
+    ],
+    "x": "Voir quelqu'un hat ein direktes Objekt in der Mehrzahl: les."
+   },
+   {
+    "t": "gap",
+    "s": "Pour les 80 ans de ma grand-mère, je ___ ai écrit un poème.",
+    "o": [
+     "lui",
+     "la",
+     "elle",
+     "le"
+    ],
+    "x": "Écrire à quelqu'un: indirektes Objekt in der Einzahl, also lui."
+   },
+   {
+    "t": "gap",
+    "s": "Quand les élèves posent une question, le professeur ___ répond patiemment.",
+    "o": [
+     "leur",
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "x": "Répondre à quelqu'un: indirektes Objekt in der Mehrzahl, also leur ohne -s."
+   },
+   {
+    "t": "error",
+    "s": "Mon grand-père vit seul; je le téléphone tous les dimanches.",
+    "w": "le",
+    "c": "lui",
+    "x": "Téléphoner à quelqu'un verlangt das indirekte Pronomen lui."
+   },
+   {
+    "t": "order",
+    "p": [
+     "nous",
+     "leur",
+     "avons",
+     "déjà",
+     "montré",
+     "les photos"
+    ],
+    "x": "Montrer à quelqu'un: Leur steht vor dem Hilfsverb."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle aide ses parents.",
+    "i": "Ersetze «ses parents» durch ein Pronomen.",
+    "a": [
+     "Elle les aide."
+    ],
+    "x": "Aider hat ein direktes Objekt, darum les und nicht leur."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "level": 1,
+  "rule": "Das Objektpronomen steht direkt vor dem Verb: Je le connais. Im passé composé steht es vor dem Hilfsverb: Je l'ai vu. Hängt ein Infinitiv von einem Verb wie vouloir, pouvoir, devoir oder aller ab, steht es vor dem Infinitiv, zu dem es gehört: Je veux le voir. Bei der Verneinung bleiben Pronomen und Verb zusammen zwischen ne und pas: Je ne le connais pas.",
+  "form": "Subjekt (+ ne) + Pronomen + Verb oder Hilfsverb (+ pas) | Verb + Pronomen + Infinitiv",
+  "ex": [
+   {
+    "en": "Je t'attends devant la gare.",
+    "de": "Ich warte vor dem Bahnhof auf dich."
+   },
+   {
+    "en": "Nous les avons rencontrés à Nice.",
+    "de": "Wir haben sie in Nizza getroffen."
+   },
+   {
+    "en": "Elle peut nous aider.",
+    "de": "Sie kann uns helfen."
+   },
+   {
+    "en": "Je ne lui ai pas parlé.",
+    "de": "Ich habe nicht mit ihm gesprochen."
+   }
+  ],
+  "err": {
+   "wrong": "Je vois le demain.",
+   "right": "Je le vois demain.",
+   "why": "Im Deutschen steht das Pronomen hinter dem Verb («Ich sehe ihn»). Im Französischen steht es davor."
+  },
+  "tip": "Das Pronomen klebt immer vor dem Verb, zu dem es gehört.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Ce film a l'air drôle; je ___ avec toi samedi soir.",
+    "h": "vouloir voir",
+    "o": [
+     "veux le voir",
+     "le veux voir",
+     "veux voir le",
+     "veux lui voir"
+    ],
+    "x": "Das Pronomen gehört zu voir und steht direkt vor diesem Infinitiv."
+   },
+   {
+    "t": "gap",
+    "s": "Mes clés étaient sous le canapé! Je ___ trouvées ce matin.",
+    "o": [
+     "les ai",
+     "ai les",
+     "leur ai",
+     "ai leur"
+    ],
+    "x": "Im passé composé steht das Pronomen vor dem Hilfsverb: je les ai trouvées."
+   },
+   {
+    "t": "gap",
+    "s": "Cette chanson est horrible; je ___ du tout.",
+    "h": "aimer",
+    "o": [
+     "ne l'aime pas",
+     "n'aime la pas",
+     "l'aime ne pas",
+     "n'aime pas la"
+    ],
+    "x": "Ne und pas umschliessen Pronomen und Verb zusammen."
+   },
+   {
+    "t": "error",
+    "s": "Ton message est long, mais je vais lire le ce soir.",
+    "w": "lire le",
+    "c": "le lire",
+    "x": "Das Pronomen steht vor dem Infinitiv, nicht dahinter."
+   },
+   {
+    "t": "order",
+    "p": [
+     "elle",
+     "ne",
+     "nous",
+     "a",
+     "pas",
+     "encore",
+     "répondu"
+    ],
+    "x": "Reihenfolge: ne + Pronomen + Hilfsverb + pas encore + Partizip."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je vais inviter mes cousins.",
+    "i": "Ersetze «mes cousins» durch ein Pronomen.",
+    "a": [
+     "Je vais les inviter."
+    ],
+    "x": "Les gehört zu inviter und steht vor dem Infinitiv."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "level": 2,
+  "rule": "Y ersetzt eine Ortsangabe mit à, en, dans, sur, chez: Je vais à Paris. – J'y vais. Es ersetzt auch à + Sache oder Gedanke: Je pense à l'avenir. – J'y pense («daran»). Bei Personen steht nicht y, sondern lui oder leur, bei penser à, tenir à und einigen anderen à + betontes Pronomen: Je pense à lui. Y steht wie die anderen Pronomen vor dem Verb. Für die Herkunft (de + Ort) braucht es en.",
+  "form": "à, en, dans, chez … + Ort → y | à + Sache → y | à + Person → lui, leur oder à lui, à elle",
+  "ex": [
+   {
+    "en": "La gare? J'y vais à pied.",
+    "de": "Zum Bahnhof? Ich gehe zu Fuss hin."
+   },
+   {
+    "en": "Tu crois au destin? – Non, je n'y crois pas.",
+    "de": "Glaubst du ans Schicksal? – Nein, ich glaube nicht daran."
+   },
+   {
+    "en": "Nous y sommes restés deux jours.",
+    "de": "Wir sind zwei Tage dort geblieben."
+   },
+   {
+    "en": "Elle s'y intéresse beaucoup.",
+    "de": "Sie interessiert sich sehr dafür."
+   }
+  ],
+  "err": {
+   "wrong": "Tu connais Rome? – Oui, je suis allé là.",
+   "right": "Tu connais Rome? – Oui, j'y suis allé.",
+   "why": "«Dorthin» wird mit là übersetzt. Für einen schon genannten Ort steht y vor dem Verb."
+  },
+  "tip": "Y = «dort, dorthin» oder «daran, darauf» (à + Sache).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Nous adorons la Bretagne; nous ___ allons chaque été.",
+    "o": [
+     "y",
+     "en",
+     "la",
+     "là"
+    ],
+    "x": "Y ersetzt en Bretagne, den Zielort, und steht vor dem Verb."
+   },
+   {
+    "t": "gap",
+    "s": "L'avenir du climat l'inquiète; il ___ pense tous les jours.",
+    "o": [
+     "y",
+     "lui",
+     "en",
+     "la"
+    ],
+    "x": "Penser à + Sache: y («daran»)."
+   },
+   {
+    "t": "gap",
+    "s": "Ce voyage coûtait trop cher; finalement, nous ___ avons renoncé.",
+    "o": [
+     "y",
+     "le",
+     "en",
+     "lui"
+    ],
+    "x": "Renoncer à + Sache: y («darauf»)."
+   },
+   {
+    "t": "error",
+    "s": "Je connais bien Bâle, car je suis y né.",
+    "w": "suis y",
+    "c": "y suis",
+    "x": "Im passé composé steht y vor dem Hilfsverb."
+   },
+   {
+    "t": "order",
+    "p": [
+     "nous",
+     "n'y",
+     "sommes",
+     "jamais",
+     "retournés",
+     "ensemble"
+    ],
+    "x": "Y steht direkt vor dem Hilfsverb, ne davor."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je pense à mes vacances.",
+    "i": "Ersetze «à mes vacances» durch ein Pronomen.",
+    "a": [
+     "J'y pense."
+    ],
+    "x": "À + Sache wird durch y ersetzt; je wird vor y zu j'."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "level": 2,
+  "rule": "En ersetzt eine unbestimmte Menge mit du, de la, des: Tu veux du thé? – Oui, j'en veux. Bei Zahlen und Mengenwörtern steht en vor dem Verb, die Zahl bleibt dahinter stehen: J'en ai trois. En ersetzt auch de + Sache oder Ort: Il parle de son projet. – Il en parle («davon»). Bei de + Person steht das betonte Pronomen: Il parle de moi. Eine bestimmte Sache ersetzt man dagegen durch le, la, les.",
+  "form": "du, de la, des + Nomen → en | Zahl oder Menge + Nomen → en … Zahl | de + Sache oder Ort → en",
+  "ex": [
+   {
+    "en": "Du sucre? Non, je n'en prends jamais.",
+    "de": "Zucker? Nein, ich nehme nie welchen."
+   },
+   {
+    "en": "Combien de langues parles-tu? – J'en parle quatre.",
+    "de": "Wie viele Sprachen sprichst du? – Ich spreche vier."
+   },
+   {
+    "en": "J'en ai besoin demain.",
+    "de": "Ich brauche es morgen."
+   },
+   {
+    "en": "Il en reste beaucoup.",
+    "de": "Es ist noch viel (davon) übrig."
+   }
+  ],
+  "err": {
+   "wrong": "Tu as des frères? – Oui, j'ai deux.",
+   "right": "Tu as des frères? – Oui, j'en ai deux.",
+   "why": "Im Deutschen genügt die Zahl allein («Ich habe zwei»). Im Französischen muss en das fehlende Nomen vertreten."
+  },
+  "tip": "Zahl ohne Nomen? Dann gehört en vors Verb.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Ces abricots sont délicieux; je vais ___ acheter un kilo.",
+    "o": [
+     "en",
+     "les",
+     "y",
+     "des"
+    ],
+    "x": "Vor der Mengenangabe un kilo vertritt en das Nomen (un kilo d'abricots)."
+   },
+   {
+    "t": "gap",
+    "s": "Vous avez des frères et sœurs? – Oui, nous ___ avons deux.",
+    "o": [
+     "en",
+     "les",
+     "y",
+     "des"
+    ],
+    "x": "Bei einer Zahl ohne Nomen steht en vor dem Verb."
+   },
+   {
+    "t": "gap",
+    "s": "Ce projet la passionne; elle ___ parle à tout le monde.",
+    "o": [
+     "en",
+     "le",
+     "y",
+     "lui"
+    ],
+    "x": "Parler de + Sache: en («davon»)."
+   },
+   {
+    "t": "error",
+    "s": "Combien d'œufs as-tu achetés? – J'ai acheté six.",
+    "w": "J'ai",
+    "c": "J'en ai",
+    "x": "Steht die Zahl ohne Nomen, braucht es en vor dem Hilfsverb."
+   },
+   {
+    "t": "order",
+    "p": [
+     "il",
+     "n'y",
+     "en",
+     "a",
+     "plus",
+     "dans",
+     "le frigo"
+    ],
+    "x": "En ersetzt die Menge und steht nach y direkt vor dem Verb: il n'y en a plus.",
+    "alt": [
+     "dans le frigo il n'y en a plus"
+    ]
+   },
+   {
+    "t": "rewrite",
+    "s": "Il a besoin de ce dictionnaire.",
+    "i": "Ersetze «de ce dictionnaire» durch ein Pronomen.",
+    "a": [
+     "Il en a besoin."
+    ],
+    "x": "Avoir besoin de + Sache: en."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "level": 2,
+  "rule": "Stehen zwei Pronomen vor dem Verb, gilt eine feste Reihenfolge: zuerst me, te, se, nous, vous; dann le, la, les; dann lui, leur; dann y; zuletzt en. Es heisst also il me le donne, aber je le lui donne. Bei einem Infinitiv stehen beide vor dem Infinitiv, im passé composé beide vor dem Hilfsverb. Vor en heisst es m'en, t'en, aber lui en.",
+  "form": "me, te, se, nous, vous > le, la, les > lui, leur > y > en > Verb",
+  "ex": [
+   {
+    "en": "Ce secret, elle me l'a confié.",
+    "de": "Dieses Geheimnis hat sie mir anvertraut."
+   },
+   {
+    "en": "Je le leur ai expliqué.",
+    "de": "Ich habe es ihnen erklärt."
+   },
+   {
+    "en": "Tu peux nous en donner?",
+    "de": "Kannst du uns welche geben?"
+   },
+   {
+    "en": "Je ne lui en veux pas.",
+    "de": "Ich nehme es ihm nicht übel."
+   }
+  ],
+  "err": {
+   "wrong": "Je lui le dis.",
+   "right": "Je le lui dis.",
+   "why": "Man überträgt das Muster von «il me le dit». Bei lui und leur steht das direkte Pronomen aber zuerst."
+  },
+  "tip": "Le, la, les stehen in der Mitte: nach me, te, nous, vous, aber vor lui, leur.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tu as oublié ton pull chez moi. Je ___ rapporterai demain.",
+    "o": [
+     "te le",
+     "le te",
+     "toi le",
+     "le toi"
+    ],
+    "x": "Te steht vor le: je te le rapporterai."
+   },
+   {
+    "t": "gap",
+    "s": "Ma petite sœur adore cette chanson, alors je ___ chante tous les soirs.",
+    "o": [
+     "la lui",
+     "lui la",
+     "la elle",
+     "elle la"
+    ],
+    "x": "Das direkte Pronomen la steht vor lui."
+   },
+   {
+    "t": "gap",
+    "s": "Les enfants adorent les crêpes; leur père ___ prépare une dizaine chaque dimanche.",
+    "o": [
+     "leur en",
+     "en leur",
+     "leur les",
+     "les leur"
+    ],
+    "x": "Vor der Menge une dizaine steht en, und zwar nach leur."
+   },
+   {
+    "t": "error",
+    "s": "Paul ne connaît pas la vérité; je vais lui la dire.",
+    "w": "lui la",
+    "c": "la lui",
+    "x": "Le, la, les stehen vor lui und leur."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je",
+     "ne",
+     "vous",
+     "l'ai",
+     "pas",
+     "encore",
+     "dit"
+    ],
+    "x": "Vous steht vor l', beide stehen vor dem Hilfsverb und nach ne."
+   },
+   {
+    "t": "rewrite",
+    "s": "Il donne la clé à Marie.",
+    "i": "Ersetze «la clé» und «à Marie» durch Pronomen.",
+    "a": [
+     "Il la lui donne."
+    ],
+    "x": "La (direkt) steht vor lui (indirekt)."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "level": 2,
+  "rule": "Beim bejahten Imperativ stehen die Pronomen hinter dem Verb, mit Bindestrich: Prends-le! Me und te werden dabei zu moi und toi: Écoute-moi! Bei zwei Pronomen kommt le, la, les zuerst: donne-le-moi, dis-le-lui. Vor en heisst es m'en und t'en: donne-m'en. Vor y und en bekommt die du-Form ein -s: vas-y, parles-en. Ist der Imperativ verneint, gilt die normale Stellung vor dem Verb: Ne me le donne pas!",
+  "form": "bejaht: Verb-le/la/les-moi/toi/lui/nous/leur | verneint: ne + Pronomen + Verb + pas",
+  "ex": [
+   {
+    "en": "Dis-moi la vérité!",
+    "de": "Sag mir die Wahrheit!"
+   },
+   {
+    "en": "Cette photo est belle, montre-la-leur!",
+    "de": "Dieses Foto ist schön, zeig es ihnen!"
+   },
+   {
+    "en": "Prends-en deux!",
+    "de": "Nimm zwei davon!"
+   },
+   {
+    "en": "Ne lui dis rien!",
+    "de": "Sag ihm nichts!"
+   }
+  ],
+  "err": {
+   "wrong": "Donne-moi-le!",
+   "right": "Donne-le-moi!",
+   "why": "Im Deutschen ist beides möglich («Gib mir das», «Gib es mir»). Im Französischen steht le, la, les immer direkt nach dem Verb."
+  },
+  "tip": "Donne-le-moi: zuerst die Sache, dann die Person.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "C'est mon cahier, ___, s'il te plaît!",
+    "h": "rendre",
+    "o": [
+     "rends-le-moi",
+     "rends-moi-le",
+     "me le rends",
+     "rends-le-me"
+    ],
+    "x": "Bejahter Imperativ: Verb, dann le, dann moi."
+   },
+   {
+    "t": "gap",
+    "s": "Tu as envie d'aller à cette fête? Alors, ___!",
+    "h": "aller",
+    "o": [
+     "vas-y",
+     "va-y",
+     "y va",
+     "vas-en"
+    ],
+    "x": "Vor y bekommt va ein -s: vas-y."
+   },
+   {
+    "t": "gap",
+    "s": "Cette histoire est un secret: ne ___ à personne!",
+    "h": "raconter",
+    "o": [
+     "la raconte",
+     "raconte-la",
+     "la racontes",
+     "lui raconte"
+    ],
+    "x": "Im verneinten Imperativ steht das Pronomen vor dem Verb; die du-Form auf -er hat kein -s."
+   },
+   {
+    "t": "error",
+    "s": "Ces fleurs sont pour Léa: donne-lui-les ce soir.",
+    "w": "donne-lui-les",
+    "c": "donne-les-lui",
+    "x": "Das direkte Pronomen les steht direkt nach dem Verb, dann folgt lui."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ne",
+     "me",
+     "le",
+     "rends",
+     "pas",
+     "trop tard"
+    ],
+    "x": "Verneint stehen die Pronomen in normaler Reihenfolge vor dem Verb: me vor le."
+   },
+   {
+    "t": "rewrite",
+    "s": "Parle à tes parents!",
+    "i": "Ersetze «à tes parents» durch ein Pronomen.",
+    "a": [
+     "Parle-leur!"
+    ],
+    "x": "Parler à + Personen: leur, beim bejahten Imperativ hinter dem Verb."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "level": 1,
+  "rule": "Die betonten Pronomen (pronoms toniques) sind moi, toi, lui, elle, nous, vous, eux, elles. Sie stehen nach Präpositionen (avec moi, chez eux), nach c'est (c'est toi) und nach que im Vergleich (plus grand que lui). Sie stehen auch allein (Qui? – Moi!) oder heben das Subjekt hervor: Moi, je reste. Bei allgemeinen Subjekten wie on oder chacun steht soi: chacun pour soi.",
+  "form": "Präposition, c'est, que oder Hervorhebung + moi, toi, lui, elle, nous, vous, eux, elles",
+  "ex": [
+   {
+    "en": "Je pars sans eux.",
+    "de": "Ich gehe ohne sie."
+   },
+   {
+    "en": "Lui, il ne dit jamais rien.",
+    "de": "Er sagt nie etwas."
+   },
+   {
+    "en": "Ce cadeau est pour elle.",
+    "de": "Dieses Geschenk ist für sie."
+   },
+   {
+    "en": "Moi aussi, j'ai faim.",
+    "de": "Ich habe auch Hunger."
+   }
+  ],
+  "err": {
+   "wrong": "Je travaille avec ils.",
+   "right": "Je travaille avec eux.",
+   "why": "Im Deutschen heisst es «mit ihnen», und man greift zu einer bekannten Form wie ils oder leur. Nach einer Präposition braucht es das betonte Pronomen."
+  },
+  "tip": "Nach avec, pour, sans, chez: moi, toi, lui, eux.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Tu viens au concert avec ___? J'ai deux billets.",
+    "o": [
+     "moi",
+     "me",
+     "je",
+     "mon"
+    ],
+    "x": "Nach der Präposition avec steht das betonte Pronomen."
+   },
+   {
+    "t": "gap",
+    "s": "Mes parents adorent voyager; sans ___, je n'aurais jamais vu l'Islande.",
+    "o": [
+     "eux",
+     "leur",
+     "ils",
+     "les"
+    ],
+    "x": "Nach sans steht das betonte Pronomen; mes parents ist Mehrzahl: eux."
+   },
+   {
+    "t": "gap",
+    "s": "___, il préfère la montagne, mais sa femme aime la mer.",
+    "o": [
+     "Lui",
+     "Il",
+     "Le",
+     "Eux"
+    ],
+    "x": "Zur Hervorhebung von il steht das betonte Pronomen lui."
+   },
+   {
+    "t": "error",
+    "s": "Mon frère est plus grand que je, mais moins rapide.",
+    "w": "je",
+    "c": "moi",
+    "x": "Nach que im Vergleich steht das betonte Pronomen moi."
+   },
+   {
+    "t": "order",
+    "p": [
+     "c'est",
+     "toi",
+     "qui",
+     "as",
+     "oublié",
+     "les clés"
+    ],
+    "x": "Nach c'est steht toi; das Verb richtet sich danach: toi qui as."
+   },
+   {
+    "t": "rewrite",
+    "s": "Je dors chez mes amis.",
+    "i": "Ersetze «mes amis» durch ein Pronomen.",
+    "a": [
+     "Je dors chez eux."
+    ],
+    "x": "Nach chez steht das betonte Pronomen eux."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "level": 1,
+  "rule": "Der Possessivbegleiter richtet sich nach dem Besitz, nicht nach der besitzenden Person: son père heisst «sein Vater» und «ihr Vater». Vor weiblichen Nomen mit Vokal oder stummem h steht mon, ton, son statt ma, ta, sa: mon amie, son histoire. Bei mehreren Besitzern heisst es notre, votre, leur in der Einzahl und nos, vos, leurs in der Mehrzahl. Leur hat nie ein weibliches -e.",
+  "form": "mon, ma, mes | ton, ta, tes | son, sa, ses | notre, nos | votre, vos | leur, leurs",
+  "ex": [
+   {
+    "en": "Marie aime son frère et sa sœur.",
+    "de": "Marie liebt ihren Bruder und ihre Schwester."
+   },
+   {
+    "en": "Mon école est loin d'ici.",
+    "de": "Meine Schule ist weit von hier."
+   },
+   {
+    "en": "Ils cherchent leurs clés.",
+    "de": "Sie suchen ihre Schlüssel."
+   },
+   {
+    "en": "Où sont vos parents?",
+    "de": "Wo sind Ihre Eltern?"
+   }
+  ],
+  "err": {
+   "wrong": "Anne parle avec sa père.",
+   "right": "Anne parle avec son père.",
+   "why": "Im Deutschen zeigt «ihr» das Geschlecht der Besitzerin. Im Französischen zählt nur das Nomen danach: père ist männlich."
+  },
+  "tip": "Schau nach rechts auf das Nomen, nicht nach links auf die Person.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Je te présente ___ amie Claire; nous avons grandi ensemble.",
+    "o": [
+     "mon",
+     "ma",
+     "mes",
+     "la mienne"
+    ],
+    "x": "Amie ist weiblich, beginnt aber mit Vokal, darum mon."
+   },
+   {
+    "t": "gap",
+    "s": "Les voisins ont vendu ___ maison et sont partis en Espagne.",
+    "o": [
+     "leur",
+     "leurs",
+     "son",
+     "ses"
+    ],
+    "x": "Mehrere Besitzer, aber ein einziges Haus: leur maison."
+   },
+   {
+    "t": "gap",
+    "s": "Madame Girard cherche partout ___ sac à main.",
+    "o": [
+     "son",
+     "sa",
+     "ses",
+     "leurs"
+    ],
+    "x": "Sac ist männlich und Einzahl, also son, obwohl die Besitzerin eine Frau ist."
+   },
+   {
+    "t": "error",
+    "s": "Les élèves ont rangé leur affaires avant de sortir.",
+    "w": "leur",
+    "c": "leurs",
+    "x": "Affaires steht in der Mehrzahl, also leurs."
+   },
+   {
+    "t": "order",
+    "p": [
+     "son",
+     "histoire",
+     "d'amour",
+     "a",
+     "touché",
+     "tout",
+     "le public"
+    ],
+    "x": "Histoire ist weiblich mit stummem h, darum son histoire."
+   },
+   {
+    "t": "rewrite",
+    "s": "C'est ma nouvelle école.",
+    "i": "Lass das Adjektiv «nouvelle» weg und passe den Begleiter an.",
+    "a": [
+     "C'est mon école."
+    ],
+    "x": "Ohne Adjektiv folgt direkt ein Vokal, darum mon école."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "level": 2,
+  "rule": "Das Possessivpronomen ersetzt Begleiter und Nomen: mon vélo – le mien. Es hat immer den bestimmten Artikel und richtet sich in Geschlecht und Zahl nach dem ersetzten Nomen: le mien, la mienne, les miens, les miennes. Für mehrere Besitzer: le nôtre, le vôtre, le leur (Mehrzahl les nôtres, les vôtres, les leurs). Le nôtre und le vôtre haben einen accent circonflexe, notre und votre nicht. À und de verschmelzen: au mien, du tien.",
+  "form": "le/la/les + mien, tien, sien (angeglichen) | nôtre(s), vôtre(s), leur(s)",
+  "ex": [
+   {
+    "en": "Ta chambre est plus claire que la mienne.",
+    "de": "Dein Zimmer ist heller als meines."
+   },
+   {
+    "en": "Nos vacances étaient courtes; et les vôtres?",
+    "de": "Unsere Ferien waren kurz; und eure?"
+   },
+   {
+    "en": "J'ai apporté mes livres, mais Luc a oublié les siens.",
+    "de": "Ich habe meine Bücher mitgebracht, aber Luc hat seine vergessen."
+   },
+   {
+    "en": "Je m'occupe de mon chien et du tien.",
+    "de": "Ich kümmere mich um meinen Hund und um deinen."
+   }
+  ],
+  "err": {
+   "wrong": "Ce n'est pas mon stylo, c'est tien.",
+   "right": "Ce n'est pas mon stylo, c'est le tien.",
+   "why": "Im Deutschen steht «deiner» ohne Artikel. Das französische Possessivpronomen braucht immer le, la oder les."
+  },
+  "tip": "Ohne Nomen mit Artikel und Dach: notre maison, aber la nôtre.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Mon téléphone est vieux, mais ___ est tout neuf: tu l'as acheté hier.",
+    "o": [
+     "le tien",
+     "la tienne",
+     "ton",
+     "les tiens"
+    ],
+    "x": "Ersetzt wird ton téléphone (männlich, Einzahl): le tien."
+   },
+   {
+    "t": "gap",
+    "s": "Voici ma valise; où est ___, Madame?",
+    "o": [
+     "la vôtre",
+     "la votre",
+     "votre",
+     "le vôtre"
+    ],
+    "x": "Valise ist weiblich; das Pronomen vôtre hat Artikel und accent circonflexe."
+   },
+   {
+    "t": "gap",
+    "s": "Nous laissons notre voiture dans la rue; les voisins mettent ___ au garage.",
+    "o": [
+     "la leur",
+     "le leur",
+     "leur",
+     "la leure"
+    ],
+    "x": "Ersetzt wird leur voiture (weiblich): la leur, ohne weibliches -e."
+   },
+   {
+    "t": "error",
+    "s": "Ton avis m'intéresse, mais mien compte aussi.",
+    "w": "mien",
+    "c": "le mien",
+    "x": "Das Possessivpronomen steht immer mit dem bestimmten Artikel."
+   },
+   {
+    "t": "order",
+    "p": [
+     "vos",
+     "idées",
+     "sont",
+     "plus",
+     "originales",
+     "que",
+     "les nôtres"
+    ],
+    "alt": [
+     "les nôtres sont plus originales que vos idées"
+    ],
+    "x": "Les nôtres ersetzt nos idées, mit Artikel und accent circonflexe."
+   },
+   {
+    "t": "rewrite",
+    "s": "Cette place est ma place.",
+    "i": "Ersetze «ma place» durch ein Possessivpronomen.",
+    "a": [
+     "Cette place est la mienne."
+    ],
+    "x": "Place ist weiblich: la mienne."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "level": 2,
+  "rule": "Der Demonstrativbegleiter steht vor dem Nomen: ce livre, cet homme (männlich vor Vokal oder stummem h), cette ville, ces gens. Das Demonstrativpronomen ersetzt das Nomen: celui, celle, ceux, celles. Es steht nie allein, sondern mit -ci oder -là, mit de (celui de Paul) oder mit einem Relativsatz (celle qui parle). Ceux qui heisst allgemein «diejenigen, die».",
+  "form": "ce, cet, cette, ces + Nomen | celui, celle, ceux, celles + -ci/-là, de oder Relativsatz",
+  "ex": [
+   {
+    "en": "Cet hiver est très doux.",
+    "de": "Dieser Winter ist sehr mild."
+   },
+   {
+    "en": "Mon vélo est cassé; je prends celui de ma sœur.",
+    "de": "Mein Velo ist kaputt; ich nehme das meiner Schwester."
+   },
+   {
+    "en": "Quelles chaussures? – Celles-là.",
+    "de": "Welche Schuhe? – Die da."
+   },
+   {
+    "en": "Ceux qui savent se taisent.",
+    "de": "Diejenigen, die es wissen, schweigen."
+   }
+  ],
+  "err": {
+   "wrong": "Ma voiture et cette de mon père",
+   "right": "Ma voiture et celle de mon père",
+   "why": "Deutsch «die» oder «diese» kann Begleiter und Pronomen sein. Ohne Nomen braucht das Französische celle."
+  },
+  "tip": "Mit Nomen ce, cet, cette, ces; ohne Nomen celui, celle, ceux, celles.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "À qui appartient ___ ordinateur oublié sur la table?",
+    "o": [
+     "cet",
+     "ce",
+     "cette",
+     "ces"
+    ],
+    "x": "Ordinateur ist männlich und beginnt mit Vokal, also cet."
+   },
+   {
+    "t": "gap",
+    "s": "Je préfère les romans de Camus à ___ de Sartre.",
+    "o": [
+     "ceux",
+     "celles",
+     "ces",
+     "eux"
+    ],
+    "x": "Ersetzt wird les romans (männlich, Mehrzahl) vor de: ceux."
+   },
+   {
+    "t": "gap",
+    "s": "De toutes ses chansons, ___ que je préfère parle de la mer.",
+    "o": [
+     "celle",
+     "cette",
+     "celui",
+     "celles"
+    ],
+    "x": "Gemeint ist ein Lied (weiblich, Einzahl; parle), gefolgt von einem Relativsatz: celle que."
+   },
+   {
+    "t": "error",
+    "s": "Cette robe-ci est plus élégante que cette-là.",
+    "w": "cette-là",
+    "c": "celle-là",
+    "x": "Ohne Nomen steht das Pronomen celle-là."
+   },
+   {
+    "t": "order",
+    "p": [
+     "je",
+     "ne",
+     "connais",
+     "pas",
+     "celui",
+     "qui",
+     "a téléphoné"
+    ],
+    "x": "Celui wird durch den Relativsatz mit qui bestimmt: «derjenige, der»."
+   },
+   {
+    "t": "rewrite",
+    "s": "Cet acteur est célèbre.",
+    "i": "Ersetze «acteur» durch «actrice» und passe alles an.",
+    "a": [
+     "Cette actrice est célèbre."
+    ],
+    "x": "Actrice ist weiblich, also cette, auch vor Vokal."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "level": 2,
+  "rule": "C'est (Mehrzahl ce sont) steht vor einem Nomen mit Begleiter, vor Namen und vor betonten Pronomen: C'est un ami. C'est Paul. Il est oder elle est steht vor einem Adjektiv, das eine bestimmte Person oder Sache beschreibt, und vor Berufen ohne Artikel: Elle est médecin. Fasst man eine ganze Situation zusammen, heisst es c'est + Adjektiv in der männlichen Form: Nager, c'est agréable. Vor einem Infinitiv mit de steht gepflegt il est: Il est interdit de fumer (mündlich auch c'est).",
+  "form": "c'est / ce sont + Begleiter + Nomen | il/elle est + Adjektiv oder Beruf ohne Artikel",
+  "ex": [
+   {
+    "en": "C'est une actrice très connue.",
+    "de": "Sie ist eine sehr bekannte Schauspielerin."
+   },
+   {
+    "en": "Il est journaliste à Berne.",
+    "de": "Er ist Journalist in Bern."
+   },
+   {
+    "en": "Ce sont mes cousins.",
+    "de": "Das sind meine Cousins."
+   },
+   {
+    "en": "Ta robe? Elle est magnifique!",
+    "de": "Dein Kleid? Es ist wunderschön!"
+   }
+  ],
+  "err": {
+   "wrong": "Il est un bon professeur.",
+   "right": "C'est un bon professeur.",
+   "why": "Im Deutschen sagt man «Er ist ein guter Lehrer». Vor Artikel + Nomen steht im Französischen c'est, nicht il est."
+  },
+  "tip": "Folgt un, une, le, la oder mon, dann c'est.",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Regarde cette femme sur la photo: ___ ma première maîtresse d'école.",
+    "o": [
+     "c'est",
+     "elle est",
+     "il est",
+     "ce sont"
+    ],
+    "x": "Vor Begleiter + Nomen (ma maîtresse) steht c'est."
+   },
+   {
+    "t": "gap",
+    "s": "Que fait ton père dans la vie? – ___ architecte.",
+    "o": [
+     "Il est",
+     "C'est",
+     "Ce sont",
+     "Il a"
+    ],
+    "x": "Vor einer Berufsbezeichnung ohne Artikel steht il est."
+   },
+   {
+    "t": "gap",
+    "s": "Voyager seule, ___ parfois fatigant, mais on apprend beaucoup.",
+    "o": [
+     "c'est",
+     "il est",
+     "elle est",
+     "ce sont"
+    ],
+    "x": "Ein vorangestellter Infinitiv wird mit c'est + Adjektiv in der männlichen Form aufgenommen."
+   },
+   {
+    "t": "error",
+    "s": "Ma sœur aime son métier: c'est infirmière à Lausanne.",
+    "w": "c'est",
+    "c": "elle est",
+    "x": "Vor dem Beruf ohne Artikel steht elle est; mit Artikel hiesse es c'est une infirmière."
+   },
+   {
+    "t": "order",
+    "p": [
+     "ce",
+     "sont",
+     "des",
+     "questions",
+     "très",
+     "importantes"
+    ],
+    "x": "Vor einem Nomen in der Mehrzahl mit Artikel steht ce sont."
+   },
+   {
+    "t": "rewrite",
+    "s": "Elle est avocate.",
+    "i": "Beginne mit «C'est» und ergänze das Adjektiv «excellent» in der richtigen Form.",
+    "a": [
+     "C'est une excellente avocate.",
+     "C'est une avocate excellente."
+    ],
+    "x": "Mit Adjektiv braucht der Beruf einen Artikel, und davor steht c'est."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "level": 3,
+  "rule": "Chaque ist Begleiter (chaque élève), chacun und chacune sind Pronomen (jeder, jede). Quelques steht vor dem Nomen, quelques-uns und quelques-unes stehen allein (einige). Aucun, aucune (kein einziger) braucht immer ne vor dem Verb, aber kein pas: Aucun train ne part. N'importe qui heisst «irgendwer, jeder Beliebige», n'importe quoi «irgendetwas», n'importe où «irgendwo», n'importe quel + Nomen «jeder beliebige». Plusieurs (mehrere) ist unveränderlich.",
+  "form": "chacun(e) | quelques-uns, quelques-unes | aucun(e) … ne | n'importe qui, quoi, où, quand, quel",
+  "ex": [
+   {
+    "en": "Chacun a ses défauts.",
+    "de": "Jeder hat seine Fehler."
+   },
+   {
+    "en": "Quelques-unes de ces lettres sont perdues.",
+    "de": "Einige dieser Briefe sind verloren."
+   },
+   {
+    "en": "Je n'ai reçu aucune réponse.",
+    "de": "Ich habe keine einzige Antwort bekommen."
+   },
+   {
+    "en": "Ne dis pas n'importe quoi!",
+    "de": "Red keinen Unsinn!"
+   }
+  ],
+  "err": {
+   "wrong": "Chaque a donné son avis.",
+   "right": "Chacun a donné son avis.",
+   "why": "Deutsch «jeder» ist Begleiter und Pronomen zugleich. Chaque braucht immer ein Nomen; allein steht chacun."
+  },
+  "tip": "Mit Nomen kurz (chaque, quelques), ohne Nomen mit un (chacun, quelques-uns).",
+  "q": [
+   {
+    "t": "gap",
+    "s": "Les garçons de l'équipe étaient ravis: ___ a reçu une médaille.",
+    "o": [
+     "chacun",
+     "chaque",
+     "chacune",
+     "quelques-uns"
+    ],
+    "x": "Ohne Nomen steht das Pronomen; les garçons ist männlich: chacun."
+   },
+   {
+    "t": "gap",
+    "s": "J'avais invité trente personnes, mais ___ seulement sont venues.",
+    "o": [
+     "quelques-unes",
+     "quelques-uns",
+     "quelques",
+     "chacune"
+    ],
+    "x": "Personnes ist weiblich, das Pronomen steht ohne Nomen: quelques-unes."
+   },
+   {
+    "t": "gap",
+    "s": "La porte n'est jamais fermée à clé: ___ peut entrer.",
+    "o": [
+     "n'importe qui",
+     "n'importe quoi",
+     "n'importe où",
+     "n'importe quel"
+    ],
+    "x": "Gemeint ist jede beliebige Person: n'importe qui."
+   },
+   {
+    "t": "error",
+    "s": "J'ai interrogé trois amis, mais aucun sait la réponse.",
+    "w": "aucun sait",
+    "c": "aucun ne sait",
+    "x": "Aucun verlangt ne vor dem Verb."
+   },
+   {
+    "t": "order",
+    "p": [
+     "aucune",
+     "de",
+     "mes",
+     "amies",
+     "ne",
+     "parle",
+     "russe"
+    ],
+    "x": "Aucune de + Mehrzahl, dann ne vor dem Verb in der Einzahl."
+   },
+   {
+    "t": "rewrite",
+    "s": "Chaque étudiante a sa chambre.",
+    "i": "Ersetze «Chaque étudiante» durch ein einziges Pronomen mit derselben Bedeutung.",
+    "a": [
+     "Chacune a sa chambre."
+    ],
+    "x": "Ohne Nomen wird chaque + weibliches Nomen zu chacune."
+   }
+  ]
+ }
+]

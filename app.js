@@ -124,7 +124,7 @@ const ex = (w, blank) => blank ? esc(w.ex).replace(/\{(.+?)\}/, '<u>&nbsp;&nbsp;
 const plain = w => w.ex.replace(/[{}]/g, '');
 function todo() {
   const t = today(), d = S.days[t] || { w: 0, r: 0 };
-  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => inPack(byId[i])), dg: L.due(S, 'g', t).filter(i => rule[i]) };
+  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => inPack(byId[i])), dg: L.due(S, 'g', t).filter(i => rule[i]), dv: vDue() };
 }
 
 /* ---------- Ansichten ---------- */
@@ -145,7 +145,7 @@ const V = {
     <div class="row">${m === 'in' ? '<button class="link" data-auth="new">Neue Person</button><button class="link" data-auth="forgot">Passwort vergessen?</button>' : '<button class="link" data-auth="in">Zurück zur Anmeldung</button>'}</div></div>`;
   },
   home() {
-    const t = todo(), n = t.w + t.r, rv = t.dw.length + t.dg.length, d = today(), wd = (L.dateOf(d).getDay() + 6) % 7, sw = seenW(), sg = seenG(), st = L.streak(S, d), bl = baseLeft().length;
+    const t = todo(), n = t.w + t.r, rv = t.dw.length + t.dg.length + t.dv.length, d = today(), wd = (L.dateOf(d).getDay() + 6) % 7, sw = seenW(), sg = seenG(), st = L.streak(S, d), bl = baseLeft().length;
     const ios = /iPad|iPhone|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1, inst = !(navigator.standalone || matchMedia('(display-mode: standalone)').matches);
     return `${saveOk ? '' : '<p class="err">Der Lernstand konnte nicht gespeichert werden. Bitte im Plan eine Sicherung erstellen.</p>'}
     ${ios && inst ? '<div class="note"><h3>Zuerst installieren</h3><p>In Safari auf «Teilen» tippen, dann «Zum Home-Bildschirm». Danach immer über das neue Symbol starten, denn der Lernstand im Browser wird nicht in die installierte App übernommen.</p></div>' : ''}
@@ -180,7 +180,7 @@ const V = {
     <div class="row"><button class="go" data-a="cards" ${dk.length ? '' : 'disabled'}>Karten starten</button><span class="sm">${!a.length ? 'Für diese Auswahl gibt es keine Karten.' : c.m === 'bad' ? (dk.length ? `${pl(dk.length, 'Karte', 'Karten')} auf dem Stapel «Falsch»` : 'Auf dem Stapel «Falsch» liegt nichts.') : c.m === 'rnd' ? `${pl(a.length, 'Karte', 'Karten')} zur Auswahl` : left && left < a.length ? `Weiter im Durchgang: noch ${left} von ${pl(a.length, 'Karte', 'Karten')}` : `Neuer Durchgang mit ${pl(a.length, 'Karte', 'Karten')}`}</span></div></div>`;
   },
   gram() {
-    if (!G.length) return '<h1>Grammatik</h1><p>Die Grammatik für Französisch folgt.</p>'; let h = '<h1>Grammatik</h1><p>Jede Regel lässt sich jederzeit nachlesen und üben.</p>';
+    if (!G.length) return '<h1>Grammatik</h1>' + verbBox(); let h = '<h1>Grammatik</h1><p>Jede Regel lässt sich jederzeit nachlesen und üben.</p>' + (LG === 'fr' ? verbBox() : '');
     for (const a of [...new Set(G.map(g => g.area))]) { const r = G.filter(g => g.area === a); h += `<h2>${esc(a)} <small>${r.filter(g => S.g[g.id]).length}/${r.length}</small></h2><ul class="list">${map(r, g => `<li><button data-rule="${g.id}"><span class="dot ${dot(S.g[g.id])}"></span><span class="g">${esc(g.title)}</span><small>${state(S.g[g.id])}</small></button></li>`)}</ul>`; }
     return h;
   },
@@ -265,7 +265,7 @@ function newBlock(words) {
 function learn(theme, extra) {
   if (theme) S.theme = theme;
   const t = todo(), n = extra || t.w || (theme ? 5 : 0), st = [];
-  const rev = L.shuffle([...t.dw.slice(0, REVIEW_MAX).map(i => [wordStep(byId[i])]), ...t.dg.slice(0, 6).map(i => ruleSteps(rule[i], 2))]).flat();
+  const rev = L.shuffle([...t.dw.slice(0, REVIEW_MAX).map(i => [wordStep(byId[i])]), ...t.dg.slice(0, 6).map(i => ruleSteps(rule[i], 2)), ...t.dv.slice(0, 10).map(k => [vStep(k)])]).flat();
   st.push(...rev);
   if (n) st.push(...newBlock(baseLeft().slice(0, 5)), ...newBlock(newWords().slice(0, n)));
   if (!extra) for (const g of newRules().slice(0, t.r)) st.push({ k: 'rule', g }, ...ruleSteps(g, 4, true));
@@ -301,6 +301,8 @@ function result(s, ok, html, over) {        // Antwort werten und Rückmeldung z
   const settle = v => {
     if (s.place) { const p = X.place[s.place]; p[1]++; if (v) p[0]++; return; }
     if (s.w && s.score) { L.grade(S, 'w', s.w.id, v, today(), s.known); X.res.push(['w', s.w.id, v]); }
+    if (s.k === 'verb' && !s.again) { L.grade(S, 'vb', s.key, v, today()); X.res.push(['v', s.key, v]); }
+    if (!v && s.k === 'verb' && !s.again) X.steps.push({ ...s, again: true });
     if (s.k === 'card') { S.k[s.w.id] = v ? 1 : 0; if (s.seq) pass(s.seq)[s.w.id] = 1; }
     if (s.grp) { s.grp.left--; if (!v) s.grp.bad++; if (!s.grp.left) { const good = s.grp.bad <= s.grp.allow; L.grade(S, 'g', s.g.id, good, today()); X.res.push(['g', s.g.id, good]); } }
     if (!v && s.w && !X.sample && !X.cards) X.steps.push({ k: s.k === 'type' ? 'gap' : s.k, w: s.w });
@@ -324,10 +326,34 @@ function options(list, right, cb, lang) {   // list = Texte, right = richtiger T
 }
 const dunno = cb => { $('#foot').innerHTML = '<button class="pill" id="dk">Weiss ich nicht</button>'; $('#dk').onclick = () => { $$('#step .opts button').forEach(b => b.disabled = true); cb(); }; };
 const cap = (t, on) => on ? t[0].toUpperCase() + t.slice(1) : t;
+/* Verbtrainer (Französisch): S.vb = «Infinitiv|Zeit», S.set.vt = gewählte Zeiten */
+const TENSES = [['pr', 'Présent'], ['imp', 'Imparfait'], ['pc', 'Passé composé'], ['fut', 'Futur simple'], ['con', 'Conditionnel présent'], ['sub', 'Subjonctif présent'], ['ps', 'Passé simple']], PRON = ['je', 'tu', 'il', 'nous', 'vous', 'ils'];
+const tense = t => TENSES.find(x => x[0] === t)[1], tOn = () => (S.set.vt || 'pr,imp,pc,fut,con,sub').split(',').filter(t => TENSES.some(x => x[0] === t)), verb = k => DATA.fr.VERBS.find(v => v[0] === k.split('|')[0]);
+const pron = (f, i, t) => { const p = i === 0 && /^[aeiouyéèêàâîôû]/i.test(f) ? "j'" : PRON[i] + ' '; return t === 'sub' ? (/^i/.test(p) ? "qu'" : 'que ') + p : p; };
+const vDue = () => LG === 'fr' ? L.due(S, 'vb', today()).filter(k => verb(k) && tOn().includes(k.split('|')[1])) : [];
+const vStep = k => { const [inf, t] = k.split('|'), F = verb(k)[3][t], i = L.shuffle([0, 1, 2, 3, 4, 5].filter(i => F[i]))[0]; return { k: 'verb', key: k, t, i, f: F[i], v: verb(k) }; };
+function verbs(n = 12) {
+  const on = tOn(), due = L.shuffle(vDue()).slice(0, n), fresh = L.shuffle(DATA.fr.VERBS.flatMap(v => on.map(t => [v[2] * 2 + TENSES.findIndex(x => x[0] === t), `${v[0]}|${t}`]))).filter(x => !(S.vb || {})[x[1]]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, n - due.length);
+  let a = [...due, ...fresh]; if (a.length < n) a = [...a, ...L.shuffle(Object.keys(S.vb || {}).filter(k => !a.includes(k) && verb(k) && on.includes(k.split('|')[1]))).slice(0, n - a.length)]; if (a.length) start(L.shuffle(a).map(vStep), { title: 'Verben' });
+}
+const vTable = (v, ts) => `<div class="vt">${map(ts, t => `<div><h3>${tense(t)}</h3><p lang="fr">${v[3][t].map((f, i) => f && `${pron(f, i, t)}<b>${f}</b>`).filter(Boolean).join('<br>')}</p></div>`)}</div>`;
+function openVerbs() { $('#main').innerHTML = `<button class="link" data-tab="gram">Zurück</button><h1>Verben nachschlagen</h1><ul class="list">${map(DATA.fr.VERBS, v => `<li><button data-verb="${v[0]}"><span class="dot ${dot(best(v[0]))}"></span><span class="g"><b lang="fr">${v[0]}</b> ${esc(v[1])}</span></button></li>`)}</ul>`; $('#main').scrollTop = 0; }
+const best = inf => TENSES.map(t => (S.vb || {})[`${inf}|${t[0]}`]).filter(Boolean).sort((a, b) => a[1] - b[1])[0];
+function openVerb(inf) { const v = verb(inf); $('#main').innerHTML = `<button class="link" data-a="verblist">Zurück</button><h1 lang="fr">${v[0]}</h1><p>${esc(v[1])}</p><div class="box">${vTable(v, TENSES.map(t => t[0]))}</div>`; $('#main').scrollTop = 0; }
+function verbBox() {
+  const on = tOn(), n = DATA.fr.VERBS.length * on.length, k = Object.keys(S.vb || {}).filter(x => on.includes(x.split('|')[1])), d = vDue().length;
+  return `<div class="box vb"><h2 style="margin-top:0">Verbtrainer</h2><p>${k.length} von ${n} Kombinationen aus Verb und Zeit abgefragt, ${k.filter(x => L.safe(S.vb[x])).length} sitzen.${d ? ` Heute ${pl(d, 'Wiederholung', 'Wiederholungen')}.` : ''}</p><div class="row" role="group" aria-label="Zeiten">${map(TENSES, ([v, t]) => `<button class="pill" data-tense="${v}" aria-pressed="${on.includes(v)}">${t}</button>`)}</div><div class="row" style="margin-top:14px"><button class="go" data-a="verbs">Verben üben</button><button class="pill" data-a="verblist">Verben nachschlagen</button></div></div>`;
+}
 const HINT = { acc: 'Fast richtig. Achte auf die Akzente.', art: 'Das Wort stimmt. Schreibe es mit dem Artikel.', part: 'Fast. Es fehlt noch ein Teil.' };
 // Akzenttasten für Französisch; der Fokus bleibt im Eingabefeld
 const KEYS = 'éèêëàâçîïôùûœ'; const keysUI = () => { const i = $('#step input.type'); if (LG !== 'fr' || !i) return; const d = document.createElement('div'); d.className = 'keys'; d.innerHTML = map([...KEYS], c => `<button type="button" tabindex="-1" aria-label="${c}">${c}</button>`); i.closest('form').after(d); d.onpointerdown = v => v.preventDefault(); d.onclick = v => { const b = v.target.closest('button'); if (!b || i.disabled) return; i.setRangeText(b.textContent, i.selectionStart, i.selectionEnd, 'end'); i.focus(); }; };
 const STEP = {
+  verb(s, e) {
+    let tries = 0; e.innerHTML = `<p class="sm" style="margin:0">Verbtrainer</p><p class="q"><span lang="fr">${s.v[0]}</span> <small>${esc(s.v[1])}</small></p><p style="margin:0"><strong>${tense(s.t)}</strong></p><form class="vf"><label for="vi" lang="fr">${pron(s.f, s.i, s.t)}</label><input id="vi" class="type" type="text" lang="fr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form><p id="hint" role="status" style="margin:0"></p>`;
+    const i = $('input', e), end = ok => { i.disabled = true; $('#hint').textContent = ''; const me = i.value.trim(); result(s, ok, `${!ok && me ? `<p>Geschrieben: <span class="wr" lang="fr">${esc(me)}</span></p>` : ''}<p lang="fr">${pron(s.f, s.i, s.t)}<strong>${s.f}</strong></p>${vTable(s.v, [s.t])}`); };
+    const check = () => { if (i.disabled || !i.value.trim()) return i.focus(); const r = L.verbe(i.value, s.f, s.i); if (r === 'acc' && !tries++) { $('#hint').textContent = HINT.acc; return i.focus(); } end(r === 'ok'); };
+    $('form', e).onsubmit = v => { v.preventDefault(); check(); }; foot('Prüfen', check, '<button class="pill" id="dk">Weiss ich nicht</button>'); $('#dk').onclick = () => { i.value = ''; end(false); }; i.focus();
+  },
   intro(s, e) {
     const w = s.w; e.innerHTML = `<p class="sm" style="margin:0">${w.t ? 'Neues Wort' : 'Basiswort'}</p><div class="card"${w.t ? ` style="--c:${LOOK[w.t - 1][1]}"` : ''}><div class="en" lang="${LG}">${esc(w.en)}</div>${ear(W_(w))}<p class="de">${esc(w.de)}</p><p class="ex" lang="${LG}">${ex(w)}</p>${w.n ? `<p class="sm">${esc(w.n)}</p>` : ''}</div>`; auto(W_(w));
     foot('Weiter', next, '<button class="pill" id="kn">Kenne ich schon</button>');
@@ -392,7 +418,7 @@ const STEP = {
       options(L.shuffle(q.o), q.o[0], r, LG); if (s.place) dunno(() => r(false)); pre();
     } else if (q.t === 'error') {
       const at = q.s.search(new RegExp('(?<![\\p{L}\\p{N}_])' + q.w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}_])', 'u')), to = at + q.w.length; let p = 0;
-      const tk = q.s.split(/(\s+)/).map(t => { const o = { t, bad: p < to && p + t.length > at && t.trim() }; p += t.length; return o; }).filter(t => t.t.trim());
+      const tk = q.s.split(/( +)/).map(t => { const o = { t, bad: p < to && p + t.length > at && t.trim() }; p += t.length; return o; }).filter(t => t.t.trim());
       e.innerHTML = head('Wo steckt der Fehler? Tippe auf das falsche Wort.') + `<p class="q" lang="${LG}">${map(tk, t => `<button class="tok">${esc(t.t)}</button>`)}</p>`;
       $$('.tok', e).forEach((b, i) => b.onclick = () => { $('#help') && $('#help').remove(); $$('.tok', e).forEach((y, j) => { y.disabled = true; if (tk[j].bad) y.classList.add('r'); }); if (!tk[i].bad) b.classList.add('f'); result(s, !!tk[i].bad, `<p lang="${LG}"><strong>${esc(q.s.slice(0, at) + q.c + q.s.slice(to))}</strong></p>` + x); }); pre();
     } else if (q.t === 'order') {
@@ -403,8 +429,8 @@ const STEP = {
       $('#pool').onclick = v => tap(v, m => pick.push(m)); $('#z').onclick = v => tap(v, m => pick = pick.filter(y => y !== m));
       foot('Prüfen', () => { end = true; $('#help') && $('#help').remove(); const a = pick.map(m => m[0]).join(' '); result(s, ok.some(o => L.same(o, a)), `<p lang="${LG}"><strong>${esc(cap(sol, true))}</strong></p>` + x, true); }); draw(); pre();
     } else {
-      e.innerHTML = head(esc(q.i)) + `<p class="q" lang="${LG}">${esc(q.s)}</p><form><input class="type" type="text" lang="${LG}" aria-label="Umgeformter Satz" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form>`;
-      const i = $('input', e), chk = force => { if (i.disabled || (!force && !i.value.trim())) return; i.disabled = true; $('#help') && $('#help').remove(); result(s, !force && q.a.some(a => L.same(a, i.value)), `<p lang="${LG}"><strong>${esc(q.a[0])}</strong></p>` + x, !force); };
+      e.innerHTML = head(esc(q.i)) + `<p class="q" lang="${LG}">${esc(q.s)}</p><form><input class="type" type="text" lang="${LG}" aria-label="Umgeformter Satz" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form><p id="hint" role="status" style="margin:0"></p>`; let acc = false;
+      const i = $('input', e), chk = force => { if (i.disabled || (!force && !i.value.trim())) return; const no = !force && !q.a.some(a => L.same(a, i.value)); if (LG === 'fr' && no && !acc && q.a.some(a => L.same(L.bare(a), L.bare(i.value)))) { acc = true; $('#hint').textContent = HINT.acc; return i.focus(); } i.disabled = true; $('#hint').textContent = ''; $('#help') && $('#help').remove(); result(s, !force && q.a.some(a => L.same(a, i.value)), `<p lang="${LG}"><strong>${esc(q.a[0])}</strong></p>` + x, !force); };
       $('form', e).onsubmit = v => { v.preventDefault(); chk(); }; foot('Prüfen', () => chk(), '<button class="pill" id="dk">Weiss ich nicht</button>'); $('#dk').onclick = () => chk(true); pre(); i.focus();
     }
   }
@@ -414,11 +440,11 @@ function finish() {
   if (X.place) {
     const p = X.place, pc = k => p[k][1] ? p[k][0] / p[k][1] : 0; S.placed = today(); S.base = pc('b') < .8; S.late = { w: pc('w1') >= .85 ? (pc('w2') >= .85 ? [1, 2] : [1]) : [], g: pc('g1') >= .85 ? [1] : [] };
     const names = { b: 'Basiswortschatz', w1: 'Wörter B1', w2: 'Wörter B2', w3: 'Wörter C1', g1: 'Grammatik B1' };
-    h = `<h1>Ergebnis</h1><ul class="list">${map(Object.keys(names), k => `<li class="row sp" style="padding:10px 0"><span>${names[k]}</span><strong>${p[k][0]} von ${p[k][1]}</strong></li>`)}</ul><p>${S.base ? 'Im Basiswortschatz gibt es Lücken. Die App mischt deshalb 60 Basiswörter dazu.' : 'Der Basiswortschatz sitzt.'} ${S.late.w.length ? `Die Wörter auf Stufe ${S.late.w.length > 1 ? 'B1 und B2 sind' : 'B1 sind'} weitgehend bekannt und kommen erst am Schluss.` : 'Es geht mit den B1-Wörtern los.'} ${S.late.g.length ? 'Auch die einfacheren Grammatikregeln kommen später.' : ''}</p>`;
+    h = `<h1>Ergebnis</h1><ul class="list">${map(Object.keys(names), k => `<li class="row sp" style="padding:10px 0"><span>${names[k]}</span><strong>${p[k][0]} von ${p[k][1]}</strong></li>`)}</ul><p>${S.base ? 'Im Basiswortschatz gibt es Lücken. Die App mischt deshalb ${BASE.length} Basiswörter dazu.' : 'Der Basiswortschatz sitzt.'} ${S.late.w.length ? `Die Wörter auf Stufe ${S.late.w.length > 1 ? 'B1 und B2 sind' : 'B1 sind'} weitgehend bekannt und kommen erst am Schluss.` : 'Es geht mit den B1-Wörtern los.'} ${S.late.g.length ? 'Auch die einfacheren Grammatikregeln kommen später.' : ''}</p>`;
   } else {
     if (X.sample) { S.samples.push([today(), ok, r.length]); S.samples = S.samples.slice(-50); }
     const t = todo(), all = !t.w && !t.r;
-    h = `<h1>${X.cards ? 'Runde beendet' : X.sample ? 'Stichprobe ausgewertet' : all ? 'Tagesziel erreicht' : 'Geschafft'}</h1>${r.length ? `<p class="big">${ok} von ${r.length} richtig</p>` : ''}${X.rest ? '<p>Es warten noch weitere Wiederholungen.</p>' : ''}${bad.length ? `<h2>${X.cards ? 'Auf dem Stapel «Falsch»' : 'Das kommt morgen wieder'}</h2><ul class="list">${map([...new Map(bad.map(b => [b[0] + b[1], b])).values()], b => b[0] === 'w' ? wrow(byId[b[1]]) : `<li style="padding:12px 0"><strong>${esc(rule[b[1]].title)}</strong></li>`)}</ul>` : ''}`;
+    h = `<h1>${X.cards ? 'Runde beendet' : X.sample ? 'Stichprobe ausgewertet' : all ? 'Tagesziel erreicht' : 'Geschafft'}</h1>${r.length ? `<p class="big">${ok} von ${r.length} richtig</p>` : ''}${X.rest ? '<p>Es warten noch weitere Wiederholungen.</p>' : ''}${bad.length ? `<h2>${X.cards ? 'Auf dem Stapel «Falsch»' : 'Das kommt morgen wieder'}</h2><ul class="list">${map([...new Map(bad.map(b => [b[0] + b[1], b])).values()], b => b[0] === 'w' ? wrow(byId[b[1]]) : `<li style="padding:12px 0"><strong>${b[0] === 'v' ? `<span lang="fr">${b[1].split('|')[0]}</span>, ${tense(b[1].split('|')[1])}` : esc(rule[b[1]].title)}</strong></li>`)}</ul>` : ''}`;
   }
   $('#pg').style.width = '100%'; save(); e.innerHTML = h; e.scrollTop = 0; foot('Fertig', quit, X.cards && bad.length ? '<button class="pill" id="again">Falsche nochmals</button>' : ''); if ($('#again')) $('#again').onclick = () => cards(bad.map(b => byId[b[1]])); $('#nx').focus();
 }
@@ -433,7 +459,7 @@ function blitz() {
 function confirmBtn(b, text, fn) { if (b.dataset.sure) return fn(); const o = b.textContent; b.dataset.sure = 1; b.textContent = text; b.classList.add('err'); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = o; b.classList.remove('err'); } }, 4000); }
 function dropLocal(id) { P.list = P.list.filter(p => p.id !== id); inn = false; P.t = 0; P.cur = P.list.length ? P.list[0].id : 1; for (const x of ['', '-basis', '-gesendet', '-defekt']) localStorage.removeItem(keyOf(id) + x); if (P.list.length) saveP(); else localStorage.removeItem(LISTE); setLang('en'); setState(L.fresh()); if (P.list.length) load(); auth = { m: 'in', n: '' }; show('who'); }
 const ACT = {
-  learn: () => learn(), more: () => learn(0, 5), place: placement, sample, cards: () => cards(), quit,
+  verbs: () => verbs(), verblist: openVerbs, learn: () => learn(), more: () => learn(0, 5), place: placement, sample, cards: () => cards(), quit,
   sound() { S.set.sound = !S.set.sound; save(); show(tab, true); },
   async tone() {
     const m = $('#tone'); m.textContent = 'Spricht …'; const ok = await Sound.play(LG === 'fr' ? 'w:testf' : 'w:test'); if (!m.isConnected || ok === null) return;
@@ -453,6 +479,8 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.a) ACT[d.a](b);
   else if (d.person) { auth.n = P.list.find(p => p.id === +d.person).n; $('#pn').value = auth.n; $$('[data-person]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#pw').focus(); }
+  else if (d.tense) { const on = tOn(), a = on.includes(d.tense) ? on.filter(t => t !== d.tense) : [...on, d.tense]; if (a.length) { S.set.vt = TENSES.map(t => t[0]).filter(t => a.includes(t)).join(','); save(); show(tab, true); } }
+  else if (d.verb) openVerb(d.verb);
   else if (d.lang) { if (d.lang === LG) return; save(); me().l = d.lang; if (d.lang === 'fr') me().fr = true; saveP(); setLang(d.lang); setState(R); V.o = { ...V.o0 }; V.c = { ...V.c0 }; show('home'); Sound.store(sndUI); }
   else if (d.auth) { auth = { m: d.auth, n: $('#pn').value }; show('who'); }
   else if (d.pack) { S.set.pack = d.pack; if (d.pack !== 'm' && S.theme < 13) S.theme = 13; usePack(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; save(); show('plan', true); Sound.store(sndUI); } else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
@@ -491,11 +519,11 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 
 (async () => {
   try {
-    const [w, g, snd, wf, gf, sf] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json', 'data/fr/words.json', 'data/fr/grammar.json', 'data/fr/audio.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
+    const [w, g, snd, wf, gf, sf, vf] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json', 'data/fr/words.json', 'data/fr/grammar.json', 'data/fr/audio.json', 'data/fr/verbs.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
     for (const [l, w0, g0] of [['en', w, g], ['fr', wf, gf]]) {
       const o = w0.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t, l })); DATA[l] = { ALL: o, BASE: o.filter(x => !x.t), G: g0, byId: Object.fromEntries(o.map(x => [x.id, x])), rule: Object.fromEntries(g0.map(x => [x.id, x])) };
     }
-    setLang('en'); setState(R);
+    DATA.fr.VERBS = vf; setLang('en'); setState(R);
     Sound.index = { ...snd, ...sf }; persons(); if (P.list.length) load(); show('home'); syncAll();
   } catch (e) { $('#main').innerHTML = '<p class="load">Die Lerninhalte konnten nicht geladen werden. Bitte beim ersten Start mit dem Internet verbinden und neu öffnen.</p>'; console.error(e); return; }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});

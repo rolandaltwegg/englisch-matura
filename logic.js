@@ -37,7 +37,7 @@ const L = (() => {
     const avail = Math.floor((ex - 28 - today) * d / 7);
     return { end, ex, weeks: Math.floor((ex - end) / 7), needW: avail > 0 ? Math.ceil(nw / avail) : null, needR: avail > 0 ? Math.ceil(ng / avail) : null };
   }
-  const tidy = s => s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?;:"“”«»…]/g, ' ').replace(/[-–]/g, ' ').replace(/\s+/g, ' ').trim();
+  const tidy = s => s.toLowerCase().replace(/œ/g, 'oe').replace(/[’‘`´]/g, "'").replace(/[.,!?;:"“”«»…]/g, ' ').replace(/[-–]/g, ' ').replace(/\s+/g, ' ').trim();
   const open = s => ' ' + tidy(s).replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/\bi'm\b/g, 'i am').replace(/\blet's\b/g, 'let us') + ' ';
   function same(a, b) {               // vergleicht Sätze, Kurzformen gelten als gleich
     const A = open(a), B = open(b); if (A === B) return true;
@@ -48,6 +48,20 @@ const L = (() => {
     const p = [...Array(b.length + 1).keys()];
     for (let i = 1; i <= a.length; i++) { let o = p[0]; p[0] = i; for (let j = 1; j <= b.length; j++) { const t = p[j]; p[j] = Math.min(p[j] + 1, p[j - 1] + 1, o + (a[i - 1] !== b[j - 1])); o = t; } }
     return p[b.length];
+  }
+  // Französisch: Artikel gehören zum Nomen, Akzente zählen, «s'» = «se»
+  const bare = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''), ART = /^(une|un|les|le|la|des|l'(?=\S))\s*/;
+  const parts = s => { const g = /\((m|f)\)/.exec(s), t = tidy(s.replace(/\([^)]*\)/g, '')), a = ART.exec(t); return { t: t.replace(ART, '').replace(/^s'/, 'se '), a: a ? a[1] : '', g: g ? g[1] : a ? { un: 'm', le: 'm', une: 'f', la: 'f' }[a[1]] || '' : '' }; };
+  function carte(input, fr, noun) {   // 'ok' | 'acc' Akzent | 'art' Artikel fehlt | 'gen' falsches Geschlecht | 'part' unvollständig | 'near' | 'no'
+    const x = noun ? parts(input) : { ...parts('x ' + input), t: tidy(input).replace(/^s'/, 'se ') }, y = noun ? parts(fr) : { t: tidy(fr).replace(/^s'/, 'se '), g: '' }, a = x.t, b = y.t;
+    if (!a) return 'no';
+    if (bare(a) === bare(b)) return noun && !x.a ? 'art' : noun && x.g && y.g && x.g !== y.g ? 'gen' : a === b ? 'ok' : 'acc';
+    if (a.length > 2 && (bare(b).startsWith(bare(a) + ' ') || bare(b).endsWith(' ' + bare(a)))) return 'part';
+    return b.length > 3 && dist(a, b) <= (b.length > 9 ? 2 : 1) ? 'near' : 'no';
+  }
+  function saisi(input, target, base) {   // wie typed, für Französisch
+    const a = tidy(input), t = tidy(target), b = parts(base).t; if (a === t) return 'ok'; if (!a) return 'no'; if (bare(a) === bare(t)) return 'acc';
+    if (a === b || a === b.replace(/^se /, '') || a.replace(/^s'/, 'se ') === b) return 'form'; return t.length > 4 && dist(a, t) <= (t.length > 9 ? 2 : 1) ? 'near' : 'no';
   }
   function typed(input, target, base) {  // 'ok' | 'form' (richtiges Wort, falsche Form) | 'near' | 'no'
     const a = tidy(input), t = tidy(target), b = tidy(base).replace(/^to /, '');
@@ -62,11 +76,12 @@ const L = (() => {
   const mean = s => s.toLowerCase().replace(/\([^)]*\)/g, '').split(',').map(x => x.trim()).filter(Boolean);
   const clash = (a, b) => { const y = mean(b.de); return tidy(a.en) === tidy(b.en) || mean(a.de).some(x => y.includes(x)); };
   const target = w => w.ex.match(/\{(.+?)\}/)[1];
+  const forme = w => { const t = tidy(target(w)), f = t.split(' ')[0], vowel = /^[aeiouhy]/.test(bare(f)) ? 'v' : 'c'; return vowel + (w.pos === 'n' ? parts(w.en).g : '') + (/(er|ir|re)$/.test(f) && w.pos === 'v' ? 'inf' : /(é|i|u|t|s)(e?s?)$/.test(f) && w.pos === 'v' ? 'pp' : /s$/.test(f) ? 's' : ''); };
   const shape = s => { const f = s.trim().split(' ')[0].toLowerCase(); return /ing$/.test(f) ? 'ing' : /ed$/.test(f) ? 'ed' : /[^s]s$/.test(f) ? 's' : ''; };
   const shuffle = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   function others(w, all, n, byForm) {   // Ablenker: gleiche Wortart, keine überlappende Bedeutung
-    const T = shape(target(w)), long = w.en.split(' ').length > 2, out = [];
-    const pool = shuffle(all.filter(x => x.id !== w.id)).map(x => [(x.pos === w.pos ? 0 : 20) + (byForm && shape(target(x)) !== T ? 4 : 0) + (Math.abs(x.lv - w.lv)) + ((x.en.split(' ').length > 2) !== long ? 2 : 0), x]).sort((a, b) => a[0] - b[0]);
+    const sh = x => w.l === 'fr' ? forme(x) : shape(target(x)), T = sh(w), long = w.en.split(' ').length > 2, out = [];
+    const pool = shuffle(all.filter(x => x.id !== w.id)).map(x => [(x.pos === w.pos ? 0 : 20) + (byForm && sh(x) !== T ? 4 : 0) + (Math.abs(x.lv - w.lv)) + ((x.en.split(' ').length > 2) !== long ? 2 : 0), x]).sort((a, b) => a[0] - b[0]);
     for (const [, x] of pool) {
       if (clash(x, w) || out.some(o => clash(o, x)) || (byForm && [w, ...out].some(o => tidy(target(o)) === tidy(target(x))))) continue;
       out.push(x); if (out.length === n) break;
@@ -75,7 +90,7 @@ const L = (() => {
   }
   function valid(o) {
     return !!o && o.v === 1 && o.set && typeof o.set.exam === 'string' && /^\d{4}-\d\d-\d\d$/.test(o.set.exam) && ['w', 'r', 'd'].every(k => Number.isFinite(o.set[k]) && o.set[k] > 0) &&
-      ['w', 'g'].every(k => o[k] && typeof o[k] === 'object' && Object.values(o[k]).every(e => Array.isArray(e) && e.length === 5 && e.every(Number.isFinite))) && !!o.days && typeof o.days === 'object';
+      ['w', 'g'].every(k => o[k] && typeof o[k] === 'object' && Object.values(o[k]).every(e => Array.isArray(e) && e.length === 5 && e.every(Number.isFinite))) && !!o.days && typeof o.days === 'object' && (!o.fr || valid(o.fr));
   }
   // Zwei Geräte, ein Lernstand: b = letzter gemeinsamer Stand, m = dieses Gerät, t = Server. Was nur eine Seite geändert hat, gilt; Zähler werden zusammengezählt.
   const equal = (a, b) => { if (a === b) return true; if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false; const k = Object.keys(a); return k.length === Object.keys(b).length && k.every(x => x in b && equal(a[x], b[x])); };
@@ -91,10 +106,11 @@ const L = (() => {
     for (const k of ['k', 'kd', 'qi', 'late']) o[k] = both(b[k], m[k], t[k], mine);
     o.kp = {}; for (const z of new Set([...Object.keys(t.kp || {}), ...Object.keys(m.kp || {})])) o.kp[z] = both((b.kp || {})[z], (m.kp || {})[z], (t.kp || {})[z], mine);
     o.blitz = pick(b.blitz, m.blitz, t.blitz, (x, y, z) => Math.max(y, z)); o.placed = pick(b.placed, m.placed, t.placed, (x, y, z) => Math.max(y, z));
+    if (m.fr || t.fr) o.fr = m.fr && t.fr ? join(b0 ? b.fr || fresh() : null, m.fr, t.fr) : m.fr || t.fr;   // Französisch: eigener Lernstand im selben Konto
     if (t.dv || m.dv) o.dv = { ...t.dv }; for (const k in m.dv || {}) o.dv[k] = Math.max(o.dv[k] || 0, m.dv[k]);   // welche Sendung welches Geräts enthalten ist
     o.samples = [...minus(T, minus(B, M)), ...minus(minus(M, B), minus(T, B))].sort((x, y) => x[0] - y[0]).slice(-50);
     return o;
   }
-  return { join, equal, INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, target, shape, shuffle, others, clash, valid };
+  return { join, equal, INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, carte, saisi, parts, target, shape, shuffle, others, clash, valid };
 })();
 if (typeof module !== 'undefined') module.exports = L;

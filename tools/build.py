@@ -55,7 +55,22 @@ for i,a,t in rules:
 row=lambda w:[w['id'],w['pos'],w['en'],w['de'],w['lv'],w['ex'],w['n'],w['t']]
 def dump(o,f):open(f,'w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in o)+'\n]\n')
 dump([row(w) for w in base+out],'data/words.json');dump(gr,'data/grammar.json')
+# Französisch: content/fr/wNN.txt, base.txt, g*.json -> data/fr/*.json. Die Aufnahmen macht tools/audio_fr.py.
+os.makedirs('data/fr',exist_ok=True);fr=[];fid=set();seen={}
+def add(w,t,pre):
+    w['id']=pre+wid(w);w['t']=t;k=re.sub(r"^(une?|les?|la|des|l')\s*|\s*\([mf]\)$",'',w['en'].lower())+'|'+w['pos']
+    if k in seen: print('Französisch doppelt:',w['en'],'Thema',seen[k],'und',t);return
+    seen[k]=t;assert w['id'] not in fid,w;fid.add(w['id']);fr.append(w)
+if os.path.exists('content/fr/base.txt'):
+    for w in read('content/fr/base.txt'): add(w,0,'b_f')
+for t in range(1,13):
+    f=f'content/fr/w{t:02d}.txt'
+    if os.path.exists(f):
+        for w in sorted(read(f),key=lambda w:(w['lv'],wid(w))): add(w,t,'f')
+fg=[r for f in sorted(glob.glob('content/fr/g*.json')) for r in json.load(open(f,encoding='utf-8'))]
+dump([row(w) for w in fr],'data/fr/words.json');dump(fg,'data/fr/grammar.json')
+print('Französisch:',sum(w['t']>0 for w in fr),'Wörter,',sum(w['t']==0 for w in fr),'Basiswörter,',len(fg),'Regeln')
 h=hashlib.sha1()
-for f in ['index.html','style.css','icons.js','logic.js','fonts/figtree.woff2','icons/180.png','audio.js','sync-config.js','sync.js','app.js','data/words.json','data/grammar.json','data/audio.json']: h.update(open(f,'rb').read())
+for f in ['index.html','style.css','icons.js','logic.js','fonts/figtree.woff2','icons/180.png','audio.js','sync-config.js','sync.js','app.js','data/words.json','data/grammar.json','data/audio.json','data/fr/words.json','data/fr/grammar.json','data/fr/audio.json']: h.update(open(f,'rb').read())
 s=open('sw.js',encoding='utf-8').read();s=re.sub(r"const V = '.*?'","const V = '"+h.hexdigest()[:10]+"'",s);open('sw.js','w',encoding='utf-8').write(s)
 print(sum(w['t']<13 for w in out),'Wörter,',sum(w['t']>12 for w in out),'Business-Wörter,',len(base),'Basiswörter,',len(gr),'Regeln')

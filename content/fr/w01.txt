@@ -1,0 +1,249 @@
+n|un beau-père|Schwiegervater, Stiefvater|1|Mon {beau-père} m'a appris à conduire quand j'ai épousé sa fille.|Mehrzahl: des beaux-pères
+n|une belle-mère|Schwiegermutter, Stiefmutter|1|Après le remariage de son père, elle a vite aimé sa {belle-mère}.|
+n|un gendre|Schwiegersohn|2|Notre fille s'est mariée, et notre {gendre} vient de Bretagne.|
+n|une belle-fille|Schwiegertochter, Stieftochter|2|Depuis le mariage de mon fils, ma {belle-fille} m'appelle chaque dimanche.|
+n|un beau-frère|Schwager|1|Le mari de ma sœur est donc mon {beau-frère}.|
+n|un jumeau|Zwilling|1|Personne ne distingue Paul de son frère {jumeau}.|weiblich: une jumelle
+n|un aîné|Ältester, der Ältere|2|En tant qu'{aîné}, il devait surveiller ses trois petites sœurs.|weiblich: une aînée
+n|un cadet|Jüngerer, der Jüngste|2|Le {cadet} porte souvent les vêtements de son grand frère.|weiblich: une cadette
+n|un orphelin|Waisenkind|2|Devenu {orphelin} à six ans, il a grandi chez son oncle.|weiblich: une orpheline
+n|un époux|Ehemann, Gatte|2|Elle a rencontré son futur {époux} dans un train de nuit.|weiblich: une épouse
+n|un conjoint|Ehepartner, Lebenspartner|3|Les employés peuvent inviter leur {conjoint} au repas de fin d'année.|weiblich: une conjointe
+n|un veuf|Witwer|2|{Veuf} depuis deux ans, mon voisin mange souvent seul.|weiblich: une veuve
+n|un célibataire|Lediger, Single|1|C'est un {célibataire} endurci qui ne veut pas entendre parler de mariage.|
+n|un ancêtre|Vorfahr, Ahne|2|Le portrait d'un {ancêtre} en uniforme est accroché dans l'escalier.|
+n|un descendant|Nachkomme|3|Il se dit {descendant} direct d'un roi de France.|
+n|un proche|Nahestehender, Angehöriger|2|Perdre un {proche} est toujours une épreuve douloureuse.|oft Mehrzahl: mes proches
+n|une famille d'accueil|Gastfamilie, Pflegefamilie|2|Pendant son échange à Lyon, elle logeait dans une {famille d'accueil}.|
+n|une famille recomposée|Patchworkfamilie|3|Dans une {famille recomposée}, les enfants ont parfois quatre parents.|
+n|un foyer|Haushalt, Zuhause|2|À vingt ans, il a quitté le {foyer} familial pour vivre seul.|
+n|une naissance|Geburt|1|La {naissance} de leur premier enfant a bouleversé leur vie.|
+n|une enfance|Kindheit|1|Il a passé toute son {enfance} dans un petit village de montagne.|
+n|l'adolescence (f)|Jugendzeit, Pubertät|2|Pendant l'{adolescence}, on se dispute souvent avec ses parents.|
+n|la jeunesse|Jugend|1|Dans sa {jeunesse}, mon grand-père jouait dans un groupe de rock.|
+n|la vieillesse|Alter, hohes Alter|2|Elle redoute la {vieillesse} et cache ses cheveux blancs.|
+n|la majorité|Volljährigkeit, Mehrheit|2|En Suisse, on atteint la {majorité} à dix-huit ans.|
+n|un adulte|Erwachsener|1|Les enfants de moins de dix ans doivent être accompagnés d'un {adulte}.|weiblich: une adulte
+n|un gamin|Junge, Bengel|2|Quel {gamin} insupportable, il a encore cassé une vitre !|umgangssprachlich, weiblich: une gamine
+n|un nourrisson|Säugling|3|Un {nourrisson} dort jusqu'à dix-huit heures par jour.|
+n|un retraité|Rentner|1|Mon oncle est {retraité} et passe ses journées à pêcher.|weiblich: une retraitée
+n|un enterrement|Beerdigung|2|Tout le village, habillé en noir, a assisté à l'{enterrement} du maire.|
+n|le deuil|Trauer|3|Elle a porté le {deuil} pendant un an après la mort de son mari.|faire son deuil = einen Verlust verarbeiten
+n|un mariage|Hochzeit, Heirat|1|Deux cents invités ont dansé à leur {mariage}.|nur ein r (englisch: marriage)
+n|des fiançailles|Verlobung|3|Ils ont annoncé leurs {fiançailles} en montrant la bague.|immer Mehrzahl
+n|un couple|Paar|1|Ce {couple} vit ensemble depuis trente ans sans être marié.|
+n|une rupture|Trennung, Bruch|2|Après leur {rupture}, elle a jeté toutes les photos de lui.|
+n|un divorce|Scheidung|1|Depuis le {divorce}, les enfants passent un week-end sur deux chez leur père.|
+n|la garde|Sorgerecht, Obhut|3|Le juge a confié la {garde} des enfants à la mère.|garde partagée = geteilte Obhut
+n|un coup de foudre|Liebe auf den ersten Blick|2|Entre eux, ce fut le {coup de foudre} dès le premier regard.|wörtlich: Blitzschlag
+n|une amitié|Freundschaft|1|Leur {amitié} dure depuis l'école primaire.|
+n|un copain|Freund, Kumpel|1|Il joue au foot avec ses {copains} tous les mercredis.|weiblich: une copine
+n|une connaissance|Bekannter, Kenntnis|2|Ce n'est pas un ami, seulement une vague {connaissance}.|auch für Männer weiblich
+n|le voisinage|Nachbarschaft|2|La fête était si bruyante que tout le {voisinage} s'est plaint.|
+n|un inconnu|Unbekannter, Fremder|1|Ne monte jamais dans la voiture d'un {inconnu} !|
+n|un interlocuteur|Gesprächspartner|3|Il regarde toujours son {interlocuteur} dans les yeux.|
+n|une rencontre|Begegnung, Treffen|1|Leur première {rencontre} a eu lieu dans une salle d'attente.|
+n|un rendez-vous|Verabredung, Termin|1|Elle est arrivée avec une heure de retard à notre {rendez-vous}.|
+n|une relation|Beziehung|1|Il entretient une bonne {relation} avec tous ses collègues.|
+n|un lien|Bindung, Verbindung|2|Un {lien} très fort unit les deux sœurs malgré la distance.|
+n|une entente|Einvernehmen, Verständigung|3|La bonne {entente} entre voisins rend la vie plus agréable.|
+n|une complicité|enge Vertrautheit|3|Un seul regard leur suffit, tant leur {complicité} est grande.|auch: Mittäterschaft
+n|la confiance|Vertrauen|1|Tu m'as menti deux fois, j'ai perdu {confiance} en toi.|avoir confiance en
+n|la méfiance|Misstrauen|2|Son regard plein de {méfiance} montrait qu'il ne me croyait pas.|
+n|une dispute|Streit|1|Leur {dispute} était si violente qu'on les entendait dans la rue.|
+n|un conflit|Konflikt|1|Le {conflit} entre les générations existe depuis toujours.|
+n|un malentendu|Missverständnis|2|Excusez-moi, c'est un {malentendu}, je parlais de quelqu'un d'autre.|
+n|un reproche|Vorwurf|2|Elle lui a fait le {reproche} de ne jamais l'écouter.|faire un reproche à qn
+n|une excuse|Entschuldigung, Ausrede|1|Le bus en retard, c'est toujours la même {excuse} !|
+n|le pardon|Verzeihung, Vergebung|2|À genoux, il a demandé {pardon} à sa femme.|
+n|une trahison|Verrat|3|Révéler mon secret à tout le monde, c'est une vraie {trahison}.|
+n|un mensonge|Lüge|2|Un petit {mensonge} vaut parfois mieux qu'une vérité cruelle.|
+n|la vérité|Wahrheit|1|Dis-moi la {vérité}, même si elle me fait mal.|
+n|une promesse|Versprechen|1|Il a tenu sa {promesse} et il est venu malgré la neige.|tenir une promesse = ein Versprechen halten
+n|la fidélité|Treue|2|Leur chien est un modèle de {fidélité} et les suit partout.|
+n|une infidélité|Untreue, Seitensprung|3|Elle a demandé le divorce après l'{infidélité} de son mari.|
+n|le respect|Respekt|1|On doit parler aux personnes âgées avec {respect}.|
+n|le mépris|Verachtung|3|Il traite ses employés avec {mépris}, comme s'ils ne valaient rien.|
+n|l'éducation (f)|Erziehung, Bildung|1|L'{éducation} de ce prince était très stricte.|
+n|une autorité|Autorität|2|Ce père n'a aucune {autorité} : ses enfants font ce qu'ils veulent.|
+n|une punition|Strafe|2|Comme {punition}, elle a été privée de sortie pendant une semaine.|
+n|une récompense|Belohnung|2|Il a reçu un vélo en {récompense} de ses bonnes notes.|
+n|un soutien|Unterstützung, Beistand|2|Dans cette période difficile, sa sœur a été son meilleur {soutien}.|
+n|l'entraide (f)|gegenseitige Hilfe|3|Dans ce quartier, l'{entraide} est normale : chacun garde les enfants des autres.|
+n|un conseil|Rat, Ratschlag|1|Suis mon {conseil} et parle-lui franchement.|
+n|une influence|Einfluss|2|Ses nouveaux amis ont une mauvaise {influence} sur lui.|avoir de l'influence sur
+n|une génération|Generation|1|Trois {générations} vivent sous le même toit.|
+n|un héritage|Erbe, Erbschaft|2|Les frères se disputent l'{héritage} de leur tante.|
+n|une ressemblance|Ähnlichkeit|2|La {ressemblance} entre la mère et la fille est frappante.|
+n|une apparence|Aussehen, Erscheinung|2|Il ne faut pas juger les gens sur leur {apparence}.|
+n|un visage|Gesicht|1|Son {visage} est devenu tout rouge de colère.|
+n|un regard|Blick|1|Elle lui a lancé un {regard} glacial sans dire un mot.|
+n|un sourire|Lächeln|1|Avec un grand {sourire}, elle nous a ouvert la porte.|
+n|une ride|Falte, Runzel|2|Chaque {ride} de son front raconte une histoire.|
+n|une cicatrice|Narbe|3|Une longue {cicatrice} au genou lui rappelle son accident de ski.|
+n|une taille|Grösse, Taille|1|Elle est de {taille} moyenne et porte des lunettes.|
+n|une silhouette|Silhouette, Figur|3|On reconnaissait de loin sa {silhouette} mince sur la plage.|
+n|un comportement|Verhalten|2|Le directeur n'accepte pas ce genre de {comportement} en classe.|
+n|la politesse|Höflichkeit|2|Par {politesse}, il a fini son assiette alors que c'était trop salé.|
+n|l'hospitalité (f)|Gastfreundschaft|3|Merci pour votre {hospitalité}, nous nous sommes sentis comme chez nous.|
+n|un hôte|Gastgeber, Gast|3|Notre {hôte} nous a accueillis avec un verre de vin.|kann Gastgeber und Gast heissen
+n|un invité|Gast|1|Le dernier {invité} est parti à deux heures du matin.|weiblich: une invitée
+n|la solitude|Einsamkeit|2|Depuis la mort de sa femme, il souffre de {solitude}.|
+n|la jalousie|Eifersucht, Neid|2|Par {jalousie}, il lisait en cachette les messages de sa copine.|
+n|la tendresse|Zärtlichkeit|2|Elle a caressé avec {tendresse} les cheveux de son fils.|
+n|un baiser|Kuss|2|Elle lui a donné un {baiser} sur la joue avant de partir.|
+n|une bise|Wangenkuss|1|En Suisse romande, on se fait trois {bises} pour se saluer.|faire la bise à qn
+n|un câlin|Umarmung, Kuscheln|2|La petite fille réclame un {câlin} avant de s'endormir.|
+n|une étreinte|innige Umarmung|3|Après dix ans de séparation, leur {étreinte} a duré plusieurs minutes.|
+n|un secret|Geheimnis|1|Tu sais garder un {secret} ? Alors écoute-moi bien.|
+n|une confidence|vertrauliche Mitteilung|3|Un soir, elle m'a fait une {confidence} que je n'ai jamais répétée.|la confiance = das Vertrauen
+n|une rumeur|Gerücht|2|Une {rumeur} court dans le lycée : le prof d'anglais va se marier.|
+n|une réputation|Ruf|2|Ce garçon a la {réputation} d'être un tricheur.|
+n|l'égalité (f)|Gleichheit, Gleichstellung|2|Dans leur ménage, l'{égalité} est réelle : chacun cuisine un jour sur deux.|
+n|un ménage|Haushalt, Ehepaar|2|Un {ménage} sur trois se compose d'une seule personne.|faire le ménage = putzen
+n|une crèche|Kinderkrippe|2|Ils déposent leur bébé à la {crèche} avant d'aller travailler.|auch: Weihnachtskrippe
+n|un surnom|Spitzname|2|À cause de ses cheveux, il a reçu le {surnom} de « Carotte ».|
+n|un prénom|Vorname|1|Camille est un {prénom} de fille et de garçon.|
+n|l'état civil (m)|Zivilstand, Zivilstandsamt|3|Veuillez indiquer votre {état civil} : célibataire, marié ou divorcé.|
+n|une personnalité|Persönlichkeit|2|Malgré leur ressemblance, les jumelles ont chacune leur {personnalité}.|
+n|un ennemi|Feind|1|Il est si aimable qu'il n'a pas un seul {ennemi}.|
+n|une vengeance|Rache|3|Humilié devant tous, il ne rêvait que de {vengeance}.|
+n|une alliance|Ehering, Bündnis|3|Il a perdu son {alliance} dans le lac deux jours après la cérémonie.|
+n|un fossé|Kluft, Graben|3|Un {fossé} s'est creusé entre le père et ses enfants.|le fossé des générations = Generationenkonflikt
+n|un caprice|Laune, Trotzanfall|3|Le petit a fait un {caprice} au supermarché parce qu'il voulait du chocolat.|
+n|une étape|Abschnitt, Schritt|2|Le premier emploi est une {étape} importante de la vie.|
+n|la vie privée|Privatleben|2|Cet acteur ne parle jamais de sa {vie privée} aux journalistes.|
+n|l'entourage (m)|Umfeld, nahestehende Menschen|3|Tout son {entourage} lui conseille d'arrêter de fumer.|
+v|se marier avec|heiraten|1|Elle va {se marier avec} un collègue de travail.|jemanden heiraten auch: épouser qn
+v|épouser|heiraten, zur Frau oder zum Mann nehmen|2|Il a {épousé} son amour de jeunesse à soixante ans.|ohne Präposition: épouser qn
+v|se fiancer|sich verloben|2|Ils vont {se fiancer} à Noël et se marier en été.|
+v|divorcer|sich scheiden lassen|1|Ses parents ont {divorcé} quand il avait huit ans.|nicht reflexiv: ils ont divorcé
+v|se séparer|sich trennen|1|Ils ne s'aiment plus et ont décidé de {se séparer}.|
+v|rompre avec|Schluss machen mit|2|Elle a décidé de {rompre avec} lui par téléphone.|
+v|tomber amoureux de|sich verlieben in|1|Il ne voulait pas {tomber amoureux de} la sœur de son meilleur ami.|passé composé mit être
+v|naître|geboren werden|1|Leur bébé doit {naître} au mois de mars.|passé composé: je suis né(e)
+v|grandir|aufwachsen, wachsen|1|Elle a {grandi} dans une ferme avec cinq frères.|
+v|vieillir|altern, älter werden|2|Il a peur de {vieillir} et se teint les cheveux.|
+v|élever|aufziehen, grossziehen|2|Après l'accident, sa tante l'a {élevé} comme son propre fils.|
+v|éduquer|erziehen|2|Il n'est pas facile d'{éduquer} un enfant sans jamais se fâcher.|
+v|gronder|ausschimpfen|2|Sa mère l'a {grondé} parce qu'il était rentré couvert de boue.|
+v|punir|bestrafen|1|On l'a {puni} pour avoir triché à l'examen.|
+v|gâter|verwöhnen, verderben|2|Ses grands-parents le {gâtent} trop : il reçoit un cadeau chaque semaine.|
+v|obéir à|gehorchen|1|Le chien refuse d'{obéir à} son nouveau maître.|mit à: obéir à qn
+v|désobéir à|nicht gehorchen|2|Il n'ose jamais {désobéir à} son père, qui est très sévère.|
+v|s'occuper de|sich kümmern um|1|Qui va {s'occuper de} grand-mère pendant les vacances ?|
+v|soigner|pflegen, behandeln|2|Pendant des mois, il a {soigné} sa femme malade à la maison.|
+v|soutenir|unterstützen|2|Mes amis m'ont {soutenu} quand j'ai perdu mon travail.|wird wie tenir konjugiert
+v|encourager|ermutigen|1|Toute la famille est venue l'{encourager} avant la course.|encourager qn à faire qc
+v|conseiller|raten, beraten|1|Je te {conseille} de lui dire la vérité tout de suite.|conseiller à qn de faire qc
+v|aider|helfen|1|Peux-tu {aider} ton frère à porter cette valise ?|direktes Objekt: aider qn
+v|partager|teilen|1|Les deux sœurs doivent {partager} la même chambre.|
+v|s'entendre bien avec|sich gut verstehen mit|1|Il a la chance de {s'entendre bien avec} ses beaux-parents.|
+v|se disputer|sich streiten|1|Mes frères passent leur temps à {se disputer} pour la télécommande.|
+v|se réconcilier|sich versöhnen|2|Après une semaine de silence, ils ont fini par {se réconcilier}.|
+v|se fâcher|böse werden, sich ärgern|1|Ma mère va {se fâcher} si je rentre après minuit.|
+v|en vouloir à|böse sein auf, nachtragen|3|Il ne faut pas {en vouloir à} Marc, il ne savait rien.|
+v|reprocher|vorwerfen|2|Elle lui {reproche} d'avoir oublié leur anniversaire.|reprocher qc à qn
+v|accuser|beschuldigen|2|On a {accusé} Luc d'avoir volé l'argent de la classe.|accuser qn de qc
+v|s'excuser|sich entschuldigen|1|Il a été injuste : il devrait {s'excuser} auprès d'elle.|
+v|pardonner|verzeihen|1|Elle ne lui a jamais {pardonné} son mensonge.|pardonner qc à qn
+v|mentir|lügen|1|Ne me regarde pas comme ça, je sais que tu {mens}.|
+v|avouer|gestehen, zugeben|2|Il a fini par {avouer} qu'il avait cassé le vase.|
+v|trahir|verraten|2|En racontant mon secret, tu m'as {trahi}.|
+v|tromper|betrügen, täuschen|2|Elle l'a quitté parce qu'il l'avait {trompée}.|se tromper = sich irren
+v|abandonner|verlassen, im Stich lassen|2|Un vrai ami ne t'{abandonne} pas dans le malheur.|
+v|quitter|verlassen|1|Il a {quitté} sa famille pour vivre à l'étranger.|immer mit Objekt; sonst partir
+v|manquer à|fehlen, vermisst werden|2|Partie pour un an au Japon, elle doit {manquer à} ses parents.|tu me manques = ich vermisse dich
+v|se confier à|sich anvertrauen|3|Quand elle est triste, elle préfère {se confier à} son journal intime.|
+v|faire confiance à|vertrauen|1|Tu peux {faire confiance à} Julie, elle ne dira rien.|
+v|se méfier de|misstrauen, sich in Acht nehmen vor|2|Il faut {se méfier de} ce vendeur, il a déjà trompé mon frère.|
+v|respecter|respektieren|1|Les élèves {respectent} ce professeur parce qu'il est juste.|
+v|mépriser|verachten|3|Elle {méprise} les gens qui flattent leur chef.|
+v|admirer|bewundern|1|J'{admire} ton courage, moi je n'aurais jamais osé.|
+v|critiquer|kritisieren|1|Il {critique} tout le monde, mais il ne supporte aucune remarque.|
+v|se moquer de|sich lustig machen über|2|Ce n'est pas gentil de {se moquer de} son accent.|
+v|taquiner|necken|3|Mon oncle adore me {taquiner} sur ma coupe de cheveux.|
+v|embrasser|küssen, umarmen|1|Il l'a {embrassée} sous la pluie, comme au cinéma.|
+v|serrer dans ses bras|in die Arme schliessen|2|À l'aéroport, sa mère voulait le {serrer dans ses bras}.|
+v|saluer|grüssen|1|Notre voisin ne nous {salue} plus depuis la dispute.|
+v|accueillir|empfangen, aufnehmen|2|Toute la famille est venue nous {accueillir} à la gare.|
+v|inviter|einladen|1|Ils ont {invité} soixante personnes à leur fête.|
+v|rendre visite à|besuchen (Personen)|1|Le dimanche, j'aime {rendre visite à} mes grands-parents.|visiter nur für Orte: visiter un musée
+v|faire la connaissance de|kennenlernen|1|Hier soir, j'ai eu le plaisir de {faire la connaissance de} ton fiancé.|
+v|fréquenter|verkehren mit, regelmässig besuchen|3|Ses parents n'aiment pas les garçons qu'elle {fréquente}.|
+v|se retrouver|sich treffen, sich wiederfinden|2|Ils ont prévu de {se retrouver} à midi devant la gare.|
+v|perdre de vue|aus den Augen verlieren|2|Il ne faut pas {perdre de vue} ses vieux amis après le bac.|
+v|garder le contact|in Kontakt bleiben|2|Après l'échange, elles ont réussi à {garder le contact} grâce aux lettres.|
+v|présenter|vorstellen|1|Je voudrais te {présenter} mon cousin de Montréal.|présenter qn à qn
+v|raconter|erzählen|1|Chaque soir, il {racontait} une histoire à ses enfants.|
+v|bavarder|plaudern|2|Au lieu de travailler, ils {bavardent} près de la machine à café.|
+v|se taire|schweigen|2|Quand il est en colère, mieux vaut {se taire}.|tais-toi ! = sei still!
+v|interrompre|unterbrechen|2|Arrête de m'{interrompre} quand je parle !|
+v|ressembler à|ähnlich sehen, gleichen|1|Tout le monde trouve qu'il commence à {ressembler à} son père.|ressembler à qn
+v|hériter|erben|2|Elle a {hérité} de la maison de sa marraine.|hériter de qc
+v|adopter|adoptieren|2|Comme ils ne pouvaient pas avoir d'enfant, ils ont {adopté} une petite fille.|
+v|accoucher|gebären, entbinden|3|Elle a {accouché} d'un garçon de quatre kilos.|accoucher de
+v|influencer|beeinflussen|2|Ne te laisse pas {influencer} par les autres, décide toi-même.|
+v|dépendre de|abhängen von|2|À trente ans, il ne veut plus {dépendre de} ses parents.|
+v|imiter|nachahmen|2|Le petit {imite} son grand frère jusque dans sa façon de marcher.|
+v|éviter|vermeiden, aus dem Weg gehen|2|Depuis leur rupture, il change de trottoir pour l'{éviter}.|
+v|supporter|ertragen, aushalten|2|Je ne {supporte} plus ses remarques sur mes vêtements.|nicht: unterstützen (= soutenir)
+v|se comporter|sich benehmen, sich verhalten|2|À table, il sait très bien {se comporter}.|
+v|décéder|versterben|3|Leur grand-père est {décédé} dans son sommeil.|mit être; formeller als mourir
+v|enterrer|begraben|2|On l'a {enterré} dans le cimetière de son village natal.|
+v|se souvenir de|sich erinnern an|1|Elle est trop jeune pour {se souvenir de} la guerre.|aber: se rappeler qc
+v|se passer de|auskommen ohne|3|Il est incapable de {se passer de} son téléphone pendant une heure.|
+v|compter sur|zählen auf|2|En cas de problème, tu peux {compter sur} moi.|
+adj|marié|verheiratet|1|Ils sont {mariés} depuis vingt ans et se tiennent toujours la main.|
+adj|enceinte|schwanger|2|Ma sœur est {enceinte} de six mois et attend des jumeaux.|enceinte de
+adj|amoureux|verliebt|1|Il est si {amoureux} qu'il en oublie de manger.|weiblich: amoureuse; amoureux de
+adj|jaloux|eifersüchtig, neidisch|1|Mon frère est {jaloux} de mon nouvel ordinateur.|weiblich: jalouse; jaloux de
+adj|fidèle|treu|1|Ce chien est resté {fidèle} à son maître jusqu'à la fin.|
+adj|proche|nahe, eng verbunden|1|Je suis très {proche} de ma cousine, je lui dis tout.|
+adj|intime|eng, vertraut, intim|2|Seuls quelques amis {intimes} étaient invités à la cérémonie.|
+adj|mutuel|gegenseitig|3|Leur respect {mutuel} leur permet de travailler ensemble sans dispute.|weiblich: mutuelle
+adj|majeur|volljährig, bedeutend|2|Tu ne peux pas signer ce contrat, tu n'es pas encore {majeur}.|
+adj|mineur|minderjährig|2|L'entrée est interdite aux personnes {mineures}, même avec leurs parents.|
+adj|âgé|alt, betagt|1|Levez-vous pour laisser la place à cette dame {âgée}.|höflicher als vieux
+adj|unique|einzig, einzigartig|1|Fils {unique}, il n'a jamais dû partager ses jouets.|
+adj|maternel|mütterlich|2|L'instinct {maternel} l'a poussée à se lever au premier cri du bébé.|weiblich: maternelle
+adj|adoptif|Adoptiv-, adoptiert|3|Ses parents {adoptifs} lui ont dit très tôt la vérité sur ses origines.|weiblich: adoptive
+adj|sévère|streng|1|Son père est {sévère} : pas de télévision avant les devoirs.|
+adj|autoritaire|autoritär|2|Le chef est si {autoritaire} que personne n'ose le contredire.|
+adj|indulgent|nachsichtig|3|Sois {indulgent} avec elle, c'est son premier jour de travail.|
+adj|gâté|verwöhnt|2|C'est un enfant {gâté} qui pleure dès qu'on lui dit non.|
+adj|obéissant|gehorsam|2|Très {obéissante}, la fillette s'est couchée sans protester.|
+adj|bien élevé|gut erzogen|2|Un garçon {bien élevé} dit bonjour et merci.|
+adj|poli|höflich|1|Soyez {poli} et ne parlez pas la bouche pleine.|
+adj|grossier|unhöflich, grob|2|Quel mot {grossier} ! On ne parle pas ainsi à sa grand-mère.|weiblich: grossière
+adj|accueillant|gastfreundlich, einladend|2|Les gens de ce village sont {accueillants} et offrent du café aux inconnus.|
+adj|solidaire|solidarisch|3|Pendant la grève, tous les ouvriers sont restés {solidaires}.|
+adj|sociable|kontaktfreudig, gesellig|2|Il est très {sociable} et se fait des amis partout.|
+adj|seul|allein, einsam|1|Elle vit {seule} dans une grande maison vide.|
+adj|solitaire|einzelgängerisch, einsam|2|C'est un homme {solitaire} qui préfère les livres à la compagnie.|
+adj|mince|schlank, dünn|1|Grande et {mince}, elle trouve toujours des pantalons à sa taille.|
+adj|costaud|kräftig, stämmig|3|Il faut quelqu'un de {costaud} pour porter ce piano.|umgangssprachlich
+adj|chauve|glatzköpfig|2|Mon père n'a plus besoin de peigne : il est {chauve} depuis dix ans.|
+adj|barbu|bärtig|2|Un homme {barbu} ressemblant au père Noël m'a souri.|
+adj|séduisant|attraktiv, verführerisch|3|Avec sa voix grave et son sourire, il est très {séduisant}.|
+adj|laid|hässlich|2|Le prince a été transformé en une bête {laide} et poilue.|
+adj|élégant|elegant|1|Toujours {élégante}, elle ne sort jamais sans chapeau.|
+adj|négligé|ungepflegt, vernachlässigt|3|Avec sa chemise sale et sa barbe de trois jours, il a l'air {négligé}.|
+adj|familial|Familien-, familiär|2|Le repas {familial} du dimanche est une tradition chez nous.|Mehrzahl: familiaux
+adj|conjugal|ehelich|3|Après trente ans de vie {conjugale}, ils se surprennent encore.|
+adj|affectueux|liebevoll, zärtlich|3|Notre chat est très {affectueux} et dort sur mes genoux.|weiblich: affectueuse
+phr|faire la cour à|den Hof machen, umwerben|3|Il a mis des semaines à {faire la cour à} sa future femme.|
+phr|avoir le béguin pour|verknallt sein in|3|Tout le monde sait qu'il semble {avoir le béguin pour} la voisine.|umgangssprachlich
+phr|poser un lapin à|versetzen, sitzen lassen|3|Deux heures d'attente au café : il a osé {poser un lapin à} ma sœur !|wörtlich: einen Hasen hinlegen
+phr|couper les ponts|den Kontakt abbrechen|3|Après la dispute sur l'argent, les frères ont décidé de {couper les ponts}.|
+phr|se mettre en colère|wütend werden|1|Quand on lui ment, mon père peut {se mettre en colère}.|
+phr|faire la paix|Frieden schliessen|1|Donnez-vous la main, il est temps de {faire la paix}.|
+phr|tenir à|hängen an, Wert legen auf|2|Il semble froid, mais il doit {tenir à} ses amis, puisqu'il les aide toujours.|je tiens à toi = du bist mir wichtig
+phr|fonder une famille|eine Familie gründen|2|Ils veulent d'abord voyager, puis {fonder une famille}.|
+phr|avoir un faible pour|eine Schwäche haben für|3|Ma tante doit {avoir un faible pour} les hommes à moustache.|
+phr|mettre au monde|zur Welt bringen|2|Elle va {mettre au monde} son troisième enfant en avril.|
+phr|bras dessus, bras dessous|Arm in Arm|3|Le vieux couple se promène {bras dessus, bras dessous} au bord du lac.|
+phr|se ressembler comme deux gouttes d'eau|sich gleichen wie ein Ei dem andern|3|Les jumelles semblent {se ressembler comme deux gouttes d'eau}.|
+phr|faire partie de|gehören zu|1|Après dix ans, il a l'impression de {faire partie de} la famille.|
+phr|de père en fils|vom Vater auf den Sohn|2|Chez les Morel, on est boulanger {de père en fils} depuis un siècle.|
+phr|à l'âge de|im Alter von|1|Mozart a composé son premier morceau {à l'âge de} cinq ans.|

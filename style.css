@@ -81,3 +81,5 @@ fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:700;padding:0;mar
 @media(prefers-reduced-motion:no-preference){.fb{animation:up .18s ease-out}@keyframes up{from{transform:translateY(8px);opacity:0}}.th button,.games button{transition:transform .12s}.th button:active,.games button:active,.opts button:active{transform:scale(.98)}}
 .ic.on,.go.on{animation:pulse .7s ease-in-out infinite alternate}.ic.on{background:var(--btn);color:#fff}@keyframes pulse{to{opacity:.65}}
 #toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;background:#0e1318;color:#fff;border-radius:14px;padding:14px 20px;width:max-content;max-width:min(560px,90vw)}
+.lang{margin-bottom:18px}.lang .pill{min-width:130px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.keys button{min-width:44px;height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-size:19px;font-weight:600}

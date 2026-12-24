@@ -16,6 +16,11 @@ Der gemeinsame Speicher ist ein Supabase-Projekt (Zürich), eingerichtet mit `db
 ## Business und Banking
 Unter Plan lässt sich je Person ein Zusatzwortschatz mit 397 Einträgen in vier Themen zuschalten (`content/x13.txt` bis `x16.txt`). Er zählt nicht zu den 3000 Matura-Wörtern und ist zu Beginn ausgeschaltet.
 
+## Französisch
+Auf der Übersicht wählt man Englisch oder Französisch. Die App merkt sich die Wahl je Person und Gerät. Der französische Lernstand liegt im selben Konto unter `fr`, mit eigenen Wörtern, Karten, Statistik und Tagesplan. Vorhanden ist bisher Thema 1; Grammatik und Basiswörter kommen aus `content/fr/g*.json` und `content/fr/base.txt`, sobald es sie gibt. Format: `tools/SPEC-fr.md`.
+Beim Schreiben zählen Artikel und Akzente. Fehlt der Artikel, ein Akzent oder ein Teil der Wendung, gibt es einen Hinweis und einen zweiten Versuch. Ein falsches Geschlecht ist ein Fehler.
+Aufnahmen: `tools/audio_fr.py` (gen, fix, check, pack), Stimme Piper `fr_FR-siwis-medium`, trainiert mit dem Datensatz SIWIS der Universität Edinburgh (CC BY 4.0) und Hi-Fi TTS (CC BY 4.0). Prüfung: `node tools/fr-test.js <Ordner>`, wie `person-test.js`.
+
 ## So lernt die App
 - «Abgefragt» = mindestens einmal beantwortet. «Sitzt» = an drei verschiedenen Tagen richtig.
 - Wiederholung nach 1, 3, 7, 16, 35 und 60 Tagen. Nach einem Fehler geht es zwei Stufen zurück und das Wort kommt am nächsten Tag wieder.

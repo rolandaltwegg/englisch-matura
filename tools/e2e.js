@@ -7,7 +7,7 @@ const srv = http.createServer((q, r) => { let f = path.join(root, decodeURICompo
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true }), p = await c.newPage(), errs = [];
   p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
   const shot = n => p.screenshot({ path: `${out}/${n}.png` }), kinds = {};
-  await p.addInitScript(() => localStorage.getItem('englisch-matura-personen') || localStorage.setItem('englisch-matura-personen', JSON.stringify({ cur: 1, t: Date.now(), list: [{ id: 1, n: 'Test', pw: { s: 'x', h: 'x' } }] }))); await p.goto(url); await p.waitForSelector('.ov'); await shot('home0');
+  await p.addInitScript(() => localStorage.getItem('englisch-matura-personen') || localStorage.setItem('englisch-matura-personen', JSON.stringify({ cur: 1, t: Date.now(), list: [{ id: 1, n: 'Test', uid: 'x', pw: { s: 'x', h: 'x' } }] }))); await p.goto(url); await p.waitForSelector('.ov'); await shot('home0');
   const data = await p.evaluate(() => ({ W: [...W, ...BASE], G }));
   // Beantwortet den aktuellen Schritt; right=false antwortet absichtlich falsch
   async function answer(right) {

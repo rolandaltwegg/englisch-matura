@@ -17,12 +17,12 @@ let S = L.fresh(), ALL = [], W = [], BASE = [], G = [], byId = {}, rule = {}, ta
 // Personen: Liste unter KEY-personen, je Person ein eigener Lernstand. Person 1 nutzt den Schlüssel von früher, so bleibt der bisherige Stand erhalten.
 let P = { cur: 1, list: [], t: 0 }, inn = false, auth = { m: 'in', n: '' }; const PAUSE = 18e5; const LISTE = KEY + '-personen', keyOf = id => id === 1 ? KEY : `${KEY}-p${id}`, me = () => P.list.find(p => p.id === P.cur);
 const peek = id => { try { const o = JSON.parse(localStorage.getItem(keyOf(id))); return L.valid(o) ? o : null; } catch (e) { return null; } };
-function persons() { try { const o = JSON.parse(localStorage.getItem(LISTE)); if (o && Array.isArray(o.list) && o.list.length && o.list.every(p => Number.isInteger(p.id) && p.id > 0 && typeof p.n === 'string' && p.n)) { P = { cur: o.list.some(p => p.id === o.cur) ? o.cur : o.list[0].id, list: o.list, t: +o.t || 0 }; inn = !!me().pw && Math.abs(Date.now() - P.t) < PAUSE; auth.n = me().n; } } catch (e) { /* neu fragen */ } }
+function persons() { try { const o = JSON.parse(localStorage.getItem(LISTE)); if (o && Array.isArray(o.list) && o.list.length && o.list.every(p => Number.isInteger(p.id) && p.id > 0 && typeof p.n === 'string' && p.n)) { P = { cur: o.list.some(p => p.id === o.cur) ? o.cur : o.list[0].id, list: o.list, t: +o.t || 0, dev: o.dev }; inn = !!me().uid && !!me().pw && Math.abs(Date.now() - P.t) < PAUSE; auth.n = me().n; } } catch (e) { /* neu fragen */ } }
 const saveP = () => { try { localStorage.setItem(LISTE, JSON.stringify(P)); saveOk = true; } catch (e) { saveOk = false; } return saveOk; };
 function load() {
   S = L.fresh(); const k = keyOf(P.cur);
   try { const o = JSON.parse(localStorage.getItem(k)); if (L.valid(o)) S = merge(o); else if (o) localStorage.setItem(k + '-defekt', JSON.stringify(o)); } catch (e) { /* neuer Start */ }
-  usePack();
+  usePack(); written = JSON.stringify(S);
 }
 // Wortschatz je Person: m = Matura, mb = Matura und Business, b = nur Business (Themen 13 bis 16)
 const PACKS = [['m', 'Matura'], ['mb', 'Matura und Business'], ['b', 'Nur Business']], packOf = o => PACKS.some(p => p[0] === (o && o.set.pack)) ? o.set.pack : 'm';
@@ -33,38 +33,73 @@ Sound.want = f => +f.slice(1) < 13 || P.list.some(p => packOf(p.id === P.cur ? S
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 async function digest(pw, salt) { const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(pw.normalize('NFC')), 'PBKDF2', false, ['deriveBits']); return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: e.encode(salt), iterations: 120000 }, k, 256)); }
 async function lock(p, pw) { const s = hex(crypto.getRandomValues(new Uint8Array(16))); p.pw = { s, h: await digest(pw, s) }; }
-const badPw = (a, b) => a.length < 4 ? 'Das Passwort braucht mindestens 4 Zeichen.' : a !== b ? 'Die beiden Passwörter sind nicht gleich.' : '';
-const byName = n => P.list.find(p => p.n.toLowerCase() === n.replace(/\s+/g, ' ').trim().toLowerCase());
-function logout() { if (inn) save(); inn = false; P.t = 0; saveP(); auth = { m: 'in', n: me().n }; Sound.stop(); show('who'); }
+const badPw = (a, b) => a.length < 8 ? 'Das Passwort braucht mindestens 8 Zeichen.' : a !== b ? 'Die beiden Passwörter sind nicht gleich.' : '';
+const clean = n => n.normalize('NFC').replace(/\s+/g, ' ').trim(), byName = n => P.list.find(p => p.n.toLowerCase() === clean(n).toLowerCase());
+function logout() { if (inn) { save(); Sync.sync(P.cur); } inn = false; P.t = 0; saveP(); auth = { m: 'in', n: me().n }; Sound.stop(); show('who'); }
+const ERR = { wrong: 'Name oder Passwort stimmt nicht.', locked: 'Zu viele Versuche. Bitte in 10 Minuten nochmals.', code: 'Der Familiencode stimmt nicht.', taken: 'Diesen Namen gibt es schon. Bitte anmelden oder einen anderen Namen wählen.', name: 'Der Name darf höchstens 20 Zeichen haben.', short: 'Das Passwort braucht mindestens 8 Zeichen.', unknown: 'Diesen Namen gibt es noch nicht.', session: 'Bitte zuerst ab- und wieder anmelden.' };
+const NONET = 'Keine Verbindung. Bitte das Internet prüfen und nochmals versuchen.';
 async function submitAuth() {
-  const n = $('#pn').value, a = $('#pw').value, b = $('#pw2') ? $('#pw2').value : a, say = t => { if ($('#pmsg')) $('#pmsg').textContent = t; };
-  if (!n.trim()) { say('Bitte den Namen eingeben.'); return $('#pn').focus(); }
-  let p = byName(n); const m = P.list.length ? auth.m : 'new';
-  if (m === 'in') {
-    if (!p) return say(`«${n.trim()}» gibt es auf diesem Gerät nicht.`);
-    if (!p.pw) { auth = { m: 'set', n: p.n }; return show('who'); }
-    if (await digest(a, p.pw.s) !== p.pw.h) { say('Das Passwort stimmt nicht.'); $('#pw').value = ''; return $('#pw').focus(); }
-  } else {
-    if (m === 'new' && p) return say(`«${p.n}» gibt es schon.`); if (m !== 'new' && !p) return say(`«${n.trim()}» gibt es auf diesem Gerät nicht.`);
-    const e = badPw(a, b); if (e) return say(e);
-    if (m === 'new') { const x = addPerson(n); if (x) return say(x); p = byName(n); }
-    await lock(p, a);
+  const n = clean($('#pn').value), a = $('#pw').value, b = $('#pw2') ? $('#pw2').value : a, code = $('#code') ? $('#code').value : '', go = $('#addp .go'), m = auth.m;
+  const say = t => { if ($('#pmsg')) $('#pmsg').textContent = t; go.disabled = false; };
+  if (!n) { say('Bitte den Namen eingeben.'); return $('#pn').focus(); }
+  if (m !== 'in') { const e = badPw(a, b); if (e) return say(e); if (!code.trim()) { say('Bitte den Familiencode eingeben.'); return $('#code').focus(); } }
+  go.disabled = true; $('#pmsg').textContent = ''; const p = byName(n), known = async () => !!p && !!p.pw && await digest(a, p.pw.s) === p.pw.h; let r;
+  try { r = await Sync.call({ in: 'lern_login', new: 'lern_signup', forgot: 'lern_reset' }[m], m === 'in' ? { name: n, pw: a } : { name: n, pw: a, code }); }
+  catch (e) {                               // ohne Internet: nur wer sich auf diesem Gerät schon einmal angemeldet hat
+    if (m !== 'in' || !p || !p.uid) return say(m === 'in' ? 'Keine Verbindung. Die erste Anmeldung auf einem Gerät braucht Internet.' : NONET);
+    if (!await known()) return say(ERR.wrong); return enter(p.id);
   }
+  if (r.err) {
+    if (r.err === 'wrong' && m === 'in' && p && !p.uid && (!p.pw || await known())) { auth = { m: 'new', n: p.n, old: true }; return show('who'); }   // Person aus der Zeit vor dem gemeinsamen Speicher
+    say(ERR[r.err] || NONET); if (r.err === 'wrong') { $('#pw').value = ''; $('#pw').focus(); } return;
+  }
+  await signedIn(r, a);
+}
+async function signedIn(r, pw) {            // Konto auf dem Gerät eintragen, Stand holen, erst dann zeigen
+  let p = P.list.find(x => x.uid === r.id) || P.list.find(x => !x.uid && x.n.toLowerCase() === r.name.toLowerCase());
+  if (!p) { const x = byName(r.name); if (x) x.n = `${x.n} (alt)`.slice(-20); const e = addPerson(r.name); if (e) { $('#pmsg').textContent = e; return; } p = byName(r.name); }
+  p.uid = r.id; p.n = r.name; p.tok = r.token; await lock(p, pw); if (!r.rev) p.rev = 0; saveP();
+  if (r.rev && r.state && r.rev !== p.rev) { const j = L.join(DB.base(p.id, r.state), readOf(p.id), r.state); DB.write(p.id, j, r.state, r.rev, !L.equal(j, r.state), true); }
   enter(p.id);
 }
-function enter(id) { inn = true; P.cur = id; P.t = Date.now(); auth = { m: 'in', n: me().n }; saveP(); Sound.store(sndUI); load(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; lastDay = today(); show('home'); }
+// Zugriff des Abgleichs auf die Stände. «-basis» ist der letzte gemeinsame Stand, daran erkennt L.join, wer was geändert hat.
+const active = id => inn && id === P.cur, baseOf = id => { try { const o = JSON.parse(localStorage.getItem(keyOf(id) + '-basis')); return L.valid(o) ? o : null; } catch (e) { return null; } };
+const readOf = id => active(id) ? S : merge(peek(id) || L.fresh());
+const DB = {
+  person: id => P.list.find(p => p.id === id), read: readOf,
+  // Jede Sendung trägt die Nummer dieses Geräts. Kam sie an, aber die Antwort nicht zurück, ist sie der gemeinsame Stand; sonst würde doppelt gezählt.
+  stamp(id, o) { const p = DB.person(id); if (!P.dev) P.dev = hex(crypto.getRandomValues(new Uint8Array(4))); p.sn = (p.sn || 0) + 1; p.open = true; o = JSON.parse(JSON.stringify({ ...o, dv: { ...o.dv, [P.dev]: p.sn } })); localStorage.setItem(keyOf(id) + '-gesendet', JSON.stringify([...DB.sent(id), o].slice(-2))); saveP(); return o; },
+  sent(id) { try { const a = JSON.parse(localStorage.getItem(keyOf(id) + '-gesendet')); return Array.isArray(a) ? a : []; } catch (e) { return []; } },
+  base(id, theirs) { const n = theirs.dv && theirs.dv[P.dev]; return (n && DB.sent(id).find(o => o.dv[P.dev] === n)) || baseOf(id); },
+  write(id, st, base, rev, dirty, keep) {
+    const p = DB.person(id); if (!p) return;
+    if (st) { st = merge(st); if (active(id)) { S = st; usePack(); } localStorage.setItem(keyOf(id), JSON.stringify(st)); }
+    localStorage.setItem(keyOf(id) + '-basis', JSON.stringify(base)); if (!keep) { localStorage.removeItem(keyOf(id) + '-gesendet'); p.open = false; } p.rev = rev; p.dirty = dirty; saveP();
+    if (st && active(id)) { written = JSON.stringify(S); if (!X && document.activeElement.tagName !== 'INPUT') show(tab, true); }
+  },
+  settled(id) { DB.person(id).open = false; saveP(); },
+  renamed(id, n) { const o = byName(n); if (o && o.id !== id) return; DB.person(id).n = n; saveP(); if (active(id) && !X) show(tab, true); },
+  expired(id) { const p = DB.person(id); delete p.tok; delete p.pw; saveP(); if (active(id)) { const f = () => { logout(); $('#pmsg').textContent = 'Das Passwort wurde geändert oder die Anmeldung ist abgelaufen. Bitte neu anmelden, der Lernstand bleibt erhalten.'; }; X ? (X.after = f) : f(); } },
+  status() { const e = $('#sync'); if (e) e.textContent = syncText(); }
+};
+const syncText = () => { const p = me(); return !p || !p.uid ? '' : p.dirty ? (Sync.state === 'ok' ? 'Wird gespeichert …' : 'Noch nicht abgeglichen. Das holt die App nach, sobald sie wieder Verbindung hat.') : `Für alle Geräte gespeichert${Sync.last ? ', zuletzt geprüft um ' + new Date(Sync.last).toLocaleTimeString('de-CH', { hour: '2-digit', minute: '2-digit' }) : ''}.`; };
+Sync.init(DB);
+const syncAll = () => { for (const p of P.list) if (p.tok && (p.dirty || active(p.id))) Sync.sync(p.id); };
+setInterval(() => { if (inn && document.visibilityState === 'visible') syncAll(); }, 30000); addEventListener('online', syncAll);
+let written = '';
+function enter(id) { inn = true; P.cur = id; P.t = Date.now(); auth = { m: 'in', n: me().n }; saveP(); Sound.store(sndUI); load(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; lastDay = today(); show('home'); syncAll(); }
 function addPerson(name) {               // liefert eine Fehlermeldung oder nichts
   const n = name.replace(/\s+/g, ' ').trim(); if (!n) return 'Bitte einen Namen eingeben.'; if (P.list.some(p => p.n.toLowerCase() === n.toLowerCase())) return `«${n}» gibt es schon.`;
   let id = 1; if (P.list.length) while (P.list.some(p => p.id === id) || localStorage.getItem(keyOf(id))) id++;
   P.list.push({ id, n }); if (P.list.length === 1) P.cur = id; if (!saveP()) { P.list.pop(); return 'Der Name konnte nicht gespeichert werden.'; }
 }
 const merge = o => { const f = L.fresh(); return { ...f, ...o, set: { ...f.set, ...o.set }, late: { ...f.late, ...o.late }, k: { ...o.k }, kd: { ...o.kd }, kp: { ...o.kp } }; };
-function save() { try { if (inn && Date.now() - P.t > 6e4) { P.t = Date.now(); localStorage.setItem(LISTE, JSON.stringify(P)); } localStorage.setItem(keyOf(P.cur), JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; } }
+function save() { try { if (inn && Date.now() - P.t > 6e4) { P.t = Date.now(); localStorage.setItem(LISTE, JSON.stringify(P)); } const j = JSON.stringify(S); if (j === written && saveOk) return; localStorage.setItem(keyOf(P.cur), j); written = j; if (!me().dirty) { me().dirty = true; localStorage.setItem(LISTE, JSON.stringify(P)); } saveOk = true; Sync.soon(P.cur); DB.status(); } catch (e) { saveOk = false; } }
 
 /* ---------- Ton: fertige Aufnahmen, siehe audio.js ---------- */
 const W_ = w => 'w:' + w.id, S_ = w => 's:' + w.id;
 Sound.ui = (ref, on) => $$('[data-say]').forEach(b => b.classList.toggle('on', on && b.dataset.say === ref));
-async function sndUI() { const p = $('#snd'); if (!p) return; const [a, b] = await Sound.progress(); p.textContent = a < b ? `Aufnahmen für offline: ${a} von ${b} Paketen geladen.` : 'Alle Aufnahmen sind auf diesem iPad gespeichert und gehen auch offline.'; }
+async function sndUI() { const p = $('#snd'); if (!p) return; const [a, b] = await Sound.progress(); p.textContent = a < b ? `Aufnahmen für offline: ${a} von ${b} Paketen geladen.` : 'Alle Aufnahmen sind auf diesem Gerät gespeichert und gehen auch offline.'; }
 const auto = ref => { if (S.set.sound) Sound.play(ref); };
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>';
 const ear = t => Sound.has(t) ? `<button class="ic" data-say="${esc(t)}" aria-label="Anhören">${ICO}</button>` : '';
@@ -91,16 +126,15 @@ const themeBtns = () => map(themes(), ([t, n]) => { const i = t - 1, a = W.filte
 const face = p => `<span class="face" style="--c:${LOOK[(p.id * 5 + 1) % 12][1]}" aria-hidden="true">${esc([...p.n][0].toUpperCase())}</span>`;
 const V = {
   who() {
-    const m = P.list.length ? auth.m : 'new', o = P.list.length ? null : peek(1), n = o ? Object.keys(o.w).length : 0, two = m !== 'in';
-    const txt = { in: ['Anmelden', ''], new: n ? ['Wem gehört der bisherige Lernstand?', `Auf diesem Gerät sind schon ${pl(n, 'Wort', 'Wörter')} abgefragt. Sie bleiben bei der Person, die du jetzt einträgst. Weitere Personen kommen danach.`] : [P.list.length ? 'Neue Person' : 'Wer lernt mit dieser App?', 'Jede Person hat ihren eigenen Lernstand.'], set: ['Passwort festlegen', `${esc(auth.n)} hat noch kein Passwort. Der Lernstand bleibt erhalten.`], forgot: ['Neues Passwort setzen', 'Der Lernstand bleibt erhalten.'] }[m];
+    const m = auth.m, two = m !== 'in', o = P.list.length ? null : peek(1), c = o ? Object.keys(o.w).length : 0;
+    const txt = { in: ['Anmelden', P.list.length ? '' : 'Mit deinem Namen und Passwort hast du auf jedem Gerät deinen aktuellen Lernstand.'], new: auth.old ? ['Für alle Geräte einrichten', `${esc(auth.n)} braucht einmal ein neues Passwort. Danach ist der Lernstand auf jedem Gerät verfügbar. Alles bisher Gelernte bleibt.`] : ['Neue Person', 'Name und Passwort gelten danach auf jedem Gerät.'], forgot: ['Neues Passwort setzen', 'Der Lernstand bleibt erhalten. Andere Geräte verlangen danach das neue Passwort.'] }[m];
     const pw = (id, l, ac) => `<label for="${id}">${l}</label><input type="password" id="${id}" autocomplete="${ac}" autocapitalize="off" autocorrect="off">`;
-    return `<div class="login"><h1>${txt[0]}</h1>${txt[1] ? `<p>${txt[1]}</p>` : ''}
-    ${m === 'in' ? `<div class="who">${map(P.list, p => `<button data-person="${p.id}" aria-pressed="${p.n === auth.n}">${face(p)}<b>${esc(p.n)}</b></button>`)}</div>` : ''}
-    <form id="addp" class="box"><label for="pn">Name</label><input type="text" id="pn" maxlength="20" autocomplete="username" autocorrect="off" spellcheck="false" value="${m === 'new' ? '' : esc(auth.n)}" ${m === 'set' ? 'readonly' : ''}>
-    ${pw('pw', two ? 'Neues Passwort' : 'Passwort', two ? 'new-password' : 'current-password')}${two ? pw('pw2', 'Passwort wiederholen', 'new-password') : ''}
-    <p id="pmsg" class="err" role="alert"></p><button class="go">${m === 'in' ? 'Anmelden' : m === 'new' ? 'Weiter' : 'Speichern und anmelden'}</button>
-    ${two ? '<p class="sm">Bitte kein Passwort, das du auch anderswo brauchst. Es ordnet nur die Lernstände auf diesem Gerät zu.</p>' : ''}</form>
-    <div class="row">${m === 'in' ? '<button class="link" data-auth="new">Neue Person</button><button class="link" data-auth="forgot">Passwort vergessen?</button>' : P.list.length ? '<button class="link" data-auth="in">Zurück zur Anmeldung</button>' : ''}</div></div>`;
+    return `<div class="login"><h1>${txt[0]}</h1>${txt[1] ? `<p>${txt[1]}</p>` : ''}${c ? `<p>Auf diesem Gerät sind schon ${pl(c, 'Wort', 'Wörter')} abgefragt. Sie gehen an die Person, die sich jetzt als Erste anmeldet.</p>` : ''}
+    ${m === 'in' && P.list.length ? `<div class="who">${map(P.list, p => `<button data-person="${p.id}" aria-pressed="${p.n === auth.n}">${face(p)}<b>${esc(p.n)}</b></button>`)}</div>` : ''}
+    <form id="addp" class="box"><label for="pn">Name</label><input type="text" id="pn" maxlength="20" autocomplete="username" autocorrect="off" spellcheck="false" value="${esc(auth.n)}">
+    ${pw('pw', two ? 'Neues Passwort (mindestens 8 Zeichen)' : 'Passwort', two ? 'new-password' : 'current-password')}${two ? pw('pw2', 'Passwort wiederholen', 'new-password') + '<label for="code">Familiencode</label><input type="text" id="code" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">' : ''}
+    <p id="pmsg" class="err" role="alert"></p><button class="go">${m === 'in' ? 'Anmelden' : m === 'new' ? 'Konto erstellen' : 'Speichern und anmelden'}</button></form>
+    <div class="row">${m === 'in' ? '<button class="link" data-auth="new">Neue Person</button><button class="link" data-auth="forgot">Passwort vergessen?</button>' : '<button class="link" data-auth="in">Zurück zur Anmeldung</button>'}</div></div>`;
   },
   home() {
     const t = todo(), n = t.w + t.r, rv = t.dw.length + t.dg.length, d = today(), wd = (L.dateOf(d).getDay() + 6) % 7, sw = seenW(), sg = seenG(), st = L.streak(S, d), bl = baseLeft().length;
@@ -157,10 +191,10 @@ const V = {
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
     <h2>Wortschatz</h2><p>Business und Banking umfasst ${ALL.filter(w => w.t > 12).length} zusätzliche Wörter in vier Themen. Die Wahl gilt nur für ${esc(me().n)}.</p><div class="row">${map(PACKS, ([v, t]) => `<button class="pill" data-pack="${v}" aria-pressed="${s.pack === v}">${t}</button>`)}</div>
     <h2>Aussprache</h2><button class="pill" data-a="sound" aria-pressed="${s.sound}">${s.sound ? 'Wörter werden vorgelesen' : 'Automatisches Vorlesen ist aus'}</button> <button class="pill" data-a="tone">Ton testen</button><p id="tone" class="sm" role="status" style="margin-top:10px"></p><p id="snd" class="sm"></p>
-    <h2>Sicherung</h2><p>Der Lernstand von ${esc(me().n)} liegt nur auf diesem Gerät. Jede Person sichert ihren eigenen. Eine Sicherung pro Monat genügt.</p>
+    <h2>Lernstand</h2><p>Der Lernstand von ${esc(me().n)} ist auf jedem Gerät verfügbar, auf dem ${esc(me().n)} sich anmeldet. <span id="sync">${syncText()}</span></p><p>Zusätzlich lässt sich der Stand als Datei sichern.</p>
     <div class="row"><button class="pill" data-a="export">Sicherung erstellen</button><button class="pill" data-a="import">Sicherung einlesen</button><input type="file" id="file" accept=".json,application/json" hidden></div><p id="msg" class="sm" role="status" style="margin-top:10px"></p>
     <h2>Neu beginnen</h2><div class="row"><button class="pill" data-a="place">Einstufungstest ${S.placed ? 'wiederholen' : 'starten'}</button><button class="pill" data-a="reset">Lernstand von ${esc(me().n)} löschen</button></div>
-    <h2>Anmeldung</h2><p>Angemeldet ist ${esc(me().n)}.</p><form id="renp" class="row"><input type="text" id="rn" maxlength="20" aria-label="Vorname" value="${esc(me().n)}" autocomplete="off" autocorrect="off" spellcheck="false"><button class="pill">Name ändern</button></form><form id="pwp" class="row" style="margin-top:12px"><input type="password" id="np" aria-label="Neues Passwort" placeholder="Neues Passwort" autocomplete="new-password"><input type="password" id="np2" aria-label="Neues Passwort wiederholen" placeholder="Wiederholen" autocomplete="new-password"><button class="pill">Passwort ändern</button></form><p id="rmsg" class="sm" role="status" style="margin:10px 0"></p><div class="row"><button class="pill" data-a="out">Abmelden</button>${P.list.length > 1 ? `<button class="pill" data-a="delp">${esc(me().n)} entfernen</button>` : ''}</div>`;
+    <h2>Anmeldung</h2><p>Angemeldet ist ${esc(me().n)}.</p><form id="renp" class="row"><input type="text" id="rn" maxlength="20" aria-label="Vorname" value="${esc(me().n)}" autocomplete="off" autocorrect="off" spellcheck="false"><button class="pill">Name ändern</button></form><form id="pwp" class="row" style="margin-top:12px"><input type="password" id="op" aria-label="Bisheriges Passwort" placeholder="Bisheriges Passwort" autocomplete="current-password"><input type="password" id="np" aria-label="Neues Passwort" placeholder="Neues Passwort" autocomplete="new-password"><input type="password" id="np2" aria-label="Neues Passwort wiederholen" placeholder="Wiederholen" autocomplete="new-password"><button class="pill">Passwort ändern</button></form><p id="rmsg" class="sm" role="status" style="margin:10px 0"></p><div class="row"><button class="pill" data-a="out">Abmelden</button><button class="pill" data-a="offp">Von diesem Gerät entfernen</button><button class="pill" data-a="delp">Konto löschen</button></div>`;
   },
   o0: { what: 'both', from: 'all', n: 10, th: 0 }, c0: { m: 'seq', n: 20, th: -1, z: 'all' }
 };
@@ -244,7 +278,7 @@ function placement() {
 }
 function start(steps, opt) { X = { steps, i: 0, res: [], retry: new Set(), ...opt }; $('#sess').hidden = false; $('#main').inert = $('#nav').inert = true; frame(); step(); }
 function frame() { $('#sess').innerHTML = `<div class="top"><button class="pill" data-a="quit">Beenden</button><span class="bar"><i id="pg"></i></span><span class="sm" id="pc"></span><span class="nm">${face(me())}<b>${esc(me().n)}</b></span></div><div id="step" tabindex="-1"></div><div class="foot" id="foot"></div>`; }
-function quit() { if (X && X.pend) X.pend(); clearInterval(X && X.timer); X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); }
+function quit() { if (X && X.pend) X.pend(); clearInterval(X && X.timer); const after = X && X.after; X = null; $('#sess').hidden = true; $('#main').inert = $('#nav').inert = false; Sound.stop(); save(); show(tab); if (after) after(); }
 const foot = (label, fn, left = '') => { $('#foot').innerHTML = `${left ? `<span class="l">${left}</span>` : ''}<button class="go" id="nx">${label}</button>`; $('#nx').onclick = fn; };
 const next = () => { X.i++; step(); };
 function step() {
@@ -383,6 +417,7 @@ function blitz() {
 
 /* ---------- Bedienung ---------- */
 function confirmBtn(b, text, fn) { if (b.dataset.sure) return fn(); const o = b.textContent; b.dataset.sure = 1; b.textContent = text; b.classList.add('err'); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = o; b.classList.remove('err'); } }, 4000); }
+function dropLocal(id) { P.list = P.list.filter(p => p.id !== id); inn = false; P.t = 0; P.cur = P.list.length ? P.list[0].id : 1; for (const x of ['', '-basis', '-gesendet', '-defekt']) localStorage.removeItem(keyOf(id) + x); if (P.list.length) saveP(); else localStorage.removeItem(LISTE); S = L.fresh(); if (P.list.length) load(); auth = { m: 'in', n: '' }; show('who'); }
 const ACT = {
   learn: () => learn(), more: () => learn(0, 5), place: placement, sample, cards: () => cards(), quit,
   sound() { S.set.sound = !S.set.sound; save(); show(tab, true); },
@@ -397,13 +432,14 @@ const ACT = {
   import() { $('#file').click(); },
   reset(b) { confirmBtn(b, 'Wirklich alles löschen?', () => { S = L.fresh(); usePack(); save(); show('home'); }); },
   out: logout,
-  delp(b) { confirmBtn(b, 'Mit Lernstand löschen?', () => { const id = P.cur; P.list = P.list.filter(p => p.id !== id); P.cur = P.list[0].id; if (!saveP()) return; localStorage.removeItem(keyOf(id)); inn = false; load(); auth = { m: 'in', n: '' }; show('who'); }); }
+offp(b) { confirmBtn(b, 'Wirklich entfernen?', async () => { const r = me().dirty ? await Sync.sync(P.cur) : 'ok'; if (r !== 'ok') { $('#rmsg').textContent = 'Der letzte Stand ist noch nicht abgeglichen. Bitte mit Internet nochmals versuchen.'; return; } dropLocal(P.cur); }); },
+  delp(b) { confirmBtn(b, 'Auf allen Geräten löschen?', async () => { let r; try { r = await Sync.call('lern_delete', { token: me().tok }); } catch (e) { $('#rmsg').textContent = NONET; return; } if (r.err) { $('#rmsg').textContent = ERR[r.err] || NONET; return; } dropLocal(P.cur); }); }
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (d.a) ACT[d.a](b); else if (d.person && !P.list.find(p => p.id === +d.person).pw) { auth = { m: 'set', n: P.list.find(p => p.id === +d.person).n }; show('who'); $('#pw').focus(); }
+  if (d.a) ACT[d.a](b);
   else if (d.person) { auth.n = P.list.find(p => p.id === +d.person).n; $('#pn').value = auth.n; $$('[data-person]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#pw').focus(); }
-  else if (d.auth) { auth = { m: d.auth, n: d.auth === 'new' ? '' : $('#pn').value }; show('who'); }
+  else if (d.auth) { auth = { m: d.auth, n: $('#pn').value }; show('who'); }
   else if (d.pack) { S.set.pack = d.pack; if (d.pack !== 'm' && S.theme < 13) S.theme = 13; usePack(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; save(); show('plan', true); Sound.store(sndUI); } else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
   else if (d.practise) start(ruleSteps(rule[d.practise], 6, true), { title: 'Üben' });
   else if (d.pile) openPile(d.pile);
@@ -415,8 +451,9 @@ document.addEventListener('submit', async e => {
   const id = e.target.id; if (!['addp', 'renp', 'pwp'].includes(id)) return; e.preventDefault(); if (busy) return; busy = true;
   try {
     if (id === 'addp') await submitAuth();
-    if (id === 'renp') { const n = $('#rn').value.replace(/\s+/g, ' ').trim(), o = byName(n); if (!n || (o && o !== me())) $('#rmsg').textContent = n ? `«${n}» gibt es schon.` : 'Bitte einen Namen eingeben.'; else { me().n = n; saveP(); show('plan', true); $('#rmsg').textContent = 'Name geändert.'; } }
-    if (id === 'pwp') { const m = badPw($('#np').value, $('#np2').value); if (!m) { await lock(me(), $('#np').value); saveP(); e.target.reset(); } $('#rmsg').textContent = m || 'Passwort geändert.'; }
+    const net = async (fn, o) => { try { return await Sync.call(fn, { token: me().tok || '', ...o }); } catch (x) { return { err: 'net' }; } }, tell = m => { $('#rmsg').textContent = m; };
+    if (id === 'renp') { const n = clean($('#rn').value), o = byName(n); if (!n || (o && o !== me())) tell(n ? `«${n}» gibt es schon.` : 'Bitte einen Namen eingeben.'); else { const r = await net('lern_rename', { name: n }); if (r.err) tell(ERR[r.err] || NONET); else { me().n = r.name; saveP(); show('plan', true); tell('Name geändert.'); } } }
+    if (id === 'pwp') { const n = $('#np').value, m = badPw(n, $('#np2').value); if (m) tell(m); else { const r = await net('lern_password', { old: $('#op').value, pw: n }); if (r.err) tell(r.err === 'wrong' ? 'Das bisherige Passwort stimmt nicht.' : ERR[r.err] || NONET); else { await lock(me(), n); saveP(); e.target.reset(); tell('Passwort geändert. Andere Geräte verlangen es beim nächsten Abgleich.'); } } }
   } catch (x) { console.error(x); toast('Das hat nicht geklappt. Bitte nochmals versuchen.'); } finally { busy = false; }
 });
 document.addEventListener('input', e => {
@@ -435,14 +472,14 @@ document.addEventListener('change', async e => {
 });
 if (window.visualViewport) visualViewport.addEventListener('resize', () => { $('#sess').style.bottom = Math.max(0, innerHeight - visualViewport.height) + 'px'; });   // Bildschirmtastatur
 let away = Date.now();   // nach einer halben Stunde Pause wieder anmelden
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { away = Date.now(); if (inn) { P.t = away; saveP(); save(); } Sound.stop(); } else if (!X && inn) { if (Date.now() - away > PAUSE) logout(); else if (lastDay !== today()) { lastDay = today(); show(tab); } } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { away = Date.now(); if (inn) { P.t = away; saveP(); save(); syncAll(); } Sound.stop(); } else if (!X && inn) { if (Date.now() - away > PAUSE) logout(); else { syncAll(); if (lastDay !== today()) { lastDay = today(); show(tab); } } } else syncAll(); });
 
 (async () => {
   try {
     const [w, g, snd] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
     const o = w.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t })); ALL = o; BASE = o.filter(x => !x.t); G = g;
     for (const x of o) byId[x.id] = x; for (const x of g) rule[x.id] = x;
-    Sound.index = snd; persons(); if (P.list.length) load(); show('home');
+    Sound.index = snd; persons(); if (P.list.length) load(); show('home'); syncAll();
   } catch (e) { $('#main').innerHTML = '<p class="load">Die Lerninhalte konnten nicht geladen werden. Bitte beim ersten Start mit dem Internet verbinden und neu öffnen.</p>'; console.error(e); return; }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});

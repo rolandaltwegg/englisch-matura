@@ -77,6 +77,24 @@ const L = (() => {
     return !!o && o.v === 1 && o.set && typeof o.set.exam === 'string' && /^\d{4}-\d\d-\d\d$/.test(o.set.exam) && ['w', 'r', 'd'].every(k => Number.isFinite(o.set[k]) && o.set[k] > 0) &&
       ['w', 'g'].every(k => o[k] && typeof o[k] === 'object' && Object.values(o[k]).every(e => Array.isArray(e) && e.length === 5 && e.every(Number.isFinite))) && !!o.days && typeof o.days === 'object';
   }
-  return { INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, target, shape, shuffle, others, clash, valid };
+  // Zwei Geräte, ein Lernstand: b = letzter gemeinsamer Stand, m = dieses Gerät, t = Server. Was nur eine Seite geändert hat, gilt; Zähler werden zusammengezählt.
+  const equal = (a, b) => { if (a === b) return true; if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false; const k = Object.keys(a); return k.length === Object.keys(b).length && k.every(x => x in b && equal(a[x], b[x])); };
+  function join(b0, m, t) {
+    const b = b0 || fresh(), pick = (x, y, z, f) => equal(y, x) ? z : equal(z, x) ? y : f(x, y, z);   // auch gleiche Werte können zwei verschiedene Änderungen sein (je ein Wort gelernt)
+    const both = (x, y, z, f) => { const o = {}; x = x || {}; y = y || {}; z = z || {}; for (const k of new Set([...Object.keys(z), ...Object.keys(y)])) { const v = pick(x[k], y[k], z[k], (p, q, r) => q === undefined ? r : r === undefined ? q : f(p, q, r)); if (v !== undefined) o[k] = v; } return o; };
+    const mine = (x, y, z) => b0 ? y : z;                       // beide geändert: dieses Gerät gilt, beim allerersten Abgleich der Server
+    const entry = (x, y, z) => { if (!b0 && equal(y, z)) return y; const e = y[3] > z[3] || (y[3] === z[3] && y[1] <= z[1]) ? y : z; return [Math.min(y[0], z[0]), e[1], e[2], Math.max(y[3], z[3]), Math.max(0, y[4] + z[4] - (x ? x[4] : 0))]; };
+    const day = (x, y, z) => { if (!b0 && equal(y, z)) return y; const o = {}; for (const k of ['w', 'r', 'rep', 'q', 'ok']) o[k] = Math.max(0, ((y && y[k]) || 0) + ((z && z[k]) || 0) - ((x && x[k]) || 0)); return o; };
+    const key = s => JSON.stringify(s), minus = (a, c) => { c = c.map(key); return a.filter(s => { const i = c.indexOf(key(s)); if (i < 0) return true; c.splice(i, 1); return false; }); };
+    const B = b.samples || [], M = m.samples || [], T = t.samples || [], o = { ...t, ...both(b, m, t, mine) };
+    o.set = both(b.set, m.set, t.set, mine); o.w = both(b.w, m.w, t.w, entry); o.g = both(b.g, m.g, t.g, entry); o.days = both(b.days, m.days, t.days, day);
+    for (const k of ['k', 'kd', 'qi', 'late']) o[k] = both(b[k], m[k], t[k], mine);
+    o.kp = {}; for (const z of new Set([...Object.keys(t.kp || {}), ...Object.keys(m.kp || {})])) o.kp[z] = both((b.kp || {})[z], (m.kp || {})[z], (t.kp || {})[z], mine);
+    o.blitz = pick(b.blitz, m.blitz, t.blitz, (x, y, z) => Math.max(y, z)); o.placed = pick(b.placed, m.placed, t.placed, (x, y, z) => Math.max(y, z));
+    if (t.dv || m.dv) o.dv = { ...t.dv }; for (const k in m.dv || {}) o.dv[k] = Math.max(o.dv[k] || 0, m.dv[k]);   // welche Sendung welches Geräts enthalten ist
+    o.samples = [...minus(T, minus(B, M)), ...minus(minus(M, B), minus(T, B))].sort((x, y) => x[0] - y[0]).slice(-50);
+    return o;
+  }
+  return { join, equal, INT, SAFE, dayOf, dateOf, fresh, grade, safe, weak, due, learned, streak, plan, tidy, same, typed, card, target, shape, shuffle, others, clash, valid };
 })();
 if (typeof module !== 'undefined') module.exports = L;

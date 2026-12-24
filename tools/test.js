@@ -20,4 +20,12 @@ for (const w of W) { A.equal(L.others(w, W, 3, true).length, 3, w.en); A.equal(L
 const snd = D('audio.json'), fs2 = require('fs'), pth = require('path');
 for (const p in snd) { const f = pth.join(__dirname, '..', snd[p].f), z = fs2.statSync(f).size, v = Object.values(snd[p].n); A.equal(v.reduce((a, x) => a + x[1], 0), z, f); for (const [o, l] of v) A(l > 1500 && o + l <= z); }
 for (const w of all) for (const k of ['w', 's']) A(snd[k + w.t].n[w.id], `Tonaufnahme fehlt: ${k} ${w.en} (tools/audio.py)`);
+// Zusammenführen zweier Geräte
+{ const c = o => JSON.parse(JSON.stringify(o)), b = L.fresh(); for (const w of W.slice(0, 5)) L.grade(b, 'w', w.id, true, 100); b.k[W[0].id] = 0; b.samples = [[100, 1, 2]];
+  const x = c(b), y = c(b); L.grade(x, 'w', W[0].id, true, 101); L.grade(x, 'w', W[9].id, true, 101); x.set.w = 20; x.k[W[0].id] = 1; x.samples.push([101, 3, 4]);
+  L.grade(y, 'w', W[1].id, false, 101); L.grade(y, 'w', W[0].id, false, 102); L.grade(y, 'g', G[0].id, true, 101); y.set.r = 3; y.samples.push([102, 5, 6]); y.blitz = 7;
+  for (const s of [x, y, b]) { A(L.equal(L.join(b, c(b), s), s)); A(L.equal(L.join(b, s, c(b)), s)); A(L.equal(L.join(s, s, c(s)), s)); A(L.equal(L.join(null, s, c(s)), s)); }
+  { const p = c(b), q = c(b); L.grade(p, 'w', W[20].id, true, 101); L.grade(q, 'w', W[21].id, true, 101); A.equal(L.join(b, p, q).days[101].q, 2, 'je ein Wort zählt zweimal'); }
+  const j = L.join(b, x, y); A.equal(Object.keys(j.w).length, 6); A(j.g[G[0].id]); A.equal(j.w[W[0].id][3], 102); A.equal(j.w[W[0].id][4], 1); A.equal(j.w[W[1].id][4], 1); A.equal(j.set.w, 20); A.equal(j.set.r, 3); A.equal(j.k[W[0].id], 1); A.equal(j.blitz, 7); A.deepEqual(j.samples.map(s => s[0]), [100, 101, 102]); A.equal(j.days[101].q, 4); A.equal(j.days[100].q, 5); A(L.valid(j));
+  A(L.equal(L.join(b, L.fresh(), c(b)), L.fresh()), 'Löschen kommt an'); const n = L.join(null, L.fresh(), y); A(L.equal(n, y), 'neues Gerät übernimmt den Server'); const o = L.join(null, x, L.fresh()); A(L.equal(o, x)); }
 console.log('Alle Prüfungen bestanden:', W.length, 'Wörter,', Z.length, 'Business-Wörter,', G.length, 'Regeln');

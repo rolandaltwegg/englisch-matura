@@ -6,12 +6,12 @@ auf die Englischprüfung der Schweizerischen Maturitätsprüfung, erweitertes Ni
 ## Auf dem iPad installieren
 1. Adresse der App in **Safari** öffnen (mit Internet).
 2. **Teilen**, dann **Zum Home-Bildschirm**.
-3. Die App immer über das neue Symbol starten. Der Lernstand liegt nur auf diesem Gerät; unter «Plan» lässt sich eine Sicherung erstellen.
+3. Die App immer über das neue Symbol starten. Unter «Plan» lässt sich zusätzlich eine Sicherungsdatei erstellen.
 
-## Personen und Anmeldung
-Jede Person meldet sich mit Name und Passwort an und hat auf dem Gerät ihren eigenen Lernstand, eigene Stapel und einen eigenen Tagesplan. Nach 30 Minuten Pause ist eine neue Anmeldung nötig. Die Namen stehen nur auf dem Gerät, nicht in diesem Repository. Geräte gleichen sich nicht ab.
+## Personen, Anmeldung und Abgleich
+Jede Person meldet sich mit Name und Passwort an und hat auf jedem Gerät ihren aktuellen Lernstand. Ohne Internet lernt man weiter, der Abgleich folgt bei der nächsten Verbindung. Haben zwei Geräte gleichzeitig etwas geändert, werden die Stände zusammengeführt (`L.join` in `logic.js`). Nach 30 Minuten Pause ist eine neue Anmeldung nötig. Neue Konten und vergessene Passwörter brauchen den Familiencode.
 
-Das Passwort ordnet Lernstände zu, es schützt keine Daten: Alles liegt unverschlüsselt im Speicher des Browsers, und «Passwort vergessen?» setzt ohne weitere Prüfung ein neues. Gespeichert ist vom Passwort nur ein Prüfwert (PBKDF2), in der Sicherungsdatei steht es nicht.
+Der gemeinsame Speicher ist ein Supabase-Projekt (Zürich), eingerichtet mit `db/schema.sql`, die Adresse steht in `sync-config.js`. Die App erreicht nur die Funktionen `lern_*`, nicht die Tabellen. Passwörter und Familiencode sind nur als bcrypt-Prüfwert gespeichert, nach 8 falschen Versuchen ist ein Konto 10 Minuten gesperrt. `lern.daily` hält je Person den Stand der letzten 14 Tage. Auf dem Gerät selbst liegt der Lernstand unverschlüsselt.
 
 ## Business und Banking
 Unter Plan lässt sich je Person ein Zusatzwortschatz mit 397 Einträgen in vier Themen zuschalten (`content/x13.txt` bis `x16.txt`). Er zählt nicht zu den 3000 Matura-Wörtern und ist zu Beginn ausgeschaltet.
@@ -33,7 +33,7 @@ Quellen in `content/`, Format in `tools/SPEC-*.md`. Danach:
 python3 tools/check_words.py content/w*.txt content/x*.txt && python3 tools/check_grammar.py content/g*.json && python3 tools/build.py && node tools/test.js
 ```
 
-`node tools/person-test.js <Ordner>` prüft Anmeldung, Trennung der Personen und den Zusatzwortschatz. `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
+`db/local.sh <leerer Ordner>` startet eine lokale Testdatenbank, `node tools/person-test.js <Ordner>` prüft damit Anmeldung und Abgleich zwischen zwei Geräten. `node tools/e2e.js <Ordner>` spielt die App im Browser durch (braucht Playwright). Ein Eintrag behält seinen Lernstand, solange Wortart und englische Form gleich bleiben.
 
 ## Aufnahmen
 Alle Wörter und Beispielsätze sind als Tondateien dabei (`audio/`, britische Computerstimme [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0).

@@ -36,7 +36,7 @@ async function lock(p, pw) { const s = hex(crypto.getRandomValues(new Uint8Array
 const badPw = (a, b) => a.length < 8 ? 'Das Passwort braucht mindestens 8 Zeichen.' : a !== b ? 'Die beiden Passwörter sind nicht gleich.' : '';
 const clean = n => n.normalize('NFC').replace(/\s+/g, ' ').trim(), byName = n => P.list.find(p => p.n.toLowerCase() === clean(n).toLowerCase());
 function logout() { if (inn) { save(); Sync.sync(P.cur); } inn = false; P.t = 0; saveP(); auth = { m: 'in', n: me().n }; Sound.stop(); show('who'); }
-const ERR = { wrong: 'Name oder Passwort stimmt nicht.', locked: 'Zu viele Versuche. Bitte in 10 Minuten nochmals.', code: 'Der Familiencode stimmt nicht.', taken: 'Diesen Namen gibt es schon. Bitte anmelden oder einen anderen Namen wählen.', name: 'Der Name darf höchstens 20 Zeichen haben.', short: 'Das Passwort braucht mindestens 8 Zeichen.', unknown: 'Diesen Namen gibt es noch nicht.', session: 'Bitte zuerst ab- und wieder anmelden.' };
+const ERR = { wrong: 'Name oder Passwort stimmt nicht. Noch kein Konto? Dann unten auf «Neue Person» tippen.', locked: 'Zu viele Versuche. Bitte in 10 Minuten nochmals.', code: 'Der Familiencode stimmt nicht.', taken: 'Diesen Namen gibt es schon. Bitte anmelden oder einen anderen Namen wählen.', name: 'Der Name darf höchstens 20 Zeichen haben.', short: 'Das Passwort braucht mindestens 8 Zeichen.', unknown: 'Diesen Namen gibt es noch nicht.', session: 'Bitte zuerst ab- und wieder anmelden.' };
 const NONET = 'Keine Verbindung. Bitte das Internet prüfen und nochmals versuchen.';
 async function submitAuth() {
   const n = clean($('#pn').value), a = $('#pw').value, b = $('#pw2') ? $('#pw2').value : a, code = $('#code') ? $('#code').value : '', go = $('#addp .go'), m = auth.m;
@@ -51,6 +51,7 @@ async function submitAuth() {
   }
   if (r.err) {
     if (r.err === 'wrong' && m === 'in' && p && !p.uid && (!p.pw || await known())) { auth = { m: 'new', n: p.n, old: true }; return show('who'); }   // Person aus der Zeit vor dem gemeinsamen Speicher
+    if (r.err === 'unknown') { auth = { m: 'new', n, old: !!p && !p.uid }; show('who'); $('#pw').value = $('#pw2').value = a; $('#code').value = code; $('#pmsg').textContent = `«${n}» hat noch kein Konto. Stimmt der Name? Dann hier auf «Konto erstellen» tippen.`; return; }
     say(ERR[r.err] || NONET); if (r.err === 'wrong') { $('#pw').value = ''; $('#pw').focus(); } return;
   }
   await signedIn(r, a);

@@ -6,10 +6,13 @@
                                                                fehlende oder geänderte Stücke als MP3, Wörter mit Hörkontrolle
                                                                (log-*.jsonl: q = 1 heisst richtig verstanden)
   audio.py pack <Zwischenordner>                               Pakete audio/*.bin und data/audio.json
+  (danach ton_ende.py: hört kein Wort mit einem Rest des Folgesatzes auf?)
   audio.py ipa                                                 Lautschrift aller Texte zeigen
 Modellordner: kokoro-v1.0.onnx, voices-v1.0.bin (huggingface.co/fastrtc/kokoro-onnx)
 Whisperordner: huggingface.co/Systran/faster-whisper-small.en"""
 import json,re,sys,os,hashlib,subprocess,glob
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from ton_ende import schnitt,rest,pegel
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 VOICE='bf_emma';TEST=('w:test','Can you hear me? This is your English voice.')
 O='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
@@ -78,7 +81,9 @@ def word(K,voice,p,post,sp,lead=LEAD):
     A,B,C=[K.tokenizer.tokenize(q) for q in(ipa(lead)[1]+' ',p,post and ' '+ipa(post)[1])];T=[0,*A,*B,*C,0]
     x,d=K.sess.run(None,{'tokens':np.array([T]),'style':voice[len(T)-3],'speed':np.array([sp],'float32')})
     d=d.ravel();c=np.concatenate([[0],np.cumsum(d)])*len(x)/d.sum();i=1+len(A);j=i+len(B)
-    y=x[max(0,int(c[i])-(2000 if p[0]=='ʃ' else 1200)):int(c[j+1] if post else c[j]-2400)].copy();y[-700:]*=np.linspace(1,0,700);y[:240]*=np.linspace(0,1,240);return y
+    e=schnitt(x,int(c[j-1])-1200,int(c[j+1])) if post else int(c[j]-2400)   # in der Pause enden, sonst klingt der Anfang des Nachspanns mit
+    if not e: return None
+    y=x[max(0,int(c[i])-(2000 if p[0]=='ʃ' else 1200)):e].copy();y[-700:]*=np.linspace(1,0,700);y[:240]*=np.linspace(0,1,240);return y
 def hear(M,x):
     import numpy as np
     q=-len(x)%3;X=np.fft.rfft(np.pad(x,(0,q)));m=(len(x)+q)*2//3;y=(np.fft.irfft(X[:m//2+1],m)*2/3).astype('float32');z=np.zeros(4800,'float32')
@@ -114,11 +119,14 @@ def main(a):
             p=ipa(t)[1];f=f'{a[2]}/{key(k,p)}.mp3'
             if os.path.exists(f): continue
             if k[0]=='w':
-                sr=24000;best=-1;H=[]
+                sr=24000;best=-1;H=[];x=None
                 for v in TRY:
-                    y=word(K,V,p,*v);h=hear(M,y);q=near(ipa(t)[0],p,h);H.append(h)
+                    y=word(K,V,p,*v)
+                    if y is None: continue
+                    h=hear(M,y);q=near(ipa(t)[0],p,h);H.append(h)
                     if q>best: best,x=q,y
                     if q==1: break
+                assert x is not None,t+': keine Fassung mit klarer Pause'
                 log.write(json.dumps({'t':t,'p':p,'q':round(best,2),'h':H},ensure_ascii=False)+'\n');log.flush()
             else: x,sr=K.create(p,voice=VOICE,speed=.95,is_phonemes=True)
             on=np.where(np.abs(x)>.008*max(np.abs(x).max(),.01))[0];x=x[max(0,on[0]-480):on[-1]+1900]
@@ -131,7 +139,7 @@ def main(a):
         P={}
         for k,t,p in items():
             b=open(f'{a[1]}/{key(k,ipa(t)[1])}.mp3','rb').read();q=P.setdefault(p,[b'',{}]);q[1][k[2:]]=[len(q[0]),len(b)];q[0]+=b
-        os.makedirs(R+'/audio',exist_ok=True);old=set(glob.glob(R+'/audio/*.bin'));idx={}
+        os.makedirs(R+'/audio',exist_ok=True);old={f for f in glob.glob(R+'/audio/*.bin') if os.path.basename(f)[1]!='f'};idx={}   # ohne die französischen Pakete
         for p,(b,n) in P.items():
             f=f'audio/{p}-{hashlib.sha1(b).hexdigest()[:8]}.bin';open(f'{R}/{f}','wb').write(b);old.discard(f'{R}/{f}');idx[p]={'f':f,'n':n}
         for f in old: os.remove(f)

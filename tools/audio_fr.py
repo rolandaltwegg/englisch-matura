@@ -9,6 +9,8 @@
   audio_fr.py pack  <Zwischenordner>                               Pakete audio/*f*.bin und data/fr/audio.json
 Stimme: huggingface.co/rhasspy/piper-voices ; Whisper: huggingface.co/Systran/faster-whisper-small"""
 import json,re,sys,os,hashlib,subprocess,glob,difflib,unicodedata
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from ton_ende import schnitt
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');VOICE='siwis-1'
 # Aussprachehilfe: Wörter, die espeak falsch liest, in gleich klingender Schreibung
 SAY={'ia':'i a','ue':'u-eux','bd':'bédé','iphone':'aïfaune','xiv':'quatorze','ii':'deux','iii':'trois','ive':'quatrième','xviiie':'dix-huitième','xixe':'dix-neuvième','xxe':'vingtième','elizabeth':'élisabeth','laid':'lait','indulgent':'indulgeant','compagnie':'compagni','polyvalent':'polyvalant','accumulent':'accumule','reculent':'recule','bronzer':'bronzé','fils':'fisse','dos':'dau',
@@ -52,7 +54,8 @@ def kokoro(d,k,t):   # Einzelwörter mitten im Text gesprochen und nach den Laut
     if k[0]=='s': yield norm(KO.create(P(t),voice='ff_siwis',speed=.92,is_phonemes=True)[0]);return
     for sp,lead,post in [(.75,'Voici le mot suivant.','Répétez, merci.'),(.65,'Voici le mot suivant.','Encore une fois.'),(.8,'Écoutez bien.','Répétez, merci.'),(.7,'Et maintenant, le mot suivant.','Très bien.')]:
         A,B,C=[KO.tokenizer.tokenize(q) for q in(P(lead)+' ',P(t+'.'),' '+P(post))];T=[0,*A,*B,*C,0]
-        x,u=KO.sess.run(None,{'tokens':np.array([T]),'style':V[len(T)-3],'speed':np.array([sp],'float32')});u=u.ravel();c=np.concatenate([[0],np.cumsum(u)])*len(x)/u.sum();i=1+len(A);yield norm(x[max(0,int(c[i])-1200):int(c[i+len(B)+1])])
+        x,u=KO.sess.run(None,{'tokens':np.array([T]),'style':V[len(T)-3],'speed':np.array([sp],'float32')});u=u.ravel();c=np.concatenate([[0],np.cumsum(u)])*len(x)/u.sum();i=1+len(A);x=x.ravel();j=i+len(B);e=schnitt(x,int(c[j-1])-1200,int(c[j+1]))
+        if e: yield norm(x[max(0,int(c[i])-1200):e])   # nur mit klarer Pause vor dem Folgesatz
 def main(a):
     if a[0]=='pack':
         P={}

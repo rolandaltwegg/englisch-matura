@@ -33,8 +33,12 @@ function setLang(l) { LG = l === 'fr' ? 'fr' : 'en'; THEMES = LG === 'fr' ? THEM
 const card = (i, w) => LG === 'fr' ? L.carte(i, w.en, w.pos === 'n') : L.card(i, w.en), typed = (i, T, w) => LG === 'fr' ? L.saisi(i, T, w.en) : L.typed(i, T, w.en);
 // Wortschatz je Person: m = Matura, mb = Matura und Business, b = nur Business (Themen 13 bis 16)
 const PACKS = [['m', 'Matura'], ['mb', 'Matura und Business'], ['b', 'Nur Business']], packOf = o => PACKS.some(p => p[0] === (o && o.set.pack)) ? o.set.pack : 'm';
-function usePack() { const k = S.set.pack = LG === 'fr' ? 'm' : packOf(S); W = ALL.filter(w => w.t && (w.t > 12 ? k !== 'm' : k !== 'b')); if (W.length && !W.some(w => w.t === S.theme)) S.theme = W[0].t; }
-const inPack = w => !!w && (!w.t || (w.t > 12 ? S.set.pack !== 'm' : S.set.pack !== 'b')), themes = () => THEMES.map((n, i) => [i + 1, n]).filter(x => W.some(w => w.t === x[0]));
+// «Nur Verben»: Schalter für einzelne Konten (Anfang der Kontonummer), gilt für beide Sprachen und liegt im Lernstand unter R.set.nv
+const NV = ['17dc6f0a'], nvMay = () => { const p = me(); return !!p && !!p.uid && NV.some(x => p.uid.startsWith(x)); }, nv = () => !!R.set.nv && nvMay();
+const isVerb = (l, pos, x) => pos === 'v' || (pos === 'phr' && (l === 'fr' ? /^(s'en |se |s'|en (?=avoir|venir))?[^\s'-]+(er|ir|re)( |$)/ : /^to /).test(x));   // auch «to look after», «avoir besoin de»
+const rules = () => nv() ? [] : G;
+function usePack() { const k = S.set.pack = LG === 'fr' ? 'm' : packOf(S), v = nv(); W = ALL.filter(w => w.t && (w.t > 12 ? k !== 'm' : k !== 'b') && (!v || w.verb)); if (W.length && !W.some(w => w.t === S.theme)) S.theme = W[0].t; }
+const inPack = w => !!w && (w.verb || !nv()) && (!w.t || (w.t > 12 ? S.set.pack !== 'm' : S.set.pack !== 'b')), themes = () => THEMES.map((n, i) => [i + 1, n]).filter(x => W.some(w => w.t === x[0]));
 Sound.want = f => f[1] === 'f' ? P.list.some(p => p.fr) : +f.slice(1) < 13 || P.list.some(p => packOf(p.id === P.cur ? R : peek(p.id)) !== 'm');   // Business und Französisch nur laden, wenn sie jemand braucht
 // Passwort: nur als Prüfwert (PBKDF2 mit Zufallswert) auf dem Gerät. Es ordnet Lernstände zu, ein Tresor ist es nicht.
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -116,15 +120,15 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-say]
 function toast(t) { let d = $('#toast'); if (!d) { d = document.createElement('div'); d.id = 'toast'; d.setAttribute('role', 'status'); document.body.append(d); } d.textContent = t; d.hidden = false; clearTimeout(d.timer); d.timer = setTimeout(() => { d.hidden = true; }, 6000); }
 
 /* ---------- Bestand ---------- */
-const seenW = () => W.filter(w => S.w[w.id]), seenG = () => G.filter(g => S.g[g.id]);
+const seenW = () => W.filter(w => S.w[w.id]), seenG = () => rules().filter(g => S.g[g.id]);
 const newWords = t => { const l = new Set(S.late.w), n = THEMES.length, r = W.filter(w => !S.w[w.id]), k = w => (l.has(w.lv) && w.t < 13 ? 100 : 0) + (w.t - (t || S.theme) + n) % n; return r.map((w, i) => [k(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]); };
-const newRules = () => { const l = new Set(S.late.g); return G.filter(g => !S.g[g.id]).sort((a, b) => (l.has(a.level) - l.has(b.level)) || a.level - b.level || a.id - b.id); };
-const baseLeft = () => S.base && S.set.pack !== 'b' ? BASE.filter(w => !S.w[w.id]) : [];
+const newRules = () => { const l = new Set(S.late.g); return rules().filter(g => !S.g[g.id]).sort((a, b) => (l.has(a.level) - l.has(b.level)) || a.level - b.level || a.id - b.id); };
+const baseLeft = () => S.base && S.set.pack !== 'b' ? BASE.filter(w => !S.w[w.id] && inPack(w)) : [];
 const ex = (w, blank) => blank ? esc(w.ex).replace(/\{(.+?)\}/, '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>') : esc(w.ex).replace(/\{(.+?)\}/, '<em>$1</em>');
 const plain = w => w.ex.replace(/[{}]/g, '');
 function todo() {
   const t = today(), d = S.days[t] || { w: 0, r: 0 };
-  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => inPack(byId[i])), dg: L.due(S, 'g', t).filter(i => rule[i]), dv: vDue() };
+  return { w: Math.max(0, Math.min(S.set.w - d.w, newWords().length)), r: Math.max(0, Math.min(S.set.r - d.r, newRules().length)), dw: L.due(S, 'w', t).filter(i => inPack(byId[i])), dg: nv() ? [] : L.due(S, 'g', t).filter(i => rule[i]), dv: vDue() };
 }
 
 /* ---------- Ansichten ---------- */
@@ -152,12 +156,13 @@ const V = {
     ${S.placed || S.set.pack === 'b' || !BASE.length ? '' : `<div class="note"><h3>Einstufungstest</h3><p>48 kurze Fragen, etwa 5 Minuten. Danach weiss die App, womit sie beginnen soll.</p><button class="go" data-a="place">Test starten</button></div>`}
     <button class="pill me" data-a="out">${face(me())}${esc(me().n)}, abmelden</button>
     <div class="row lang" role="group" aria-label="Sprache">${map(LANGS, ([v, t]) => `<button class="pill" data-lang="${v}" aria-pressed="${LG === v}">${t}</button>`)}</div>
-    ${LG === 'fr' && W.length < 2000 ? `<div class="note"><h3>Französisch im Aufbau</h3><p>Zum Ausprobieren gibt es das erste Thema mit ${W.length} Wörtern. Die übrigen Themen und die Grammatik folgen. Was du jetzt lernst, bleibt erhalten.</p></div>` : ''}
-    <section class="hero"><div><h1>Hallo ${esc(me().n)}</h1><p>${n || rv ? 'Heute: ' + [t.w && pl(t.w, 'neues Wort', 'neue Wörter'), t.r && pl(t.r, 'neue Regel', 'neue Regeln'), rv && pl(rv, 'Wiederholung', 'Wiederholungen'), t.w && bl && 'dazu Basiswörter'].filter(Boolean).join(', ') : 'Tagesziel erreicht. Sehr gut!'}</p>
-    <button class="go" data-a="${n || rv ? 'learn' : 'more'}">${n || rv ? 'Lernen' : '5 Wörter mehr'}</button></div>
+    ${nvMay() ? `<div class="row lang" role="group" aria-label="Was lernen?">${map([['', 'Alles'], ['1', 'Nur Verben']], ([v, t]) => `<button class="pill" data-nv="${v}" aria-pressed="${nv() === !!v}">${t}</button>`)}${nv() && LG === 'fr' ? '<button class="pill" data-a="verbs">Verbformen üben</button>' : ''}</div>` : ''}
+    ${LG === 'fr' && ALL.length < 2000 ? `<div class="note"><h3>Französisch im Aufbau</h3><p>Zum Ausprobieren gibt es das erste Thema mit ${W.length} Wörtern. Die übrigen Themen und die Grammatik folgen. Was du jetzt lernst, bleibt erhalten.</p></div>` : ''}
+    <section class="hero"><div><h1>Hallo ${esc(me().n)}</h1><p>${n || rv ? 'Heute: ' + [t.w && (nv() ? pl(t.w, 'neues Verb', 'neue Verben') : pl(t.w, 'neues Wort', 'neue Wörter')), t.r && pl(t.r, 'neue Regel', 'neue Regeln'), rv && pl(rv, 'Wiederholung', 'Wiederholungen'), t.w && bl && 'dazu Basiswörter'].filter(Boolean).join(', ') : 'Tagesziel erreicht. Sehr gut!'}</p>
+    <button class="go" data-a="${n || rv ? 'learn' : 'more'}">${n || rv ? 'Lernen' : nv() ? '5 Verben mehr' : '5 Wörter mehr'}</button></div>
     <div><div class="serie">${st ? `${icon('flame')} Serie: ${pl(st, 'Lerntag', 'Lerntage')}` : 'Diese Woche'}</div>
     <div class="wk">${map(['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'], (x, i) => { const k = L.learned(S.days[d - wd + i]); return `<span class="${k ? 'd' : ''}" aria-label="${x}${k ? ', gelernt' : ''}">${x}</span>`; })}</div></div></section>
-    <div class="ov">${ring(sw.length, W.length, sw.filter(w => L.safe(S.w[w.id])).length, 'Wörter')}${G.length ? ring(sg.length, G.length, sg.filter(g => L.safe(S.g[g.id])).length, 'Regeln') : ''}</div>
+    <div class="ov">${ring(sw.length, W.length, sw.filter(w => L.safe(S.w[w.id])).length, nv() ? 'Verben' : 'Wörter')}${rules().length ? ring(sg.length, G.length, sg.filter(g => L.safe(S.g[g.id])).length, 'Regeln') : ''}</div>
     <h2>Themen</h2><div class="th">${themeBtns()}</div>`;
   },
   words() {
@@ -187,7 +192,7 @@ const V = {
   samp() {
     const o = V.o, pool = sampPool(), pill = (k, a) => map(a, ([v, t]) => `<button class="pill" data-o="${k}" data-v="${v}" aria-pressed="${String(o[k]) === String(v)}">${t}</button>`);
     return `<h1>Stichprobe</h1><p>Zufällige Fragen aus allem, was schon abgefragt wurde. Fehler kommen am nächsten Tag wieder.</p><div class="box">
-    <fieldset><legend>Was?</legend><div class="row">${pill('what', [['both', 'Beides'], ['w', 'Wörter'], ['g', 'Grammatik']])}</div></fieldset>
+    <fieldset ${nv() ? 'hidden' : ''}><legend>Was?</legend><div class="row">${pill('what', [['both', 'Beides'], ['w', 'Wörter'], ['g', 'Grammatik']])}</div></fieldset>
     <fieldset><legend>Woraus?</legend><div class="row">${pill('from', [['all', 'Alles Abgefragte'], ['weak', 'Schwachstellen'], ['old', 'Lange nicht gesehen']])}</div></fieldset>
     ${o.what === 'g' ? '' : `<fieldset><legend>Thema</legend><select id="sth" aria-label="Thema">${map([[0, 'Alle Themen'], ...themes()], ([i, t]) => `<option value="${i}" ${o.th === i ? 'selected' : ''}>${t}</option>`)}</select></fieldset>`}
     <fieldset><legend>Wie viele?</legend><div class="row">${pill('n', [[10, 10], [20, 20], [50, 50]])}</div></fieldset>
@@ -196,7 +201,7 @@ const V = {
   },
   plan() {
     const s = S.set, own = !EXAMS.some(e => e[0] === s.exam);
-    return `<h1>Tagesplan ${lang()} von ${esc(me().n)}</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]], ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
+    return `<h1>Tagesplan ${lang()} von ${esc(me().n)}</h1><div class="two box"><div>${map([['w', 'Neue Wörter pro Tag', 3, 40], ['r', 'Neue Regeln pro Tag', 1, 5], ['d', 'Lerntage pro Woche', 3, 7]].filter(x => x[0] !== 'r' || !nv()), ([k, t, a, b]) => `<label for="s${k}">${t}: <output id="o${k}">${s[k]}</output></label><input type="range" id="s${k}" data-set="${k}" min="${a}" max="${b}" value="${s[k]}">`)}</div>
     <div><label for="ex">Prüfungstermin</label><select id="ex" style="margin:8px 0 12px">${map(EXAMS, e => `<option value="${e[0]}" ${e[0] === s.exam ? 'selected' : ''}>${e[1]}</option>`)}<option value="own" ${own ? 'selected' : ''}>Anderes Datum</option></select>
     <input type="date" id="exd" aria-label="Eigenes Prüfungsdatum" value="${s.exam}" ${own ? '' : 'hidden'} style="margin-bottom:12px"><div class="note" id="fc" aria-live="polite">${forecast()}</div></div></div>
     ${LG === 'fr' ? '' : `<h2>Wortschatz</h2><p>Business und Banking umfasst ${ALL.filter(w => w.t > 12).length} zusätzliche Wörter in vier Themen. Die Wahl gilt nur für ${esc(me().n)}.</p><div class="row">${map(PACKS, ([v, t]) => `<button class="pill" data-pack="${v}" aria-pressed="${s.pack === v}">${t}</button>`)}</div>`}
@@ -211,10 +216,10 @@ const V = {
 V.o = { ...V.o0 }; V.c = { ...V.c0 };
 const dot = e => !e ? '' : L.safe(e) ? 's' : L.weak(e) ? 'x' : 'a', state = e => !e ? 'neu' : L.safe(e) ? 'sitzt' : L.weak(e) ? 'Schwachstelle' : 'abgefragt';
 function forecast() {
-  const nw = W.length - seenW().length, ng = G.length - seenG().length, p = L.plan(S, nw, ng, today()), s = S.set, left = p.ex - today();
+  const nw = W.length - seenW().length, ng = rules().length - seenG().length, p = L.plan(S, nw, ng, today()), s = S.set, left = p.ex - today();
   if (!nw && !ng) return '<p>Alles ist mindestens einmal abgefragt. Jetzt zählen Wiederholungen und Stichproben.</p>';
   const ok = p.weeks >= 4;
-  return `<p>Alles ist einmal abgefragt am</p><p class="big">${fdate(p.end)}</p><p>${left < 0 ? 'Der Prüfungstermin liegt in der Vergangenheit.' : ok ? `Danach bleiben ${p.weeks} Wochen zum Wiederholen.` : p.needW ? `<strong class="err">Zu knapp.</strong> Mit ${pl(Math.max(1, p.needW), 'Wort', 'Wörtern')} und ${pl(Math.max(1, p.needR), 'Regel', 'Regeln')} pro Tag bleiben 4 Wochen Reserve.` : `<strong class="err">Zu knapp.</strong> Die Prüfung ist in ${pl(left, 'Tag', 'Tagen')}. Am besten Schwachstellen wiederholen.`}</p><p class="sm">Aufwand pro Lerntag: grob ${Math.max(5, Math.round((s.w + s.r * 4) / 5) * 5)} Minuten mit Wiederholungen.</p>`;
+  return `<p>Alles ist einmal abgefragt am</p><p class="big">${fdate(p.end)}</p><p>${left < 0 ? 'Der Prüfungstermin liegt in der Vergangenheit.' : ok ? `Danach bleiben ${p.weeks} Wochen zum Wiederholen.` : p.needW ? `<strong class="err">Zu knapp.</strong> Mit ${pl(Math.max(1, p.needW), 'Wort', 'Wörtern')}${ng ? ` und ${pl(Math.max(1, p.needR), 'Regel', 'Regeln')}` : ''} pro Tag bleiben 4 Wochen Reserve.` : `<strong class="err">Zu knapp.</strong> Die Prüfung ist in ${pl(left, 'Tag', 'Tagen')}. Am besten Schwachstellen wiederholen.`}</p><p class="sm">Aufwand pro Lerntag: grob ${Math.max(5, Math.round((s.w + (nv() ? 0 : s.r * 4)) / 5) * 5)} Minuten mit Wiederholungen.</p>`;
 }
 function sampPool() {
   const o = V.o; let a = [];
@@ -229,7 +234,7 @@ const ZEIT = [['all', 'Alle'], ['d', 'Gestern'], ['w', 'Letzte 7 Tage'], ['m', '
 const inTime = (w, z) => { const d = today() - S.w[w.id][0]; return z === 'd' ? d === 1 : z === 'w' ? d < 7 : z === 'm' ? d < 30 : true; };   // Tag, an dem das Wort neu dazukam
 const pass = z => z === 'all' ? S.kd : S.kp[z] = S.kp[z] || {};
 const pile = w => S.k[w.id] === 1 ? 'r' : S.k[w.id] === 0 ? 'x' : 'o';
-const cardPool = (th = V.c.th, z = V.c.z) => [...W, ...BASE].filter(w => S.w[w.id] && (th < 0 || w.t === th) && inTime(w, z));
+const cardPool = (th = V.c.th, z = V.c.z) => [...W, ...BASE].filter(w => S.w[w.id] && inPack(w) && (th < 0 || w.t === th) && inTime(w, z));
 function deck() {
   const a = cardPool(), m = V.c.m; if (m === 'bad') return a.filter(w => pile(w) === 'x'); if (m === 'rnd') return a;
   const r = a.filter(w => !pass(V.c.z)[w.id]); return r.length ? r : a;
@@ -470,7 +475,7 @@ const ACT = {
     try { if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file] }); else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9e3); } $('#msg').textContent = 'Sicherung erstellt.'; } catch (e) { $('#msg').textContent = e.name === 'AbortError' ? 'Abgebrochen.' : 'Die Sicherung konnte nicht erstellt werden.'; }
   },
   import() { $('#file').click(); },
-  reset(b) { confirmBtn(b, 'Wirklich alles löschen?', () => { const f = L.fresh(); if (LG === 'fr') R.fr = f; else if (R.fr) f.fr = R.fr; setState(LG === 'fr' ? R : f); save(); show('home'); }); },
+  reset(b) { confirmBtn(b, 'Wirklich alles löschen?', () => { const f = L.fresh(); if (LG === 'fr') R.fr = f; else { if (R.fr) f.fr = R.fr; if (R.set.nv) f.set.nv = true; } setState(LG === 'fr' ? R : f); save(); show('home'); }); },
   out: logout,
 offp(b) { confirmBtn(b, 'Wirklich entfernen?', async () => { const r = me().dirty ? await Sync.sync(P.cur) : 'ok'; if (r !== 'ok') { $('#rmsg').textContent = 'Der letzte Stand ist noch nicht abgeglichen. Bitte mit Internet nochmals versuchen.'; return; } dropLocal(P.cur); }); },
   delp(b) { confirmBtn(b, 'Auf allen Geräten löschen?', async () => { let r; try { r = await Sync.call('lern_delete', { token: me().tok }); } catch (e) { $('#rmsg').textContent = NONET; return; } if (r.err) { $('#rmsg').textContent = ERR[r.err] || NONET; return; } dropLocal(P.cur); }); }
@@ -482,6 +487,7 @@ document.addEventListener('click', e => {
   else if (d.tense) { const on = tOn(), a = on.includes(d.tense) ? on.filter(t => t !== d.tense) : [...on, d.tense]; if (a.length) { S.set.vt = TENSES.map(t => t[0]).filter(t => a.includes(t)).join(','); save(); show(tab, true); } }
   else if (d.verb) openVerb(d.verb);
   else if (d.lang) { if (d.lang === LG) return; save(); me().l = d.lang; if (d.lang === 'fr') me().fr = true; saveP(); setLang(d.lang); setState(R); V.o = { ...V.o0 }; V.c = { ...V.c0 }; show('home'); Sound.store(sndUI); }
+  else if (d.nv !== undefined) { if (nvMay()) { R.set.nv = !!d.nv; usePack(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; save(); show('home', true); } }
   else if (d.auth) { auth = { m: d.auth, n: $('#pn').value }; show('who'); }
   else if (d.pack) { S.set.pack = d.pack; if (d.pack !== 'm' && S.theme < 13) S.theme = 13; usePack(); V.o = { ...V.o0 }; V.c = { ...V.c0 }; save(); show('plan', true); Sound.store(sndUI); } else if (d.tab) show(d.tab); else if (d.themeOpen) openTheme(+d.themeOpen); else if (d.learnTheme) learn(+d.learnTheme); else if (d.game) game(d.game); else if (d.rule) openRule(d.rule);
   else if (d.practise) start(ruleSteps(rule[d.practise], 6, true), { title: 'Üben' });
@@ -521,7 +527,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
   try {
     const [w, g, snd, wf, gf, sf, vf] = await Promise.all(['data/words.json', 'data/grammar.json', 'data/audio.json', 'data/fr/words.json', 'data/fr/grammar.json', 'data/fr/audio.json', 'data/fr/verbs.json'].map(u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); })));
     for (const [l, w0, g0] of [['en', w, g], ['fr', wf, gf]]) {
-      const o = w0.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t, l })); DATA[l] = { ALL: o, BASE: o.filter(x => !x.t), G: g0, byId: Object.fromEntries(o.map(x => [x.id, x])), rule: Object.fromEntries(g0.map(x => [x.id, x])) };
+      const o = w0.map(([id, pos, en, de, lv, ex, n, t]) => ({ id, pos, en, de, lv, ex, n, t, l, verb: isVerb(l, pos, en) })); DATA[l] = { ALL: o, BASE: o.filter(x => !x.t), G: g0, byId: Object.fromEntries(o.map(x => [x.id, x])), rule: Object.fromEntries(g0.map(x => [x.id, x])) };
     }
     DATA.fr.VERBS = vf; setLang('en'); setState(R);
     Sound.index = { ...snd, ...sf }; persons(); if (P.list.length) load(); show('home'); syncAll();

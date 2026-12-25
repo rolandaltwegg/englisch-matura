@@ -13,6 +13,10 @@ Jede Person meldet sich mit Name und Passwort an und hat auf jedem Gerät ihren 
 
 Der gemeinsame Speicher ist ein Supabase-Projekt (Zürich), eingerichtet mit `db/schema.sql`, die Adresse steht in `sync-config.js`. Die App erreicht nur die Funktionen `lern_*`, nicht die Tabellen. Passwörter und Familiencode sind nur als bcrypt-Prüfwert gespeichert, nach 8 falschen Versuchen ist ein Konto 10 Minuten gesperrt. `lern.daily` hält je Person den Stand der letzten 14 Tage. Auf dem Gerät selbst liegt der Lernstand unverschlüsselt.
 
+## Nur Verben
+
+Einzelne Konten (`NV` in `app.js`, Anfang der Kontonummer) haben auf der Übersicht den Schalter «Nur Verben». Er gilt für beide Sprachen: Wörter, Karten, Spiele und Stichproben zeigen dann nur Verben und Wendungen mit Verb, Grammatik kommt nicht in die tägliche Einheit. Der übrige Lernstand ruht und bleibt erhalten. Test: `tools/verben-test.js`, Aufruf wie `person-test.js`.
+
 ## Business und Banking
 Unter Plan lässt sich je Person ein Zusatzwortschatz mit 397 Einträgen in vier Themen zuschalten (`content/x13.txt` bis `x16.txt`). Er zählt nicht zu den 3000 Matura-Wörtern und ist zu Beginn ausgeschaltet.
 
